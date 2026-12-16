@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1860" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.m{font-family:Consolas,monospace}</style>
+<defs>
+<g id="sb"><rect width="60" height="70" rx="6" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/><rect x="8" y="9" width="44" height="12" rx="2" fill="#fff" stroke="#1f4fbf"/><rect x="8" y="29" width="44" height="12" rx="2" fill="#fff" stroke="#1f4fbf"/><rect x="8" y="49" width="44" height="12" rx="2" fill="#fff" stroke="#1f4fbf"/><circle cx="45" cy="15" r="2.5" fill="#1a8a3a"/><circle cx="45" cy="35" r="2.5" fill="#1a8a3a"/><circle cx="45" cy="55" r="2.5" fill="#1a8a3a"/></g>
+<g id="sg"><rect width="60" height="70" rx="6" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><rect x="8" y="9" width="44" height="12" rx="2" fill="#fff" stroke="#1a8a3a"/><rect x="8" y="29" width="44" height="12" rx="2" fill="#fff" stroke="#1a8a3a"/><rect x="8" y="49" width="44" height="12" rx="2" fill="#fff" stroke="#1a8a3a"/><circle cx="45" cy="15" r="2.5" fill="#1a8a3a"/><circle cx="45" cy="35" r="2.5" fill="#1a8a3a"/><circle cx="45" cy="55" r="2.5" fill="#1a8a3a"/></g>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4fbf"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a8a3a"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="1100" height="1860" fill="#fbfaf6"/>
+<text x="40" y="82" font-size="44">📈</text>
+<text x="1000" y="82" font-size="44">🚀</text>
+<text x="550" y="75" text-anchor="middle" font-size="50" class="b dk">SCALABILITY</text>
+<text x="550" y="122" text-anchor="middle" font-size="28" class="b"><tspan class="bl">Vertical (Scale Up)</tspan><tspan class="dk" font-size="22"> vs </tspan><tspan class="gr">Horizontal (Scale Out)</tspan></text>
+<path d="M300 140 Q550 150 800 138" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+<rect x="30" y="190" width="1040" height="135" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
+<rect x="45" y="176" width="260" height="30" rx="6" fill="#6a2fa0"/><text x="175" y="197" text-anchor="middle" class="w">WHAT IS SCALABILITY?</text>
+<text x="50" y="240" font-size="15" class="dk">A system's ability to handle <tspan class="b pu">growing load</tspan> by adding resources while keeping</text>
+<text x="50" y="263" font-size="15" class="dk">performance within <tspan class="b pu">SLA bounds</tspan>.</text>
+<text x="50" y="303">Load =   ⚡ Requests/sec      👥 Concurrent users      🗄️ Data volume</text>
+<rect x="30" y="375" width="510" height="240" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="361" width="360" height="30" rx="6" fill="#1f4fbf"/><text x="225" y="382" text-anchor="middle" class="w">VERTICAL SCALING (SCALE UP)</text>
+<text x="50" y="425" font-size="15" class="dk">Make <tspan class="b bl">ONE</tspan> node more powerful.</text>
+<use xlink:href="#sb" href="#sb" transform="translate(110,470)"/>
+<use xlink:href="#sb" href="#sb" transform="translate(330,440) scale(1.8)"/>
+<line x1="185" y1="505" x2="318" y2="505" stroke="#1f4fbf" stroke-width="3" marker-end="url(#ab)"/>
+<text x="250" y="492" text-anchor="middle" class="b bl">+ CPU, RAM, NVMe</text>
+<text x="140" y="562" text-anchor="middle" class="b">Before</text>
+<text x="384" y="590" text-anchor="middle" class="b">After (bigger node)</text>
+<rect x="560" y="375" width="510" height="240" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
+<rect x="575" y="361" width="400" height="30" rx="6" fill="#1a8a3a"/><text x="775" y="382" text-anchor="middle" class="w">HORIZONTAL SCALING (SCALE OUT)</text>
+<text x="580" y="425" font-size="15" class="dk">Add <tspan class="b gr">MORE</tspan> nodes behind a load balancer.</text>
+<text x="578" y="520" font-size="30">👥</text>
+<line x1="620" y1="509" x2="660" y2="509" stroke="#1a8a3a" stroke-width="3" marker-end="url(#ag)"/>
+<rect x="665" y="479" width="92" height="60" rx="8" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/>
+<text x="711" y="504" text-anchor="middle" font-size="12" class="b gr">Load</text><text x="711" y="522" text-anchor="middle" font-size="12" class="b gr">Balancer</text>
+<g stroke="#1a8a3a" stroke-width="2"><line x1="757" y1="509" x2="848" y2="463"/><line x1="757" y1="509" x2="848" y2="515"/><line x1="757" y1="509" x2="848" y2="567"/></g>
+<use xlink:href="#sg" href="#sg" transform="translate(850,440) scale(0.65)"/>
+<use xlink:href="#sg" href="#sg" transform="translate(850,492) scale(0.65)"/>
+<use xlink:href="#sg" href="#sg" transform="translate(850,544) scale(0.65)"/>
+<text x="910" y="500" class="b gr">+ add nodes</text>
+<text x="910" y="520" class="gr">on demand</text>
+<text x="910" y="540" class="gr">(autoscaling)</text>
+<rect x="30" y="660" width="1040" height="320" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="45" y="646" width="440" height="30" rx="6" fill="#222"/><text x="265" y="667" text-anchor="middle" class="w">SAME TRAFFIC, THREE SITUATIONS</text>
+<line x1="376" y1="695" x2="376" y2="960" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/><line x1="723" y1="695" x2="723" y2="960" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="105" y="720" text-anchor="middle" font-size="26">👥</text><text x="105" y="742" text-anchor="middle" class="b dk">10K req/s</text><line x1="105" y1="748" x2="105" y2="770" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<use xlink:href="#sb" href="#sb" transform="translate(75,782)"/><text x="148" y="800" font-size="22">🔥</text>
+<rect x="55" y="875" width="100" height="14" rx="7" fill="#fff" stroke="#555" stroke-width="1.5"/><rect x="55" y="875" width="95" height="14" rx="7" fill="#c62828"/><text x="105" y="907" text-anchor="middle" class="b" fill="#c62828">CPU 95%</text>
+<rect x="192" y="705" width="165" height="28" rx="6" fill="#c62828"/><text x="275" y="724" text-anchor="middle" class="w" style="font-size:14px">BEFORE</text>
+<text x="275" y="760" text-anchor="middle" fill="#c62828">p99 latency:</text>
+<text x="275" y="795" text-anchor="middle" font-size="28" class="b" fill="#c62828">2,000 ms</text>
+<rect x="192" y="815" width="165" height="80" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="1.5"/>
+<text x="275" y="843" text-anchor="middle">One node is</text><text x="275" y="863" text-anchor="middle">saturated; queues</text><text x="275" y="883" text-anchor="middle">build, p99 spikes</text>
+<rect x="192" y="910" width="165" height="28" rx="14" fill="#fdecea"/><text x="275" y="929" text-anchor="middle" class="b" fill="#c62828">❌ Breaches SLA</text>
+<text x="452" y="720" text-anchor="middle" font-size="26">👥</text><text x="452" y="742" text-anchor="middle" class="b dk">10K req/s</text><line x1="452" y1="748" x2="452" y2="770" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<use xlink:href="#sb" href="#sb" transform="translate(407,775) scale(1.5)"/>
+<rect x="402" y="895" width="100" height="14" rx="7" fill="#fff" stroke="#555" stroke-width="1.5"/><rect x="402" y="895" width="45" height="14" rx="7" fill="#1f4fbf"/><text x="452" y="927" text-anchor="middle" class="b" fill="#1f4fbf">CPU 45%</text>
+<rect x="539" y="705" width="165" height="28" rx="6" fill="#1f4fbf"/><text x="622" y="724" text-anchor="middle" class="w" style="font-size:14px">SCALE UP</text>
+<text x="622" y="760" text-anchor="middle" fill="#1f4fbf">p99 latency:</text>
+<text x="622" y="795" text-anchor="middle" font-size="28" class="b" fill="#1f4fbf">120 ms</text>
+<rect x="539" y="815" width="165" height="80" rx="10" fill="#e8eefc" stroke="#1f4fbf" stroke-width="1.5"/>
+<text x="622" y="843" text-anchor="middle">Same node, more</text><text x="622" y="863" text-anchor="middle">CPU &amp; RAM. Quick</text><text x="622" y="883" text-anchor="middle">fix, but a SPOF</text>
+<rect x="539" y="910" width="165" height="28" rx="14" fill="#e8eefc"/><text x="622" y="929" text-anchor="middle" class="b" fill="#1f4fbf">Max: biggest box</text>
+<text x="798" y="720" text-anchor="middle" font-size="26">👥</text><text x="798" y="742" text-anchor="middle" class="b dk">10K req/s</text><line x1="798" y1="748" x2="798" y2="770" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="763" y="775" width="70" height="26" rx="6" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="798" y="793" text-anchor="middle" font-size="12" class="b gr">LB</text>
+<g stroke="#1a8a3a" stroke-width="2"><line x1="798" y1="801" x2="760" y2="830"/><line x1="798" y1="801" x2="798" y2="830"/><line x1="798" y1="801" x2="836" y2="830"/></g>
+<use xlink:href="#sg" href="#sg" transform="translate(743,830) scale(0.55)"/><use xlink:href="#sg" href="#sg" transform="translate(781,830) scale(0.55)"/><use xlink:href="#sg" href="#sg" transform="translate(819,830) scale(0.55)"/>
+<rect x="748" y="895" width="100" height="14" rx="7" fill="#fff" stroke="#555" stroke-width="1.5"/><rect x="748" y="895" width="33" height="14" rx="7" fill="#1a8a3a"/><text x="798" y="927" text-anchor="middle" class="b" fill="#1a8a3a">CPU ~33% each</text>
+<rect x="885" y="705" width="165" height="28" rx="6" fill="#1a8a3a"/><text x="968" y="724" text-anchor="middle" class="w" style="font-size:14px">SCALE OUT</text>
+<text x="968" y="760" text-anchor="middle" fill="#1a8a3a">p99 latency:</text>
+<text x="968" y="795" text-anchor="middle" font-size="28" class="b" fill="#1a8a3a">90 ms</text>
+<rect x="885" y="815" width="165" height="80" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="1.5"/>
+<text x="968" y="843" text-anchor="middle">Load spread over</text><text x="968" y="863" text-anchor="middle">many nodes; one</text><text x="968" y="883" text-anchor="middle">can fail safely</text>
+<rect x="885" y="910" width="165" height="28" rx="14" fill="#e3f6f0"/><text x="968" y="929" text-anchor="middle" class="b" fill="#1a8a3a">Max: virtually ∞</text>
+<g transform="translate(0,390)">
+<rect x="30" y="660" width="1040" height="315" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="45" y="646" width="290" height="30" rx="6" fill="#c26a00"/><text x="190" y="667" text-anchor="middle" class="w">SCALE UP vs SCALE OUT</text>
+<rect x="45" y="695" width="1010" height="34" rx="6" fill="#fff3e0"/>
+<text x="55" y="718" font-size="14" class="b or">Dimension</text><text x="200" y="718" font-size="14" class="b bl">Vertical (Scale Up)</text><text x="615" y="718" font-size="14" class="b gr">Horizontal (Scale Out)</text>
+<g stroke="#e5e5e5" stroke-width="1.5"><line x1="45" y1="777" x2="1055" y2="777"/><line x1="45" y1="823" x2="1055" y2="823"/><line x1="45" y1="869" x2="1055" y2="869"/><line x1="45" y1="915" x2="1055" y2="915"/><line x1="188" y1="695" x2="188" y2="961"/><line x1="603" y1="695" x2="603" y2="961"/></g>
+<g class="b or"><text x="55" y="759">Mechanism</text><text x="55" y="805">Complexity</text><text x="55" y="851">Ceiling</text><text x="55" y="897">Availability</text><text x="55" y="943">Cost Curve</text></g>
+<text x="200" y="750">Upgrade a single node with more CPU, RAM,</text><text x="200" y="768">or faster NVMe storage.</text>
+<text x="615" y="750">Add more commodity nodes behind</text><text x="615" y="768">a load balancer.</text>
+<text x="200" y="796"><tspan class="b gr">Low</tspan> → no distributed coordination or</text><text x="200" y="814">code changes needed.</text>
+<text x="615" y="796"><tspan class="b rd">High</tspan> → requires load balancing, service discovery,</text><text x="615" y="814">and handling partial failures.</text>
+<text x="200" y="842">Bounded by largest available</text><text x="200" y="860">hardware specs.</text>
+<text x="615" y="842">Virtually unbounded</text><text x="615" y="860">capacity growth.</text>
+<text x="200" y="888">Single point of failure (SPOF) unless</text><text x="200" y="906">paired with failover replicas.</text>
+<text x="615" y="888">High resilience → individual node failures</text><text x="615" y="906">are absorbed by remaining nodes.</text>
+<text x="200" y="934">Diminishing returns; high-end hardware</text><text x="200" y="952">scales non-linearly in price.</text>
+<text x="615" y="934">Linear, elastic scaling (pay for capacity</text><text x="615" y="952">added/removed via autoscaling).</text>
+<rect x="30" y="1020" width="1040" height="360" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
+<rect x="45" y="1006" width="470" height="30" rx="6" fill="#1a8a3a"/><text x="280" y="1027" text-anchor="middle" class="w">KEY ENABLERS FOR HORIZONTAL SCALING</text>
+<rect x="50" y="1055" width="1000" height="54" rx="8" fill="#f1faf5"/>
+<text x="62" y="1091" font-size="24">🔁</text><text x="105" y="1087" font-size="14" class="b gr">Stateless Compute</text>
+<text x="350" y="1077">Externalize session/user state into Redis, a database, or signed tokens</text><text x="350" y="1096">so any app instance can serve any request.</text>
+<rect x="50" y="1119" width="1000" height="54" rx="8" fill="#f1faf5"/>
+<text x="62" y="1155" font-size="24">📚</text><text x="105" y="1151" font-size="14" class="b gr">Database Read Replicas</text>
+<text x="350" y="1141">Offload read-heavy traffic from the primary node</text><text x="350" y="1160">(account for replication lag).</text>
+<rect x="50" y="1183" width="1000" height="54" rx="8" fill="#f1faf5"/>
+<text x="62" y="1219" font-size="24">🧱</text><text x="105" y="1215" font-size="14" class="b gr">Partitioning / Sharding</text>
+<text x="350" y="1205">Split data across nodes via a shard key (e.g., <tspan class="m">tenant_id</tspan>, <tspan class="m">user_id</tspan>)</text><text x="350" y="1224">to scale write throughput and storage; guard against hot keys.</text>
+<rect x="50" y="1247" width="1000" height="54" rx="8" fill="#f1faf5"/>
+<text x="62" y="1283" font-size="24">⚡</text><text x="105" y="1279" font-size="14" class="b gr">Caching &amp; CDNs</text>
+<text x="350" y="1269">Serve hot reads from in-memory stores (Redis/Memcached) or edge caches</text><text x="350" y="1288">to protect storage layers.</text>
+<rect x="50" y="1311" width="1000" height="54" rx="8" fill="#f1faf5"/>
+<text x="62" y="1347" font-size="24">📬</text><text x="105" y="1343" font-size="14" class="b gr">Asynchronous Decoupling</text>
+<text x="350" y="1333">Use queues/logs (Kafka, SQS) to absorb traffic bursts</text><text x="350" y="1352">and decouple slow downstream consumers.</text>
+</g>
+<text x="550" y="1830" text-anchor="middle" font-size="18" class="b dk">"Scale up for simplicity. Scale out for resilience and growth."</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1630" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}</style>
+<defs>
+<g id="db"><path d="M0 6v34a20 6 0 0 0 40 0v-34" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><ellipse cx="20" cy="6" rx="20" ry="6" fill="#fff" stroke="#1a8a3a" stroke-width="2"/></g>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="1100" height="1630" fill="#fbfaf6"/>
+<text x="40" y="85" font-size="44">💾</text>
+<text x="1000" y="85" font-size="44">📦</text>
+<text x="550" y="66" class="c b dk" font-size="42">STORAGE ESTIMATION</text>
+<text x="550" y="108" class="c b" font-size="24"><tspan class="bl">per Day / Year</tspan><tspan class="dk"> · </tspan><tspan class="gr">with Replication Factor</tspan></text>
+<path d="M330 124 Q550 134 770 122" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+<rect x="30" y="195" width="510" height="285" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="181" width="270" height="30" rx="6" fill="#1f4fbf"/><text x="180" y="202" class="c w">📥 RAW STORAGE / DAY</text>
+<rect x="50" y="220" width="470" height="66" rx="10" fill="#e8eefc"/>
+<text x="285" y="246" class="c b bl" font-size="16">Raw Storage / Day =</text>
+<text x="285" y="271" class="c b bl" font-size="16">Daily Writes × Avg Record / Payload Size</text>
+<text x="50" y="312">⚠️ Remember to include <tspan class="b">metadata, indexes,</tspan></text>
+<text x="50" y="331"><tspan class="b">tombstones/versions, or overhead</tspan> when relevant</text>
+<text x="50" y="350">(<tspan class="b or">~10%–30% extra</tspan> depending on engine).</text>
+<text x="50" y="378" class="g" font-size="11">What one record really costs on disk (illustrative)</text>
+<rect x="50" y="388" width="360" height="34" rx="6" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/><text x="230" y="410" class="c b bl">📄 payload (e.g., 2 KB)</text>
+<rect x="410" y="388" width="110" height="34" rx="6" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="465" y="410" class="c b or">+10–30%</text>
+<text x="285" y="445" class="c g" font-size="11">overhead = metadata · indexes · tombstones/versions</text>
+<rect x="560" y="195" width="510" height="285" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
+<rect x="575" y="181" width="240" height="30" rx="6" fill="#1a8a3a"/><text x="695" y="202" class="c w">📆 STORAGE / YEAR</text>
+<rect x="580" y="220" width="470" height="66" rx="10" fill="#e3f6f0"/>
+<text x="815" y="246" class="c b gr" font-size="16">Storage / Year =</text>
+<text x="815" y="271" class="c b gr" font-size="16">Raw / Day × 365 × Replication Factor</text>
+<text x="580" y="312"><tspan class="b gr">🧬 Replication Factor (RF):</tspan> number of copies</text>
+<text x="580" y="331">kept for durability and availability</text>
+<text x="580" y="350">(e.g., RF = 3 across availability zones or replicas).</text>
+<text x="590" y="410" class="b gr" font-size="15">RF = 3 →</text>
+<use xlink:href="#db" href="#db" transform="translate(680,380)"/><use xlink:href="#db" href="#db" transform="translate(800,380)"/><use xlink:href="#db" href="#db" transform="translate(920,380)"/>
+<text x="700" y="444" class="c g" font-size="11">copy 1 · AZ-1</text><text x="820" y="444" class="c g" font-size="11">copy 2 · AZ-2</text><text x="940" y="444" class="c g" font-size="11">copy 3 · AZ-3</text>
+<text x="820" y="467" class="c b gr" font-size="12">= 3× the raw storage on disk</text>
+<rect x="30" y="525" width="1040" height="320" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="45" y="511" width="380" height="30" rx="6" fill="#222"/><text x="235" y="532" class="c w">FROM WRITES TO 5-YEAR STORAGE</text>
+<rect x="50" y="552" width="160" height="90" rx="12" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2"/>
+<text x="130" y="574" class="c b pu" font-size="12">📝 New items</text><text x="130" y="607" class="c b pu" font-size="22">1M</text><text x="130" y="628" class="c g" font-size="11">per day</text>
+<line x1="212" y1="597" x2="257" y2="597" stroke="#222" stroke-width="2.5" marker-end="url(#ak)"/><text x="235" y="586" class="c b dk" font-size="11">× 2 KB</text>
+<rect x="260" y="552" width="160" height="90" rx="12" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/>
+<text x="340" y="574" class="c b bl" font-size="12">📥 Raw / day</text><text x="340" y="607" class="c b bl" font-size="22">2 GB</text><text x="340" y="628" class="c g" font-size="11">1M × 2 KB</text>
+<line x1="422" y1="597" x2="467" y2="597" stroke="#222" stroke-width="2.5" marker-end="url(#ak)"/><text x="445" y="586" class="c b dk" font-size="11">× 365</text>
+<rect x="470" y="552" width="160" height="90" rx="12" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/>
+<text x="550" y="574" class="c b bl" font-size="12">📆 Raw / year</text><text x="550" y="607" class="c b bl" font-size="22">730 GB</text><text x="550" y="628" class="c g" font-size="11">~0.73 TB / yr</text>
+<line x1="632" y1="597" x2="677" y2="597" stroke="#222" stroke-width="2.5" marker-end="url(#ak)"/><text x="655" y="586" class="c b dk" font-size="11">× 3 RF</text>
+<rect x="680" y="552" width="160" height="90" rx="12" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/>
+<text x="760" y="574" class="c b gr" font-size="12">🧬 Replicated / yr</text><text x="760" y="607" class="c b gr" font-size="22">2.19 TB</text><text x="760" y="628" class="c g" font-size="11">2,190 GB / yr</text>
+<line x1="842" y1="597" x2="887" y2="597" stroke="#222" stroke-width="2.5" marker-end="url(#ak)"/><text x="865" y="586" class="c b dk" font-size="11">× 5 yrs</text>
+<rect x="890" y="552" width="160" height="90" rx="12" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="970" y="574" class="c b rd" font-size="12">🗓️ 5 years</text><text x="970" y="607" class="c b rd" font-size="22">~10.95 TB</text><text x="970" y="628" class="c g" font-size="11">before overhead</text>
+<text x="550" y="665" class="c g">Example: 1M new items/day · 2 KB/item · RF = 3</text>
+<text x="50" y="697" class="b gr" font-size="14">📈 Cumulative replicated storage (RF = 3)</text>
+<line x1="210" y1="815" x2="800" y2="815" stroke="#555" stroke-width="1.5"/>
+<g fill="#a5d6a7" stroke="#1a8a3a" stroke-width="1.5"><rect x="235" y="794" width="70" height="21"/><rect x="355" y="773" width="70" height="42"/><rect x="475" y="752" width="70" height="63"/><rect x="595" y="731" width="70" height="84"/><rect x="715" y="710" width="70" height="105"/></g>
+<g class="c b gr" font-size="12"><text x="270" y="786">2.19 TB</text><text x="390" y="765">4.38 TB</text><text x="510" y="744">6.57 TB</text><text x="630" y="723">8.76 TB</text><text x="750" y="702">10.95 TB</text></g>
+<g class="c g" font-size="11"><text x="270" y="832">Yr 1</text><text x="390" y="832">Yr 2</text><text x="510" y="832">Yr 3</text><text x="630" y="832">Yr 4</text><text x="750" y="832">Yr 5</text></g>
+<text x="840" y="748" class="b gr">📈 Linear growth:</text>
+<text x="840" y="768">+2.19 TB every year</text>
+<text x="840" y="788" class="g" font-size="12">(assumes flat traffic;</text>
+<text x="840" y="805" class="g" font-size="12">real systems grow!)</text>
+<rect x="30" y="890" width="1040" height="165" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="45" y="876" width="330" height="30" rx="6" fill="#c26a00"/><text x="210" y="897" class="c w">⚠️ USABLE vs RAW CAPACITY</text>
+<text x="50" y="930" font-size="14">Always check <tspan class="b gr">usable capacity</tspan> vs. <tspan class="b">raw disk capacity</tspan> plus <tspan class="b or">headroom</tspan></text>
+<text x="50" y="950" font-size="14">(20%–30% free space for compaction, rebalancing, and growth).</text>
+<rect x="50" y="966" width="730" height="40" rx="6" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="415" y="991" class="c b gr">💾 Data (≈ 70–80% of disk, max)</text>
+<rect x="780" y="966" width="270" height="40" rx="6" fill="#fff3e0" stroke="#c26a00" stroke-width="2" stroke-dasharray="6 4"/><text x="915" y="991" class="c b or">🫧 20–30% headroom</text>
+<text x="415" y="1028" class="c" font-size="12">e.g., 10.95 TB ÷ 0.7 ≈ <tspan class="b">~15.6 TB</tspan> raw disk to provision (illustrative)</text>
+<text x="915" y="1028" class="c g" font-size="12">compaction · rebalancing · growth</text>
+<rect x="30" y="1100" width="1040" height="125" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
+<rect x="45" y="1086" width="250" height="30" rx="6" fill="#6a2fa0"/><text x="170" y="1107" class="c w">📏 UNIT CHEAT SHEET</text>
+<rect x="50" y="1124" width="190" height="56" rx="10" fill="#f3ecfa"/><text x="145" y="1148" class="c b pu" font-size="16">1 KB</text><text x="145" y="1169" class="c">= 10³ bytes</text>
+<rect x="252" y="1124" width="190" height="56" rx="10" fill="#f3ecfa"/><text x="347" y="1148" class="c b pu" font-size="16">1 MB</text><text x="347" y="1169" class="c">= 10⁶ bytes</text>
+<rect x="454" y="1124" width="190" height="56" rx="10" fill="#f3ecfa"/><text x="549" y="1148" class="c b pu" font-size="16">1 GB</text><text x="549" y="1169" class="c">= 10⁹ bytes</text>
+<rect x="656" y="1124" width="190" height="56" rx="10" fill="#f3ecfa"/><text x="751" y="1148" class="c b pu" font-size="16">1 TB</text><text x="751" y="1169" class="c">= 10¹² bytes</text>
+<rect x="858" y="1124" width="190" height="56" rx="10" fill="#f3ecfa"/><text x="953" y="1148" class="c b pu" font-size="16">1 PB</text><text x="953" y="1169" class="c">= 10¹⁵ bytes</text>
+<text x="550" y="1206" class="c g" font-size="12">Decimal SI approximation often used in HLD estimates · each step = ×1,000</text>
+<rect x="30" y="1270" width="1040" height="270" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="1256" width="240" height="30" rx="6" fill="#1f4fbf"/><text x="165" y="1277" class="c w">📋 WORKED EXAMPLE</text>
+<text x="550" y="1305" class="c g">1M new items/day · 2 KB/item · RF = 3</text>
+<rect x="45" y="1316" width="1010" height="34" rx="6" fill="#e8eefc"/>
+<g class="b bl" font-size="14"><text x="55" y="1338">Step</text><text x="300" y="1338">Formula</text><text x="590" y="1338">Example</text></g>
+<g stroke="#e5e5e5" stroke-width="1.5"><line x1="45" y1="1394" x2="1055" y2="1394"/><line x1="45" y1="1438" x2="1055" y2="1438"/><line x1="45" y1="1482" x2="1055" y2="1482"/><line x1="290" y1="1316" x2="290" y2="1526"/><line x1="580" y1="1316" x2="580" y2="1526"/></g>
+<g class="b" font-size="14"><text x="55" y="1378" class="bl">Raw / Day</text><text x="55" y="1422" class="bl">Raw / Year</text><text x="55" y="1466" class="gr">Replicated / Year (RF=3)</text><text x="55" y="1510" class="rd">5-Year Raw + RF=3</text></g>
+<text x="300" y="1378">1,000,000 × 2 KB</text><text x="590" y="1378">2,000,000 KB = <tspan class="b bl">2 GB / day</tspan></text>
+<text x="300" y="1422">2 GB/day × 365 days</text><text x="590" y="1422"><tspan class="b bl">730 GB / year</tspan> (~0.73 TB/yr)</text>
+<text x="300" y="1466">Raw / Year × 3</text><text x="590" y="1466"><tspan class="b gr">2,190 GB / year</tspan> (~2.19 TB/yr)</text>
+<text x="300" y="1510">Replicated / Year × 5</text><text x="590" y="1510"><tspan class="b rd">~10.95 TB</tspan> (before index/compaction overhead)</text>
+<text x="550" y="1590" class="c b dk" font-size="18">"Writes × size × 365 × RF, then leave room to breathe."</text>
+</svg>

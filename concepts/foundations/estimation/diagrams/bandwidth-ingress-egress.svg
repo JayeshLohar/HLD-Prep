@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1720" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}</style>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4fbf"/></marker>
+</defs>
+<rect width="1100" height="1720" fill="#fbfaf6"/>
+<text x="40" y="85" font-size="44">📥</text>
+<text x="1000" y="85" font-size="44">📤</text>
+<text x="550" y="66" class="c b dk" font-size="42">BANDWIDTH</text>
+<text x="550" y="108" class="c b" font-size="28"><tspan class="bl">INGRESS</tspan><tspan class="dk"> / </tspan><tspan class="or">EGRESS</tspan></text>
+<text x="550" y="140" class="c dk" font-size="16">How much data flows in and out of your system per second</text>
+<path d="M380 152 Q550 162 720 150" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+<rect x="30" y="195" width="510" height="290" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="181" width="190" height="30" rx="6" fill="#1f4fbf"/><text x="140" y="202" class="c w">📥 INGRESS</text>
+<text x="50" y="240" font-size="14">Rate of <tspan class="b bl">incoming</tspan> data arriving at your system</text>
+<text x="50" y="260" font-size="14">(writes, uploads, event ingestion).</text>
+<rect x="50" y="278" width="470" height="50" rx="10" fill="#e8eefc"/>
+<text x="285" y="309" class="c b bl" font-size="15">Ingress ≈ Write QPS × Avg Write Payload Size</text>
+<rect x="50" y="346" width="140" height="30" rx="15" fill="#fff" stroke="#1f4fbf"/><text x="120" y="366" class="c">✍️ writes</text>
+<rect x="200" y="346" width="140" height="30" rx="15" fill="#fff" stroke="#1f4fbf"/><text x="270" y="366" class="c">⬆️ uploads</text>
+<rect x="350" y="346" width="170" height="30" rx="15" fill="#fff" stroke="#1f4fbf"/><text x="435" y="366" class="c">📨 event ingestion</text>
+<rect x="50" y="392" width="470" height="76" rx="10" fill="#e8eefc"/>
+<text x="285" y="420" class="c">📌 e.g., 100 Write QPS × 2 KB</text>
+<text x="285" y="448" class="c b bl" font-size="15">= 200 KB/s ≈ 1.6 Mbps</text>
+<rect x="560" y="195" width="510" height="290" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="575" y="181" width="180" height="30" rx="6" fill="#c26a00"/><text x="665" y="202" class="c w">📤 EGRESS</text>
+<text x="580" y="240" font-size="14">Rate of <tspan class="b or">outgoing</tspan> data sent from your system to</text>
+<text x="580" y="260" font-size="14">clients/consumers (reads, downloads, media/feed responses).</text>
+<rect x="580" y="278" width="470" height="50" rx="10" fill="#fff3e0"/>
+<text x="815" y="309" class="c b or" font-size="15">Egress ≈ Read QPS × Avg Read Payload Size</text>
+<rect x="580" y="346" width="470" height="72" rx="10" fill="#fdecea"/>
+<text x="595" y="366">⚠️ Often <tspan class="b rd">much larger</tspan> than ingress in read-heavy or</text>
+<text x="595" y="385">media/content systems (fan-out reads, large responses,</text>
+<text x="595" y="404">CDN cache misses vs. hits).</text>
+<rect x="580" y="428" width="470" height="44" rx="10" fill="#fff3e0"/>
+<text x="815" y="456" class="c">📌 e.g., 1,000 Read QPS × 10 KB = <tspan class="b or">10 MB/s = 80 Mbps</tspan></text>
+<rect x="30" y="545" width="1040" height="255" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="45" y="531" width="250" height="30" rx="6" fill="#222"/><text x="170" y="552" class="c w">👀 SEE THE DIFFERENCE</text>
+<text x="60" y="692" font-size="30">👥</text>
+<text x="80" y="722" class="c g" font-size="11">writers</text>
+<line x1="108" y1="680" x2="294" y2="680" stroke="#1f4fbf" stroke-width="3" marker-end="url(#ab)"/>
+<text x="205" y="650" class="c b bl">📥 INGRESS</text>
+<text x="205" y="668" class="c b bl" font-size="12">1.6 Mbps</text>
+<text x="205" y="760" class="c g" font-size="11">100 Write QPS × 2 KB</text>
+<rect x="300" y="625" width="160" height="110" rx="12" fill="#f1faf5" stroke="#1a8a3a" stroke-width="2.5"/>
+<text x="380" y="665" class="c" font-size="28">🖥️</text>
+<text x="380" y="695" class="c b gr">YOUR</text><text x="380" y="715" class="c b gr">SYSTEM</text>
+<path d="M462 667 H600 V655 L640 680 L600 705 V693 H462 Z" fill="#c26a00"/>
+<text x="550" y="625" class="c b or">📤 EGRESS</text>
+<text x="550" y="643" class="c b or" font-size="12">80 Mbps</text>
+<text x="560" y="760" class="c g" font-size="11">1,000 Read QPS × 10 KB</text>
+<text x="648" y="692" font-size="30">👥</text>
+<text x="668" y="722" class="c g" font-size="11">readers</text>
+<text x="730" y="622" class="b bl" font-size="12">📥 Ingress · 1.6 Mbps</text>
+<rect x="730" y="630" width="6" height="24" rx="2" fill="#1f4fbf"/>
+<text x="730" y="672" class="b or" font-size="12">📤 Egress · 80 Mbps</text>
+<rect x="730" y="680" width="290" height="24" rx="5" fill="#c26a00"/>
+<text x="730" y="740" class="b dk">50× more going out than coming in 🚀</text>
+<text x="730" y="762" class="g" font-size="12">Read-heavy → egress dominates</text>
+<text x="550" y="786" class="c g" font-size="12">Example: 1,000 Read QPS @ 10 KB · 100 Write QPS @ 2 KB</text>
+<rect x="30" y="845" width="1040" height="200" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
+<rect x="45" y="831" width="280" height="30" rx="6" fill="#6a2fa0"/><text x="185" y="852" class="c w">🔢 BYTES → BITS (bps)</text>
+<rect x="50" y="868" width="1000" height="44" rx="10" fill="#f3ecfa"/>
+<text x="550" y="897" class="c b pu" font-size="16">1 Byte = 8 bits ⟹ Bandwidth (bps) = Throughput (Bytes/s) × 8</text>
+<text x="60" y="952" class="b pu" font-size="15">1 Byte =</text>
+<g fill="#fff" stroke="#6a2fa0" stroke-width="1.8"><rect x="140" y="928" width="32" height="34" rx="4"/><rect x="176" y="928" width="32" height="34" rx="4"/><rect x="212" y="928" width="32" height="34" rx="4"/><rect x="248" y="928" width="32" height="34" rx="4"/><rect x="284" y="928" width="32" height="34" rx="4"/><rect x="320" y="928" width="32" height="34" rx="4"/><rect x="356" y="928" width="32" height="34" rx="4"/><rect x="392" y="928" width="32" height="34" rx="4"/></g>
+<g class="c b pu" font-size="15"><text x="156" y="951">0</text><text x="192" y="951">1</text><text x="228" y="951">1</text><text x="264" y="951">0</text><text x="300" y="951">1</text><text x="336" y="951">0</text><text x="372" y="951">0</text><text x="408" y="951">1</text></g>
+<text x="436" y="952" class="b pu" font-size="15">= 8 bits</text>
+<text x="580" y="938">📡 Network links are quoted in <tspan class="b">Mbps / Gbps</tspan> (bits)</text>
+<text x="580" y="960">📦 Payload sizes are quoted in <tspan class="b">KB / MB</tspan> (bytes)</text>
+<rect x="50" y="980" width="1000" height="44" rx="10" fill="#fff3e0"/>
+<text x="550" y="1008" class="c">⚠️ Watch the case: <tspan class="b or">MB</tspan> = megabytes, <tspan class="b or">Mb</tspan> = megabits → <tspan class="b">10 MB/s = 80 Mbps</tspan></text>
+<rect x="30" y="1090" width="1040" height="270" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="1076" width="240" height="30" rx="6" fill="#1f4fbf"/><text x="165" y="1097" class="c w">📋 WORKED EXAMPLE</text>
+<text x="550" y="1122" class="c g">1,000 Read QPS @ 10 KB · 100 Write QPS @ 2 KB</text>
+<rect x="45" y="1132" width="1010" height="34" rx="6" fill="#e8eefc"/>
+<g class="b bl" font-size="14"><text x="55" y="1154">Direction</text><text x="265" y="1154">Formula</text><text x="555" y="1154">Example</text></g>
+<g stroke="#e5e5e5" stroke-width="1.5"><line x1="45" y1="1210" x2="1055" y2="1210"/><line x1="45" y1="1254" x2="1055" y2="1254"/><line x1="45" y1="1298" x2="1055" y2="1298"/><line x1="255" y1="1132" x2="255" y2="1342"/><line x1="545" y1="1132" x2="545" y2="1342"/></g>
+<g class="b" font-size="14"><text x="55" y="1194" class="bl">Ingress (Bytes/s)</text><text x="55" y="1238" class="bl">Ingress (bits/s)</text><text x="55" y="1282" class="or">Egress (Bytes/s)</text><text x="55" y="1326" class="or">Egress (bits/s)</text></g>
+<text x="265" y="1194">Write QPS × Avg Write Size</text><text x="555" y="1194">100 × 2 KB = <tspan class="b bl">200 KB/s</tspan> (~0.2 MB/s)</text>
+<text x="265" y="1238">Ingress Bytes/s × 8</text><text x="555" y="1238">200 KB/s × 8 = 1,600 Kb/s (<tspan class="b bl">~1.6 Mbps</tspan>)</text>
+<text x="265" y="1282">Read QPS × Avg Read Size</text><text x="555" y="1282">1,000 × 10 KB = 10,000 KB/s = <tspan class="b or">10 MB/s</tspan></text>
+<text x="265" y="1326">Egress Bytes/s × 8</text><text x="555" y="1326">10 MB/s × 8 = <tspan class="b or">80 Mbps</tspan></text>
+<rect x="30" y="1405" width="1040" height="220" rx="14" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<rect x="45" y="1391" width="240" height="30" rx="6" fill="#c62828"/><text x="165" y="1412" class="c w">🚦 HLD CHECKPOINTS</text>
+<text x="50" y="1446" font-size="14">Separate <tspan class="b">origin bandwidth</tspan> (hit by cache misses/dynamic APIs) from <tspan class="b">CDN/edge bandwidth</tspan>,</text>
+<text x="50" y="1466" font-size="14">and verify <tspan class="b rd">peak egress</tspan> against NIC, NAT gateway, or load balancer limits.</text>
+<text x="45" y="1562" font-size="30">👥</text>
+<text x="65" y="1592" class="c g" font-size="11">users</text>
+<line x1="168" y1="1550" x2="92" y2="1550" stroke="#222" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="130" y="1538" class="c b dk" font-size="11">80 Mbps</text>
+<rect x="170" y="1500" width="150" height="95" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/>
+<text x="245" y="1528" class="c b gr">🌍 CDN / Edge</text><text x="245" y="1550" class="c" font-size="12">serves cache hits</text><text x="245" y="1574" class="c b gr">≈ 72 Mbps</text>
+<line x1="468" y1="1550" x2="324" y2="1550" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<text x="396" y="1538" class="c" font-size="11">cache misses only</text>
+<text x="396" y="1568" class="c b or" font-size="11">10%</text>
+<rect x="470" y="1500" width="160" height="95" rx="10" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/>
+<text x="550" y="1528" class="c b or">🏠 Origin</text><text x="550" y="1550" class="c" font-size="11">misses + dynamic APIs</text><text x="550" y="1574" class="c b or">≈ 8 Mbps</text>
+<text x="340" y="1612" class="c g" font-size="11">Illustrative: 80 Mbps egress with a 90% CDN hit ratio</text>
+<rect x="670" y="1495" width="380" height="110" rx="10" fill="#fdecea"/>
+<text x="685" y="1518" class="b rd">🚦 Peak check (illustrative, 3x peak)</text>
+<text x="685" y="1541">Edge: 80 Mbps × 3 = <tspan class="b">240 Mbps</tspan></text>
+<text x="685" y="1563">Origin: 8 Mbps × 3 = <tspan class="b">24 Mbps</tspan></text>
+<text x="685" y="1585">vs NIC / NAT GW / LB limits (e.g., 1 Gbps) <tspan class="b gr">✅</tspan></text>
+<text x="550" y="1680" class="c b dk" font-size="18">"Size the pipe for peak egress, and remember: × 8 for the wire."</text>
+</svg>

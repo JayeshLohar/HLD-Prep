@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1670" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}</style>
+<defs>
+<g id="sb"><rect width="50" height="62" rx="6" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/><g stroke="#1f4fbf" stroke-width="2"><line x1="9" y1="15" x2="41" y2="15"/><line x1="9" y1="29" x2="41" y2="29"/><line x1="9" y1="43" x2="41" y2="43"/></g><circle cx="38" cy="53" r="3" fill="#1a8a3a"/></g>
+<g id="sg"><rect width="50" height="62" rx="6" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2" stroke-dasharray="5 3"/><text x="25" y="38" text-anchor="middle" font-weight="700" font-size="16" fill="#1a8a3a">+1</text></g>
+</defs>
+<rect width="1100" height="1670" fill="#fbfaf6"/>
+<text x="40" y="85" font-size="44">🖥️</text>
+<text x="1000" y="85" font-size="44">🧮</text>
+<text x="550" y="66" class="c b dk" font-size="40">NUMBER OF SERVERS NEEDED</text>
+<text x="550" y="106" class="c b" font-size="22"><tspan class="bl">Peak load</tspan><tspan class="dk"> ÷ </tspan><tspan class="gr">safe capacity</tspan><tspan class="dk"> + </tspan><tspan class="pu">redundancy</tspan></text>
+<path d="M330 124 Q550 134 770 122" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+<rect x="30" y="195" width="1040" height="200" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="181" width="370" height="30" rx="6" fill="#1f4fbf"/><text x="230" y="202" class="c w">🧮 CAPACITY-DRIVEN SERVER COUNT</text>
+<text x="50" y="238" font-size="15" class="dk">Size compute instances by dividing <tspan class="b bl">peak workload</tspan> by <tspan class="b gr">safe single-server capacity</tspan>,</text>
+<text x="50" y="258" font-size="15" class="dk">then add <tspan class="b">headroom</tspan> and <tspan class="b pu">redundancy</tspan>.</text>
+<rect x="50" y="275" width="1000" height="100" rx="10" fill="#e8eefc"/>
+<text x="70" y="333" class="b bl" font-size="20">Servers Needed =</text>
+<path d="M342 290 H330 V362" stroke="#222" stroke-width="2.5" fill="none"/>
+<path d="M790 290 H802 V362" stroke="#222" stroke-width="2.5" fill="none"/>
+<text x="566" y="316" class="c b bl" font-size="17">Peak Load</text>
+<line x1="345" y1="326" x2="787" y2="326" stroke="#222" stroke-width="2"/>
+<text x="566" y="352" class="c b gr" font-size="16">Safe Capacity per Server × Target Utilization</text>
+<text x="820" y="333" class="b pu" font-size="20">+ Redundancy</text>
+<text x="1040" y="368" class="e g" font-size="11">⌈ ⌉ = round up</text>
+<rect x="30" y="440" width="510" height="300" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="45" y="426" width="320" height="30" rx="6" fill="#c26a00"/><text x="205" y="447" class="c w">🔍 BOTTLENECK-FIRST SIZING</text>
+<text x="50" y="482">A single server can be bounded by any of these →</text>
+<text x="50" y="501">calculate per bottleneck and take the <tspan class="b or">maximum</tspan> count.</text>
+<text x="50" y="541" class="b">⚙️ CPU / QPS</text>
+<rect x="220" y="523" width="220" height="26" rx="5" fill="#c62828"/><text x="448" y="541" class="b rd">10 ← max</text>
+<text x="50" y="578" class="b">🧠 Memory (RAM)</text>
+<rect x="220" y="560" width="132" height="26" rx="5" fill="#f3c9a0"/><text x="360" y="578" class="g">6</text>
+<text x="50" y="615" class="b">🌐 Network bandwidth</text>
+<rect x="220" y="597" width="88" height="26" rx="5" fill="#f3c9a0"/><text x="316" y="615" class="g">4</text>
+<text x="50" y="652" class="b">💽 Disk / connections</text>
+<rect x="220" y="634" width="66" height="26" rx="5" fill="#f3c9a0"/><text x="294" y="652" class="g">3</text>
+<rect x="50" y="676" width="470" height="46" rx="10" fill="#fff3e0"/>
+<text x="285" y="704" class="c"><tspan class="b or">max(10, 6, 4, 3) = 10 servers</tspan> <tspan class="g" font-size="11">(illustrative)</tspan></text>
+<rect x="560" y="440" width="510" height="300" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
+<rect x="575" y="426" width="330" height="30" rx="6" fill="#1a8a3a"/><text x="740" y="447" class="c w">🎯 TARGET UTILIZATION ~60–75%</text>
+<text x="580" y="482">Never run stateless or worker fleets at <tspan class="b rd">100%</tspan> average</text>
+<text x="580" y="501">utilization → leaves room for:</text>
+<rect x="580" y="518" width="329" height="38" rx="6" fill="#1a8a3a"/><text x="744" y="542" class="c b" fill="#fff">🟢 ~70% average load</text>
+<rect x="909" y="518" width="141" height="38" rx="6" fill="#fff3e0" stroke="#c26a00" stroke-width="2" stroke-dasharray="6 4"/><text x="979" y="542" class="c b or">headroom</text>
+<rect x="862" y="562" width="70" height="6" rx="3" fill="#1a8a3a" opacity="0.5"/>
+<text x="862" y="584" class="c g" font-size="11">60%</text><text x="932" y="584" class="c g" font-size="11">75%</text><text x="1050" y="584" class="e rd" font-size="11">100% ❌</text>
+<rect x="580" y="600" width="228" height="50" rx="10" fill="#e3f6f0"/><text x="694" y="630" class="c b gr">📈 Traffic spikes</text>
+<rect x="822" y="600" width="228" height="50" rx="10" fill="#e3f6f0"/><text x="936" y="630" class="c b gr">🗑️ Garbage collection</text>
+<rect x="580" y="660" width="228" height="50" rx="10" fill="#e3f6f0"/><text x="694" y="690" class="c b gr">🚀 Rolling deploys</text>
+<rect x="822" y="660" width="228" height="50" rx="10" fill="#e3f6f0"/><text x="936" y="690" class="c b gr">💀 Node loss</text>
+<rect x="30" y="785" width="1040" height="330" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="45" y="771" width="370" height="30" rx="6" fill="#222"/><text x="230" y="792" class="c w">👀 SEE IT: 12 SERVERS, 3 AZs</text>
+<text x="1050" y="820" class="e g" font-size="11">illustrative · assumes even load balancing</text>
+<rect x="50" y="830" width="320" height="150" rx="12" fill="#fbfaf6" stroke="#999" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="210" y="855" class="c b dk">🏢 AZ-1</text>
+<use xlink:href="#sb" href="#sb" transform="translate(75,868)"/><use xlink:href="#sb" href="#sb" transform="translate(145,868)"/><use xlink:href="#sb" href="#sb" transform="translate(215,868)"/><use xlink:href="#sg" href="#sg" transform="translate(285,868)"/>
+<text x="210" y="958" class="c g" font-size="11">3 base + 1 spare</text>
+<rect x="390" y="830" width="320" height="150" rx="12" fill="#fbfaf6" stroke="#999" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="550" y="855" class="c b dk">🏢 AZ-2</text>
+<use xlink:href="#sb" href="#sb" transform="translate(415,868)"/><use xlink:href="#sb" href="#sb" transform="translate(485,868)"/><use xlink:href="#sb" href="#sb" transform="translate(555,868)"/><use xlink:href="#sg" href="#sg" transform="translate(625,868)"/>
+<text x="550" y="958" class="c g" font-size="11">3 base + 1 spare</text>
+<rect x="730" y="830" width="320" height="150" rx="12" fill="#fbfaf6" stroke="#999" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="890" y="855" class="c b dk">🏢 AZ-3</text>
+<use xlink:href="#sb" href="#sb" transform="translate(755,868)"/><use xlink:href="#sb" href="#sb" transform="translate(825,868)"/><use xlink:href="#sb" href="#sb" transform="translate(895,868)"/><use xlink:href="#sb" href="#sb" transform="translate(965,868)"/>
+<text x="890" y="958" class="c g" font-size="11">4 base</text>
+<rect x="50" y="995" width="320" height="100" rx="10" fill="#e3f6f0"/>
+<text x="210" y="1022" class="c b gr" font-size="15">✅ Normal · 12 up</text>
+<text x="210" y="1046" class="c">10,000 ÷ 12 ≈ 833 QPS each</text>
+<text x="210" y="1068" class="c g" font-size="12">≈ 56% of 1,500 → comfy</text>
+<rect x="390" y="995" width="320" height="100" rx="10" fill="#e3f6f0"/>
+<text x="550" y="1022" class="c b gr" font-size="15">✅ Lose 1 node · 11 up</text>
+<text x="550" y="1046" class="c">10,000 ÷ 11 ≈ 909 QPS each</text>
+<text x="550" y="1068" class="c g" font-size="12">≈ 61% → still under 70% target</text>
+<rect x="730" y="995" width="320" height="100" rx="10" fill="#fff3e0"/>
+<text x="890" y="1022" class="c b or" font-size="15">⚠️ Lose a whole AZ · 8 up</text>
+<text x="890" y="1046" class="c">10,000 ÷ 8 = 1,250 QPS each</text>
+<text x="890" y="1068" class="c g" font-size="12">≈ 83% → survives, but above target</text>
+<rect x="30" y="1160" width="1040" height="230" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="1146" width="240" height="30" rx="6" fill="#1f4fbf"/><text x="165" y="1167" class="c w">📋 WORKED EXAMPLE</text>
+<text x="550" y="1192" class="c g">10,000 Peak QPS · each server safely handles 1,500 QPS @ 70% target</text>
+<rect x="45" y="1202" width="1010" height="34" rx="6" fill="#e8eefc"/>
+<g class="b bl" font-size="14"><text x="55" y="1224">Bottleneck Factor</text><text x="290" y="1224">Formula</text><text x="640" y="1224">Example</text></g>
+<g stroke="#e5e5e5" stroke-width="1.5"><line x1="45" y1="1280" x2="1055" y2="1280"/><line x1="45" y1="1324" x2="1055" y2="1324"/><line x1="280" y1="1202" x2="280" y2="1368"/><line x1="630" y1="1202" x2="630" y2="1368"/></g>
+<g class="b" font-size="14"><text x="55" y="1264" class="gr">Effective QPS / Server</text><text x="55" y="1308" class="bl">Base Server Count</text><text x="55" y="1352" class="pu">With N+1 / AZ Buffer</text></g>
+<text x="290" y="1264">1,500 × 0.70</text><text x="640" y="1264"><tspan class="b gr">1,050 QPS / server</tspan></text>
+<text x="290" y="1308">Peak QPS ÷ Effective QPS / Server</text><text x="640" y="1308">10,000 ÷ 1,050 ≈ 9.5 → <tspan class="b bl">10 servers</tspan></text>
+<text x="290" y="1352">Add failover/AZ headroom (+2 servers)</text><text x="640" y="1352"><tspan class="b pu">12 servers</tspan> (spread across Availability Zones)</text>
+<rect x="30" y="1435" width="1040" height="140" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
+<rect x="45" y="1421" width="200" height="30" rx="6" fill="#6a2fa0"/><text x="145" y="1442" class="c w">🪜 HLD RECIPE</text>
+<rect x="50" y="1462" width="190" height="92" rx="10" fill="#f3ecfa"/><text x="145" y="1495" class="c b pu" font-size="15">① 📈 Find</text><text x="145" y="1522" class="c">peak load</text>
+<rect x="252" y="1462" width="190" height="92" rx="10" fill="#f3ecfa"/><text x="347" y="1495" class="c b pu" font-size="15">② 🔍 Size each</text><text x="347" y="1522" class="c">bottleneck</text>
+<rect x="454" y="1462" width="190" height="92" rx="10" fill="#f3ecfa"/><text x="549" y="1495" class="c b pu" font-size="15">③ ➗ Divide by</text><text x="549" y="1522" class="c">safe cap × target util</text>
+<rect x="656" y="1462" width="190" height="92" rx="10" fill="#f3ecfa"/><text x="751" y="1495" class="c b pu" font-size="15">④ ⬆️ Round up</text><text x="751" y="1522" class="c">take the max</text>
+<rect x="858" y="1462" width="190" height="92" rx="10" fill="#f3ecfa"/><text x="953" y="1495" class="c b pu" font-size="15">⑤ ➕ Add</text><text x="953" y="1522" class="c">redundancy (N+1 / AZ)</text>
+<text x="550" y="1625" class="c b dk" font-size="18">"Size for the tightest bottleneck at peak, run at ~70%, then add spares."</text>
+</svg>

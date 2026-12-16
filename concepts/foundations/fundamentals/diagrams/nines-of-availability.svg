@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1490" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.g{fill:#777}</style>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker></defs>
+<rect width="1100" height="1490" fill="#fbfaf6"/>
+<text x="40" y="85" font-size="44">🕒</text>
+<text x="1000" y="85" font-size="44">🧮</text>
+<text x="550" y="68" class="c b dk" font-size="44">NINES OF AVAILABILITY</text>
+<text x="550" y="112" class="c b" font-size="24"><tspan class="pu">Uptime Math</tspan><tspan class="dk"> · </tspan><tspan class="or">Series</tspan><tspan class="dk"> vs </tspan><tspan class="gr">Parallel</tspan></text>
+<path d="M330 128 Q550 138 770 126" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+<rect x="30" y="175" width="1040" height="140" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
+<rect x="45" y="161" width="220" height="30" rx="6" fill="#6a2fa0"/><text x="155" y="182" class="c w">🧮 UPTIME MATH</text>
+<rect x="50" y="198" width="620" height="56" rx="10" fill="#f3ecfa"/>
+<text x="360" y="233" class="c b pu" font-size="19">Allowed Downtime = (1 − Availability) × Total Time</text>
+<rect x="50" y="266" width="300" height="30" rx="15" fill="#f3ecfa"/><text x="200" y="286" class="c">📅 365-day year = <tspan class="b">525,600 min</tspan></text>
+<rect x="370" y="266" width="300" height="30" rx="15" fill="#f3ecfa"/><text x="520" y="286" class="c">🗓️ 30-day month = <tspan class="b">43,200 min</tspan></text>
+<rect x="690" y="198" width="360" height="98" rx="10" fill="#e8eefc"/>
+<text x="705" y="220" class="b bl" font-size="12">WORKED EXAMPLE (99.9%)</text>
+<text x="870" y="247" class="c" font-size="15">(1 − 0.999) × 525,600</text>
+<text x="870" y="276" class="c b bl" font-size="15">= 525.6 min ≈ 8.76 hrs / year</text>
+<rect x="30" y="360" width="1040" height="300" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="346" width="340" height="30" rx="6" fill="#1f4fbf"/><text x="215" y="367" class="c w">📊 NINES &amp; ALLOWED DOWNTIME</text>
+<rect x="45" y="378" width="1010" height="34" rx="6" fill="#e8eefc"/>
+<g class="b bl" font-size="14"><text x="55" y="400">Availability</text><text x="250" y="400">Downtime / Year</text><text x="470" y="400">/ Month (30d)</text><text x="640" y="400">/ Week</text><text x="790" y="400">Downtime / yr (log scale)</text></g>
+<g stroke="#e5e5e5" stroke-width="1.5"><line x1="45" y1="452" x2="1055" y2="452"/><line x1="45" y1="492" x2="1055" y2="492"/><line x1="45" y1="532" x2="1055" y2="532"/><line x1="45" y1="572" x2="1055" y2="572"/><line x1="240" y1="378" x2="240" y2="612"/><line x1="460" y1="378" x2="460" y2="612"/><line x1="630" y1="378" x2="630" y2="612"/><line x1="780" y1="378" x2="780" y2="612"/></g>
+<text x="55" y="437"><tspan class="b dk" font-size="14">99%</tspan><tspan class="g" font-size="12"> (2 nines)</tspan></text>
+<text x="250" y="437">~3.65 days (87.6 hrs)</text><text x="470" y="437">~7.2 hrs</text><text x="640" y="437">~1.68 hrs</text>
+<rect x="790" y="423" width="242" height="18" rx="5" fill="#c62828"/>
+<text x="55" y="477"><tspan class="b dk" font-size="14">99.9%</tspan><tspan class="g" font-size="12"> (3 nines)</tspan></text>
+<text x="250" y="477">~8.76 hrs (525.6 min)</text><text x="470" y="477">~43.2 min</text><text x="640" y="477">~10.1 min</text>
+<rect x="790" y="463" width="177" height="18" rx="5" fill="#e65100"/>
+<text x="55" y="517"><tspan class="b dk" font-size="14">99.95%</tspan></text>
+<text x="250" y="517">~4.38 hrs (262.8 min)</text><text x="470" y="517">~21.6 min</text><text x="640" y="517">~5.0 min</text>
+<rect x="790" y="503" width="157" height="18" rx="5" fill="#f9a825"/>
+<text x="55" y="557"><tspan class="b dk" font-size="14">99.99%</tspan><tspan class="g" font-size="12"> (4 nines)</tspan></text>
+<text x="250" y="557">~52.6 min</text><text x="470" y="557">~4.32 min</text><text x="640" y="557">~1.01 min</text>
+<rect x="790" y="543" width="112" height="18" rx="5" fill="#7cb342"/>
+<text x="55" y="597"><tspan class="b dk" font-size="14">99.999%</tspan><tspan class="g" font-size="12"> (5 nines)</tspan></text>
+<text x="250" y="597">~5.26 min</text><text x="470" y="597">~25.9 sec</text><text x="640" y="597">~6.05 sec</text>
+<rect x="790" y="583" width="47" height="18" rx="5" fill="#1a8a3a"/>
+<text x="550" y="642" class="c b or" font-size="14">💡 Each extra nine = 10× less allowed downtime</text>
+<rect x="30" y="705" width="510" height="400" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="45" y="691" width="300" height="30" rx="6" fill="#c26a00"/><text x="195" y="712" class="c w">🔗 SERIES (ALL MUST WORK)</text>
+<text x="50" y="748" font-size="14">Failure of <tspan class="b rd">ANY</tspan> component breaks the path.</text>
+<text x="45" y="809" font-size="24">👤</text>
+<line x1="78" y1="800" x2="97" y2="800" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="100" y="775" width="110" height="50" rx="8" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="155" y="796" class="c b dk" font-size="12">API Gateway</text><text x="155" y="815" class="c b or">0.999</text>
+<line x1="210" y1="800" x2="235" y2="800" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="238" y="775" width="110" height="50" rx="8" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="293" y="796" class="c b dk" font-size="12">Auth Service</text><text x="293" y="815" class="c b or">0.999</text>
+<line x1="348" y1="800" x2="373" y2="800" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="376" y="775" width="110" height="50" rx="8" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="431" y="796" class="c b dk" font-size="12">Database</text><text x="431" y="815" class="c b or">0.999</text>
+<rect x="50" y="850" width="470" height="46" rx="10" fill="#fff3e0"/>
+<text x="285" y="880" class="c b or" font-size="18">A = A₁ × A₂ × … × Aₙ</text>
+<text x="285" y="922" class="c" font-size="15">0.999 × 0.999 × 0.999 = 0.997002999</text>
+<text x="285" y="962" class="c b rd" font-size="30">≈ 99.7%</text>
+<text x="285" y="985" class="c rd">lower than any single component</text>
+<text x="285" y="1008" class="c g" font-size="12">(~26.3 hrs down/yr vs ~8.76 hrs for one component)</text>
+<rect x="50" y="1028" width="470" height="58" rx="10" fill="#fdecea"/>
+<text x="285" y="1051" class="c b rd">⚠️ More hops in the critical path</text>
+<text x="285" y="1072" class="c">→ lower end-to-end availability</text>
+<rect x="560" y="705" width="510" height="400" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
+<rect x="575" y="691" width="320" height="30" rx="6" fill="#1a8a3a"/><text x="735" y="712" class="c w">🔀 PARALLEL (ONE MUST WORK)</text>
+<text x="580" y="748" font-size="14">Active-active redundancy: fails only if <tspan class="b gr">ALL</tspan> fail.</text>
+<text x="578" y="812" font-size="24">👤</text>
+<line x1="611" y1="803" x2="650" y2="803" stroke="#222" stroke-width="2"/>
+<g stroke="#1a8a3a" stroke-width="2"><line x1="650" y1="803" x2="700" y2="782"/><line x1="650" y1="803" x2="700" y2="824"/><line x1="840" y1="782" x2="880" y2="803"/><line x1="840" y1="824" x2="880" y2="803"/></g>
+<rect x="700" y="765" width="140" height="34" rx="8" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="770" y="787" class="c b dk" font-size="12">Replica A · <tspan class="gr">0.99</tspan></text>
+<rect x="700" y="807" width="140" height="34" rx="8" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="770" y="829" class="c b dk" font-size="12">Replica B · <tspan class="gr">0.99</tspan></text>
+<line x1="880" y1="803" x2="902" y2="803" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<text x="908" y="808" class="b gr">✅ served</text>
+<rect x="580" y="850" width="470" height="46" rx="10" fill="#e3f6f0"/>
+<text x="815" y="880" class="c b gr" font-size="18">A = 1 − (1−A₁)(1−A₂)…(1−Aₙ)</text>
+<text x="815" y="922" class="c" font-size="15">1 − (0.01 × 0.01) = 0.9999</text>
+<text x="815" y="962" class="c b gr" font-size="30">= 99.99%</text>
+<text x="815" y="985" class="c gr">two independent 99% replicas → four nines</text>
+<text x="815" y="1008" class="c g" font-size="12">(each has a 1% failure chance; ~87.6 hrs → ~52.6 min down/yr)</text>
+<rect x="580" y="1028" width="470" height="58" rx="10" fill="#fff3e0"/>
+<text x="815" y="1051" class="c b or">⚠️ Correlated failures break independence</text>
+<text x="815" y="1072" class="c">shared power · same AZ · bad deploy · shared DB</text>
+<rect x="30" y="1150" width="1040" height="250" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="45" y="1136" width="440" height="30" rx="6" fill="#222"/><text x="265" y="1157" class="c w">ADDING COMPONENTS: SEE THE DIFFERENCE</text>
+<line x1="550" y1="1180" x2="550" y2="1385" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="50" y="1195" class="b or" font-size="14">🔗 Series: more hops (each 99.9%)</text>
+<text x="50" y="1227">1 hop</text><rect x="130" y="1212" width="26" height="22" rx="5" fill="#ef9a9a" stroke="#c62828" stroke-width="1.5"/><text x="164" y="1228" font-size="12">99.9% · 8.8 h/yr</text>
+<text x="50" y="1262">3 hops</text><rect x="130" y="1247" width="78" height="22" rx="5" fill="#ef9a9a" stroke="#c62828" stroke-width="1.5"/><text x="216" y="1263" font-size="12">99.7% · 26 h/yr</text>
+<text x="50" y="1297">5 hops</text><rect x="130" y="1282" width="130" height="22" rx="5" fill="#ef9a9a" stroke="#c62828" stroke-width="1.5"/><text x="268" y="1298" font-size="12">99.5% · 44 h/yr</text>
+<text x="50" y="1332">10 hops</text><rect x="130" y="1317" width="260" height="22" rx="5" fill="#ef9a9a" stroke="#c62828" stroke-width="1.5"/><text x="398" y="1333" font-size="12">99.0% · 87 h/yr</text>
+<text x="290" y="1375" class="c b rd">Downtime grows with every hop ↑</text>
+<text x="580" y="1195" class="b gr" font-size="14">🔀 Parallel: more replicas (each 99%)</text>
+<text x="580" y="1227">1 replica</text><rect x="680" y="1212" width="240" height="22" rx="5" fill="#a5d6a7" stroke="#1a8a3a" stroke-width="1.5"/><text x="928" y="1228" font-size="12">99% · 87.6 h/yr</text>
+<text x="580" y="1262">2 replicas</text><rect x="680" y="1247" width="3" height="22" fill="#1a8a3a"/><text x="692" y="1263" font-size="12">99.99% · 52.6 min/yr</text>
+<text x="580" y="1297">3 replicas</text><rect x="680" y="1282" width="2" height="22" fill="#1a8a3a"/><text x="692" y="1298" font-size="12">99.9999% · ~32 sec/yr</text>
+<text x="815" y="1375" class="c b gr">Downtime ÷100 per replica (if independent) ↓</text>
+<text x="550" y="1450" class="c b dk" font-size="18">"Every hop costs nines. Every independent replica buys them."</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1670" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}</style>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker></defs>
+<rect width="1100" height="1670" fill="#fbfaf6"/>
+<text x="40" y="85" font-size="44">🧠</text>
+<text x="1000" y="85" font-size="44">⚡</text>
+<text x="550" y="66" class="c b dk" font-size="42">MEMORY FOR CACHE</text>
+<text x="550" y="108" class="c b" font-size="28"><tspan class="or">THE 80/20 RULE</tspan></text>
+<text x="550" y="140" class="c dk" font-size="16">Cache the hot subset, not everything</text>
+<path d="M400 152 Q550 162 700 150" stroke="#c26a00" stroke-width="3" fill="none"/>
+<rect x="30" y="195" width="510" height="330" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="45" y="181" width="310" height="30" rx="6" fill="#c26a00"/><text x="200" y="202" class="c w">📊 THE 80/20 RULE (PARETO)</text>
+<text x="50" y="240" font-size="14">In many read-heavy systems, roughly <tspan class="b or">80% of requests</tspan></text>
+<text x="50" y="259" font-size="14">hit <tspan class="b or">~20% of the dataset</tspan> (hot keys/items) → caching</text>
+<text x="50" y="278" font-size="14">that hot subset delivers massive latency and database</text>
+<text x="50" y="297" font-size="14">offload gains without needing to cache everything.</text>
+<text x="50" y="340" class="b dk" font-size="12">Requests</text>
+<rect x="130" y="322" width="312" height="30" rx="5" fill="#c26a00"/><text x="286" y="342" class="c b" fill="#fff">80% of requests</text>
+<rect x="442" y="322" width="78" height="30" rx="5" fill="#ddd"/><text x="481" y="342" class="c g">20%</text>
+<path d="M130 352 L442 352 L208 410 L130 410 Z" fill="#fff3e0"/>
+<text x="50" y="430" class="b dk" font-size="12">Dataset</text>
+<rect x="130" y="410" width="78" height="30" rx="5" fill="#c62828"/><text x="169" y="430" class="c b" fill="#fff">🔥 20%</text>
+<rect x="208" y="410" width="312" height="30" rx="5" fill="#ddd"/><text x="364" y="430" class="c g">❄️ 80% cold (long tail)</text>
+<rect x="50" y="460" width="470" height="44" rx="10" fill="#e3f6f0"/>
+<text x="285" y="488" class="c b gr">Cache the hot 20% → serve ~80% of reads from memory</text>
+<rect x="560" y="195" width="510" height="330" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="575" y="181" width="280" height="30" rx="6" fill="#1f4fbf"/><text x="715" y="202" class="c w">🧮 SIZING CACHE MEMORY</text>
+<rect x="580" y="222" width="470" height="48" rx="10" fill="#e8eefc"/>
+<text x="815" y="252" class="c b bl" font-size="14">Cache Memory ≈ Hot Dataset Size × (1 + Overhead Factor)</text>
+<text x="580" y="298" class="b rd">🔥 Hot Dataset Size</text>
+<text x="580" y="317">Based on daily/active read footprint (e.g., 20% of</text>
+<text x="580" y="335">daily reads or active working set over a time window).</text>
+<text x="580" y="366" class="b or">🧩 Overhead Factor</text>
+<text x="580" y="385">Account for keys, metadata, pointers, serialization,</text>
+<text x="580" y="403">eviction buffers, and fragmentation</text>
+<text x="580" y="421">(<tspan class="b or">~20%–30% extra headroom</tspan>).</text>
+<rect x="580" y="440" width="376" height="32" rx="5" fill="#1f4fbf"/><text x="768" y="461" class="c b" fill="#fff">🔥 Hot set · 100 GB</text>
+<rect x="956" y="440" width="94" height="32" rx="5" fill="#c26a00"/><text x="1003" y="461" class="c b" fill="#fff">+25%</text>
+<text x="815" y="500" class="c b bl" font-size="15">= 125 GB cache memory</text>
+<rect x="30" y="570" width="1040" height="260" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="45" y="556" width="250" height="30" rx="6" fill="#222"/><text x="170" y="577" class="c w">👀 SEE THE DIFFERENCE</text>
+<text x="295" y="612" class="c b rd" font-size="15">❌ WITHOUT CACHE</text>
+<text x="60" y="682" font-size="30">👥</text>
+<line x1="102" y1="670" x2="394" y2="670" stroke="#c62828" stroke-width="5" marker-end="url(#ak)"/>
+<text x="248" y="658" class="c b rd" font-size="12">100% of reads</text>
+<rect x="400" y="640" width="120" height="60" rx="8" fill="#fdecea" stroke="#c62828" stroke-width="2.5"/>
+<text x="460" y="665" class="c b rd">🗄️ DB</text><text x="460" y="687" class="c rd" font-size="11">🔥 overloaded</text>
+<text x="295" y="730" class="c g" font-size="12">every read hits the DB (e.g., ~20 ms each)</text>
+<line x1="550" y1="595" x2="550" y2="790" stroke="#bbb" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="810" y="612" class="c b gr" font-size="15">✅ WITH CACHE (80/20)</text>
+<text x="575" y="682" font-size="30">👥</text>
+<line x1="615" y1="670" x2="656" y2="670" stroke="#222" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="660" y="640" width="120" height="60" rx="8" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2.5"/>
+<text x="720" y="665" class="c b gr">⚡ Cache</text><text x="720" y="687" class="c gr" font-size="11">~1 ms</text>
+<text x="720" y="718" class="c b gr" font-size="12">80% hits ✅</text>
+<line x1="782" y1="670" x2="914" y2="670" stroke="#c26a00" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#ak)"/>
+<text x="848" y="658" class="c b or" font-size="12">20% misses</text>
+<rect x="920" y="640" width="120" height="60" rx="8" fill="#fff" stroke="#1a8a3a" stroke-width="2"/>
+<text x="980" y="665" class="c b gr">🗄️ DB</text><text x="980" y="687" class="c gr" font-size="11">😌 calm</text>
+<text x="60" y="768" class="b dk" font-size="12">DB load</text>
+<rect x="130" y="755" width="350" height="18" rx="5" fill="#c62828"/><text x="488" y="769" class="b rd" font-size="12">100%</text>
+<text x="575" y="768" class="b dk" font-size="12">DB load</text>
+<rect x="645" y="755" width="70" height="18" rx="5" fill="#1a8a3a"/><text x="723" y="769" class="b gr" font-size="12">20% (~5× less)</text>
+<text x="550" y="810" class="c g" font-size="12">Latencies are illustrative; real hit ratio depends on traffic shape</text>
+<rect x="30" y="875" width="1040" height="200" rx="14" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<rect x="45" y="861" width="320" height="30" rx="6" fill="#c62828"/><text x="205" y="882" class="c w">🎯 HIT RATIO REALITY CHECK</text>
+<text x="50" y="917" font-size="15" class="dk"><tspan class="b">80/20 is a starting heuristic, not a guarantee.</tspan></text>
+<rect x="50" y="935" width="325" height="122" rx="10" fill="#e3f6f0"/>
+<text x="212" y="962" class="c b gr" font-size="15">🌟 Skewed traffic</text><text x="212" y="983" class="c g" font-size="12">(celebrity / flash items)</text>
+<text x="212" y="1012" class="c">→ pushes hit rates <tspan class="b gr">higher</tspan></text><text x="212" y="1032" class="c">with <tspan class="b gr">less memory</tspan></text>
+<rect x="387" y="935" width="325" height="122" rx="10" fill="#e8eefc"/>
+<text x="550" y="962" class="c b bl" font-size="15">📊 Typical 80/20</text><text x="550" y="983" class="c g" font-size="12">(starting heuristic)</text>
+<text x="550" y="1012" class="c">~20% hot set cached</text><text x="550" y="1032" class="c">→ <tspan class="b bl">~80% hit ratio</tspan></text>
+<rect x="724" y="935" width="325" height="122" rx="10" fill="#fdecea"/>
+<text x="887" y="962" class="c b rd" font-size="15">🦒 Long-tail queries</text><text x="887" y="983" class="c g" font-size="12">(many rarely repeated keys)</text>
+<text x="887" y="1012" class="c">→ require <tspan class="b rd">larger caches</tspan></text><text x="887" y="1032" class="c">or <tspan class="b rd">lower TTLs</tspan></text>
+<rect x="30" y="1120" width="1040" height="230" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="1106" width="240" height="30" rx="6" fill="#1f4fbf"/><text x="165" y="1127" class="c w">📋 WORKED EXAMPLE</text>
+<text x="550" y="1152" class="c g">500 GB daily read working set · 20% hot set · 25% overhead</text>
+<rect x="45" y="1162" width="1010" height="34" rx="6" fill="#e8eefc"/>
+<g class="b bl" font-size="14"><text x="55" y="1184">Step</text><text x="305" y="1184">Formula</text><text x="680" y="1184">Example</text></g>
+<g stroke="#e5e5e5" stroke-width="1.5"><line x1="45" y1="1240" x2="1055" y2="1240"/><line x1="45" y1="1284" x2="1055" y2="1284"/><line x1="295" y1="1162" x2="295" y2="1328"/><line x1="670" y1="1162" x2="670" y2="1328"/></g>
+<g class="b" font-size="14"><text x="55" y="1224" class="rd">Hot Working Set</text><text x="55" y="1268" class="or">With Overhead (+25%)</text><text x="55" y="1312" class="bl">Cluster Provisioning</text></g>
+<text x="305" y="1224">500 GB × 20%</text><text x="680" y="1224" class="b rd">100 GB</text>
+<text x="305" y="1268">100 GB × 1.25</text><text x="680" y="1268" class="b or">125 GB</text>
+<text x="305" y="1312">Size with ~20%–30% free headroom + replicas</text><text x="680" y="1312"><tspan class="b bl">~150–160 GB</tspan> usable per replica set</text>
+<rect x="30" y="1395" width="1040" height="175" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
+<rect x="45" y="1381" width="220" height="30" rx="6" fill="#6a2fa0"/><text x="155" y="1402" class="c w">💡 INTERVIEW TIP</text>
+<text x="50" y="1437" font-size="15" class="dk">Always pair cache sizing with an <tspan class="b pu">eviction policy</tspan> (e.g., LRU or LFU), <tspan class="b pu">TTL</tspan>, and</text>
+<text x="50" y="1459" font-size="15" class="dk"><tspan class="b pu">cache-warming / stampede protection</tspan> so cold starts or hot keys do not overwhelm origin databases.</text>
+<rect x="50" y="1477" width="325" height="74" rx="10" fill="#f3ecfa"/>
+<text x="212" y="1507" class="c b pu" font-size="15">♻️ Eviction policy</text><text x="212" y="1532" class="c">LRU or LFU</text>
+<rect x="387" y="1477" width="325" height="74" rx="10" fill="#f3ecfa"/>
+<text x="550" y="1507" class="c b pu" font-size="15">⏳ TTL</text><text x="550" y="1532" class="c">expire stale entries</text>
+<rect x="724" y="1477" width="325" height="74" rx="10" fill="#f3ecfa"/>
+<text x="887" y="1507" class="c b pu" font-size="15">🛡️ Warming + stampede protection</text><text x="887" y="1532" class="c">cold starts · hot keys</text>
+<text x="550" y="1625" class="c b dk" font-size="18">"Cache the hot 20%, pad for overhead, and protect the origin."</text>
+</svg>

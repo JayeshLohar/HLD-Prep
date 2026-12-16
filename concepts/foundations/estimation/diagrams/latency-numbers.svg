@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1625" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}</style>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker></defs>
+<rect width="1100" height="1625" fill="#fbfaf6"/>
+<text x="40" y="85" font-size="44">⏱️</text>
+<text x="1000" y="85" font-size="44">🐢</text>
+<text x="550" y="66" class="c b dk" font-size="42">LATENCY NUMBERS</text>
+<text x="550" y="106" class="c b" font-size="22"><tspan class="gr">nanoseconds</tspan><tspan class="dk"> → </tspan><tspan class="bl">microseconds</tspan><tspan class="dk"> → </tspan><tspan class="rd">milliseconds</tspan></text>
+<path d="M330 124 Q550 134 770 122" stroke="#c62828" stroke-width="3" fill="none"/>
+<rect x="30" y="195" width="1040" height="150" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
+<rect x="45" y="181" width="290" height="30" rx="6" fill="#6a2fa0"/><text x="190" y="202" class="c w">⏱️ TIME UNIT CONVERSION</text>
+<rect x="60" y="225" width="200" height="70" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2"/><text x="160" y="258" class="c b rd" font-size="20">1 s</text><text x="160" y="282" class="c g" font-size="12">second</text>
+<text x="290" y="268" class="c b dk" font-size="24">=</text>
+<rect x="320" y="225" width="200" height="70" rx="10" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="420" y="258" class="c b or" font-size="18">1,000 ms</text><text x="420" y="282" class="c g" font-size="12">milliseconds</text>
+<text x="550" y="268" class="c b dk" font-size="24">=</text>
+<rect x="580" y="225" width="200" height="70" rx="10" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/><text x="680" y="258" class="c b bl" font-size="18">1,000,000 µs</text><text x="680" y="282" class="c g" font-size="12">microseconds</text>
+<text x="810" y="268" class="c b dk" font-size="24">=</text>
+<rect x="840" y="225" width="200" height="70" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="940" y="258" class="c b gr" font-size="18">1,000,000,000 ns</text><text x="940" y="282" class="c g" font-size="12">nanoseconds</text>
+<text x="550" y="325" class="c g" font-size="12">Each unit is 1,000× smaller than the one before it</text>
+<rect x="30" y="390" width="1040" height="435" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="376" width="380" height="30" rx="6" fill="#1f4fbf"/><text x="235" y="397" class="c w">📋 ORDER-OF-MAGNITUDE REFERENCE</text>
+<rect x="45" y="410" width="1010" height="34" rx="6" fill="#e8eefc"/>
+<g class="b bl" font-size="14"><text x="55" y="432">Operation / Layer</text><text x="315" y="432">Typical Latency</text><text x="585" y="432">Relative Scale / HLD Takeaway</text></g>
+<rect x="45" y="496" width="1010" height="52" fill="#f7f9fe"/><rect x="45" y="600" width="1010" height="52" fill="#f7f9fe"/><rect x="45" y="704" width="1010" height="52" fill="#f7f9fe"/>
+<g stroke="#e5e5e5" stroke-width="1.5"><line x1="45" y1="496" x2="1055" y2="496"/><line x1="45" y1="548" x2="1055" y2="548"/><line x1="45" y1="600" x2="1055" y2="600"/><line x1="45" y1="652" x2="1055" y2="652"/><line x1="45" y1="704" x2="1055" y2="704"/><line x1="45" y1="756" x2="1055" y2="756"/><line x1="305" y1="410" x2="305" y2="808"/><line x1="575" y1="410" x2="575" y2="808"/></g>
+<text x="55" y="475" class="b gr">L1 cache reference</text><text x="315" y="475" class="b">~0.5–1 ns</text><text x="585" y="475">Fastest CPU-local access; in-process hot loops</text>
+<text x="55" y="527" class="b gr">L2 cache reference</text><text x="315" y="527" class="b">~4–7 ns</text><text x="585" y="527">~5x–10x slower than L1, still sub-10 ns</text>
+<text x="55" y="579" class="b gr">Main memory (RAM) reference</text><text x="315" y="579" class="b">~100 ns</text><text x="585" y="579">~100x slower than L1; in-memory/cache tier speed</text>
+<text x="55" y="631" class="b bl">SSD random / sequential read</text><text x="315" y="622" class="b">~20–150 µs (4K)</text><text x="315" y="640" class="b">~1 ms (1 MB)</text><text x="585" y="622">~1,000x+ slower than RAM for random access;</text><text x="585" y="640">strong DB/index storage</text>
+<text x="55" y="683" class="b or">HDD seek / read</text><text x="315" y="674" class="b">~5–10 ms seek</text><text x="315" y="692" class="b">~20–30 ms (1 MB)</text><text x="585" y="674">Much slower random I/O → avoid random HDD seeks on</text><text x="585" y="692">hot paths; suit cold/sequential scans</text>
+<text x="55" y="726" class="b pu">Network round trip</text><text x="55" y="744" class="pu" font-size="12">(same datacenter)</text><text x="315" y="735" class="b">~0.5 ms (500 µs)</text><text x="585" y="726">~2,000 round trips/sec max theoretical ceiling if</text><text x="585" y="744">strictly serial → batch or parallelize calls</text>
+<text x="55" y="778" class="b rd">Network round trip</text><text x="55" y="796" class="rd" font-size="12">(cross-region / intercontinental)</text><text x="315" y="778" class="b">~40–200+ ms</text><text x="315" y="796" font-size="12">(e.g., ~150 ms cross-continent)</text><text x="585" y="778">Speed-of-light &amp; routing floor → keep user-facing critical</text><text x="585" y="796">paths local/regional; replicate async</text>
+<rect x="30" y="870" width="1040" height="340" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="45" y="856" width="390" height="30" rx="6" fill="#222"/><text x="240" y="877" class="c w">👀 SEE THE DIFFERENCE (LOG SCALE)</text>
+<text x="230" y="912" class="g" font-size="12">each tick = 1,000× slower</text>
+<text x="1050" y="912" class="e b pu" font-size="13">🧍 If L1 = 1 second…</text>
+<g class="b" font-size="13"><text x="50" y="944" class="gr">L1 cache</text><text x="50" y="976" class="gr">L2 cache</text><text x="50" y="1008" class="gr">RAM</text><text x="50" y="1040" class="bl">SSD read (4K)</text><text x="50" y="1072" class="pu">Same-DC round trip</text><text x="50" y="1104" class="or">HDD seek</text><text x="50" y="1136" class="rd">Cross-continent RTT</text></g>
+<rect x="230" y="929" width="70" height="20" rx="4" fill="#1a8a3a"/><text x="308" y="944" class="b gr" font-size="12">1 ns</text>
+<rect x="230" y="961" width="119" height="20" rx="4" fill="#1a8a3a"/><text x="357" y="976" class="b gr" font-size="12">5 ns</text>
+<rect x="230" y="993" width="210" height="20" rx="4" fill="#1a8a3a"/><text x="448" y="1008" class="b gr" font-size="12">100 ns</text>
+<rect x="230" y="1025" width="420" height="20" rx="4" fill="#1f4fbf"/><text x="658" y="1040" class="b bl" font-size="12">100 µs</text>
+<rect x="230" y="1057" width="469" height="20" rx="4" fill="#6a2fa0"/><text x="707" y="1072" class="b pu" font-size="12">500 µs</text>
+<rect x="230" y="1089" width="560" height="20" rx="4" fill="#c26a00"/><text x="798" y="1104" class="b or" font-size="12">10 ms</text>
+<rect x="230" y="1121" width="642" height="20" rx="4" fill="#c62828"/><text x="880" y="1136" class="b rd" font-size="12">150 ms</text>
+<g class="e b" font-size="13"><text x="1050" y="944" class="gr">1 s</text><text x="1050" y="976" class="gr">5 s</text><text x="1050" y="1008" class="gr">~1.7 min</text><text x="1050" y="1040" class="bl">~1.2 days</text><text x="1050" y="1072" class="pu">~5.8 days</text><text x="1050" y="1104" class="or">~4 months</text><text x="1050" y="1136" class="rd">~4.8 years</text></g>
+<line x1="230" y1="1152" x2="880" y2="1152" stroke="#555" stroke-width="1.5"/>
+<g stroke="#555" stroke-width="1.5"><line x1="300" y1="1148" x2="300" y2="1157"/><line x1="510" y1="1148" x2="510" y2="1157"/><line x1="720" y1="1148" x2="720" y2="1157"/></g>
+<g class="c g" font-size="11"><text x="300" y="1170">1 ns</text><text x="510" y="1170">1 µs</text><text x="720" y="1170">1 ms</text></g>
+<text x="550" y="1194" class="c g" font-size="11">Representative values · bars on a log scale · right column multiplies every latency by 10⁹</text>
+<rect x="30" y="1255" width="510" height="270" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
+<rect x="45" y="1241" width="320" height="30" rx="6" fill="#1a8a3a"/><text x="205" y="1262" class="c w">🧱 CACHE HIERARCHY MATTERS</text>
+<text x="50" y="1297">Avoiding even a <tspan class="b">single disk/DB read</tspan> or</text>
+<text x="50" y="1316"><tspan class="b">cross-AZ/cross-region hop</tspan> can cut latency</text>
+<text x="50" y="1335">by <tspan class="b gr">orders of magnitude</tspan>.</text>
+<rect x="50" y="1362" width="130" height="58" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="115" y="1386" class="c b gr">⚡ RAM</text><text x="115" y="1407" class="c">~100 ns</text>
+<line x1="182" y1="1391" x2="216" y2="1391" stroke="#222" stroke-width="2" marker-end="url(#ak)"/><text x="199" y="1381" class="c b dk" font-size="10">×1,000</text>
+<rect x="220" y="1362" width="130" height="58" rx="10" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/><text x="285" y="1386" class="c b bl">💾 SSD / DB</text><text x="285" y="1407" class="c">~100 µs</text>
+<line x1="352" y1="1391" x2="386" y2="1391" stroke="#222" stroke-width="2" marker-end="url(#ak)"/><text x="369" y="1381" class="c b dk" font-size="10">×1,500</text>
+<rect x="390" y="1362" width="130" height="58" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2"/><text x="455" y="1386" class="c b rd">🌍 Region</text><text x="455" y="1407" class="c">~150 ms</text>
+<rect x="50" y="1440" width="470" height="64" rx="10" fill="#e3f6f0"/>
+<text x="285" y="1466" class="c">Stay in memory &amp; stay local →</text>
+<text x="285" y="1490" class="c b gr">skip whole orders of magnitude</text>
+<rect x="560" y="1255" width="510" height="270" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="575" y="1241" width="300" height="30" rx="6" fill="#c26a00"/><text x="725" y="1262" class="c w">🔗 SERIAL HOPS COMPOUND</text>
+<text x="580" y="1297">Five sequential <tspan class="b">50 ms</tspan> network calls add <tspan class="b rd">~250 ms</tspan></text>
+<text x="580" y="1316">→ <tspan class="b gr">fan out in parallel</tspan> where independent, and</text>
+<text x="580" y="1335">keep synchronous chains short.</text>
+<text x="580" y="1374" class="b rd">❌ Serial</text>
+<g fill="#c62828" stroke="#fff" stroke-width="2"><rect x="670" y="1360" width="60" height="20"/><rect x="730" y="1360" width="60" height="20"/><rect x="790" y="1360" width="60" height="20"/><rect x="850" y="1360" width="60" height="20"/><rect x="910" y="1360" width="60" height="20"/></g>
+<text x="978" y="1375" class="b rd">250 ms</text>
+<text x="580" y="1424" class="b gr">✅ Parallel</text>
+<g fill="#1a8a3a"><rect x="670" y="1396" width="60" height="7" rx="2"/><rect x="670" y="1406" width="56" height="7" rx="2"/><rect x="670" y="1416" width="60" height="7" rx="2"/><rect x="670" y="1426" width="52" height="7" rx="2"/><rect x="670" y="1436" width="58" height="7" rx="2"/></g>
+<text x="740" y="1424" class="b gr">≈ 50 ms (slowest call)</text>
+<rect x="580" y="1458" width="470" height="46" rx="10" fill="#fff3e0"/>
+<text x="815" y="1487" class="c b or">Serial = sum of calls · Parallel = slowest call</text>
+<text x="550" y="1580" class="c b dk" font-size="18">"Know the orders of magnitude: stay in memory, stay local, go parallel."</text>
+</svg>

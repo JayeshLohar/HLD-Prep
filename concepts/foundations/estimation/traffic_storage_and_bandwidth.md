@@ -9,12 +9,12 @@ Covers:
 
 ## DAU / MAU → QPS, peak QPS
 
-- **DAU & MAU:** Daily Active Users and Monthly Active Users -> establishes active user base and stickiness (`DAU / MAU` ratio).
+- **DAU & MAU:** Daily Active Users and Monthly Active Users → establishes active user base and stickiness (`DAU / MAU` ratio).
 - **Average QPS (Queries Per Second):**
   $$\text{Seconds per day} = 24 \times 60 \times 60 = 86,400 \text{ s} \quad (\approx 10^5 \text{ s for quick back-of-the-envelope math})$$
   $$\text{Average QPS} = \frac{\text{DAU} \times \text{Actions per user per day}}{86,400}$$
   - Separate **Read QPS** and **Write QPS** when read/write ratios differ sharply.
-- **Peak QPS:** Real traffic is uneven across hours, time zones, campaigns, or flash events -> apply a peak multiplier (`2x` to `5x+` average QPS depending on workload).
+- **Peak QPS:** Real traffic is uneven across hours, time zones, campaigns, or flash events → apply a peak multiplier (`2x` to `5x+` average QPS depending on workload).
   $$\text{Peak QPS} = \text{Average QPS} \times \text{Peak Multiplier}$$
 - **Quick Mental Shortcut:** `100,000` writes/day $\approx$ `~1.16` writes/sec average (`~3–5` writes/sec peak); `86.4M` requests/day $\approx$ `1,000` QPS average.
 

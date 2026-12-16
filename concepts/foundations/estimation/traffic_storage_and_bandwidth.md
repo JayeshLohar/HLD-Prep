@@ -28,7 +28,7 @@ Covers:
 > **Interview tip:** State assumptions openly (e.g., `86,400 s/day` vs `10^5 s/day`, peak factor `3x`) and round cleanly so arithmetic stays fast and error-free.
 
 <div align="center">
-  <img src="diagrams/dau-mau-qps.svg" width="800" />
+  <img src="diagrams/dau_mau_qps.svg" width="800" />
 </div>
 
 <br>
@@ -55,7 +55,7 @@ Covers:
 | **5-Year Raw + `RF=3`** | `Replicated / Year * 5` | `~10.95 TB` (before index/compaction overhead) |
 
 <div align="center">
-  <img src="diagrams/storage-estimation.svg" width="800" />
+  <img src="diagrams/storage_estimation.svg" width="800" />
 </div>
 
 <br>
@@ -83,5 +83,5 @@ Covers:
 - **HLD Checkpoints:** Separate **origin bandwidth** (hit by cache misses/dynamic APIs) from **CDN/edge bandwidth**, and verify peak egress against NIC, NAT gateway, or load balancer limits.
 
 <div align="center">
-  <img src="diagrams/bandwidth-ingress-egress.svg" width="800" />
+  <img src="diagrams/bandwidth_ingress_egress.svg" width="800" />
 </div>

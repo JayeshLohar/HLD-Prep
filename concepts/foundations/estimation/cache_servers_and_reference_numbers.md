@@ -26,7 +26,7 @@ Covers:
 > **Interview tip:** Always pair cache sizing with an **eviction policy** (e.g., `LRU` or `LFU`), **TTL**, and **cache-warming / stampede protection** so cold starts or hot keys do not overwhelm origin databases.
 
 <div align="center">
-  <img src="diagrams/cache-memory-80-20.svg" width="800" />
+  <img src="diagrams/cache_memory_80_20.svg" width="800" />
 </div>
 
 <br>
@@ -47,7 +47,7 @@ Covers:
 | **With `N+1` / AZ Buffer** | Add failover/AZ headroom (`+2` servers) | `12` servers (spread across Availability Zones) |
 
 <div align="center">
-  <img src="diagrams/number-of-servers.svg" width="800" />
+  <img src="diagrams/number_of_servers.svg" width="800" />
 </div>
 
 <br>
@@ -72,7 +72,7 @@ Covers:
   - `1 Byte = 8 bits` -> `100 MB/s` $\approx$ `800 Mbps` (`~0.8 Gbps`).
 
 <div align="center">
-  <img src="diagrams/powers-of-two-data-units.svg" width="800" />
+  <img src="diagrams/powers_of_two_data_units.svg" width="800" />
 </div>
 
 <br>
@@ -100,5 +100,5 @@ Covers:
   - **Serial hops compound:** Five sequential `50 ms` network calls add `~250 ms` -> fan out in parallel where independent, and keep synchronous chains short.
 
 <div align="center">
-  <img src="diagrams/latency-numbers.svg" width="800" />
+  <img src="diagrams/latency_numbers.svg" width="800" />
 </div>

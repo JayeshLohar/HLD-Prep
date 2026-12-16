@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1850" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}.m{font-family:Consolas,'Courier New',monospace}</style>
+<defs>
+<g id="sb"><rect width="60" height="70" rx="6" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/><rect x="8" y="9" width="44" height="12" rx="2" fill="#fff" stroke="#1f4fbf"/><rect x="8" y="29" width="44" height="12" rx="2" fill="#fff" stroke="#1f4fbf"/><rect x="8" y="49" width="44" height="12" rx="2" fill="#fff" stroke="#1f4fbf"/><circle cx="45" cy="15" r="2.5" fill="#1a8a3a"/><circle cx="45" cy="35" r="2.5" fill="#1a8a3a"/><circle cx="45" cy="55" r="2.5" fill="#1a8a3a"/></g>
+<g id="sg"><rect width="60" height="70" rx="6" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2.5" stroke-dasharray="5 3"/><rect x="8" y="9" width="44" height="12" rx="2" fill="#fff" stroke="#1a8a3a"/><rect x="8" y="29" width="44" height="12" rx="2" fill="#fff" stroke="#1a8a3a"/><rect x="8" y="49" width="44" height="12" rx="2" fill="#fff" stroke="#1a8a3a"/></g>
+<g id="sp"><rect width="60" height="70" rx="6" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2.5"/><rect x="8" y="9" width="44" height="12" rx="2" fill="#fff" stroke="#6a2fa0"/><rect x="8" y="29" width="44" height="12" rx="2" fill="#fff" stroke="#6a2fa0"/><rect x="8" y="49" width="44" height="12" rx="2" fill="#fff" stroke="#6a2fa0"/><circle cx="45" cy="15" r="2.5" fill="#6a2fa0"/><circle cx="45" cy="35" r="2.5" fill="#6a2fa0"/><circle cx="45" cy="55" r="2.5" fill="#6a2fa0"/></g>
+<g id="db"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2.5"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/><path d="M0 28 A30 10 0 0 0 60 28" fill="none" stroke="#6a2fa0" stroke-width="1.5"/></g>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4fbf"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6a2fa0"/></marker>
+</defs>
+<rect width="1100" height="1850" fill="#fbfaf6"/>
+
+<!-- TITLE -->
+<text x="40" y="82" font-size="44">🔁</text>
+<text x="1000" y="82" font-size="44">💾</text>
+<text x="550" y="70" class="c b" font-size="40"><tspan class="bl">STATELESS</tspan><tspan class="dk" font-size="28"> vs </tspan><tspan class="pu">STATEFUL</tspan></text>
+<text x="550" y="110" class="c dk" font-size="20">Services: where does the state live?</text>
+<path d="M330 126 Q550 136 770 124" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+
+<!-- STATELESS CARD -->
+<rect x="30" y="180" width="510" height="412" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="166" width="230" height="30" rx="6" fill="#1f4fbf"/><text x="160" y="187" class="c w">🔁 STATELESS SERVICES</text>
+<text x="50" y="216" class="b bl" font-size="16">Does NOT keep state between requests</text>
+<text x="50" y="240">No client session or conversational/transaction state</text>
+<text x="50" y="258">in local memory or local disk between requests.</text>
+<text x="50" y="280" class="b dk">→ Every request carries enough context:</text>
+<g class="c">
+<rect x="50" y="290" width="80" height="26" rx="13" fill="#e8eefc" stroke="#1f4fbf"/><text x="90" y="308">🔑 JWT</text>
+<rect x="140" y="290" width="120" height="26" rx="13" fill="#e8eefc" stroke="#1f4fbf"/><text x="200" y="308">🆔 Request ID</text>
+<rect x="270" y="290" width="230" height="26" rx="13" fill="#e8eefc" stroke="#1f4fbf"/><text x="385" y="308">🗄️ or fetch from external store</text>
+</g>
+<text x="50" y="340" class="g">→ so ANY server can handle ANY request</text>
+<rect x="50" y="356" width="470" height="114" rx="10" fill="#e3f6f0"/>
+<text x="65" y="377" class="b gr">✅ HLD ADVANTAGES</text>
+<text x="65" y="399">• Easy horizontal autoscaling</text>
+<text x="65" y="419">• Fast rolling deploys</text>
+<text x="65" y="439">• Simple load balancing</text>
+<text x="65" y="459">• Instant replacement of crashed nodes</text>
+<rect x="50" y="482" width="470" height="96" rx="10" fill="#fff3e0"/>
+<text x="65" y="503" class="b or">⚠️ TRADE-OFF</text>
+<text x="65" y="525">Externalizing state to Redis or a database adds a</text>
+<text x="65" y="545">network hop and shifts state complexity to the</text>
+<text x="65" y="565">data layer.</text>
+
+<!-- STATEFUL CARD -->
+<rect x="560" y="180" width="510" height="412" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
+<rect x="575" y="166" width="230" height="30" rx="6" fill="#6a2fa0"/><text x="690" y="187" class="c w">💾 STATEFUL SERVICES</text>
+<text x="580" y="216" class="b pu" font-size="16">KEEPS state across requests</text>
+<text x="580" y="240">Retains persistent or session-bound state</text>
+<text x="580" y="258">across requests.</text>
+<text x="580" y="280" class="b dk">→ e.g.</text>
+<g class="c">
+<rect x="580" y="290" width="115" height="26" rx="13" fill="#f3ecfa" stroke="#6a2fa0"/><text x="637" y="308">🐘 Databases</text>
+<rect x="705" y="290" width="90" height="26" rx="13" fill="#f3ecfa" stroke="#6a2fa0"/><text x="750" y="308">⚡ Caches</text>
+<rect x="805" y="290" width="150" height="26" rx="13" fill="#f3ecfa" stroke="#6a2fa0"/><text x="880" y="308">📨 Kafka / brokers</text>
+<rect x="580" y="322" width="150" height="26" rx="13" fill="#f3ecfa" stroke="#6a2fa0"/><text x="655" y="340">🔌 WebSocket hubs</text>
+<rect x="740" y="322" width="215" height="26" rx="13" fill="#f3ecfa" stroke="#6a2fa0"/><text x="847" y="340">👑 Leader-elected schedulers</text>
+</g>
+<rect x="580" y="356" width="470" height="114" rx="10" fill="#e3f6f0"/>
+<text x="595" y="377" class="b gr">✅ HLD ADVANTAGES</text>
+<text x="595" y="399">• Low-latency local access to hot state</text>
+<text x="595" y="419">• Ordered / partitioned processing</text>
+<text x="595" y="439">• Persistent connection routing</text>
+<rect x="580" y="482" width="470" height="96" rx="10" fill="#fff3e0"/>
+<text x="595" y="503" class="b or">⚠️ TRADE-OFF</text>
+<text x="595" y="525">Harder to scale and rebalance: requires shard /</text>
+<text x="595" y="545">partition movement, replication, consensus, and</text>
+<text x="595" y="565">careful draining during restarts.</text>
+
+<!-- SEE THE DIFFERENCE -->
+<rect x="30" y="640" width="1040" height="330" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="45" y="626" width="380" height="30" rx="6" fill="#222"/><text x="235" y="647" class="c w">SEE THE DIFFERENCE: NEXT REQUEST</text>
+<line x1="550" y1="665" x2="550" y2="955" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>
+
+<!-- left: stateless -->
+<text x="50" y="680" class="b bl" font-size="14">Stateless: any server can answer</text>
+<text x="52" y="792" font-size="30">👤</text><text x="70" y="815" class="c g" font-size="11">user</text>
+<line x1="94" y1="780" x2="128" y2="780" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="132" y="760" width="60" height="40" rx="8" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="162" y="785" class="c b or">LB</text>
+<text x="162" y="748" class="c b bl" font-size="11">req 1</text>
+<text x="162" y="822" class="c b bl" font-size="11">req 2</text>
+<line x1="192" y1="770" x2="236" y2="728" stroke="#1f4fbf" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="192" y1="790" x2="236" y2="840" stroke="#1f4fbf" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="192" y1="780" x2="236" y2="784" stroke="#bbb" stroke-width="1.5" stroke-dasharray="4 4"/>
+<use xlink:href="#sb" href="#sb" transform="translate(240,700) scale(0.7)"/>
+<use xlink:href="#sb" href="#sb" transform="translate(240,760) scale(0.7)" opacity="0.35"/>
+<use xlink:href="#sb" href="#sb" transform="translate(240,820) scale(0.7)"/>
+<text x="261" y="796" class="c" font-size="22">❌</text>
+<text x="261" y="695" class="c b bl">A</text>
+<text x="292" y="790" class="b rd">B 💥 down</text>
+<text x="261" y="884" class="c b bl">C</text>
+<line x1="284" y1="724" x2="384" y2="768" stroke="#6a2fa0" stroke-width="2" marker-end="url(#ap)"/>
+<line x1="284" y1="844" x2="384" y2="798" stroke="#6a2fa0" stroke-width="2" marker-end="url(#ap)"/>
+<use xlink:href="#db" href="#db" transform="translate(390,745)"/>
+<text x="420" y="792" class="c" font-size="18">🔑</text>
+<text x="420" y="836" class="c b pu">Redis / DB</text>
+<text x="420" y="853" class="c g" font-size="11">shared state</text>
+<text x="60" y="900" class="b gr">✅ Req 1 → A, Req 2 → C: both work</text>
+<text x="60" y="922" class="b gr">✅ B crashes? LB skips it, no state lost</text>
+<text x="60" y="944" class="g">state lives OUTSIDE the app servers</text>
+
+<!-- right: stateful -->
+<text x="580" y="680" class="b pu" font-size="14">Stateful: state lives ON the node</text>
+<text x="582" y="792" font-size="30">👤</text><text x="600" y="815" class="c g" font-size="11">user</text>
+<line x1="624" y1="780" x2="656" y2="780" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="660" y="760" width="60" height="40" rx="8" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="690" y="778" class="c b or">LB</text><text x="690" y="793" class="c or" font-size="10">sticky</text>
+<text x="690" y="748" class="c b pu" font-size="11">req 1 + 2</text>
+<line x1="720" y1="770" x2="786" y2="728" stroke="#6a2fa0" stroke-width="3" marker-end="url(#ap)"/>
+<line x1="720" y1="782" x2="786" y2="784" stroke="#bbb" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="720" y1="792" x2="786" y2="842" stroke="#bbb" stroke-width="1.5" stroke-dasharray="4 4"/>
+<use xlink:href="#sp" href="#sp" transform="translate(790,700) scale(0.7)"/>
+<use xlink:href="#sp" href="#sp" transform="translate(790,760) scale(0.7)"/>
+<use xlink:href="#sp" href="#sp" transform="translate(790,820) scale(0.7)"/>
+<text x="845" y="718" class="b pu">A</text>
+<rect x="862" y="704" width="185" height="30" rx="8" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="1.5"/>
+<text x="872" y="724" class="b pu">🧠 YOUR session in RAM</text>
+<text x="845" y="790" class="b pu">B</text><text x="872" y="790" class="g">🧠 other users' state</text>
+<text x="845" y="850" class="b pu">C</text><text x="872" y="850" class="g">🧠 other users' state</text>
+<text x="590" y="900" class="b pu">📌 Req 1 &amp; Req 2 must both reach A (sticky)</text>
+<text x="590" y="922" class="b rd">💥 A crashes? its state must fail over to a replica</text>
+<text x="590" y="944" class="g">(un-replicated in-memory state is simply lost)</text>
+
+<!-- SCALING & FAILOVER -->
+<rect x="30" y="1010" width="1040" height="220" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
+<rect x="45" y="996" width="300" height="30" rx="6" fill="#1a8a3a"/><text x="195" y="1017" class="c w">SCALING OUT: ADD A NODE</text>
+<rect x="50" y="1032" width="480" height="183" rx="12" fill="#e8eefc"/>
+<text x="70" y="1058" class="b bl" font-size="14">🔁 Stateless</text>
+<rect x="70" y="1083" width="60" height="34" rx="8" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="100" y="1105" class="c b or">LB</text>
+<line x1="130" y1="1100" x2="372" y2="1100" stroke="#1f4fbf" stroke-width="2"/>
+<use xlink:href="#sb" href="#sb" transform="translate(160,1076) scale(0.7)"/>
+<use xlink:href="#sb" href="#sb" transform="translate(220,1076) scale(0.7)"/>
+<use xlink:href="#sb" href="#sb" transform="translate(280,1076) scale(0.7)"/>
+<use xlink:href="#sg" href="#sg" transform="translate(372,1076) scale(0.7)"/>
+<text x="241" y="1144" class="c g" font-size="11">existing nodes</text>
+<text x="393" y="1144" class="c b gr" font-size="12">+1 NEW ✅</text>
+<text x="440" y="1098" class="b gr" font-size="12">no data</text><text x="440" y="1114" class="b gr" font-size="12">to move</text>
+<text x="70" y="1174" class="b bl">⏱️ Joins the LB pool right away</text>
+<text x="70" y="1198">Add/remove instances freely behind LB</text>
+
+<rect x="570" y="1032" width="480" height="183" rx="12" fill="#f3ecfa"/>
+<text x="590" y="1058" class="b pu" font-size="14">💾 Stateful</text>
+<use xlink:href="#sp" href="#sp" transform="translate(600,1072) scale(0.7)"/>
+<use xlink:href="#sp" href="#sp" transform="translate(660,1072) scale(0.7)"/>
+<use xlink:href="#sp" href="#sp" transform="translate(720,1072) scale(0.7)"/>
+<text x="621" y="1138" class="c m pu" font-size="11">P1 P4</text>
+<text x="681" y="1138" class="c m pu" font-size="11">P2 P5</text>
+<text x="741" y="1138" class="c m pu" font-size="11">P3 P6</text>
+<line x1="772" y1="1097" x2="856" y2="1097" stroke="#6a2fa0" stroke-width="2.5" marker-end="url(#ap)"/>
+<text x="814" y="1088" class="c b pu" font-size="11">move P5, P6</text>
+<rect x="862" y="1072" width="42" height="49" rx="5" fill="#fff" stroke="#6a2fa0" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="883" y="1101" class="c b pu" font-size="11">NEW</text>
+<text x="883" y="1138" class="c m pu" font-size="11">P5 P6</text>
+<text x="918" y="1101" class="b or" font-size="12">🐢 takes time</text>
+<g class="c" font-size="12">
+<rect x="585" y="1152" width="100" height="24" rx="12" fill="#fff" stroke="#6a2fa0"/><text x="635" y="1169">🔀 rebalance</text>
+<rect x="693" y="1152" width="100" height="24" rx="12" fill="#fff" stroke="#6a2fa0"/><text x="743" y="1169">📋 replicate</text>
+<rect x="801" y="1152" width="130" height="24" rx="12" fill="#fff" stroke="#6a2fa0"/><text x="866" y="1169">👑 elect leader</text>
+<rect x="939" y="1152" width="102" height="24" rx="12" fill="#fff" stroke="#6a2fa0"/><text x="990" y="1169">🔥 warm up</text>
+</g>
+<text x="810" y="1202" class="c b pu">Rebalancing partitions, leader election, warmup needed</text>
+
+<!-- TABLE -->
+<rect x="30" y="1278" width="1040" height="190" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="1264" width="260" height="30" rx="6" fill="#1f4fbf"/><text x="175" y="1285" class="c w">SIDE BY SIDE</text>
+<rect x="50" y="1302" width="1000" height="34" fill="#e8eefc"/>
+<text x="62" y="1324" class="b dk">Dimension</text>
+<text x="250" y="1324" class="b bl">🔁 Stateless Services</text>
+<text x="660" y="1324" class="b pu">💾 Stateful Services</text>
+<g stroke="#e5e5e5" stroke-width="1">
+<line x1="50" y1="1376" x2="1050" y2="1376"/><line x1="50" y1="1416" x2="1050" y2="1416"/><line x1="50" y1="1456" x2="1050" y2="1456"/>
+<line x1="240" y1="1302" x2="240" y2="1456"/><line x1="650" y1="1302" x2="650" y2="1456"/>
+</g>
+<text x="62" y="1361" class="b dk">State Location</text>
+<text x="250" y="1361">External store (Redis, DB) or client/token</text>
+<text x="660" y="1361">Local disk, memory, or cluster-managed state</text>
+<text x="62" y="1401" class="b dk">Scaling &amp; Failover</text>
+<text x="250" y="1401">Add/remove instances freely behind LB</text>
+<text x="660" y="1401" font-size="12">Rebalancing partitions, leader election, warmup needed</text>
+<text x="62" y="1441" class="b dk">Typical Examples</text>
+<text x="250" y="1441" font-size="12">API gateways, REST/gRPC compute workers, auth filters</text>
+<text x="660" y="1441" font-size="12">PostgreSQL, Redis, Kafka, stateful stream/worker nodes</text>
+
+<!-- INTERVIEW TIP -->
+<rect x="30" y="1514" width="1040" height="250" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="45" y="1500" width="300" height="30" rx="6" fill="#c26a00"/><text x="195" y="1521" class="c w">💡 INTERVIEW TIP</text>
+<text x="52" y="1622" font-size="30">👤</text><text x="70" y="1645" class="c g" font-size="11">clients</text>
+<line x1="92" y1="1610" x2="116" y2="1610" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="120" y="1592" width="54" height="36" rx="8" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="147" y="1615" class="c b or">LB</text>
+<line x1="174" y1="1610" x2="204" y2="1610" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="210" y="1545" width="270" height="130" rx="12" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="345" y="1567" class="c b bl">STATELESS API TIER</text>
+<use xlink:href="#sb" href="#sb" transform="translate(245,1580) scale(0.7)"/>
+<use xlink:href="#sb" href="#sb" transform="translate(324,1580) scale(0.7)"/>
+<use xlink:href="#sb" href="#sb" transform="translate(403,1580) scale(0.7)"/>
+<text x="345" y="1655" class="c g" font-size="11">any node, any request · scale freely</text>
+<text x="519" y="1598" class="c b dk" font-size="12">push state</text>
+<line x1="484" y1="1612" x2="554" y2="1612" stroke="#222" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="560" y="1545" width="490" height="130" rx="12" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2"/>
+<text x="805" y="1567" class="c b pu">STATEFUL STORES (built to hold state)</text>
+<use xlink:href="#db" href="#db" transform="translate(590,1584) scale(0.7)"/>
+<text x="642" y="1605" class="b pu">PostgreSQL</text><text x="642" y="1623" class="g" font-size="12">database</text>
+<use xlink:href="#db" href="#db" transform="translate(750,1584) scale(0.7)"/>
+<text x="802" y="1605" class="b pu">Redis</text><text x="802" y="1623" class="g" font-size="12">cache</text>
+<rect x="900" y="1592" width="64" height="30" rx="5" fill="#fff" stroke="#6a2fa0" stroke-width="2"/>
+<g stroke="#6a2fa0" stroke-width="1.5"><line x1="916" y1="1592" x2="916" y2="1622"/><line x1="932" y1="1592" x2="932" y2="1622"/><line x1="948" y1="1592" x2="948" y2="1622"/></g>
+<text x="972" y="1605" class="b pu">Kafka</text><text x="972" y="1623" class="g" font-size="12">queue</text>
+<text x="805" y="1655" class="c g" font-size="11">replication · partitions · consensus live here</text>
+<text x="550" y="1712" class="c b dk" font-size="15">Push state down into dedicated stateful stores (DBs, caches, queues)</text>
+<text x="550" y="1738" class="c b dk" font-size="15">so your compute/API tier stays <tspan class="bl">stateless</tspan> wherever possible.</text>
+
+<text x="550" y="1810" class="c b dk" font-size="18">"Keep compute stateless. Let stores built for state hold it."</text>
+</svg>

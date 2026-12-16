@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1650" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}.m{font-family:Consolas,'Courier New',monospace}</style>
+<defs>
+<g id="so"><rect width="60" height="70" rx="6" fill="#fff3e0" stroke="#c26a00" stroke-width="2.5"/><rect x="8" y="9" width="44" height="12" rx="2" fill="#fff" stroke="#c26a00"/><rect x="8" y="29" width="44" height="12" rx="2" fill="#fff" stroke="#c26a00"/><rect x="8" y="49" width="44" height="12" rx="2" fill="#fff" stroke="#c26a00"/><circle cx="45" cy="15" r="2.5" fill="#1a8a3a"/><circle cx="45" cy="35" r="2.5" fill="#1a8a3a"/><circle cx="45" cy="55" r="2.5" fill="#1a8a3a"/></g>
+<g id="dbb"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2.5"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/><path d="M0 28 A30 10 0 0 0 60 28" fill="none" stroke="#1f4fbf" stroke-width="1.5"/></g>
+<g id="dbo"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#fff3e0" stroke="#c26a00" stroke-width="2.5"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#c26a00" stroke-width="2.5"/><path d="M0 28 A30 10 0 0 0 60 28" fill="none" stroke="#c26a00" stroke-width="1.5"/></g>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c26a00"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#777"/></marker>
+<linearGradient id="spec" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#c26a00"/><stop offset="0.5" stop-color="#cfcfcf"/><stop offset="1" stop-color="#1f4fbf"/></linearGradient>
+</defs>
+<rect width="1100" height="1650" fill="#fbfaf6"/>
+
+<!-- TITLE -->
+<text x="40" y="82" font-size="44">📖</text>
+<text x="1000" y="82" font-size="44">✍️</text>
+<text x="550" y="70" class="c b" font-size="40"><tspan class="bl">READ-HEAVY</tspan><tspan class="dk" font-size="28"> vs </tspan><tspan class="or">WRITE-HEAVY</tspan></text>
+<text x="550" y="110" class="c dk" font-size="20">Systems: which way does the traffic lean?</text>
+<path d="M330 126 Q550 136 770 124" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+
+<!-- READ CARD -->
+<rect x="30" y="180" width="510" height="476" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="166" width="230" height="30" rx="6" fill="#1f4fbf"/><text x="160" y="187" class="c w">📖 READ-HEAVY</text>
+<text x="50" y="216" class="b bl" font-size="16">Far more READS than writes</text>
+<text x="50" y="240">Significantly higher read QPS than write QPS, often:</text>
+<g fill="#1f4fbf"><rect x="50" y="256" width="20" height="20" rx="3"/><rect x="74" y="256" width="20" height="20" rx="3"/><rect x="98" y="256" width="20" height="20" rx="3"/><rect x="122" y="256" width="20" height="20" rx="3"/><rect x="146" y="256" width="20" height="20" rx="3"/><rect x="170" y="256" width="20" height="20" rx="3"/><rect x="194" y="256" width="20" height="20" rx="3"/><rect x="218" y="256" width="20" height="20" rx="3"/><rect x="242" y="256" width="20" height="20" rx="3"/><rect x="266" y="256" width="20" height="20" rx="3"/></g>
+<rect x="300" y="256" width="20" height="20" rx="3" fill="#c26a00"/>
+<text x="336" y="272" class="b bl" font-size="16">10:1 → 100:1+</text>
+<text x="168" y="293" class="c g" font-size="11">reads</text><text x="310" y="293" class="c g" font-size="11">write</text>
+<g class="c">
+<rect x="50" y="306" width="150" height="26" rx="13" fill="#e8eefc" stroke="#1f4fbf"/><text x="125" y="324">🛍️ Product catalogs</text>
+<rect x="210" y="306" width="90" height="26" rx="13" fill="#e8eefc" stroke="#1f4fbf"/><text x="255" y="324">📰 Feeds</text>
+<rect x="310" y="306" width="140" height="26" rx="13" fill="#e8eefc" stroke="#1f4fbf"/><text x="380" y="324">🔗 URL redirects</text>
+<rect x="50" y="340" width="170" height="26" rx="13" fill="#e8eefc" stroke="#1f4fbf"/><text x="135" y="358">📚 Reference lookups</text>
+</g>
+<rect x="50" y="380" width="470" height="116" rx="10" fill="#fdecea"/>
+<text x="65" y="401" class="b rd">🚧 PRIMARY BOTTLENECKS</text>
+<text x="65" y="423">• Database read IOPS</text>
+<text x="65" y="443">• Hot keys</text>
+<text x="65" y="463">• Tail latency on frequent queries</text>
+<rect x="50" y="508" width="470" height="134" rx="10" fill="#e3f6f0"/>
+<text x="65" y="529" class="b gr">✅ COMMON HLD CHOICES</text>
+<text x="65" y="551">• Multi-tier caching (CDN, Redis/Memcached)</text>
+<text x="65" y="571">• Read replicas</text>
+<text x="65" y="591">• Denormalized / precomputed read views</text>
+<text x="65" y="611">• Pagination</text>
+
+<!-- WRITE CARD -->
+<rect x="560" y="180" width="510" height="476" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="575" y="166" width="230" height="30" rx="6" fill="#c26a00"/><text x="690" y="187" class="c w">✍️ WRITE-HEAVY</text>
+<text x="580" y="216" class="b or" font-size="16">High ingest or mutation rate</text>
+<text x="580" y="240">High write QPS, large event streams, or frequent</text>
+<text x="580" y="258">state updates.</text>
+<polyline points="680,294 700,294 708,268 716,294 740,294 748,262 756,294 780,294 788,276 796,294 820,294 828,264 836,294 860,294 868,272 876,294 896,294" fill="none" stroke="#c26a00" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="910" y="286" class="b or" font-size="12">bursty ingest</text>
+<g class="c">
+<rect x="580" y="306" width="175" height="26" rx="13" fill="#fff3e0" stroke="#c26a00"/><text x="667" y="324">📡 Telemetry / metrics</text>
+<rect x="765" y="306" width="210" height="26" rx="13" fill="#fff3e0" stroke="#c26a00"/><text x="870" y="324">🖱️ Clickstream / audit logs</text>
+<rect x="580" y="340" width="310" height="26" rx="13" fill="#fff3e0" stroke="#c26a00"/><text x="735" y="358">💹 High-frequency order / pricing updates</text>
+</g>
+<rect x="580" y="380" width="470" height="116" rx="10" fill="#fdecea"/>
+<text x="595" y="401" class="b rd">🚧 PRIMARY BOTTLENECKS</text>
+<text x="595" y="423">• Disk write throughput</text>
+<text x="595" y="443">• Lock / index contention</text>
+<text x="595" y="463">• WAL / compaction overhead</text>
+<text x="595" y="483">• Downstream consumer lag</text>
+<rect x="580" y="508" width="470" height="134" rx="10" fill="#e3f6f0"/>
+<text x="595" y="529" class="b gr">✅ COMMON HLD CHOICES</text>
+<text x="595" y="551">• Append-only logs / event queues (Kafka, SQS)</text>
+<text x="607" y="569">to buffer bursts</text>
+<text x="595" y="589">• LSM-tree / columnar or partitioned stores</text>
+<text x="595" y="609">• Batched / incremental writes</text>
+<text x="595" y="629">• Async processing</text>
+
+<!-- SEE THE DIFFERENCE -->
+<rect x="30" y="704" width="1040" height="266" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="45" y="690" width="380" height="30" rx="6" fill="#222"/><text x="235" y="711" class="c w">SEE THE DIFFERENCE: THE PATH</text>
+<line x1="550" y1="728" x2="550" y2="955" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>
+
+<!-- read path -->
+<text x="50" y="744" class="b bl" font-size="14">📖 Read path: absorb reads early</text>
+<text x="52" y="842" font-size="28">👤</text><text x="68" y="866" class="c g" font-size="11">clients</text>
+<line x1="86" y1="830" x2="108" y2="830" stroke="#1f4fbf" stroke-width="12"/>
+<text x="97" y="814" class="c b bl" font-size="12">100</text>
+<rect x="112" y="805" width="76" height="50" rx="8" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/>
+<text x="150" y="827" class="c b bl">🌐 CDN</text><text x="150" y="845" class="c g" font-size="11">edge</text>
+<line x1="188" y1="830" x2="220" y2="830" stroke="#1f4fbf" stroke-width="7"/>
+<text x="204" y="814" class="c b bl" font-size="12">40</text>
+<rect x="222" y="805" width="80" height="50" rx="8" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/>
+<text x="262" y="827" class="c b bl">⚡ Redis</text><text x="262" y="845" class="c g" font-size="11">cache</text>
+<text x="262" y="795" class="c b rd" font-size="11">🔥 hot keys</text>
+<line x1="302" y1="830" x2="334" y2="830" stroke="#1f4fbf" stroke-width="3"/>
+<text x="318" y="814" class="c b bl" font-size="12">10</text>
+<use xlink:href="#dbb" href="#dbb" transform="translate(338,810) scale(0.55)"/>
+<use xlink:href="#dbb" href="#dbb" transform="translate(374,810) scale(0.55)"/>
+<text x="373" y="866" class="c b bl" font-size="11">read replicas</text>
+<line x1="444" y1="830" x2="414" y2="830" stroke="#777" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ag)"/>
+<text x="429" y="820" class="c g" font-size="10">repl.</text>
+<use xlink:href="#dbo" href="#dbo" transform="translate(448,806) scale(0.7)"/>
+<text x="469" y="866" class="c b or" font-size="11">primary</text>
+<text x="469" y="800" class="c g" font-size="10">writes</text>
+<text x="60" y="900" class="b gr">✅ Each tier absorbs reads before the DB</text>
+<text x="60" y="922" class="b rd">⚠️ Hot key expires → stampede hits the DB</text>
+<text x="60" y="944" class="g" font-size="12">illustrative: of 100 reads, ~40 reach Redis, ~10 reach replicas</text>
+
+<!-- write path -->
+<text x="580" y="744" class="b or" font-size="14">✍️ Write path: buffer, then batch</text>
+<text x="592" y="786" class="c g" font-size="11">producers</text>
+<text x="580" y="813" font-size="18">📡</text><text x="580" y="839" font-size="18">📡</text><text x="580" y="865" font-size="18">📡</text>
+<g stroke="#c26a00" stroke-width="2"><line x1="606" y1="806" x2="642" y2="826"/><line x1="606" y1="832" x2="642" y2="830"/><line x1="606" y1="858" x2="642" y2="834"/></g>
+<polyline points="615,795 624,795 630,768 636,795 648,795 655,762 662,795 674,795 680,775 686,795 692,795" fill="none" stroke="#c62828" stroke-width="2"/>
+<text x="653" y="756" class="c b rd" font-size="11">spiky in</text>
+<rect x="645" y="812" width="110" height="36" rx="6" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<g stroke="#c26a00" stroke-width="1.5"><line x1="667" y1="812" x2="667" y2="848"/><line x1="689" y1="812" x2="689" y2="848"/><line x1="711" y1="812" x2="711" y2="848"/><line x1="733" y1="812" x2="733" y2="848"/></g>
+<text x="700" y="868" class="c b or" font-size="11">Kafka / SQS queue</text>
+<line x1="760" y1="785" x2="842" y2="785" stroke="#1a8a3a" stroke-width="2.5"/>
+<text x="801" y="772" class="c b gr" font-size="11">smooth out</text>
+<line x1="756" y1="830" x2="786" y2="830" stroke="#c26a00" stroke-width="2.5" marker-end="url(#ao)"/>
+<use xlink:href="#so" href="#so" transform="translate(790,806) scale(0.7)"/>
+<text x="811" y="868" class="c b or" font-size="11">consumer</text>
+<text x="811" y="883" class="c g" font-size="10">(batches)</text>
+<line x1="834" y1="830" x2="866" y2="830" stroke="#c26a00" stroke-width="2.5" marker-end="url(#ao)"/>
+<use xlink:href="#dbo" href="#dbo" transform="translate(872,812) scale(0.5)"/>
+<use xlink:href="#dbo" href="#dbo" transform="translate(910,812) scale(0.5)"/>
+<use xlink:href="#dbo" href="#dbo" transform="translate(948,812) scale(0.5)"/>
+<text x="887" y="862" class="c m or" font-size="11">P1</text><text x="925" y="862" class="c m or" font-size="11">P2</text><text x="963" y="862" class="c m or" font-size="11">P3</text>
+<text x="925" y="804" class="c b rd" font-size="11">🔥 hot shard?</text>
+<text x="925" y="880" class="c g" font-size="11">partitioned / LSM store</text>
+<text x="590" y="904" class="b gr">✅ Queue soaks up bursts, writes land in batches</text>
+<text x="590" y="926" class="b rd">⚠️ Shard hot-spots, backpressure, out-of-order / dupes</text>
+<text x="590" y="948" class="g" font-size="12">→ idempotent consumers; ordering per partition</text>
+
+<!-- SPECTRUM -->
+<rect x="30" y="1010" width="1040" height="140" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
+<rect x="45" y="996" width="300" height="30" rx="6" fill="#6a2fa0"/><text x="195" y="1017" class="c w">THE READ : WRITE SPECTRUM</text>
+<text x="80" y="1062" class="b or">✍️ WRITE-HEAVY</text>
+<text x="550" y="1062" class="c b g">1:1 balanced</text>
+<text x="770" y="1062" class="c b bl" font-size="12">10:1 → 100:1+ reads</text>
+<text x="1020" y="1062" class="e b bl">READ-HEAVY 📖</text>
+<rect x="80" y="1072" width="940" height="14" rx="7" fill="url(#spec)"/>
+<g fill="#fff" stroke="#222" stroke-width="1.5">
+<circle cx="130" cy="1079" r="5"/><circle cx="250" cy="1079" r="5"/><circle cx="370" cy="1079" r="5"/><circle cx="550" cy="1079" r="5"/>
+<circle cx="690" cy="1079" r="5"/><circle cx="790" cy="1079" r="5"/><circle cx="890" cy="1079" r="5"/><circle cx="990" cy="1079" r="5"/>
+</g>
+<g class="c" font-size="12">
+<text x="130" y="1108">📡 telemetry</text><text x="250" y="1108">🖱️ clickstream</text><text x="370" y="1108">💹 order/pricing</text>
+<text x="690" y="1108">📚 lookups</text><text x="790" y="1108">📰 feeds</text><text x="890" y="1108">🛍️ catalog</text><text x="990" y="1108">🔗 URL redirect</text>
+</g>
+<text x="550" y="1134" class="c g" font-size="11">placement is rough: the exact ratio depends on the product</text>
+
+<!-- TABLE -->
+<rect x="30" y="1188" width="1040" height="188" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="1174" width="260" height="30" rx="6" fill="#1f4fbf"/><text x="175" y="1195" class="c w">SIDE BY SIDE</text>
+<rect x="50" y="1206" width="1000" height="34" fill="#e8eefc"/>
+<text x="62" y="1228" class="b dk">Trait</text>
+<text x="237" y="1228" class="b bl">📖 Read-Heavy Workload</text>
+<text x="612" y="1228" class="b or">✍️ Write-Heavy Workload</text>
+<g stroke="#e5e5e5" stroke-width="1">
+<line x1="50" y1="1280" x2="1050" y2="1280"/><line x1="50" y1="1320" x2="1050" y2="1320"/><line x1="50" y1="1360" x2="1050" y2="1360"/>
+<line x1="225" y1="1206" x2="225" y2="1360"/><line x1="600" y1="1206" x2="600" y2="1360"/>
+</g>
+<g font-size="12.5">
+<text x="62" y="1265" class="b dk">Dominant Pressure</text>
+<text x="237" y="1265">Query volume, hot keys, read tail latency</text>
+<text x="612" y="1265">Write concurrency, storage I/O, queue/compaction lag</text>
+<text x="62" y="1305" class="b dk">Typical Optimizations</text>
+<text x="237" y="1305">Caching, read replicas, precomputation, CDN</text>
+<text x="612" y="1305">Partitioning/sharding, async buffers, batching, append logs</text>
+<text x="62" y="1345" class="b dk">Watch-Outs</text>
+<text x="237" y="1345">Cache stampedes, stale data / replication lag</text>
+<text x="612" y="1345">Shard hot-spots, backpressure, out-of-order/duplicate events</text>
+</g>
+
+<!-- HLD TIP -->
+<rect x="30" y="1424" width="1040" height="136" rx="14" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<rect x="45" y="1410" width="240" height="30" rx="6" fill="#c62828"/><text x="165" y="1431" class="c w">💡 HLD TIP</text>
+<rect x="50" y="1452" width="300" height="90" rx="12" fill="#f3ecfa"/>
+<text x="65" y="1477" class="b pu" font-size="14">1️⃣ Find the R:W ratio first</text>
+<text x="65" y="1499">reads/day ÷ writes/day</text>
+<text x="65" y="1519" class="g" font-size="12">(from DAU × actions per user)</text>
+<line x1="356" y1="1497" x2="394" y2="1497" stroke="#222" stroke-width="2.5" marker-end="url(#ak)"/>
+<rect x="400" y="1452" width="300" height="90" rx="12" fill="#e8eefc"/>
+<text x="415" y="1477" class="b bl" font-size="14">📖 Reads dominate?</text>
+<text x="415" y="1499">cache + replicas + CDN</text>
+<text x="415" y="1519">+ precomputed read views</text>
+<text x="725" y="1502" class="c b dk">or</text>
+<rect x="750" y="1452" width="300" height="90" rx="12" fill="#fff3e0"/>
+<text x="765" y="1477" class="b or" font-size="14">✍️ Writes dominate / bursty?</text>
+<text x="765" y="1499">queue + partition + batch</text>
+<text x="765" y="1519">+ async processing</text>
+
+<text x="550" y="1610" class="c b dk" font-size="18">"Reads? Cache them early. Writes? Queue them, then batch."</text>
+</svg>

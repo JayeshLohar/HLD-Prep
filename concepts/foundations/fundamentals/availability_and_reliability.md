@@ -26,7 +26,7 @@ Covers:
 > **Interview tip:** Separate *being reachable* (availability) from *not losing data* (durability) and *surviving failures without dropping user requests* (fault tolerance).
 
 <div align="center">
-  <img src="diagrams/availability-reliability-durability.svg" width="800" />
+  <img src="diagrams/availability_reliability_durability.svg" width="800" />
 </div>
 
 <br>
@@ -61,7 +61,7 @@ Covers:
   - Watch out for **correlated failures** (shared power, same AZ, bad deploy, or shared DB) -> breaks independence assumption.
 
 <div align="center">
-  <img src="diagrams/nines-of-availability.svg" width="800" />
+  <img src="diagrams/nines_of_availability.svg" width="800" />
 </div>
 
 <br>
@@ -84,7 +84,7 @@ Covers:
     - Budget nearly/fully exhausted -> freeze risky launches, prioritize reliability fixes, observability, and toil reduction.
 
 <div align="center">
-  <img src="diagrams/sla-slo-sli-error-budgets.svg" width="800" />
+  <img src="diagrams/sla_slo_sli_error_budgets.svg" width="800" />
 </div>
 
 <br>
@@ -102,5 +102,5 @@ Covers:
 - **Important Caveat:** Redundancy alone does not guarantee high availability -> you also need **automated health checks, fast failover, isolation from shared/correlated faults, and load testing** to verify failover does not overload surviving nodes.
 
 <div align="center">
-  <img src="diagrams/spof-redundancy.svg" width="800" />
+  <img src="diagrams/spof_redundancy.svg" width="800" />
 </div>

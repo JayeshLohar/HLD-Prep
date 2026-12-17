@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1480" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}.m{font-family:Consolas,'Courier New',monospace}</style>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4fbf"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a8a3a"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c26a00"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6a2fa0"/></marker>
+</defs>
+<rect width="1100" height="1480" fill="#fbfaf6"/>
+
+<!-- TITLE -->
+<text x="40" y="82" font-size="44">🚀</text>
+<text x="1000" y="82" font-size="44">📡</text>
+<text x="550" y="72" class="c b or" font-size="42">UDP <tspan class="dk" font-size="28">&amp; when to use it</tspan></text>
+<text x="550" y="110" class="c dk" font-size="20">Fire-and-forget datagrams: fast, simple, no guarantees</text>
+<path d="M330 126 Q550 136 770 124" stroke="#c26a00" stroke-width="3" fill="none"/>
+
+<!-- UDP DEFINITION -->
+<rect x="30" y="170" width="1040" height="220" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="45" y="156" width="440" height="30" rx="6" fill="#c26a00"/><text x="265" y="177" class="c w">🚀 UDP: CONNECTIONLESS DATAGRAMS</text>
+<text x="50" y="210">Sends discrete packets (<tspan class="m b">datagrams</tspan>) with <tspan class="b rd">no</tspan> handshake, <tspan class="b rd">no</tspan> ordering guarantee, <tspan class="b rd">no</tspan> delivery ACKs, <tspan class="b rd">no</tspan> built-in congestion control.</text>
+<rect x="50" y="226" width="490" height="148" rx="10" fill="#f1faf5"/>
+<text x="65" y="250" class="b gr" font-size="14">✅ Advantages</text>
+<text x="65" y="274" font-size="12.5">• Lower connection overhead (<tspan class="b m">0 RTT</tspan> setup)</text>
+<text x="65" y="296" font-size="12.5">• Predictable low latency</text>
+<text x="65" y="318" font-size="12.5">• No head-of-line blocking across lost packets</text>
+<text x="65" y="340" font-size="12.5">• Supports multicast / broadcast</text>
+<rect x="560" y="226" width="490" height="148" rx="10" fill="#fff3e0"/>
+<text x="575" y="250" class="b or" font-size="14">⚠️ Trade-off</text>
+<text x="575" y="274" font-size="12.5">Application code (or a protocol on top, like <tspan class="b m">QUIC</tspan>)</text>
+<text x="575" y="294" font-size="12.5">must handle, if needed:</text>
+<g class="c" font-size="12">
+<rect x="575" y="308" width="105" height="24" rx="12" fill="#fff" stroke="#c26a00"/><text x="627" y="325">packet loss</text>
+<rect x="688" y="308" width="100" height="24" rx="12" fill="#fff" stroke="#c26a00"/><text x="738" y="325">reordering</text>
+<rect x="796" y="308" width="130" height="24" rx="12" fill="#fff" stroke="#c26a00"/><text x="861" y="325">duplicate filter</text>
+<rect x="575" y="340" width="200" height="24" rx="12" fill="#fff" stroke="#c26a00"/><text x="675" y="357">rate / congestion control</text>
+</g>
+
+<!-- SEE THE DIFFERENCE -->
+<rect x="30" y="440" width="1040" height="330" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="45" y="426" width="400" height="30" rx="6" fill="#222"/><text x="245" y="447" class="c w">SEE THE DIFFERENCE: TCP vs UDP</text>
+<line x1="550" y1="465" x2="550" y2="755" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>
+
+<text x="50" y="482" class="b dk" font-size="14">⏱️ Time to first data byte</text>
+<text x="50" y="512" class="b bl" font-size="12">TCP</text>
+<g class="c" font-size="11">
+<rect x="90" y="498" width="120" height="22" rx="4" fill="#e8eefc" stroke="#1f4fbf"/><text x="150" y="513">SYN → SYN-ACK</text>
+<rect x="210" y="498" width="80" height="22" rx="4" fill="#e3f6f0" stroke="#1a8a3a"/><text x="250" y="513" class="b">ACK+data</text>
+</g>
+<path d="M90 528 V534 H210 V528" fill="none" stroke="#c62828" stroke-width="2"/><text x="150" y="548" class="c b rd" font-size="11">+1 RTT wait</text>
+<text x="50" y="582" class="b or" font-size="12">UDP</text>
+<rect x="90" y="568" width="80" height="22" rx="4" fill="#e3f6f0" stroke="#1a8a3a"/><text x="130" y="583" class="c b" font-size="11">data</text>
+<text x="180" y="583" class="b gr" font-size="11">0 RTT: send immediately</text>
+<text x="50" y="612" class="g" font-size="11">(TLS adds more round trips on top of TCP; QUIC folds it in)</text>
+<rect x="50" y="626" width="480" height="128" rx="10" fill="#f7f7f7"/>
+<text x="65" y="648" class="b dk" font-size="12.5">Why it matters at scale</text>
+<text x="65" y="670" font-size="12">Short request / response (DNS) on TCP pays the setup</text>
+<text x="65" y="688" font-size="12">for every new connection. On UDP the query is the first</text>
+<text x="65" y="706" font-size="12">and only packet: ideal for small, frequent lookups.</text>
+<text x="65" y="736" class="g" font-size="11">e.g. DNS: typically small queries over UDP</text>
+
+<text x="570" y="482" class="b dk" font-size="14">🚧 Packet 2 is lost: who waits?</text>
+<text x="570" y="512" class="b bl" font-size="12">TCP</text>
+<g class="c m" font-size="12">
+<rect x="615" y="496" width="40" height="26" rx="4" fill="#e3f6f0" stroke="#1a8a3a"/><text x="635" y="514">1</text>
+<rect x="661" y="496" width="40" height="26" rx="4" fill="#fdecea" stroke="#c62828" stroke-dasharray="3 2"/><text x="681" y="514" class="rd b">2✖</text>
+<rect x="707" y="496" width="40" height="26" rx="4" fill="#eee" stroke="#aaa"/><text x="727" y="514" class="g">3⏳</text>
+<rect x="753" y="496" width="40" height="26" rx="4" fill="#eee" stroke="#aaa"/><text x="773" y="514" class="g">4⏳</text>
+</g>
+<text x="805" y="507" class="b rd" font-size="11">3 &amp; 4 arrived, but app can't</text>
+<text x="805" y="522" class="b rd" font-size="11">read them until 2 is resent</text>
+<text x="615" y="545" class="g" font-size="11">ordered byte stream = head-of-line blocking</text>
+<text x="570" y="582" class="b or" font-size="12">UDP</text>
+<g class="c m" font-size="12">
+<rect x="615" y="566" width="40" height="26" rx="4" fill="#e3f6f0" stroke="#1a8a3a"/><text x="635" y="584">1</text>
+<rect x="661" y="566" width="40" height="26" rx="4" fill="#fdecea" stroke="#c62828" stroke-dasharray="3 2"/><text x="681" y="584" class="rd b">2✖</text>
+<rect x="707" y="566" width="40" height="26" rx="4" fill="#e3f6f0" stroke="#1a8a3a"/><text x="727" y="584">3</text>
+<rect x="753" y="566" width="40" height="26" rx="4" fill="#e3f6f0" stroke="#1a8a3a"/><text x="773" y="584">4</text>
+</g>
+<text x="805" y="577" class="b gr" font-size="11">3 &amp; 4 delivered now;</text>
+<text x="805" y="592" class="b gr" font-size="11">app skips / interpolates 2</text>
+<rect x="570" y="626" width="480" height="128" rx="10" fill="#f3ecfa"/>
+<text x="585" y="648" class="b pu" font-size="12.5">⚡ QUIC / HTTP/3 = best of both</text>
+<text x="585" y="670" font-size="12">Runs over <tspan class="b">UDP</tspan> to avoid TCP head-of-line blocking and</text>
+<text x="585" y="688" font-size="12">speed up connection establishment, while adding back</text>
+<text x="585" y="706" font-size="12">per-stream reliability + its own congestion control.</text>
+<text x="585" y="736" class="g" font-size="11">one lost packet only stalls its own stream</text>
+
+<!-- WHEN TO USE UDP -->
+<rect x="30" y="820" width="1040" height="250" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
+<rect x="45" y="806" width="300" height="30" rx="6" fill="#1a8a3a"/><text x="195" y="827" class="c w">🎯 WHEN TO USE UDP IN HLD</text>
+<rect x="50" y="852" width="320" height="200" rx="12" fill="#f1faf5" stroke="#1a8a3a" stroke-width="1.5"/>
+<text x="65" y="880" class="b gr" font-size="14">🎥 Real-time audio/video &amp; VoIP</text>
+<text x="65" y="906" font-size="12">Late packets are <tspan class="b">stale</tspan> → dropping or</text>
+<text x="65" y="924" font-size="12">interpolating beats waiting for</text>
+<text x="65" y="942" font-size="12">retransmissions.</text>
+<rect x="65" y="964" width="120" height="24" rx="12" fill="#fff" stroke="#1a8a3a"/><text x="125" y="981" class="c m" font-size="11">RTP over UDP</text>
+<rect x="195" y="964" width="80" height="24" rx="12" fill="#fff" stroke="#1a8a3a"/><text x="235" y="981" class="c m" font-size="11">WebRTC</text>
+<text x="65" y="1028" class="g" font-size="11">a frame 300 ms late is useless anyway</text>
+
+<rect x="390" y="852" width="320" height="200" rx="12" fill="#f1faf5" stroke="#1a8a3a" stroke-width="1.5"/>
+<text x="405" y="880" class="b gr" font-size="14">🎮 Gaming &amp; telemetry / IoT</text>
+<text x="405" y="906" font-size="12"><tspan class="b">Fresh</tspan> state / samples matter more than</text>
+<text x="405" y="924" font-size="12">every historical packet.</text>
+<text x="405" y="954" font-size="12">Multiplayer positions, metrics, IoT</text>
+<text x="405" y="972" font-size="12">sensor readings.</text>
+<rect x="405" y="990" width="290" height="40" rx="8" fill="#fff" stroke="#1a8a3a"/>
+<text x="550" y="1015" class="c" font-size="12"><tspan class="b m">1%</tspan> dropped packets: often acceptable</text>
+
+<rect x="730" y="852" width="320" height="200" rx="12" fill="#f1faf5" stroke="#1a8a3a" stroke-width="1.5"/>
+<text x="745" y="880" class="b gr" font-size="14">⚡ Low-overhead req/resp &amp; edge</text>
+<text x="745" y="908" font-size="12">• <tspan class="b">DNS</tspan>: typically small queries over UDP</text>
+<text x="745" y="932" font-size="12">• Service discovery / health probes</text>
+<text x="745" y="956" font-size="12">• <tspan class="b">QUIC / HTTP/3</tspan>: runs over UDP to</text>
+<text x="757" y="974" font-size="12">avoid TCP head-of-line blocking and</text>
+<text x="757" y="992" font-size="12">speed up connection setup</text>
+<text x="745" y="1028" class="g" font-size="11">small, frequent, latency-sensitive</text>
+
+<!-- TABLE -->
+<rect x="30" y="1120" width="1040" height="270" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="1106" width="300" height="30" rx="6" fill="#1f4fbf"/><text x="195" y="1127" class="c w">TCP vs UDP AT A GLANCE</text>
+<rect x="50" y="1138" width="1000" height="34" fill="#e8eefc"/>
+<g class="b" font-size="12.5"><text x="60" y="1160" class="dk">Trait</text><text x="300" y="1160" class="bl">🤝 TCP</text><text x="680" y="1160" class="or">🚀 UDP</text></g>
+<g stroke="#e5e5e5"><line x1="50" y1="1206" x2="1050" y2="1206"/><line x1="50" y1="1240" x2="1050" y2="1240"/><line x1="50" y1="1274" x2="1050" y2="1274"/><line x1="50" y1="1308" x2="1050" y2="1308"/><line x1="50" y1="1342" x2="1050" y2="1342"/><line x1="50" y1="1376" x2="1050" y2="1376"/>
+<line x1="290" y1="1138" x2="290" y2="1376"/><line x1="670" y1="1138" x2="670" y2="1376"/></g>
+<g font-size="12.5">
+<text x="60" y="1194" class="b dk">Connection setup</text><text x="300" y="1194">3-way handshake (+1 RTT)</text><text x="680" y="1194">none (0 RTT)</text>
+<text x="60" y="1228" class="b dk">Delivery &amp; order</text><text x="300" y="1228">guaranteed, ordered byte stream</text><text x="680" y="1228">best effort, unordered datagrams</text>
+<text x="60" y="1262" class="b dk">Lost packet</text><text x="300" y="1262">retransmitted; later data waits (HOL)</text><text x="680" y="1262">gone, unless the app handles it</text>
+<text x="60" y="1296" class="b dk">Congestion control</text><text x="300" y="1296">built in (cwnd)</text><text x="680" y="1296">none built in (app / QUIC adds it)</text>
+<text x="60" y="1330" class="b dk">Multicast / broadcast</text><text x="300" y="1330">❌ no</text><text x="680" y="1330">✅ yes</text>
+<text x="60" y="1364" class="b dk">Typical use</text><text x="300" y="1364">APIs, DBs, Kafka, file transfer</text><text x="680" y="1364">VoIP/video, gaming, DNS, QUIC/HTTP/3</text>
+</g>
+
+<text x="550" y="1440" class="c b dk" font-size="18">"Use UDP when a late packet is worse than a lost one."</text>
+</svg>

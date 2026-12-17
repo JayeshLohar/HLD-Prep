@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1690" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}.m{font-family:Consolas,'Courier New',monospace}</style>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4fbf"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a8a3a"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6a2fa0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c26a00"/></marker>
+</defs>
+<rect width="1100" height="1690" fill="#fbfaf6"/>
+
+<!-- TITLE -->
+<text x="40" y="82" font-size="44">📡</text>
+<text x="1000" y="82" font-size="44">📬</text>
+<text x="550" y="68" class="c b" font-size="30"><tspan class="bl">UNICAST</tspan><tspan class="dk"> · </tspan><tspan class="gr">ANYCAST</tspan><tspan class="dk"> · </tspan><tspan class="pu">MULTICAST</tspan><tspan class="dk"> · </tspan><tspan class="or">BROADCAST</tspan></text>
+<text x="550" y="108" class="c dk" font-size="20">Who receives the packet?</text>
+<path d="M330 124 Q550 134 770 122" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+
+<!-- UNICAST -->
+<rect x="30" y="190" width="510" height="330" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="176" width="180" height="30" rx="6" fill="#1f4fbf"/><text x="135" y="197" class="c w">1️⃣ UNICAST</text>
+<text x="50" y="224" class="b bl" font-size="15">One sender → one specific receiver</text>
+<circle cx="100" cy="299" r="22" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2.5"/><text x="100" y="305" class="c" font-size="18">📤</text><text x="100" y="340" class="c g" font-size="11">sender</text>
+<line x1="122" y1="296" x2="366" y2="285" stroke="#1f4fbf" stroke-width="3" marker-end="url(#ab)"/>
+<g font-size="12">
+<rect x="370" y="246" width="150" height="22" rx="6" fill="#f7f7f7" stroke="#bbb"/><text x="380" y="262" class="g">host A</text>
+<rect x="370" y="274" width="150" height="22" rx="6" fill="#1f4fbf"/><text x="380" y="290" class="b" fill="#fff">10.0.2.11 ✅</text>
+<rect x="370" y="302" width="150" height="22" rx="6" fill="#f7f7f7" stroke="#bbb"/><text x="380" y="318" class="g">host C</text>
+<rect x="370" y="330" width="150" height="22" rx="6" fill="#f7f7f7" stroke="#bbb"/><text x="380" y="346" class="g">host D</text>
+</g>
+<text x="50" y="384" font-size="12.5"><tspan class="b">How:</tspan> standard point-to-point routing to a single destination IP</text>
+<rect x="50" y="412" width="157" height="24" rx="12" fill="#e8eefc" stroke="#1f4fbf"/><text x="128" y="429" class="c" font-size="12">HTTP/gRPC API calls</text><rect x="218" y="412" width="94" height="24" rx="12" fill="#e8eefc" stroke="#1f4fbf"/><text x="265" y="429" class="c" font-size="12">DB queries</text><rect x="321" y="412" width="136" height="24" rx="12" fill="#e8eefc" stroke="#1f4fbf"/><text x="389" y="429" class="c" font-size="12">SSH/TLS sessions</text>
+
+<!-- ANYCAST -->
+<rect x="560" y="190" width="510" height="330" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
+<rect x="575" y="176" width="180" height="30" rx="6" fill="#1a8a3a"/><text x="665" y="197" class="c w">2️⃣ ANYCAST</text>
+<text x="580" y="224" class="b gr" font-size="15">One sender → ONE of several nodes sharing the same IP</text>
+<circle cx="630" cy="299" r="22" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2.5"/><text x="630" y="305" class="c" font-size="18">👤</text><text x="630" y="340" class="c g" font-size="11">user in Delhi</text>
+<g stroke="#bbb" stroke-width="1.5" stroke-dasharray="4 4"><line x1="652" y1="292" x2="866" y2="257"/><line x1="652" y1="304" x2="866" y2="313"/><line x1="652" y1="308" x2="866" y2="341"/></g>
+<line x1="652" y1="298" x2="866" y2="285" stroke="#1a8a3a" stroke-width="3" marker-end="url(#ag)"/>
+<text x="760" y="280" class="c b gr" font-size="11">nearest</text>
+<g font-size="12">
+<rect x="870" y="246" width="170" height="22" rx="6" fill="#f7f7f7" stroke="#bbb"/><text x="880" y="262" class="g"><tspan class="m">1.1.1.1</tspan> · Tokyo</text>
+<rect x="870" y="274" width="170" height="22" rx="6" fill="#1a8a3a"/><text x="880" y="290" class="b" fill="#fff"><tspan class="m">1.1.1.1</tspan> · Mumbai ✅</text>
+<rect x="870" y="302" width="170" height="22" rx="6" fill="#f7f7f7" stroke="#bbb"/><text x="880" y="318" class="g"><tspan class="m">1.1.1.1</tspan> · London</text>
+<rect x="870" y="330" width="170" height="22" rx="6" fill="#f7f7f7" stroke="#bbb"/><text x="880" y="346" class="g"><tspan class="m">1.1.1.1</tspan> · NYC</text>
+</g>
+<text x="580" y="370" font-size="12.5"><tspan class="b">How:</tspan> multiple nodes advertise the same IP via BGP; the network</text>
+<text x="580" y="388" font-size="12.5">routes to the <tspan class="b">nearest / topologically closest healthy</tspan> node</text>
+<rect x="580" y="412" width="178" height="24" rx="12" fill="#e3f6f0" stroke="#1a8a3a"/><text x="669" y="429" class="c" font-size="12">DNS (8.8.8.8, 1.1.1.1)</text><rect x="768" y="412" width="213" height="24" rx="12" fill="#e3f6f0" stroke="#1a8a3a"/><text x="874" y="429" class="c" font-size="12">CDN edge / origin shielding</text><rect x="580" y="444" width="129" height="24" rx="12" fill="#e3f6f0" stroke="#1a8a3a"/><text x="644" y="461" class="c" font-size="12">DDoS mitigation</text>
+
+<!-- MULTICAST -->
+<rect x="30" y="560" width="510" height="330" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
+<rect x="45" y="546" width="200" height="30" rx="6" fill="#6a2fa0"/><text x="145" y="567" class="c w">3️⃣ MULTICAST</text>
+<text x="50" y="594" class="b pu" font-size="15">One sender → a subscribed group of receivers</text>
+<circle cx="100" cy="669" r="22" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2.5"/><text x="100" y="675" class="c" font-size="18">📤</text><text x="100" y="710" class="c g" font-size="11">sender</text>
+<line x1="122" y1="669" x2="214" y2="669" stroke="#6a2fa0" stroke-width="3" marker-end="url(#ap)"/>
+<circle cx="230" cy="669" r="14" fill="#6a2fa0"/><text x="230" y="674" class="c b" fill="#fff" font-size="12">R</text>
+<text x="230" y="645" class="c m pu" font-size="11">group 239.1.1.1</text>
+<text x="230" y="702" class="c g" font-size="10">copies made</text><text x="230" y="714" class="c g" font-size="10">at the branch</text>
+<line x1="244" y1="664" x2="366" y2="629" stroke="#6a2fa0" stroke-width="3" marker-end="url(#ap)"/>
+<line x1="244" y1="672" x2="366" y2="683" stroke="#6a2fa0" stroke-width="3" marker-end="url(#ap)"/>
+<g font-size="12">
+<rect x="370" y="616" width="150" height="22" rx="6" fill="#6a2fa0"/><text x="380" y="632" class="b" fill="#fff">joined group ✅</text>
+<rect x="370" y="644" width="150" height="22" rx="6" fill="#f7f7f7" stroke="#bbb"/><text x="380" y="660" class="g">not joined</text>
+<rect x="370" y="672" width="150" height="22" rx="6" fill="#6a2fa0"/><text x="380" y="688" class="b" fill="#fff">joined group ✅</text>
+<rect x="370" y="700" width="150" height="22" rx="6" fill="#f7f7f7" stroke="#bbb"/><text x="380" y="716" class="g">not joined</text>
+</g>
+<text x="50" y="744" font-size="12.5"><tspan class="b">How:</tspan> the network replicates packets along multicast distribution</text>
+<text x="50" y="762" font-size="12.5">trees, <tspan class="b">only to interested group members</tspan></text>
+<rect x="50" y="782" width="213" height="24" rx="12" fill="#f3ecfa" stroke="#6a2fa0"/><text x="156" y="799" class="c" font-size="12">Live IPTV / broadcast feeds</text><rect x="273" y="782" width="192" height="24" rx="12" fill="#f3ecfa" stroke="#6a2fa0"/><text x="369" y="799" class="c" font-size="12">Market data distribution</text><rect x="50" y="814" width="213" height="24" rx="12" fill="#f3ecfa" stroke="#6a2fa0"/><text x="156" y="831" class="c" font-size="12">LAN discovery (mDNS / IGMP)</text>
+
+<!-- BROADCAST -->
+<rect x="560" y="560" width="510" height="330" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="575" y="546" width="200" height="30" rx="6" fill="#c26a00"/><text x="675" y="567" class="c w">4️⃣ BROADCAST</text>
+<text x="580" y="594" class="b or" font-size="15">One sender → ALL hosts on the local broadcast domain</text>
+<rect x="855" y="604" width="195" height="92" rx="10" fill="#fffaf2" stroke="#c26a00" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="630" cy="654" r="22" fill="#fff3e0" stroke="#c26a00" stroke-width="2.5"/><text x="630" y="660" class="c" font-size="18">📢</text><text x="630" y="695" class="c g" font-size="11">sender</text>
+<g stroke="#c26a00" stroke-width="3" marker-end="url(#ao)"><line x1="652" y1="648" x2="866" y2="623"/><line x1="652" y1="654" x2="866" y2="651"/><line x1="652" y1="660" x2="866" y2="679"/></g>
+<text x="760" y="706" class="c m or" font-size="11">→ 255.255.255.255</text>
+<g font-size="12">
+<rect x="870" y="612" width="165" height="22" rx="6" fill="#c26a00"/><text x="880" y="628" class="b" fill="#fff">host A gets it ✅</text>
+<rect x="870" y="640" width="165" height="22" rx="6" fill="#c26a00"/><text x="880" y="656" class="b" fill="#fff">host B gets it ✅</text>
+<rect x="870" y="668" width="165" height="22" rx="6" fill="#c26a00"/><text x="880" y="684" class="b" fill="#fff">host C gets it ✅</text>
+<rect x="870" y="704" width="165" height="22" rx="6" fill="#fdecea" stroke="#c62828"/><text x="880" y="720" class="b rd">🚫 router: stops here</text>
+</g>
+<text x="580" y="746" font-size="12.5"><tspan class="b">How:</tspan> sent to the broadcast address (255.255.255.255 or the</text>
+<text x="580" y="764" font-size="12.5">subnet broadcast); <tspan class="b rd">NOT routed across routers</tspan></text>
+<rect x="580" y="782" width="206" height="24" rx="12" fill="#fff3e0" stroke="#c26a00"/><text x="683" y="799" class="c" font-size="12">ARP (IP-to-MAC resolution)</text><rect x="796" y="782" width="234" height="24" rx="12" fill="#fff3e0" stroke="#c26a00"/><text x="913" y="799" class="c" font-size="12">DHCP discovery on local subnet</text>
+
+<!-- TABLE -->
+<rect x="30" y="930" width="1040" height="325" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="916" width="260" height="30" rx="6" fill="#1f4fbf"/><text x="175" y="937" class="c w">SIDE BY SIDE</text>
+<rect x="50" y="948" width="1000" height="34" fill="#e8eefc"/>
+<g class="b dk" font-size="12.5"><text x="60" y="970">Delivery Mode</text><text x="200" y="970">Target Scope</text><text x="430" y="970">How Routing Works</text><text x="770" y="970">Typical Use Cases</text></g>
+<g stroke="#e5e5e5"><line x1="50" y1="1046" x2="1050" y2="1046"/><line x1="50" y1="1110" x2="1050" y2="1110"/><line x1="50" y1="1174" x2="1050" y2="1174"/><line x1="50" y1="1238" x2="1050" y2="1238"/>
+<line x1="190" y1="948" x2="190" y2="1238"/><line x1="420" y1="948" x2="420" y2="1238"/><line x1="760" y1="948" x2="760" y2="1238"/></g>
+<g font-size="12">
+<text x="60" y="1019" class="b bl" font-size="14">Unicast</text>
+<text x="200" y="1010" class="b">One sender to one</text><text x="200" y="1027" class="b">specific receiver</text>
+<text x="430" y="1010">Standard point-to-point routing</text><text x="430" y="1027">to a single destination IP</text>
+<text x="770" y="1010">Most HTTP/gRPC API calls,</text><text x="770" y="1027">DB queries, SSH/TLS sessions</text>
+
+<text x="60" y="1083" class="b gr" font-size="14">Anycast</text>
+<text x="200" y="1065" class="b">One sender to one of</text><text x="200" y="1082" class="b">several nodes sharing</text><text x="200" y="1099" class="b">the same IP</text>
+<text x="430" y="1065">Multiple nodes advertise the same IP via</text><text x="430" y="1082">BGP; network routes packet to nearest /</text><text x="430" y="1099">topologically closest healthy node</text>
+<text x="770" y="1065">DNS (8.8.8.8, 1.1.1.1),</text><text x="770" y="1082">CDN edge / origin shielding,</text><text x="770" y="1099">DDoS mitigation</text>
+
+<text x="60" y="1147" class="b pu" font-size="14">Multicast</text>
+<text x="200" y="1129" class="b">One sender to a</text><text x="200" y="1146" class="b">subscribed group</text><text x="200" y="1163" class="b">of receivers</text>
+<text x="430" y="1129">Network replicates packets along multicast</text><text x="430" y="1146">distribution trees only to interested</text><text x="430" y="1163">group members</text>
+<text x="770" y="1129">Live IPTV / broadcast feeds,</text><text x="770" y="1146">market data distribution,</text><text x="770" y="1163">LAN discovery (mDNS / IGMP)</text>
+
+<text x="60" y="1211" class="b or" font-size="14">Broadcast</text>
+<text x="200" y="1193" class="b">One sender to all hosts</text><text x="200" y="1210" class="b">on a local broadcast</text><text x="200" y="1227" class="b">domain</text>
+<text x="430" y="1193">Sent to broadcast address (255.255.255.255</text><text x="430" y="1210">or subnet broadcast); NOT routed across</text><text x="430" y="1227">routers</text>
+<text x="770" y="1193">ARP (IP-to-MAC resolution),</text><text x="770" y="1210">DHCP discovery on</text><text x="770" y="1227">local subnet</text>
+</g>
+
+<!-- INTERVIEW TIP -->
+<rect x="30" y="1300" width="1040" height="290" rx="14" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<rect x="45" y="1286" width="330" height="30" rx="6" fill="#c62828"/><text x="210" y="1307" class="c w">💡 INTERVIEW TIP: ANYCAST</text>
+<line x1="655" y1="1325" x2="655" y2="1480" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="50" y="1340" class="b gr" font-size="14">✅ Normal: everyone hits the nearest POP</text>
+<g class="c">
+<rect x="70" y="1352" width="160" height="48" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="150" y="1373" class="b gr" font-size="12">📍 US-East POP</text><text x="150" y="1391" class="m" font-size="12">1.1.1.1</text>
+<rect x="260" y="1352" width="160" height="48" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="340" y="1373" class="b gr" font-size="12">📍 Frankfurt POP</text><text x="340" y="1391" class="m" font-size="12">1.1.1.1</text>
+<rect x="450" y="1352" width="160" height="48" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="530" y="1373" class="b gr" font-size="12">📍 Mumbai POP</text><text x="530" y="1391" class="m" font-size="12">1.1.1.1</text>
+<text x="150" y="1452">👤 New York</text><text x="340" y="1452">👤 Berlin</text><text x="530" y="1452">👤 Delhi</text>
+</g>
+<g stroke="#1a8a3a" stroke-width="2.5" marker-end="url(#ag)"><line x1="150" y1="1434" x2="150" y2="1404"/><line x1="340" y1="1434" x2="340" y2="1404"/><line x1="530" y1="1434" x2="530" y2="1404"/></g>
+<text x="340" y="1476" class="c g" font-size="11">same IP everywhere: BGP sends each user to the closest route</text>
+
+<text x="675" y="1340" class="b rd" font-size="14">🔁 Failover: Mumbai POP goes down</text>
+<g class="c">
+<rect x="680" y="1352" width="160" height="48" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="760" y="1373" class="b gr" font-size="12">📍 Frankfurt POP</text><text x="760" y="1391" class="m" font-size="12">1.1.1.1</text>
+<rect x="870" y="1352" width="160" height="48" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2" stroke-dasharray="5 4"/><text x="950" y="1373" class="b rd" font-size="12">❌ Mumbai POP</text><text x="950" y="1391" class="rd" font-size="11">route withdrawn</text>
+<text x="950" y="1452">👤 Delhi</text>
+</g>
+<line x1="930" y1="1436" x2="790" y2="1404" stroke="#c26a00" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="860" y="1476" class="c g" font-size="11">BGP reroutes to the next nearest POP: no client change</text>
+
+<text x="550" y="1512" class="c dk">Use <tspan class="b gr">Anycast</tspan> when clients should automatically hit the nearest edge / POP (lower latency + automatic failover via routing),</text>
+<text x="550" y="1532" class="c dk">and <tspan class="b bl">Unicast</tspan> for standard client-server traffic.</text>
+<text x="550" y="1566" class="c b rd" font-size="12">⚠️ Best for short / stateless requests (DNS, CDN edge): a route change mid-connection can reset a long TCP session</text>
+
+<text x="550" y="1645" class="c b dk" font-size="18">"One, the nearest, the subscribers, or everyone: know who gets the packet."</text>
+</svg>

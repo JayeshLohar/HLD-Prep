@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 2900" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<defs>
+<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}.m{font-family:Consolas,'Courier New',monospace}.i{font-style:italic}</style>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#333"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4fbf"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a8a3a"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c26a00"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6a2fa0"/></marker>
+</defs>
+<rect width="1100" height="2900" fill="#fbfaf6"/>
+
+<!-- TITLE -->
+<text x="40" y="92" font-size="44">🌐</text>
+<text x="1000" y="92" font-size="44">📖</text>
+<text x="550" y="78" class="c b dk" font-size="42">DNS <tspan font-size="28">(Domain Name System)</tspan></text>
+<text x="550" y="112" class="c g" font-size="20">The internet's distributed, hierarchical directory: names → IPs</text>
+<path d="M330 126 Q550 136 770 124" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+
+<!-- WHAT DNS DOES -->
+<rect x="30" y="174" width="1040" height="126" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="160" width="190" height="30" rx="6" fill="#1f4fbf"/><text x="60" y="181" class="w">WHAT DNS DOES</text>
+<text x="55" y="218">📇 Translates human-readable domain names (e.g., <tspan class="m b bl">api.example.com</tspan>) into routable <tspan class="b">IP addresses</tspan> and <tspan class="b">service metadata</tspan></text>
+<text x="55" y="240">→ acts as a <tspan class="b">distributed, hierarchical directory</tspan> on the internet.</text>
+<rect x="55" y="256" width="170" height="30" rx="8" fill="#e8eefc" stroke="#1f4fbf"/><text x="140" y="276" class="c m b bl">api.example.com</text>
+<path d="M230 271 L288 271" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="295" y="256" width="140" height="30" rx="8" fill="#fff3e0" stroke="#c26a00"/><text x="365" y="276" class="c b or">🌐 DNS lookup</text>
+<path d="M440 271 L498 271" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="505" y="256" width="200" height="30" rx="8" fill="#e3f6f0" stroke="#1a8a3a"/><text x="605" y="276" class="c m b gr">93.184.216.34 (A)</text>
+<text x="725" y="276" class="g" font-size="12">+ metadata: MX, CNAME, NS, TXT …</text>
+
+<!-- RESOLUTION FLOW -->
+<rect x="30" y="330" width="1040" height="520" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="45" y="316" width="330" height="30" rx="6" fill="#c26a00"/><text x="60" y="337" class="w">RESOLUTION FLOW &amp; HIERARCHY</text>
+<rect x="55" y="440" width="160" height="120" rx="12" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/>
+<text x="135" y="470" class="c b bl" font-size="15">💻 Client</text>
+<text x="135" y="492" class="c" font-size="12">browser · OS</text>
+<text x="135" y="510" class="c" font-size="12">stub resolver</text>
+<text x="135" y="540" class="c b bl" font-size="12">① cache check</text>
+<path d="M217 480 L328 480" stroke="#1f4fbf" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="272" y="472" class="c b bl" font-size="12">② query</text>
+<text x="272" y="504" class="c g" font-size="11">recursive</text>
+<path d="M328 520 L219 520" stroke="#1a8a3a" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="272" y="538" class="c b gr" font-size="12">⑥ answer</text>
+<rect x="330" y="360" width="230" height="280" rx="12" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/>
+<text x="445" y="395" class="c b or" font-size="15">🔁 Recursive</text>
+<text x="445" y="414" class="c b or" font-size="15">Resolver</text>
+<text x="445" y="445" class="c m" font-size="12">ISP · 8.8.8.8</text>
+<text x="445" y="463" class="c m" font-size="12">1.1.1.1 · internal</text>
+<text x="445" y="500" class="c" font-size="12">does the full walk</text>
+<text x="445" y="518" class="c" font-size="12">on the client's behalf</text>
+<text x="445" y="565" class="c b gr" font-size="13">💾 caches the answer</text>
+<text x="445" y="583" class="c g" font-size="12">(for TTL seconds)</text>
+<rect x="760" y="360" width="280" height="70" rx="12" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2"/>
+<text x="775" y="390" class="b pu" font-size="14">🌍 Root Server ( . )</text>
+<text x="775" y="412" font-size="12">→ points to TLD servers</text>
+<rect x="760" y="465" width="280" height="70" rx="12" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2"/>
+<text x="775" y="495" class="b pu" font-size="14">🏷️ TLD Server (.com)</text>
+<text x="775" y="517" font-size="12">→ authoritative NS for example.com</text>
+<rect x="760" y="570" width="280" height="70" rx="12" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/>
+<text x="775" y="600" class="b gr" font-size="14">✅ Authoritative NS</text>
+<text x="775" y="622" font-size="12">example.com → returns the answer</text>
+<path d="M562 382 L756 382" stroke="#6a2fa0" stroke-width="2" marker-end="url(#ap)"/>
+<text x="659" y="376" class="c b pu" font-size="12">③ who has example.com?</text>
+<path d="M758 408 L564 408" stroke="#c26a00" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ao)"/>
+<text x="659" y="423" class="c or" font-size="12">referral → .com TLD</text>
+<path d="M562 487 L756 487" stroke="#6a2fa0" stroke-width="2" marker-end="url(#ap)"/>
+<text x="659" y="481" class="c b pu" font-size="12">④ who has example.com?</text>
+<path d="M758 513 L564 513" stroke="#c26a00" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ao)"/>
+<text x="659" y="528" class="c or" font-size="12">referral → example.com NS</text>
+<path d="M562 592 L756 592" stroke="#6a2fa0" stroke-width="2" marker-end="url(#ap)"/>
+<text x="659" y="586" class="c b pu" font-size="12">⑤ who has api.example.com?</text>
+<path d="M758 618 L564 618" stroke="#1a8a3a" stroke-width="2" marker-end="url(#ag)"/>
+<text x="659" y="633" class="c b gr" font-size="12">answer: A 93.184.216.34</text>
+<text x="659" y="660" class="c g" font-size="12">← iterative queries (referrals) →</text>
+<text x="55" y="692"><tspan class="b">1.</tspan> Client checks local / OS / browser / resolver <tspan class="b">cache</tspan> first.</text>
+<text x="55" y="714"><tspan class="b">2.</tspan> Cache miss → query goes to a <tspan class="b or">Recursive Resolver</tspan> (ISP, <tspan class="m">8.8.8.8</tspan>, <tspan class="m">1.1.1.1</tspan>, or internal resolver).</text>
+<text x="55" y="736"><tspan class="b">3.</tspan> Recursive resolver queries a <tspan class="b pu">Root Server</tspan> (<tspan class="m">.</tspan> → points to TLD servers).</text>
+<text x="55" y="758"><tspan class="b">4.</tspan> Recursive resolver queries a <tspan class="b pu">TLD Server</tspan> (e.g., <tspan class="m">.com</tspan> → points to authoritative name servers for <tspan class="m">example.com</tspan>).</text>
+<text x="55" y="780"><tspan class="b">5.</tspan> Recursive resolver queries the <tspan class="b gr">Authoritative Name Server</tspan> for <tspan class="m">example.com</tspan> → returns the answer record (or alias chain),</text>
+<text x="74" y="800">which the resolver <tspan class="b">caches</tspan> and returns to the client.</text>
+<text x="55" y="830" class="g" font-size="12">💡 In practice resolvers also cache root/TLD referrals, so most lookups skip steps 3–4.</text>
+
+<!-- RECURSIVE vs ITERATIVE -->
+<rect x="30" y="894" width="510" height="290" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
+<rect x="45" y="880" width="420" height="30" rx="6" fill="#1f4fbf"/><text x="60" y="901" class="w">SEE THE DIFFERENCE: RECURSIVE</text>
+<text x="55" y="938" class="b">Client / stub → asks the resolver</text>
+<text x="55" y="962" class="i bl b">“Get me the final answer or an error.”</text>
+<rect x="60" y="985" width="120" height="60" rx="10" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/>
+<text x="120" y="1020" class="c b bl">💻 stub</text>
+<rect x="380" y="985" width="130" height="60" rx="10" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/>
+<text x="445" y="1020" class="c b or">🔁 resolver</text>
+<path d="M182 1003 L378 1003" stroke="#1f4fbf" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="280" y="996" class="c bl" font-size="12">1 question</text>
+<path d="M378 1028 L184 1028" stroke="#1a8a3a" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="280" y="1046" class="c gr" font-size="12">1 final answer (or error)</text>
+<text x="445" y="1064" class="c g" font-size="12">does the walk</text>
+<text x="55" y="1104">✔ Resolver does the <tspan class="b">full lookup walk</tspan> on the client's behalf.</text>
+<text x="55" y="1126">✔ Simple for clients; one resolver cache serves many.</text>
+<text x="55" y="1150" class="g" font-size="12">e.g., browser / OS stub → 8.8.8.8 or your VPC resolver</text>
+<rect x="560" y="894" width="510" height="290" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
+<rect x="575" y="880" width="190" height="30" rx="6" fill="#6a2fa0"/><text x="590" y="901" class="w">vs ITERATIVE</text>
+<text x="585" y="938" class="b">Resolver → asks a name server</text>
+<text x="585" y="962" class="i pu b">“Do you have the answer? If not, give me a</text>
+<text x="585" y="980" class="i pu b">referral to ask next.”</text>
+<rect x="585" y="995" width="110" height="94" rx="10" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/>
+<text x="640" y="1032" class="c" font-size="20">🔁</text>
+<text x="640" y="1056" class="c b or">resolver</text>
+<text x="640" y="1075" class="c g" font-size="11">3 trips</text>
+<rect x="840" y="995" width="210" height="26" rx="7" fill="#f3ecfa" stroke="#6a2fa0"/><text x="850" y="1013" font-size="12">🌍 root → <tspan class="b pu">“ask .com”</tspan></text>
+<rect x="840" y="1029" width="210" height="26" rx="7" fill="#f3ecfa" stroke="#6a2fa0"/><text x="850" y="1047" font-size="12">🏷️ .com → <tspan class="b pu">“ask ns1”</tspan></text>
+<rect x="840" y="1063" width="210" height="26" rx="7" fill="#e3f6f0" stroke="#1a8a3a"/><text x="850" y="1081" font-size="12">✅ auth → <tspan class="b gr">“93.184.216.34”</tspan></text>
+<path d="M699 1008 L836 1008" stroke="#6a2fa0" stroke-width="2" marker-start="url(#ap)" marker-end="url(#ap)"/>
+<path d="M699 1042 L836 1042" stroke="#6a2fa0" stroke-width="2" marker-start="url(#ap)" marker-end="url(#ap)"/>
+<path d="M699 1076 L836 1076" stroke="#1a8a3a" stroke-width="2" marker-start="url(#ag)" marker-end="url(#ag)"/>
+<text x="585" y="1114">✔ Used between recursive resolvers and</text>
+<text x="585" y="1134">root / TLD / authoritative servers.</text>
+<text x="585" y="1158">✔ Servers stay simple: answer or refer, never chase.</text>
+
+<!-- RECORD TYPES -->
+<rect x="30" y="1228" width="1040" height="424" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
+<rect x="45" y="1214" width="280" height="30" rx="6" fill="#1a8a3a"/><text x="60" y="1235" class="w">COMMON DNS RECORD TYPES</text>
+<rect x="50" y="1254" width="1000" height="40" fill="#e8eefc"/>
+<text x="110" y="1279" class="c b">Record</text>
+<text x="190" y="1279" class="b">Purpose</text>
+<text x="600" y="1279" class="b">Example / HLD Notes</text>
+<g stroke="#e5e5e5" stroke-width="1.5">
+<path d="M50 1348 H1050 M50 1402 H1050 M50 1456 H1050 M50 1510 H1050 M50 1564 H1050 M50 1618 H1050"/>
+<path d="M170 1254 V1618 M580 1254 V1618"/>
+</g>
+<rect x="75" y="1307" width="70" height="28" rx="7" fill="#1f4fbf"/><text x="110" y="1326" class="c m w" font-size="15">A</text>
+<text x="190" y="1326">Maps a domain/hostname to an <tspan class="b">IPv4</tspan> address (<tspan class="m">32-bit</tspan>)</text>
+<text x="600" y="1326" class="m" font-size="12">example.com → 93.184.216.34</text>
+<rect x="75" y="1361" width="70" height="28" rx="7" fill="#1f4fbf"/><text x="110" y="1380" class="c m w" font-size="15">AAAA</text>
+<text x="190" y="1380">Maps a domain/hostname to an <tspan class="b">IPv6</tspan> address (<tspan class="m">128-bit</tspan>)</text>
+<text x="600" y="1380" class="m" font-size="12">example.com → 2606:2800:220:1:...</text>
+<rect x="75" y="1415" width="70" height="28" rx="7" fill="#c26a00"/><text x="110" y="1434" class="c m w" font-size="14">CNAME</text>
+<text x="190" y="1424">Canonical Name → aliases one domain to</text>
+<text x="190" y="1444"><tspan class="b">another domain</tspan> (not an IP)</text>
+<text x="600" y="1424" class="m" font-size="12">www.example.com → example.com</text>
+<text x="600" y="1444" class="g" font-size="12">can't sit at zone apex (standard DNS); needs extra lookup</text>
+<rect x="75" y="1469" width="70" height="28" rx="7" fill="#1a8a3a"/><text x="110" y="1488" class="c m w" font-size="15">MX</text>
+<text x="190" y="1478">Mail Exchange → specifies mail servers and</text>
+<text x="190" y="1498"><tspan class="b">priority</tspan> for email routing</text>
+<text x="600" y="1488" class="m" font-size="12">example.com → priority 10 mail.example.com</text>
+<rect x="75" y="1523" width="70" height="28" rx="7" fill="#6a2fa0"/><text x="110" y="1542" class="c m w" font-size="15">NS</text>
+<text x="190" y="1532">Name Server → delegates a zone to</text>
+<text x="190" y="1552"><tspan class="b">authoritative DNS servers</tspan></text>
+<text x="600" y="1542" class="m" font-size="12">example.com → ns1.dnsprovider.com</text>
+<rect x="75" y="1577" width="70" height="28" rx="7" fill="#555"/><text x="110" y="1596" class="c m w" font-size="15">TXT</text>
+<text x="190" y="1586">Arbitrary text metadata → used for</text>
+<text x="190" y="1606"><tspan class="b">verification, policy, and security</tspan></text>
+<text x="600" y="1596" class="m" font-size="12">SPF, DKIM, DMARC, domain ownership tokens</text>
+<text x="55" y="1640" class="g" font-size="12">💡 Need an alias at the apex (example.com itself)? Many DNS providers offer ALIAS / ANAME / CNAME-flattening.</text>
+
+<!-- TTL -->
+<rect x="30" y="1696" width="1040" height="414" rx="14" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<rect x="45" y="1682" width="400" height="30" rx="6" fill="#c62828"/><text x="60" y="1703" class="w">SEE THE DIFFERENCE: HIGH vs LOW TTL</text>
+<text x="55" y="1740">⏱️ <tspan class="b">TTL (Time To Live):</tspan> duration (in seconds) a resolver or client may cache a DNS record before re-querying.</text>
+<text x="55" y="1782" class="b or">🐢 High TTL</text>
+<text x="55" y="1800" class="g" font-size="11">e.g., 86,400 s = 1 day</text>
+<rect x="230" y="1768" width="100" height="34" fill="#ddd"/><text x="280" y="1790" class="c" font-size="11">old IP ✓</text>
+<rect x="330" y="1768" width="600" height="34" fill="#fdecea" stroke="#c62828"/><text x="630" y="1790" class="c b rd" font-size="12">still sent to OLD IP ✗ (cached until TTL expires)</text>
+<rect x="930" y="1768" width="100" height="34" fill="#e3f6f0" stroke="#1a8a3a"/><text x="980" y="1790" class="c b gr" font-size="11">new IP ✓</text>
+<text x="55" y="1842" class="b bl">⚡ Low TTL</text>
+<text x="55" y="1860" class="g" font-size="11">e.g., 60 s</text>
+<rect x="230" y="1828" width="100" height="34" fill="#ddd"/><text x="280" y="1850" class="c" font-size="11">old IP ✓</text>
+<rect x="330" y="1828" width="40" height="34" fill="#fdecea" stroke="#c62828"/>
+<rect x="370" y="1828" width="660" height="34" fill="#e3f6f0" stroke="#1a8a3a"/><text x="700" y="1850" class="c b gr" font-size="12">new IP ✓ within ~TTL → fast failover / cutover</text>
+<path d="M330 1760 V1888" stroke="#333" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="330" y="1904" class="c b" font-size="12">IP cutover</text>
+<path d="M230 1888 L1030 1888" stroke="#999" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="1030" y="1904" class="e g" font-size="11">time →</text>
+<rect x="55" y="1918" width="480" height="110" rx="10" fill="#fff3e0" stroke="#c26a00"/>
+<text x="70" y="1942" class="b or">High TTL (hours / days)</text>
+<text x="70" y="1964" font-size="12">✔ Fewer DNS lookups, lower resolver / authoritative load</text>
+<text x="70" y="1984" font-size="12">✔ Faster resolution (more cache hits)</text>
+<text x="70" y="2004" font-size="12" class="rd">✘ Slower failover or IP cutover</text>
+<rect x="565" y="1918" width="480" height="110" rx="10" fill="#e8eefc" stroke="#1f4fbf"/>
+<text x="580" y="1942" class="b bl">Low TTL (30 s – 300 s)</text>
+<text x="580" y="1964" font-size="12">✔ Faster failover / cutover</text>
+<text x="580" y="1984" font-size="12" class="rd">✘ Higher DNS query volume</text>
+<text x="580" y="2004" font-size="12" class="rd">✘ Stubborn OS / JVM / client caching may ignore it</text>
+<text x="55" y="2058" font-size="12">🧮 Lookups per resolver per record ≈ 86,400 ÷ TTL per day → TTL 60 s ≈ <tspan class="b">1,440/day</tspan> · TTL 86,400 s ≈ <tspan class="b">1/day</tspan> <tspan class="g">(illustrative)</tspan></text>
+<text x="55" y="2084" font-size="12">💡 Migration playbook: lower the TTL ahead of time (wait ≥ the old TTL), cut over, verify, then raise it back.</text>
+
+<!-- CACHING LAYERS -->
+<rect x="30" y="2154" width="1040" height="210" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
+<rect x="45" y="2140" width="200" height="30" rx="6" fill="#6a2fa0"/><text x="60" y="2161" class="w">DNS CACHING</text>
+<rect x="60" y="2185" width="220" height="62" rx="10" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/><text x="170" y="2222" class="c b bl">🌐 Browser cache</text>
+<rect x="310" y="2185" width="220" height="62" rx="10" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/><text x="420" y="2222" class="c b bl">💻 OS cache</text>
+<rect x="560" y="2185" width="220" height="62" rx="10" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="670" y="2211" class="c b or">📡 Router / ISP /</text><text x="670" y="2231" class="c b or">Recursive resolver</text>
+<rect x="810" y="2185" width="230" height="62" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="925" y="2211" class="c b gr">🛰️ Authoritative /</text><text x="925" y="2231" class="c b gr">Anycast edge</text>
+<path d="M282 2216 L307 2216" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
+<path d="M532 2216 L557 2216" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
+<path d="M782 2216 L807 2216" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
+<text x="550" y="2272" class="c g" font-size="12">← closest &amp; fastest · each cache miss falls through one layer · source of truth →</text>
+<rect x="55" y="2290" width="990" height="58" rx="10" fill="#fdecea" stroke="#c62828"/>
+<text x="70" y="2313"><tspan class="b rd">⚠️ Gotcha:</tspan> runtime environments (like older JVM DNS cache defaults) or ISPs ignoring short TTLs</text>
+<text x="70" y="2335">can delay updates during incidents or migrations.</text>
+
+<!-- GEODNS -->
+<rect x="30" y="2408" width="510" height="380" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
+<rect x="45" y="2394" width="130" height="30" rx="6" fill="#1a8a3a"/><text x="60" y="2415" class="w">GeoDNS</text>
+<text x="55" y="2452">Returns <tspan class="b">different IP answers</tspan> based on the client's</text>
+<text x="55" y="2472">(or resolver's) geographic location or network region</text>
+<text x="55" y="2492">→ routes users to the <tspan class="b gr">nearest regional endpoint or CDN POP</tspan>.</text>
+<rect x="50" y="2520" width="130" height="44" rx="10" fill="#e3f6f0" stroke="#1a8a3a"/><text x="115" y="2547" class="c b gr">🧑 EU user</text>
+<rect x="50" y="2620" width="130" height="44" rx="10" fill="#e8eefc" stroke="#1f4fbf"/><text x="115" y="2647" class="c b bl">🧑 US user</text>
+<rect x="225" y="2567" width="110" height="50" rx="10" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="280" y="2597" class="c b or">🗺️ GeoDNS</text>
+<rect x="380" y="2518" width="145" height="48" rx="10" fill="#e3f6f0" stroke="#1a8a3a"/><text x="452" y="2538" class="c b gr" font-size="12">EU region</text><text x="452" y="2556" class="c m" font-size="11">198.51.100.20</text>
+<rect x="380" y="2618" width="145" height="48" rx="10" fill="#e8eefc" stroke="#1f4fbf"/><text x="452" y="2638" class="c b bl" font-size="12">US region</text><text x="452" y="2656" class="c m" font-size="11">203.0.113.10</text>
+<path d="M182 2548 L223 2580" stroke="#1a8a3a" stroke-width="2" marker-end="url(#ag)"/>
+<path d="M182 2636 L223 2606" stroke="#1f4fbf" stroke-width="2" marker-end="url(#ab)"/>
+<path d="M337 2582 L378 2546" stroke="#1a8a3a" stroke-width="2" marker-end="url(#ag)"/>
+<path d="M337 2604 L378 2638" stroke="#1f4fbf" stroke-width="2" marker-end="url(#ab)"/>
+<text x="55" y="2700">✔ Lower latency (nearest region / POP)</text>
+<text x="55" y="2720">✔ Regional compliance &amp; failover</text>
+<text x="55" y="2740" font-size="12">⚠ Sees the <tspan class="b">resolver's</tspan> location unless EDNS Client Subnet is used</text>
+<text x="55" y="2764" class="g" font-size="11">IPs from documentation ranges (illustrative)</text>
+
+<!-- DNS LOAD BALANCING -->
+<rect x="560" y="2408" width="510" height="380" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="575" y="2394" width="250" height="30" rx="6" fill="#c26a00"/><text x="590" y="2415" class="w">DNS LOAD BALANCING</text>
+<text x="585" y="2452">Distributes traffic across <tspan class="b">multiple IPs / endpoints</tspan></text>
+<text x="585" y="2472">via DNS responses:</text>
+<rect x="585" y="2484" width="110" height="26" rx="13" fill="#fff3e0" stroke="#c26a00"/><text x="640" y="2502" class="c" font-size="12">🔄 round-robin</text>
+<rect x="703" y="2484" width="100" height="26" rx="13" fill="#fff3e0" stroke="#c26a00"/><text x="753" y="2502" class="c" font-size="12">⚖️ weighted</text>
+<rect x="811" y="2484" width="115" height="26" rx="13" fill="#fff3e0" stroke="#c26a00"/><text x="868" y="2502" class="c" font-size="12">⏱️ latency</text>
+<rect x="934" y="2484" width="115" height="26" rx="13" fill="#fff3e0" stroke="#c26a00"/><text x="991" y="2502" class="c" font-size="12">❤️ health</text>
+<rect x="585" y="2558" width="90" height="46" rx="10" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/><text x="630" y="2586" class="c b bl">🌐 DNS</text>
+<rect x="725" y="2524" width="150" height="46" rx="10" fill="#fff3e0" stroke="#c26a00"/><text x="800" y="2543" class="c b or" font-size="12">⚖️ LB A</text><text x="800" y="2561" class="c m" font-size="11">203.0.113.10</text>
+<rect x="725" y="2592" width="150" height="46" rx="10" fill="#fff3e0" stroke="#c26a00"/><text x="800" y="2611" class="c b or" font-size="12">⚖️ LB B</text><text x="800" y="2629" class="c m" font-size="11">203.0.113.11</text>
+<path d="M677 2574 L722 2550" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
+<path d="M677 2590 L722 2612" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
+<path d="M877 2547 L912 2547" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
+<path d="M877 2615 L912 2615" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
+<text x="920" y="2553" font-size="18">🖥️🖥️🖥️</text>
+<text x="920" y="2621" font-size="18">🖥️🖥️🖥️</text>
+<text x="815" y="2662" class="c bl" font-size="12">DNS picks the IP · the LB behind it picks the instance</text>
+<text x="585" y="2690" class="b rd">⚠ Limitations:</text>
+<text x="585" y="2710" font-size="12">• Resolvers cache answers up to TTL</text>
+<text x="585" y="2729" font-size="12">• Clients may stick to one IP across keep-alive connections</text>
+<text x="585" y="2748" font-size="12">• Coarse health checks can't react instantly to instance overload</text>
+<text x="585" y="2770" font-size="12" class="b">→ usually paired with L4/L7 load balancers behind the DNS IP</text>
+
+<!-- TIP + QUOTE -->
+<text x="550" y="2832" class="c" font-size="14">🎯 <tspan class="b">HLD tip:</tspan> DNS steers users to a region / edge; load balancers spread load inside it. Mention TTL when you discuss failover.</text>
+<text x="550" y="2872" class="c b dk" font-size="18">“DNS is a cache with an expiry date: plan failover around how long the world remembers.”</text>
+</svg>

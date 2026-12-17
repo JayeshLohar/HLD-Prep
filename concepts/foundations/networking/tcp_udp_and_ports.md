@@ -33,7 +33,7 @@ Covers:
   - *HLD implication:* Retries at the TCP layer can add tens to hundreds of milliseconds of tail latency → combine with application-level timeouts, circuit breakers, and **idempotency** on higher-level retries.
 
 <div align="center">
-  <img src="diagrams/tcp.svg" width="800" />
+  <img src="diagrams/tcp.svg" width="1000" />
 </div>
 
 <br>
@@ -51,7 +51,7 @@ Covers:
   - **Low-overhead request/response or edge transport:** **DNS** (typically small queries over `UDP`), service discovery/health probes, and **QUIC / HTTP/3** (runs over `UDP` to avoid TCP head-of-line blocking and speed up connection establishment).
 
 <div align="center">
-  <img src="diagrams/udp.svg" width="800" />
+  <img src="diagrams/udp.svg" width="1000" />
 </div>
 
 <br>
@@ -72,5 +72,5 @@ Covers:
   - **File descriptor / connection limits:** Each open socket consumes OS file descriptors and kernel memory → tune `ulimit`/kernel limits and cap pool sizes to protect downstream services.
 
 <div align="center">
-  <img src="diagrams/ports_sockets.svg" width="800" />
+  <img src="diagrams/ports_sockets.svg" width="1000" />
 </div>

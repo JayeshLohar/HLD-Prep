@@ -1,111 +1,141 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1760" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1790" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
-<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}.m{font-family:Consolas,'Courier New',monospace}.t{fill:#fff;font-weight:700;font-size:12px}</style>
-<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#333"/></marker>
-<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4fbf"/></marker>
-<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a8a3a"/></marker>
-<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
-<marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6a2fa0"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<g id="sg"><rect width="60" height="70" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><g fill="#fff" stroke="#2f855a" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<g id="sp"><rect width="60" height="70" rx="6" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="2"/><g fill="#fff" stroke="#7c5cbf" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#7c5cbf"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<g id="dbr"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#fbefee" stroke="#c0504d" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#c0504d" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#c0504d" stroke-opacity=".5" stroke-width="1.5"/></g>
 </defs>
-<rect width="1100" height="1760" fill="#fbfaf6"/>
-<text x="40" y="92" font-size="44">🍪</text>
-<text x="1000" y="92" font-size="44">🌍</text>
-<text x="550" y="78" class="c b dk" font-size="40">Cookies, Sessions <tspan font-size="28">&amp;</tspan> CORS</text>
-<text x="550" y="112" class="c g" font-size="20">How browsers remember you, and whose scripts may read what</text>
-<path d="M330 126 Q550 136 770 124" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+<rect width="1600" height="1790" fill="#f6f7f9"/>
 
-<!-- COOKIES -->
-<rect x="30" y="174" width="1040" height="396" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
-<rect x="45" y="160" width="130" height="30" rx="6" fill="#c26a00"/><text x="60" y="181" class="w">COOKIES</text>
-<text x="55" y="214">🍪 Small key-value data stored by the browser and <tspan class="b">automatically attached</tspan> to matching requests via the <tspan class="m b">Cookie</tspan> header.</text>
-<rect x="55" y="228" width="990" height="36" rx="8" fill="#f6f6f6" stroke="#ccc"/>
-<text x="550" y="251" class="c m" font-size="14"><tspan class="b">Set-Cookie:</tspan> sid=abc123; <tspan class="rd b">HttpOnly</tspan>; <tspan class="gr b">Secure</tspan>; <tspan class="bl b">SameSite=Lax</tspan>; <tspan class="pu b">Path=/; Max-Age=3600</tspan></text>
-<rect x="95" y="280" width="250" height="32" rx="16" fill="#e8eefc" stroke="#1f4fbf"/><text x="220" y="301" class="c" font-size="12">🖥️ server responds with Set-Cookie</text>
-<rect x="405" y="280" width="250" height="32" rx="16" fill="#fff3e0" stroke="#c26a00"/><text x="530" y="301" class="c" font-size="12">🍪 browser stores it (cookie jar)</text>
-<rect x="715" y="280" width="290" height="32" rx="16" fill="#e3f6f0" stroke="#1a8a3a"/><text x="860" y="301" class="c" font-size="12">📨 auto-sent: <tspan class="m">Cookie: sid=abc123</tspan></text>
-<path d="M347 296H401M657 296H711" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="50" y="330" width="1000" height="32" fill="#e8eefc"/>
-<text x="62" y="351" class="b">Attribute</text><text x="272" y="351" class="b">What it does</text><text x="742" y="351" class="b">Defends against / why</text>
-<g stroke="#e5e5e5" stroke-width="1.5"><path d="M50 404H1050M50 446H1050M50 502H1050M50 544H1050M260 330V544M730 330V544"/></g>
-<text x="62" y="389" class="m b rd">HttpOnly</text><text x="272" y="389">Blocks JavaScript access (<tspan class="m">document.cookie</tspan>)</text><text x="742" y="389">Mitigates <tspan class="b">XSS</tspan> token theft</text>
-<text x="62" y="431" class="m b gr">Secure</text><text x="272" y="431">Sends cookie only over <tspan class="b">HTTPS</tspan></text><text x="742" y="431">Sniffing on plain HTTP</text>
-<text x="62" y="470" class="m b bl">SameSite</text><text x="62" y="488" class="m g" font-size="11">Strict · Lax · None</text>
-<text x="272" y="470">Controls cross-site request attachment</text>
-<text x="272" y="490" class="g" font-size="11">Strict: never · Lax: top-level GET links (default) · None: needs Secure</text>
-<text x="742" y="480">Primary defense against <tspan class="b">CSRF</tspan></text>
-<text x="62" y="529" class="m b pu" font-size="12">Domain · Path</text><text x="272" y="529"><tspan class="m">Domain</tspan>, <tspan class="m">Path</tspan>, <tspan class="m">Max-Age</tspan> / <tspan class="m">Expires</tspan> → scope and lifetime</text><text x="742" y="529">Send only where / as long as needed</text>
-<text x="62" y="562" class="g" font-size="11">Max-Age / Expires set the lifetime (no value = session cookie, gone when the browser closes)</text>
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#b8741f"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🍪 🌍 Cookies, Sessions &amp; CORS</text>
+<text x="30" y="94" class="g" font-size="15.5">How browsers remember you, and whose scripts may read what.</text>
 
-<!-- SESSIONS -->
-<rect x="30" y="614" width="1040" height="396" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="45" y="600" width="590" height="30" rx="6" fill="#1f4fbf"/><text x="60" y="621" class="w">SEE THE DIFFERENCE: SESSIONS (STATEFUL vs STATELESS)</text>
-<rect x="50" y="642" width="490" height="350" rx="10" fill="#e8eefc"/>
-<text x="295" y="666" class="c b bl" font-size="14">🗂️ Server-side sessions</text>
-<rect x="60" y="690" width="100" height="44" rx="8" fill="#fff" stroke="#333"/><text x="110" y="717" class="c b">🌐 browser</text>
-<rect x="230" y="690" width="120" height="44" rx="8" fill="#e3f6f0" stroke="#1a8a3a"/><text x="290" y="710" class="c b gr">⚙️ app × N</text><text x="290" y="726" class="c g" font-size="10">stateless instances</text>
-<rect x="410" y="690" width="120" height="44" rx="8" fill="#fdecea" stroke="#c62828"/><text x="470" y="710" class="c b rd">💾 Redis / DB</text><text x="470" y="726" class="c m" font-size="10">sid → {user, roles}</text>
-<path d="M162 712H226" stroke="#1f4fbf" stroke-width="2" marker-end="url(#ab)"/><text x="194" y="752" class="c m" font-size="10">Cookie: sid</text>
-<path d="M352 712H406" stroke="#c62828" stroke-width="2" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="380" y="752" class="c rd" font-size="10">lookup</text>
-<text x="65" y="786" font-size="12">Server creates a <tspan class="b">random session ID</tspan>, stores session state</text>
-<text x="65" y="804" font-size="12">in Redis / DB, sends the ID in an <tspan class="m">HttpOnly; Secure</tspan> cookie.</text>
-<text x="65" y="836" font-size="12" class="gr">✔ Easy immediate revocation / logout (delete the key)</text>
-<text x="65" y="858" font-size="12" class="gr">✔ Token is opaque: nothing sensitive in the browser</text>
-<text x="65" y="880" font-size="12" class="rd">✘ Requires a shared session store across</text>
-<text x="80" y="898" font-size="12" class="rd">stateless app instances</text>
-<text x="65" y="920" font-size="12" class="rd">✘ One store lookup per request</text>
-<rect x="560" y="642" width="490" height="350" rx="10" fill="#fff3e0"/>
-<text x="805" y="666" class="c b or" font-size="14">🎫 Token-based / stateless (e.g., JWT)</text>
-<rect x="570" y="690" width="100" height="44" rx="8" fill="#fff" stroke="#333"/><text x="620" y="717" class="c b">🌐 browser</text>
-<rect x="800" y="690" width="230" height="44" rx="8" fill="#e3f6f0" stroke="#1a8a3a"/><text x="915" y="710" class="c b gr">⚙️ app verifies signature</text><text x="915" y="726" class="c g" font-size="10">🔑 locally, no DB call</text>
-<path d="M672 712H796" stroke="#c26a00" stroke-width="2" marker-end="url(#ak)"/><text x="734" y="752" class="c m" font-size="10">Bearer eyJ…</text>
-<rect x="600" y="764" width="120" height="24" rx="5" fill="#c62828"/><text x="660" y="781" class="c m t" font-size="11">header</text>
-<rect x="724" y="764" width="160" height="24" rx="5" fill="#6a2fa0"/><text x="804" y="781" class="c m t" font-size="11">payload (claims)</text>
-<rect x="888" y="764" width="130" height="24" rx="5" fill="#1f4fbf"/><text x="953" y="781" class="c m t" font-size="11">signature</text>
-<text x="575" y="812" font-size="12">Client sends a bearer token / cookie containing <tspan class="b">signed claims</tspan>.</text>
-<text x="575" y="836" font-size="12" class="gr">✔ Avoids a DB lookup per request</text>
-<text x="575" y="858" font-size="12" class="gr">✔ Scales across instances / services easily</text>
-<text x="575" y="880" font-size="12" class="rd">✘ Immediate revocation before expiry needs a</text>
-<text x="590" y="898" font-size="12" class="rd">denylist / short TTL + refresh token flow</text>
-<text x="575" y="920" font-size="12" class="rd">✘ Claims are readable (signed, not encrypted)</text>
-<text x="805" y="962" class="c g" font-size="11">typical: access token 5–15 min + refresh token (illustrative)</text>
+<!-- ========== ROW 1: Cookies ========== -->
+<rect x="30" y="140" width="1540" height="460" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="130" height="30" rx="6" fill="#b8741f"/><text x="110" y="147" class="c w">COOKIES</text>
+<text x="50" y="188">🍪 Small key-value data stored by the browser and <tspan class="b">automatically attached</tspan> to matching requests via the <tspan class="m b">Cookie</tspan> header.</text>
+<rect x="50" y="204" width="1500" height="42" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="800" y="231" class="c m" font-size="15"><tspan class="b dk">Set-Cookie:</tspan> sid=abc123; <tspan class="rd b">HttpOnly</tspan>; <tspan class="gr b">Secure</tspan>; <tspan class="bl b">SameSite=Lax</tspan>; <tspan class="pu b">Path=/; Max-Age=3600</tspan></text>
+<g class="c" font-size="13.5">
+<rect x="150" y="264" width="340" height="34" rx="17" fill="#eef3fc"/><text x="320" y="286" class="bl">🖥️ server responds with <tspan class="m">Set-Cookie</tspan></text>
+<rect x="630" y="264" width="340" height="34" rx="17" fill="#fdf4e8"/><text x="800" y="286" class="or">🍪 browser stores it (cookie jar)</text>
+<rect x="1110" y="264" width="340" height="34" rx="17" fill="#eef7f1"/><text x="1280" y="286" class="gr">📨 auto-sent: <tspan class="m">Cookie: sid=abc123</tspan></text>
+</g>
+<path d="M494 281H624M974 281H1104" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="50" y="320" width="1500" height="36" rx="6" fill="#fdf4e8"/>
+<g class="b dk" font-size="14"><text x="66" y="344">Attribute</text><text x="330" y="344">What it does</text><text x="1000" y="344">Defends against / why</text></g>
+<g stroke="#e2e8f0" stroke-width="1.2"><path d="M50 400H1550M50 444H1550M50 504H1550M316 356V548M986 356V548"/></g>
+<g font-size="14">
+<text x="66" y="383" class="m b rd">HttpOnly</text><text x="330" y="383">Blocks JavaScript access (<tspan class="m">document.cookie</tspan>)</text><text x="1000" y="383">Mitigates <tspan class="b">XSS</tspan> token theft</text>
+<text x="66" y="427" class="m b gr">Secure</text><text x="330" y="427">Sends cookie only over <tspan class="b">HTTPS</tspan></text><text x="1000" y="427">Sniffing on plain HTTP</text>
+<text x="66" y="468" class="m b bl">SameSite</text><text x="66" y="488" class="m g" font-size="12.5">Strict · Lax · None</text>
+<text x="330" y="468">Controls cross-site request attachment</text>
+<text x="330" y="488" class="g" font-size="12.5">Strict: never · Lax: top-level GET links (default) · None: needs Secure</text>
+<text x="1000" y="478">Primary defense against <tspan class="b">CSRF</tspan></text>
+<text x="66" y="531" class="m b pu">Domain · Path</text><text x="330" y="531"><tspan class="m">Domain</tspan>, <tspan class="m">Path</tspan>, <tspan class="m">Max-Age</tspan> / <tspan class="m">Expires</tspan> → scope and lifetime</text><text x="1000" y="531">Send only where / as long as needed</text>
+</g>
+<text x="50" y="578" class="g" font-size="13">Max-Age / Expires set the lifetime (no value = session cookie, gone when the browser closes)</text>
 
-<!-- CORS -->
-<rect x="30" y="1054" width="1040" height="600" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
-<rect x="45" y="1040" width="400" height="30" rx="6" fill="#6a2fa0"/><text x="60" y="1061" class="w">CORS (Cross-Origin Resource Sharing)</text>
-<text x="55" y="1094">🌍 A <tspan class="b">browser security mechanism</tspan> (enforced by the browser, not a replacement for server auth) that governs whether web</text>
-<text x="55" y="1114">scripts on <tspan class="b">Origin A</tspan> (<tspan class="m">scheme + host + port</tspan>) can read responses from <tspan class="b">Origin B</tspan>.</text>
-<rect x="55" y="1128" width="300" height="30" rx="8" fill="#e8eefc" stroke="#1f4fbf"/><text x="205" y="1148" class="c m b bl" font-size="12">Origin A: https://app.example.com</text>
-<text x="375" y="1140" class="m" font-size="11">https://app.example.com/cart  → <tspan class="gr b">same origin ✔</tspan></text>
-<text x="375" y="1156" class="m" font-size="11">http://app.example.com        → <tspan class="rd b">scheme differs ✘</tspan></text>
-<text x="715" y="1140" class="m" font-size="11">https://app.example.com:8443 → <tspan class="rd b">port ✘</tspan></text>
-<text x="715" y="1156" class="m" font-size="11">https://api.example.com      → <tspan class="rd b">host ✘</tspan></text>
-<rect x="60" y="1176" width="140" height="28" rx="7" fill="#e8eefc" stroke="#1f4fbf"/><text x="130" y="1195" class="c b bl" font-size="12">🌐 browser (A)</text>
-<rect x="860" y="1176" width="180" height="28" rx="7" fill="#f3ecfa" stroke="#6a2fa0"/><text x="950" y="1195" class="c b pu" font-size="12">🖥️ api.example.com (B)</text>
-<path d="M130 1204V1500M950 1204V1500" stroke="#999" stroke-dasharray="4 4"/>
-<text x="540" y="1224" class="c b" font-size="12">① Preflight: OPTIONS /orders</text>
-<text x="540" y="1240" class="c m" font-size="11">Origin: https://app.example.com</text>
-<text x="540" y="1254" class="c m" font-size="11">Access-Control-Request-Method: PUT</text>
-<text x="540" y="1268" class="c m" font-size="11">Access-Control-Request-Headers: Authorization, Content-Type</text>
-<path d="M132 1278H946" stroke="#6a2fa0" stroke-width="2" marker-end="url(#ap)"/>
-<text x="540" y="1304" class="c b" font-size="12">② 204 No Content</text>
-<text x="540" y="1320" class="c m" font-size="11">Access-Control-Allow-Origin: https://app.example.com</text>
-<text x="540" y="1334" class="c m" font-size="11">Access-Control-Allow-Methods: GET, PUT</text>
-<text x="540" y="1348" class="c m" font-size="11">Access-Control-Allow-Headers: Authorization, Content-Type</text>
-<text x="540" y="1362" class="c m" font-size="11">Access-Control-Max-Age: 600</text>
-<path d="M948 1372H134" stroke="#1a8a3a" stroke-width="2" marker-end="url(#ag)"/>
-<text x="540" y="1398" class="c b" font-size="12">③ actual request: PUT /orders</text>
-<path d="M132 1408H946" stroke="#1f4fbf" stroke-width="2" marker-end="url(#ab)"/>
-<text x="540" y="1434" class="c b" font-size="12">④ 200 OK + Access-Control-Allow-Origin</text>
-<path d="M948 1444H134" stroke="#1a8a3a" stroke-width="2" marker-end="url(#ag)"/>
-<text x="540" y="1466" class="c b gr" font-size="12">→ the script on Origin A may read the response ✔ (no matching headers → browser blocks it)</text>
-<text x="540" y="1490" class="c g" font-size="11">Max-Age 600 → no preflight for this method + headers for 10 min (illustrative)</text>
-<text x="55" y="1528"><tspan class="b">Preflight (<tspan class="m">OPTIONS</tspan>):</tspan> triggered for non-simple requests (custom headers, <tspan class="m">PUT</tspan> / <tspan class="m">DELETE</tspan>, certain content types)</text>
-<text x="55" y="1548">using <tspan class="m">Access-Control-Request-Method</tspan> and <tspan class="m">Access-Control-Request-Headers</tspan>.</text>
-<text x="55" y="1578" class="b">🛡️ Server response headers:</text>
-<text x="70" y="1600" font-size="12"><tspan class="m b">Access-Control-Allow-Origin</tspan> → never <tspan class="m">*</tspan> with <tspan class="m">Access-Control-Allow-Credentials: true</tspan> (browsers reject it)</text>
-<text x="70" y="1620" font-size="12"><tspan class="m b">Access-Control-Allow-Methods</tspan> · <tspan class="m b">Access-Control-Allow-Headers</tspan></text>
-<text x="70" y="1640" font-size="12"><tspan class="m b">Access-Control-Max-Age</tspan> → caches the preflight to cut extra round trips</text>
+<!-- ========== ROW 2: Sessions ========== -->
+<rect x="30" y="650" width="1540" height="402" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="636" width="590" height="30" rx="6" fill="#3b65c4"/><text x="340" y="657" class="c w">SEE THE DIFFERENCE: SESSIONS (STATEFUL vs STATELESS)</text>
+<!-- Server-side -->
+<rect x="50" y="680" width="740" height="352" rx="10" fill="#eef3fc"/>
+<text x="420" y="708" class="c b bl" font-size="16">🗂️ Server-side sessions</text>
+<rect x="80" y="748" width="124" height="48" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="142" y="777" class="c b dk" font-size="14">🌐 browser</text>
+<path d="M206 772H286" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/><text x="246" y="794" class="c m bl" font-size="11.5">Cookie: sid</text>
+<use href="#sg" transform="translate(296,750) scale(.6)"/><use href="#sg" transform="translate(338,750) scale(.6)"/><use href="#sg" transform="translate(380,750) scale(.6)"/>
+<text x="356" y="814" class="c b gr" font-size="14">app × N</text><text x="356" y="830" class="c g" font-size="12">stateless instances</text>
+<path d="M426 772H528" stroke="#c0504d" stroke-width="2" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="477" y="764" class="c rd" font-size="12">lookup</text>
+<use href="#dbr" transform="translate(540,742) scale(.9)"/>
+<text x="606" y="768" class="b rd" font-size="14">Redis / DB</text><text x="606" y="788" class="m" font-size="12">sid → {user, roles}</text>
+<text x="70" y="868" font-size="14">Server creates a <tspan class="b">random session ID</tspan>, stores session state in Redis / DB,</text>
+<text x="70" y="888" font-size="14">sends the ID in an <tspan class="m">HttpOnly; Secure</tspan> cookie.</text>
+<g font-size="14"><text x="70" y="924" class="gr">✅ Easy immediate revocation / logout (delete the key)</text>
+<text x="70" y="948" class="gr">✅ Token is opaque: nothing sensitive in the browser</text>
+<text x="70" y="972" class="rd">❌ Requires a shared session store across stateless app instances</text>
+<text x="70" y="996" class="rd">❌ One store lookup per request</text></g>
+<!-- Token-based -->
+<rect x="810" y="680" width="740" height="352" rx="10" fill="#fdf4e8"/>
+<text x="1180" y="708" class="c b or" font-size="16">🎫 Token-based / stateless (e.g., JWT)</text>
+<rect x="840" y="748" width="124" height="48" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="902" y="777" class="c b dk" font-size="14">🌐 browser</text>
+<path d="M966 772H1146" stroke="#b8741f" stroke-width="2" marker-end="url(#ao)"/><text x="1056" y="794" class="c m or" font-size="11.5">Bearer eyJ…</text>
+<use href="#sg" transform="translate(1156,750) scale(.6)"/>
+<text x="1206" y="768" class="b gr" font-size="14">app verifies signature</text><text x="1206" y="788" class="g" font-size="12.5">🔑 locally, no DB call</text>
+<g class="c m b" font-size="12" fill="#fff">
+<rect x="914" y="812" width="150" height="26" rx="5" fill="#c0504d"/><text x="989" y="830">header</text>
+<rect x="1070" y="812" width="200" height="26" rx="5" fill="#7c5cbf"/><text x="1170" y="830">payload (claims)</text>
+<rect x="1276" y="812" width="170" height="26" rx="5" fill="#3b65c4"/><text x="1361" y="830">signature</text>
+</g>
+<text x="830" y="868" font-size="14">Client sends a bearer token / cookie containing <tspan class="b">signed claims</tspan>.</text>
+<g font-size="14"><text x="830" y="924" class="gr">✅ Avoids a DB lookup per request</text>
+<text x="830" y="948" class="gr">✅ Scales across instances / services easily</text>
+<text x="830" y="972" class="rd">❌ Immediate revocation before expiry needs a denylist / short TTL + refresh token flow</text>
+<text x="830" y="996" class="rd">❌ Claims are readable (signed, not encrypted)</text></g>
+<text x="1530" y="1020" class="e g" font-size="12.5">typical: access token 5–15 min + refresh token (illustrative)</text>
 
-<text x="550" y="1690" class="c" font-size="14">🎯 <tspan class="b">HLD tip:</tspan> CORS only limits browsers; curl and servers ignore it, so still authenticate and authorize every request.</text>
-<text x="550" y="1730" class="c b dk" font-size="18">“Cookies remember, sessions decide, CORS lets the browser say no.”</text>
+<!-- ========== ROW 3: CORS ========== -->
+<rect x="30" y="1102" width="1540" height="528" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1088" width="410" height="30" rx="6" fill="#7c5cbf"/><text x="250" y="1109" class="c w">CORS (CROSS-ORIGIN RESOURCE SHARING)</text>
+<text x="50" y="1150">🌍 A <tspan class="b">browser security mechanism</tspan> (enforced by the browser, not a replacement for server auth) that governs whether web</text>
+<text x="50" y="1172">scripts on <tspan class="b">Origin A</tspan> (<tspan class="m">scheme + host + port</tspan>) can read responses from <tspan class="b">Origin B</tspan>.</text>
+<rect x="50" y="1192" width="330" height="34" rx="8" fill="#eef3fc"/><text x="215" y="1214" class="c m b bl" font-size="13">Origin A: https://app.example.com</text>
+<g class="m" font-size="12.5">
+<text x="400" y="1205">https://app.example.com/cart → <tspan class="gr b">same origin ✅</tspan></text>
+<text x="400" y="1223">http://app.example.com → <tspan class="rd b">scheme differs ❌</tspan></text>
+<text x="860" y="1205">https://app.example.com:8443 → <tspan class="rd b">port ❌</tspan></text>
+<text x="860" y="1223">https://api.example.com → <tspan class="rd b">host ❌</tspan></text>
+</g>
+<!-- sequence lanes -->
+<rect x="70" y="1250" width="170" height="34" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".55"/><text x="155" y="1272" class="c b bl" font-size="13.5">🌐 browser (A)</text>
+<rect x="756" y="1250" width="218" height="34" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".55"/>
+<use href="#sp" transform="translate(764,1253) scale(.4)"/><text x="796" y="1272" class="b pu" font-size="13.5">api.example.com (B)</text>
+<path d="M155 1284V1560M865 1284V1560" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 5"/>
+<g class="c">
+<text x="510" y="1308" class="b dk" font-size="13.5">1️⃣ Preflight: OPTIONS /orders</text>
+<g class="m" font-size="12"><text x="510" y="1326">Origin: https://app.example.com</text><text x="510" y="1342">Access-Control-Request-Method: PUT</text><text x="510" y="1358">Access-Control-Request-Headers: Authorization, Content-Type</text></g>
+<text x="510" y="1396" class="b dk" font-size="13.5">2️⃣ 204 No Content</text>
+<g class="m" font-size="12"><text x="510" y="1414">Access-Control-Allow-Origin: https://app.example.com</text><text x="510" y="1430">Access-Control-Allow-Methods: GET, PUT</text><text x="510" y="1446">Access-Control-Allow-Headers: Authorization, Content-Type</text><text x="510" y="1462">Access-Control-Max-Age: 600</text></g>
+<text x="510" y="1498" class="b dk" font-size="13.5">3️⃣ actual request: PUT /orders</text>
+<text x="510" y="1536" class="b dk" font-size="13.5">4️⃣ 200 OK + Access-Control-Allow-Origin</text>
+<text x="510" y="1584" class="b gr" font-size="13">→ the script on Origin A may read the response ✅ (no matching headers → browser blocks it)</text>
+<text x="510" y="1606" class="g" font-size="12">Max-Age 600 → no preflight for this method + headers for 10 min (illustrative)</text>
+</g>
+<path d="M157 1370H859" stroke="#7c5cbf" stroke-width="2" marker-end="url(#au)"/>
+<path d="M863 1474H161" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
+<path d="M157 1510H859" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<path d="M863 1548H161" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
+<!-- right column -->
+<rect x="1010" y="1250" width="540" height="150" rx="10" fill="#f4f0fb"/>
+<text x="1030" y="1278" class="b pu" font-size="15">Preflight (<tspan class="m">OPTIONS</tspan>)</text>
+<text x="1030" y="1302" font-size="14">Triggered for non-simple requests:</text>
+<g class="c pu" font-size="12.5">
+<rect x="1030" y="1314" width="140" height="26" rx="13" fill="#fff"/><text x="1100" y="1332">custom headers</text>
+<rect x="1178" y="1314" width="140" height="26" rx="13" fill="#fff"/><text x="1248" y="1332"><tspan class="m">PUT</tspan> / <tspan class="m">DELETE</tspan></text>
+<rect x="1326" y="1314" width="180" height="26" rx="13" fill="#fff"/><text x="1416" y="1332">certain content types</text>
+</g>
+<text x="1030" y="1368" font-size="14">using <tspan class="m">Access-Control-Request-Method</tspan></text>
+<text x="1030" y="1388" font-size="14">and <tspan class="m">Access-Control-Request-Headers</tspan>.</text>
+<rect x="1010" y="1416" width="540" height="194" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1030" y="1444" class="b dk" font-size="15">🛡️ Server response headers:</text>
+<text x="1030" y="1472" class="m b pu" font-size="13">Access-Control-Allow-Origin</text>
+<text x="1030" y="1490" font-size="13">→ never <tspan class="m">*</tspan> with <tspan class="m">Access-Control-Allow-Credentials: true</tspan></text>
+<text x="1030" y="1508" font-size="13">(browsers reject it)</text>
+<text x="1030" y="1536" class="m b pu" font-size="13">Access-Control-Allow-Methods · Access-Control-Allow-Headers</text>
+<text x="1030" y="1564" class="m b pu" font-size="13">Access-Control-Max-Age</text>
+<text x="1030" y="1582" font-size="13">→ caches the preflight to cut extra round trips</text>
+
+<!-- ========== HLD tip ========== -->
+<rect x="30" y="1662" width="1540" height="44" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".35"/>
+<text x="800" y="1690" class="c dk" font-size="15">🎯 <tspan class="b">HLD tip:</tspan> CORS only limits browsers; curl and servers ignore it, so still authenticate and authorize every request.</text>
+
+<text x="800" y="1752" class="c dk" font-size="18" font-weight="600">“Cookies remember, sessions decide, CORS lets the browser say no.”</text>
 </svg>

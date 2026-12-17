@@ -1,159 +1,146 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1860" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2110" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
-<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}.m{font-family:Consolas,'Courier New',monospace}.t{fill:#fff;font-weight:700;font-size:11px}</style>
-<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#333"/></marker>
-<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a8a3a"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<g id="sg"><rect width="60" height="70" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><g fill="#fff" stroke="#2f855a" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<g id="dbr"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#fbefee" stroke="#c0504d" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#c0504d" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#c0504d" stroke-opacity=".5" stroke-width="1.5"/></g>
+<g id="dbb"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#3b65c4" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#3b65c4" stroke-opacity=".5" stroke-width="1.5"/></g>
+<g id="qp"><rect width="48" height="26" rx="4" fill="#fff" stroke="#7c5cbf" stroke-width="1.5"/><g fill="#e6def5" stroke="#7c5cbf" stroke-opacity=".5"><rect x="6" y="5" width="10" height="16" rx="2"/><rect x="19" y="5" width="10" height="16" rx="2"/><rect x="32" y="5" width="10" height="16" rx="2"/></g></g>
 </defs>
-<rect width="1100" height="1860" fill="#fbfaf6"/>
+<rect width="1600" height="2110" fill="#f6f7f9"/>
 
-<!-- TITLE -->
-<text x="40" y="92" font-size="44">⌨️</text>
-<text x="1000" y="92" font-size="44">🖥️</text>
-<text x="550" y="78" class="c b dk" font-size="40">What happens when you type a URL</text>
-<text x="550" y="112" class="c g" font-size="20">From https://www.example.com/cart?id=42 to pixels on screen</text>
-<path d="M330 126 Q550 136 770 124" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">⌨️ 🖥️ What Happens When You Type a <tspan class="bl">URL</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">From <tspan class="m" font-size="14.5">https://www.example.com/cart?id=42</tspan> to pixels on screen</text>
 
-<!-- JOURNEY -->
-<rect x="30" y="174" width="1040" height="230" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="45" y="160" width="170" height="30" rx="6" fill="#1f4fbf"/><text x="60" y="181" class="w">THE JOURNEY</text>
-<rect x="50" y="270" width="130" height="70" rx="10" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/>
-<text x="115" y="300" class="c b bl">⌨️ Browser</text><text x="115" y="320" class="c" font-size="11">① parse URL · HSTS</text>
-<rect x="190" y="196" width="130" height="46" rx="10" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2"/>
-<text x="255" y="216" class="c b pu">📖 DNS</text><text x="255" y="233" class="c" font-size="11">② name → IP</text>
-<path d="M150 268 L196 244" stroke="#6a2fa0" stroke-width="2" stroke-dasharray="5 3" marker-start="url(#ak)" marker-end="url(#ak)"/>
-<rect x="260" y="270" width="140" height="70" rx="10" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/>
-<text x="330" y="300" class="c b or">🛡️ CDN / WAF</text><text x="330" y="320" class="c" font-size="11">edge · TLS often ends</text>
-<rect x="470" y="270" width="150" height="70" rx="10" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/>
-<text x="545" y="296" class="c b or">🚪 API GW /</text><text x="545" y="314" class="c b or">L7 LB</text><text x="545" y="331" class="c" font-size="11">④ routes</text>
-<rect x="690" y="270" width="130" height="70" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/>
-<text x="755" y="300" class="c b gr">⚙️ Service</text><text x="755" y="320" class="c" font-size="11">⑤ stateless</text>
-<rect x="880" y="236" width="170" height="30" rx="8" fill="#fdecea" stroke="#c62828"/><text x="965" y="256" class="c" font-size="12">💾 Redis / cache</text>
-<rect x="880" y="276" width="170" height="30" rx="8" fill="#e8eefc" stroke="#1f4fbf"/><text x="965" y="296" class="c" font-size="12">🗄️ DB / read replica</text>
-<rect x="880" y="316" width="170" height="30" rx="8" fill="#f3ecfa" stroke="#6a2fa0"/><text x="965" y="336" class="c" font-size="12">📬 Queue / broker</text>
-<path d="M182 305 L257 305" stroke="#333" stroke-width="2" marker-end="url(#ak)"/><text x="220" y="297" class="c b" font-size="11">③ TCP+TLS</text>
-<path d="M402 305 L467 305" stroke="#333" stroke-width="2" marker-end="url(#ak)"/><text x="435" y="297" class="c b" font-size="11">④ HTTP</text>
-<path d="M622 305 L687 305" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
-<path d="M822 300 L877 252 M822 305 L877 291 M822 310 L877 330" stroke="#333" stroke-width="1.8" fill="none" marker-end="url(#ak)"/>
-<path d="M755 342 V372 H115 V344" stroke="#1a8a3a" stroke-width="2" stroke-dasharray="6 4" fill="none" marker-end="url(#ag)"/>
-<text x="435" y="392" class="c b gr" font-size="12">⑥ response → render</text>
+<!-- ========== JOURNEY ========== -->
+<rect x="30" y="140" width="1540" height="306" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="170" height="30" rx="6" fill="#3b65c4"/><text x="130" y="147" class="c w">THE JOURNEY</text>
+<g stroke-width="1.5" stroke-opacity=".6">
+<rect x="60" y="260" width="190" height="80" rx="10" fill="#eef3fc" stroke="#3b65c4"/>
+<rect x="290" y="172" width="180" height="58" rx="10" fill="#f4f0fb" stroke="#7c5cbf"/>
+<rect x="350" y="260" width="200" height="80" rx="10" fill="#fdf4e8" stroke="#b8741f"/>
+<rect x="650" y="260" width="200" height="80" rx="10" fill="#fdf4e8" stroke="#b8741f"/>
+<rect x="950" y="260" width="200" height="80" rx="10" fill="#eef7f1" stroke="#2f855a"/>
+<rect x="1240" y="168" width="310" height="64" rx="10" fill="#fbefee" stroke="#c0504d"/>
+<rect x="1240" y="248" width="310" height="64" rx="10" fill="#eef3fc" stroke="#3b65c4"/>
+<rect x="1240" y="328" width="310" height="64" rx="10" fill="#f4f0fb" stroke="#7c5cbf"/>
+</g>
+<text x="155" y="294" class="c b bl">⌨️ Browser</text><text x="155" y="318" class="c" font-size="13.5">1️⃣ parse URL · HSTS</text>
+<text x="380" y="196" class="c b pu">📖 DNS</text><text x="380" y="218" class="c" font-size="13.5">2️⃣ name → IP</text>
+<path d="M205 256L322 233" stroke="#7c5cbf" stroke-width="2" stroke-dasharray="5 3" marker-start="url(#ad)" marker-end="url(#ad)"/>
+<text x="450" y="294" class="c b or">🛡️ CDN / WAF</text><text x="450" y="318" class="c" font-size="13.5">edge · TLS often ends</text>
+<text x="750" y="294" class="c b or">🚪 API GW / L7 LB</text><text x="750" y="318" class="c" font-size="13.5">4️⃣ routes</text>
+<use href="#sg" transform="translate(968,282) scale(.5)"/>
+<text x="1075" y="294" class="c b gr">Service</text><text x="1075" y="318" class="c" font-size="13.5">5️⃣ stateless</text>
+<use href="#dbr" transform="translate(1260,179) scale(.6)"/><text x="1310" y="206">Redis / cache</text>
+<use href="#dbb" transform="translate(1260,259) scale(.6)"/><text x="1310" y="286">DB / read replica</text>
+<use href="#qp" transform="translate(1256,347)"/><text x="1316" y="366">Queue / broker</text>
+<g stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#ad)"><path d="M252 300H346"/><path d="M552 300H646"/><path d="M852 300H946"/><path d="M1152 290L1236 202"/><path d="M1152 300L1236 280"/><path d="M1152 310L1236 358"/></g>
+<g class="c b" font-size="13"><text x="299" y="290">3️⃣ TCP+TLS</text><text x="600" y="290">4️⃣ HTTP</text></g>
+<path d="M1050 342V404H155V344" stroke="#2f855a" stroke-width="2" stroke-dasharray="6 4" fill="none" marker-end="url(#ak)"/>
+<text x="600" y="428" class="c b gr" font-size="14">6️⃣ response → render</text>
 
-<!-- STEP 1 -->
-<rect x="30" y="448" width="510" height="200" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="45" y="434" width="320" height="30" rx="6" fill="#1f4fbf"/><text x="60" y="455" class="w">① URL PARSING &amp; HSTS CHECK</text>
-<text x="55" y="490">Browser parses scheme (<tspan class="m">https</tspan>), host, port, path,</text>
-<text x="55" y="510">and query → enforces <tspan class="b">HTTPS</tspan> if on the <tspan class="b">HSTS</tspan> list.</text>
-<rect x="50" y="528" width="70" height="32" rx="6" fill="#e8eefc" stroke="#1f4fbf"/><text x="85" y="549" class="c m b bl">https</text>
-<text x="127" y="549" class="m g">://</text>
-<rect x="152" y="528" width="150" height="32" rx="6" fill="#e3f6f0" stroke="#1a8a3a"/><text x="227" y="549" class="c m b gr" font-size="12">www.example.com</text>
-<rect x="308" y="528" width="50" height="32" rx="6" fill="#eee" stroke="#999"/><text x="333" y="549" class="c m">:443</text>
-<rect x="364" y="528" width="62" height="32" rx="6" fill="#fff3e0" stroke="#c26a00"/><text x="395" y="549" class="c m b or">/cart</text>
-<rect x="432" y="528" width="78" height="32" rx="6" fill="#f3ecfa" stroke="#6a2fa0"/><text x="471" y="549" class="c m b pu">?id=42</text>
-<text x="85" y="577" class="c g" font-size="11">scheme</text><text x="227" y="577" class="c g" font-size="11">host</text><text x="333" y="577" class="c g" font-size="11">port</text><text x="395" y="577" class="c g" font-size="11">path</text><text x="471" y="577" class="c g" font-size="11">query</text>
-<text x="55" y="606" font-size="12">🔒 HSTS: <tspan class="m">http://</tspan> is upgraded to <tspan class="m">https://</tspan> before anything is sent</text>
-<text x="55" y="626" class="g" font-size="11">(browser preload list, or an earlier Strict-Transport-Security header)</text>
+<!-- ========== STEP 1 ========== -->
+<rect x="30" y="496" width="760" height="230" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="482" width="360" height="30" rx="6" fill="#3b65c4"/><text x="225" y="503" class="c w">1️⃣ URL PARSING &amp; HSTS CHECK</text>
+<text x="50" y="536">Browser parses scheme (<tspan class="m">https</tspan>), host, port, path, and query</text>
+<text x="50" y="558">→ enforces <tspan class="b">HTTPS</tspan> if on the <tspan class="b">HSTS</tspan> list.</text>
+<g stroke-opacity=".6" stroke-width="1.5"><rect x="50" y="578" width="84" height="36" rx="6" fill="#eef3fc" stroke="#3b65c4"/><rect x="166" y="578" width="190" height="36" rx="6" fill="#eef7f1" stroke="#2f855a"/><rect x="364" y="578" width="64" height="36" rx="6" fill="#f1f5f9" stroke="#94a3b8"/><rect x="436" y="578" width="76" height="36" rx="6" fill="#fdf4e8" stroke="#b8741f"/><rect x="520" y="578" width="96" height="36" rx="6" fill="#f4f0fb" stroke="#7c5cbf"/></g>
+<g class="c m" font-size="14"><text x="92" y="601" class="b bl">https</text><text x="150" y="601" class="g">://</text><text x="261" y="601" class="b gr">www.example.com</text><text x="396" y="601">:443</text><text x="474" y="601" class="b or">/cart</text><text x="568" y="601" class="b pu">?id=42</text></g>
+<g class="c g" font-size="13"><text x="92" y="634">scheme</text><text x="261" y="634">host</text><text x="396" y="634">port</text><text x="474" y="634">path</text><text x="568" y="634">query</text></g>
+<text x="50" y="666">🔒 HSTS: <tspan class="m">http://</tspan> is upgraded to <tspan class="m">https://</tspan> before anything is sent</text>
+<text x="50" y="690" class="g" font-size="13.5">(browser preload list, or an earlier Strict-Transport-Security header)</text>
 
-<!-- STEP 2 -->
-<rect x="560" y="448" width="510" height="200" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
-<rect x="575" y="434" width="270" height="30" rx="6" fill="#6a2fa0"/><text x="590" y="455" class="w">② CACHE &amp; DNS LOOKUP</text>
-<text x="585" y="490">Browser checks its cache, then OS / resolver cache</text>
-<text x="585" y="510">→ performs <tspan class="b">DNS resolution</tspan> if needed to get the</text>
-<text x="585" y="530">target IP (or CDN / Anycast edge IP).</text>
-<rect x="580" y="556" width="100" height="36" rx="8" fill="#e8eefc" stroke="#1f4fbf"/><text x="630" y="579" class="c" font-size="12">🌐 browser</text>
-<rect x="706" y="556" width="100" height="36" rx="8" fill="#e8eefc" stroke="#1f4fbf"/><text x="756" y="579" class="c" font-size="12">💻 OS</text>
-<rect x="832" y="556" width="100" height="36" rx="8" fill="#fff3e0" stroke="#c26a00"/><text x="882" y="579" class="c" font-size="12">🔁 resolver</text>
-<rect x="958" y="556" width="96" height="36" rx="8" fill="#e3f6f0" stroke="#1a8a3a"/><text x="1006" y="579" class="c b gr" font-size="12">📍 IP</text>
-<path d="M682 574 L703 574 M808 574 L829 574 M934 574 L955 574" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
-<text x="815" y="620" class="c g" font-size="11">each miss falls through to the next layer (see the DNS infographic)</text>
+<!-- ========== STEP 2 ========== -->
+<rect x="810" y="496" width="760" height="230" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="482" width="290" height="30" rx="6" fill="#7c5cbf"/><text x="970" y="503" class="c w">2️⃣ CACHE &amp; DNS LOOKUP</text>
+<text x="830" y="536">Browser checks its cache, then OS / resolver cache → performs <tspan class="b">DNS resolution</tspan></text>
+<text x="830" y="558">if needed to get the target IP (or CDN / Anycast edge IP).</text>
+<g stroke-opacity=".6" stroke-width="1.5"><rect x="830" y="590" width="140" height="40" rx="8" fill="#eef3fc" stroke="#3b65c4"/><rect x="1010" y="590" width="140" height="40" rx="8" fill="#eef3fc" stroke="#3b65c4"/><rect x="1190" y="590" width="140" height="40" rx="8" fill="#fdf4e8" stroke="#b8741f"/><rect x="1370" y="590" width="140" height="40" rx="8" fill="#eef7f1" stroke="#2f855a"/></g>
+<g class="c" font-size="14"><text x="900" y="615">🌐 browser</text><text x="1080" y="615">💻 OS</text><text x="1260" y="615">🔁 resolver</text><text x="1440" y="615" class="b gr">📍 IP</text></g>
+<g stroke="#64748b" stroke-width="2" marker-end="url(#ad)"><path d="M972 610H1006"/><path d="M1152 610H1186"/><path d="M1332 610H1366"/></g>
+<text x="1170" y="680" class="c g" font-size="13.5">each miss falls through to the next layer (see the DNS infographic)</text>
 
-<!-- STEP 3 -->
-<rect x="30" y="692" width="510" height="200" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
-<rect x="45" y="678" width="370" height="30" rx="6" fill="#1a8a3a"/><text x="60" y="699" class="w">③ TCP HANDSHAKE &amp; TLS (HTTPS)</text>
-<text x="55" y="734">Client completes TCP <tspan class="b">3-way handshake</tspan> to port <tspan class="m b">443</tspan></text>
-<text x="55" y="754">(or negotiates <tspan class="b">QUIC</tspan> / UDP for HTTP/3).</text>
-<rect x="55" y="770" width="64" height="28" rx="7" fill="#e8eefc" stroke="#1f4fbf"/><text x="87" y="789" class="c m b bl" font-size="12">SYN</text>
-<rect x="141" y="770" width="90" height="28" rx="7" fill="#e8eefc" stroke="#1f4fbf"/><text x="186" y="789" class="c m b bl" font-size="12">SYN-ACK</text>
-<rect x="253" y="770" width="64" height="28" rx="7" fill="#e8eefc" stroke="#1f4fbf"/><text x="285" y="789" class="c m b bl" font-size="12">ACK</text>
-<rect x="345" y="770" width="170" height="28" rx="7" fill="#f3ecfa" stroke="#6a2fa0"/><text x="430" y="789" class="c b pu" font-size="12">🔒 TLS handshake</text>
-<path d="M121 784 L138 784 M233 784 L250 784 M319 784 L342 784" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
-<text x="55" y="826"><tspan class="b">TLS handshake:</tspan> certificate validation, key exchange,</text>
-<text x="55" y="846">cipher negotiation → establishes <tspan class="b">encrypted channel</tspan>.</text>
-<text x="55" y="874" class="g" font-size="11">TCP = 1 RTT · TLS 1.3 = +1 RTT (TLS 1.2 = +2) · QUIC folds both into 1 RTT</text>
+<!-- ========== STEP 3 ========== -->
+<rect x="30" y="776" width="760" height="230" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="762" width="400" height="30" rx="6" fill="#2f855a"/><text x="245" y="783" class="c w">3️⃣ TCP HANDSHAKE &amp; TLS (HTTPS)</text>
+<text x="50" y="816">Client completes TCP <tspan class="b">3-way handshake</tspan> to port <tspan class="m b">443</tspan> (or negotiates <tspan class="b">QUIC</tspan> / UDP for HTTP/3).</text>
+<g stroke-opacity=".6" stroke-width="1.5"><g fill="#eef3fc" stroke="#3b65c4"><rect x="50" y="840" width="72" height="30" rx="7"/><rect x="150" y="840" width="102" height="30" rx="7"/><rect x="280" y="840" width="72" height="30" rx="7"/></g><rect x="380" y="840" width="190" height="30" rx="7" fill="#f4f0fb" stroke="#7c5cbf"/></g>
+<g class="c b" font-size="13.5"><text x="86" y="860" class="m bl">SYN</text><text x="201" y="860" class="m bl">SYN-ACK</text><text x="316" y="860" class="m bl">ACK</text><text x="475" y="860" class="pu">🔒 TLS handshake</text></g>
+<g stroke="#64748b" stroke-width="2" marker-end="url(#ad)"><path d="M124 855H146"/><path d="M254 855H276"/><path d="M354 855H376"/></g>
+<text x="50" y="904"><tspan class="b">TLS handshake:</tspan> certificate validation, key exchange, cipher negotiation</text>
+<text x="50" y="928">→ establishes <tspan class="b">encrypted channel</tspan>.</text>
+<text x="50" y="972" class="g" font-size="13.5">TCP = 1 RTT · TLS 1.3 = +1 RTT (TLS 1.2 = +2) · QUIC folds both into 1 RTT</text>
 
-<!-- STEP 4 -->
-<rect x="560" y="692" width="510" height="200" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
-<rect x="575" y="678" width="370" height="30" rx="6" fill="#c26a00"/><text x="590" y="699" class="w">④ HTTP REQUEST OVER EDGE / LB</text>
-<text x="585" y="734">Browser sends the HTTP request (headers, cookies /</text>
-<text x="585" y="754">auth token, method, path, body) → typically hits a</text>
-<text x="585" y="774"><tspan class="b">CDN / WAF / API Gateway / L7 Load Balancer</tspan>.</text>
-<rect x="580" y="786" width="470" height="92" rx="8" fill="#f6f6f6" stroke="#ccc"/>
-<text x="595" y="807" class="m b" font-size="12">GET /cart?id=42 HTTP/2</text>
-<text x="595" y="825" class="m" font-size="12">Host: www.example.com</text>
-<text x="595" y="843" class="m" font-size="12">Cookie: session=…  Authorization: Bearer …</text>
-<text x="595" y="861" class="m" font-size="12">Accept-Encoding: gzip, br</text>
+<!-- ========== STEP 4 ========== -->
+<rect x="810" y="776" width="760" height="230" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="762" width="400" height="30" rx="6" fill="#b8741f"/><text x="1025" y="783" class="c w">4️⃣ HTTP REQUEST OVER EDGE / LB</text>
+<text x="830" y="816">Browser sends the HTTP request (headers, cookies / auth token, method, path, body)</text>
+<text x="830" y="838">→ typically hits a <tspan class="b">CDN / WAF / API Gateway / L7 Load Balancer</tspan>.</text>
+<rect x="830" y="858" width="720" height="114" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<g class="m" font-size="14"><text x="850" y="884" class="b dk">GET /cart?id=42 HTTP/2</text><text x="850" y="906">Host: www.example.com</text><text x="850" y="928">Cookie: session=…  Authorization: Bearer …</text><text x="850" y="950">Accept-Encoding: gzip, br</text></g>
 
-<!-- STEP 5 -->
-<rect x="30" y="936" width="510" height="200" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
-<rect x="45" y="922" width="400" height="30" rx="6" fill="#1a8a3a"/><text x="60" y="943" class="w">⑤ BACKEND PROCESSING &amp; DATA TIER</text>
-<text x="55" y="978">Ingress routes request to a <tspan class="b">stateless service</tspan> instance</text>
-<text x="55" y="998">(or upstream microservice) → may check <tspan class="b">Redis / cache</tspan>,</text>
-<text x="55" y="1018">query <tspan class="b">database / read replica</tspan>, or publish events to a</text>
-<text x="55" y="1038"><tspan class="b">queue / broker</tspan>.</text>
-<rect x="50" y="1058" width="110" height="40" rx="8" fill="#e3f6f0" stroke="#1a8a3a"/><text x="105" y="1083" class="c b gr" font-size="12">⚙️ service</text>
-<path d="M162 1078 L186 1078" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="190" y="1058" width="100" height="40" rx="8" fill="#fdecea" stroke="#c62828"/><text x="240" y="1083" class="c" font-size="12">💾 Redis</text>
-<rect x="298" y="1058" width="130" height="40" rx="8" fill="#e8eefc" stroke="#1f4fbf"/><text x="363" y="1083" class="c" font-size="12">🗄️ DB / replica</text>
-<rect x="436" y="1058" width="90" height="40" rx="8" fill="#f3ecfa" stroke="#6a2fa0"/><text x="481" y="1083" class="c" font-size="12">📬 queue</text>
-<text x="55" y="1122" class="g" font-size="11">cache first → DB on a miss → slow / async work goes to the queue</text>
+<!-- ========== STEP 5 ========== -->
+<rect x="30" y="1056" width="760" height="230" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1042" width="430" height="30" rx="6" fill="#2f855a"/><text x="260" y="1063" class="c w">5️⃣ BACKEND PROCESSING &amp; DATA TIER</text>
+<text x="50" y="1096">Ingress routes request to a <tspan class="b">stateless service</tspan> instance (or upstream microservice)</text>
+<text x="50" y="1118">→ may check <tspan class="b">Redis / cache</tspan>, query <tspan class="b">database / read replica</tspan>,</text>
+<text x="50" y="1140">or publish events to a <tspan class="b">queue / broker</tspan>.</text>
+<rect x="50" y="1162" width="150" height="60" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
+<use href="#sg" transform="translate(64,1171) scale(.6)"/><text x="150" y="1198" class="c b gr">service</text>
+<path d="M202 1192H236" stroke="#64748b" stroke-width="2" marker-end="url(#ad)"/>
+<rect x="240" y="1162" width="440" height="60" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<use href="#dbr" transform="translate(256,1171) scale(.6)"/><text x="302" y="1198">Redis</text>
+<use href="#dbb" transform="translate(378,1171) scale(.6)"/><text x="424" y="1198">DB / replica</text>
+<use href="#qp" transform="translate(546,1179)"/><text x="604" y="1198">queue</text>
+<text x="50" y="1262" class="g" font-size="13.5">cache first → DB on a miss → slow / async work goes to the queue</text>
 
-<!-- STEP 6 -->
-<rect x="560" y="936" width="510" height="200" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="575" y="922" width="380" height="30" rx="6" fill="#1f4fbf"/><text x="590" y="943" class="w">⑥ RESPONSE &amp; BROWSER RENDERING</text>
-<text x="585" y="978">Server returns <tspan class="b">HTTP status + headers + payload</tspan> →</text>
-<text x="585" y="998">browser decodes / decompresses, parses HTML / CSS / JS,</text>
-<text x="585" y="1018">fetches sub-resources, and <tspan class="b">paints / renders</tspan> the page.</text>
-<rect x="580" y="1046" width="70" height="32" rx="7" fill="#e3f6f0" stroke="#1a8a3a"/><text x="615" y="1067" class="c m b gr" font-size="12">200 OK</text>
-<rect x="664" y="1046" width="96" height="32" rx="7" fill="#e8eefc" stroke="#1f4fbf"/><text x="712" y="1067" class="c" font-size="11">HTML→DOM</text>
-<rect x="774" y="1046" width="104" height="32" rx="7" fill="#e8eefc" stroke="#1f4fbf"/><text x="826" y="1067" class="c" font-size="11">CSS→CSSOM</text>
-<rect x="892" y="1046" width="66" height="32" rx="7" fill="#fff3e0" stroke="#c26a00"/><text x="925" y="1067" class="c" font-size="11">layout</text>
-<rect x="972" y="1046" width="80" height="32" rx="7" fill="#f3ecfa" stroke="#6a2fa0"/><text x="1012" y="1067" class="c b pu" font-size="11">🎨 paint</text>
-<path d="M651 1062 L661 1062 M761 1062 L771 1062 M879 1062 L889 1062 M959 1062 L969 1062" stroke="#333" stroke-width="2" marker-end="url(#ak)"/>
-<text x="585" y="1108" class="g" font-size="11">sub-resources (CSS, JS, images) reuse the connection via HTTP/2</text>
+<!-- ========== STEP 6 ========== -->
+<rect x="810" y="1056" width="760" height="230" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="1042" width="410" height="30" rx="6" fill="#3b65c4"/><text x="1030" y="1063" class="c w">6️⃣ RESPONSE &amp; BROWSER RENDERING</text>
+<text x="830" y="1096">Server returns <tspan class="b">HTTP status + headers + payload</tspan> → browser decodes / decompresses,</text>
+<text x="830" y="1118">parses HTML / CSS / JS, fetches sub-resources, and <tspan class="b">paints / renders</tspan> the page.</text>
+<g stroke-opacity=".6" stroke-width="1.5"><rect x="830" y="1162" width="90" height="36" rx="7" fill="#eef7f1" stroke="#2f855a"/><g fill="#eef3fc" stroke="#3b65c4"><rect x="944" y="1162" width="120" height="36" rx="7"/><rect x="1088" y="1162" width="134" height="36" rx="7"/></g><rect x="1246" y="1162" width="90" height="36" rx="7" fill="#fdf4e8" stroke="#b8741f"/><rect x="1360" y="1162" width="104" height="36" rx="7" fill="#f4f0fb" stroke="#7c5cbf"/></g>
+<g class="c" font-size="13.5"><text x="875" y="1185" class="m b gr">200 OK</text><text x="1004" y="1185">HTML→DOM</text><text x="1155" y="1185">CSS→CSSOM</text><text x="1291" y="1185">layout</text><text x="1412" y="1185" class="b pu">🎨 paint</text></g>
+<g stroke="#64748b" stroke-width="2" marker-end="url(#ad)"><path d="M922 1180H940"/><path d="M1066 1180H1084"/><path d="M1224 1180H1242"/><path d="M1338 1180H1356"/></g>
+<text x="830" y="1262" class="g" font-size="13.5">sub-resources (CSS, JS, images) reuse the connection via HTTP/2</text>
 
-<!-- SEE THE DIFFERENCE -->
-<rect x="30" y="1180" width="1040" height="294" rx="14" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
-<rect x="45" y="1166" width="470" height="30" rx="6" fill="#c62828"/><text x="60" y="1187" class="w">SEE THE DIFFERENCE: HANDSHAKE ROUND TRIPS</text>
-<text x="55" y="1222">How many round trips before the browser can send its HTTP request? <tspan class="g">(RTT = 50 ms, illustrative)</tspan></text>
-<text x="55" y="1259" class="b">HTTP/1.1 · TCP + TLS 1.2</text>
-<rect x="320" y="1240" width="180" height="30" fill="#1f4fbf"/><text x="410" y="1260" class="c t">TCP 1 RTT</text>
-<rect x="500" y="1240" width="360" height="30" fill="#6a2fa0"/><text x="680" y="1260" class="c t">TLS 1.2 · 2 RTT</text>
-<text x="875" y="1260" class="b rd">3 RTT ≈ 150 ms</text>
-<text x="55" y="1309" class="b">HTTP/2 · TCP + TLS 1.3</text>
-<rect x="320" y="1290" width="180" height="30" fill="#1f4fbf"/><text x="410" y="1310" class="c t">TCP 1 RTT</text>
-<rect x="500" y="1290" width="180" height="30" fill="#6a2fa0"/><text x="590" y="1310" class="c t">TLS 1.3 · 1 RTT</text>
-<text x="695" y="1310" class="b or">2 RTT ≈ 100 ms</text>
-<text x="55" y="1359" class="b">HTTP/3 · QUIC (UDP)</text>
-<rect x="320" y="1340" width="180" height="30" fill="#c26a00"/><text x="410" y="1360" class="c t">QUIC + TLS 1.3 · 1 RTT</text>
-<text x="515" y="1360" class="b gr">1 RTT ≈ 50 ms</text>
-<text x="55" y="1409" class="b">HTTP/3 · QUIC 0-RTT resume</text>
-<rect x="320" y="1390" width="6" height="30" fill="#1a8a3a"/>
-<text x="340" y="1410" class="b gr">0 RTT: request rides in the first packet <tspan class="g" font-weight="400" font-size="12">(idempotent requests only: replay risk)</tspan></text>
-<text x="55" y="1452" class="g" font-size="12">+ DNS lookup before all of these (≈ 0 ms if cached) · then 1 more RTT for request → response</text>
+<!-- ========== SEE THE DIFFERENCE ========== -->
+<rect x="30" y="1336" width="1540" height="294" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1322" width="500" height="30" rx="6" fill="#c0504d"/><text x="295" y="1343" class="c w">SEE THE DIFFERENCE: HANDSHAKE ROUND TRIPS</text>
+<text x="50" y="1376">How many round trips before the browser can send its HTTP request? <tspan class="g">(RTT = 50 ms, illustrative)</tspan></text>
+<g class="b"><text x="50" y="1417">HTTP/1.1 · TCP + TLS 1.2</text><text x="50" y="1467">HTTP/2 · TCP + TLS 1.3</text><text x="50" y="1517">HTTP/3 · QUIC (UDP)</text><text x="50" y="1567">HTTP/3 · QUIC 0-RTT resume</text></g>
+<g fill="#3b65c4"><rect x="400" y="1396" width="240" height="32" rx="4"/><rect x="400" y="1446" width="240" height="32" rx="4"/></g>
+<g fill="#7c5cbf"><rect x="642" y="1396" width="478" height="32" rx="4"/><rect x="642" y="1446" width="238" height="32" rx="4"/></g>
+<rect x="400" y="1496" width="240" height="32" rx="4" fill="#b8741f"/>
+<rect x="400" y="1546" width="6" height="32" rx="2" fill="#2f855a"/>
+<g class="c b" fill="#fff" font-size="13.5"><text x="520" y="1417">TCP 1 RTT</text><text x="881" y="1417">TLS 1.2 · 2 RTT</text><text x="520" y="1467">TCP 1 RTT</text><text x="761" y="1467">TLS 1.3 · 1 RTT</text><text x="520" y="1517">QUIC + TLS 1.3 · 1 RTT</text></g>
+<text x="1140" y="1417" class="b rd">3 RTT ≈ 150 ms</text>
+<text x="900" y="1467" class="b or">2 RTT ≈ 100 ms</text>
+<text x="660" y="1517" class="b gr">1 RTT ≈ 50 ms</text>
+<text x="420" y="1567" class="b gr">0 RTT: request rides in the first packet <tspan class="g" font-weight="400" font-size="13.5">(idempotent requests only: replay risk)</tspan></text>
+<text x="50" y="1610" class="g" font-size="13.5">+ DNS lookup before all of these (≈ 0 ms if cached) · then 1 more RTT for request → response</text>
 
-<!-- WATERFALL -->
-<rect x="30" y="1514" width="1040" height="240" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
-<rect x="45" y="1500" width="440" height="30" rx="6" fill="#6a2fa0"/><text x="60" y="1521" class="w">ONE PAGE LOAD, END TO END (illustrative)</text>
-<text x="55" y="1552" font-size="12">Total ≈ <tspan class="b">340 ms</tspan> · biggest wins: cache DNS, reuse connections, CDN edge near users, TLS 1.3 / HTTP/3</text>
-<text x="55" y="1579" class="b pu" font-size="12">② DNS (miss)</text><rect x="200" y="1566" width="48" height="18" rx="3" fill="#6a2fa0"/><text x="224" y="1579" class="c t">20 ms</text>
-<text x="55" y="1604" class="b bl" font-size="12">③ TCP</text><rect x="248" y="1591" width="120" height="18" rx="3" fill="#1f4fbf"/><text x="308" y="1604" class="c t">50 ms</text>
-<text x="55" y="1629" class="b pu" font-size="12">③ TLS 1.3</text><rect x="368" y="1616" width="120" height="18" rx="3" fill="#8a4fc0"/><text x="428" y="1629" class="c t">50 ms</text>
-<text x="55" y="1654" class="b or" font-size="12">④⑤ request + server</text><rect x="488" y="1641" width="192" height="18" rx="3" fill="#c26a00"/><text x="584" y="1654" class="c t">80 ms (TTFB)</text>
-<text x="55" y="1679" class="b gr" font-size="12">⑥ download</text><rect x="680" y="1666" width="96" height="18" rx="3" fill="#1a8a3a"/><text x="728" y="1679" class="c t">40 ms</text>
-<text x="55" y="1704" class="b rd" font-size="12">⑥ parse &amp; paint</text><rect x="776" y="1691" width="240" height="18" rx="3" fill="#c62828"/><text x="896" y="1704" class="c t">100 ms</text>
-<path d="M200 1722 H1016" stroke="#999" stroke-width="1.5"/>
-<path d="M200 1717 V1727 M440 1717 V1727 M680 1717 V1727 M920 1717 V1727" stroke="#999" stroke-width="1.5"/>
-<text x="200" y="1742" class="c g" font-size="11">0</text><text x="440" y="1742" class="c g" font-size="11">100 ms</text><text x="680" y="1742" class="c g" font-size="11">200 ms</text><text x="920" y="1742" class="c g" font-size="11">300 ms</text>
+<!-- ========== WATERFALL ========== -->
+<rect x="30" y="1680" width="1540" height="290" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1666" width="470" height="30" rx="6" fill="#7c5cbf"/><text x="280" y="1687" class="c w">ONE PAGE LOAD, END TO END (illustrative)</text>
+<text x="50" y="1722">Total ≈ <tspan class="b">340 ms</tspan> · biggest wins: cache DNS, reuse connections, CDN edge near users, TLS 1.3 / HTTP/3</text>
+<g class="b" font-size="14"><text x="50" y="1756" class="pu">2️⃣ DNS (miss)</text><text x="50" y="1786" class="bl">3️⃣ TCP</text><text x="50" y="1816" class="pu">3️⃣ TLS 1.3</text><text x="50" y="1846" class="or">4️⃣5️⃣ request + server</text><text x="50" y="1876" class="gr">6️⃣ download</text><text x="50" y="1906" class="rd">6️⃣ parse &amp; paint</text></g>
+<path d="M400 1740V1918M700 1740V1918M1000 1740V1918M1300 1740V1918" stroke="#e2e8f0" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="400" y="1741" width="60" height="22" rx="4" fill="#7c5cbf"/>
+<rect x="460" y="1771" width="150" height="22" rx="4" fill="#3b65c4"/>
+<rect x="610" y="1801" width="150" height="22" rx="4" fill="#9b82d1"/>
+<rect x="760" y="1831" width="240" height="22" rx="4" fill="#b8741f"/>
+<rect x="1000" y="1861" width="120" height="22" rx="4" fill="#2f855a"/>
+<rect x="1120" y="1891" width="300" height="22" rx="4" fill="#c0504d"/>
+<g class="c b" fill="#fff" font-size="12.5"><text x="430" y="1757">20 ms</text><text x="535" y="1787">50 ms</text><text x="685" y="1817">50 ms</text><text x="880" y="1847">80 ms (TTFB)</text><text x="1060" y="1877">40 ms</text><text x="1270" y="1907">100 ms</text></g>
+<path d="M400 1928H1440M400 1923V1933M700 1923V1933M1000 1923V1933M1300 1923V1933" stroke="#94a3b8" stroke-width="1.5"/>
+<g class="c g" font-size="13"><text x="400" y="1952">0</text><text x="700" y="1952">100 ms</text><text x="1000" y="1952">200 ms</text><text x="1300" y="1952">300 ms</text></g>
 
-<!-- TIP + QUOTE -->
-<text x="550" y="1790" class="c" font-size="14">🎯 <tspan class="b">Interview tip:</tspan> walk the layers (DNS → TCP → TLS → HTTP → LB → service → data → render), one optimization each.</text>
-<text x="550" y="1832" class="c b dk" font-size="18">“Every URL is a relay race: DNS → TCP → TLS → HTTP → backend → render.”</text>
+<!-- ========== TIP + QUOTE ========== -->
+<text x="800" y="2020" class="c">🎯 <tspan class="b">Interview tip:</tspan> walk the layers (DNS → TCP → TLS → HTTP → LB → service → data → render), one optimization each.</text>
+<text x="800" y="2068" class="c dk" font-size="18" font-weight="600">“Every URL is a relay race: DNS → TCP → TLS → HTTP → backend → render.”</text>
 </svg>

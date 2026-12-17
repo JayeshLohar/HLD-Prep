@@ -25,7 +25,7 @@ Covers:
   - **Content & Auth:** `Content-Type`, `Accept`, `Authorization`, `Cookie` / `Set-Cookie`.
 
 <div align="center">
-  <img src="diagrams/http_basics.svg" width="800" />
+  <img src="diagrams/http_basics.svg" width="1000" />
 </div>
 
 <br>
@@ -46,7 +46,7 @@ Covers:
   - `HTTP/2` reduces TCP connections and header overhead between browsers, CDNs, and API gateways/services, but shares one TCP stream → lossy mobile/edge networks benefit from `HTTP/3` (`QUIC`), which also cuts connection setup (`0-RTT` resumption on known origins).
 
 <div align="center">
-  <img src="diagrams/http_version.svg" width="800" />
+  <img src="diagrams/http_version.svg" width="1000" />
 </div>
 
 <br>
@@ -67,7 +67,7 @@ Covers:
   - *Trade-off:* Offloads expensive crypto/handshake CPU from app servers and lets L7 proxies inspect headers/paths, but requires clear trust boundaries inside the network and careful handling of client IP/scheme headers (`X-Forwarded-Proto`, `X-Forwarded-For`).
 
 <div align="center">
-  <img src="diagrams/https_tls.svg" width="800" />
+  <img src="diagrams/https_tls.svg" width="1000" />
 </div>
 
 <br>
@@ -91,5 +91,5 @@ Covers:
   - **Server Response Headers:** `Access-Control-Allow-Origin` (avoid `*` when `Access-Control-Allow-Credentials: true`), `Access-Control-Allow-Methods`, `Access-Control-Allow-Headers`, `Access-Control-Max-Age` (caches preflight to cut extra round trips).
 
 <div align="center">
-  <img src="diagrams/cookies_sessions_cors.svg" width="800" />
+  <img src="diagrams/cookies_sessions_cors.svg" width="1000" />
 </div>

@@ -30,7 +30,7 @@ Covers:
 > **Interview tip:** Call out **L4 vs. L7** clearly → L4 routes TCP/UDP connections/packets fast without inspecting payloads, while L7 terminates/parses HTTP/gRPC so it can route by URL path, headers, cookies, or JWT claims.
 
 <div align="center">
-  <img src="diagrams/osi_tcpip.svg" width="800" />
+  <img src="diagrams/osi_tcpip.svg" width="1000" />
 </div>
 
 <br>
@@ -52,7 +52,7 @@ Covers:
   - *HLD trade-off:* Preserves public IPv4 addresses and hides internal topology, but adds stateful translation state, potential port/connection limits on NAT gateways, and complicates direct inbound connections.
 
 <div align="center">
-  <img src="diagrams/ip_addressing.svg" width="800" />
+  <img src="diagrams/ip_addressing.svg" width="1000" />
 </div>
 
 <br>
@@ -69,7 +69,7 @@ Covers:
   - **Security & Traffic Control:** Security groups (stateful instance/ENI-level rules) and network ACLs (stateless subnet-level rules) isolate tiers (e.g., public ingress → private app tier → isolated data tier).
 
 <div align="center">
-  <img src="diagrams/public_private_vpc.svg" width="800" />
+  <img src="diagrams/public_private_vpc.svg" width="1000" />
 </div>
 
 <br>
@@ -88,5 +88,5 @@ Covers:
 > **Interview tip:** Use **Anycast** when you want clients to automatically hit the nearest edge/POP for lower latency and automatic failover via routing, and **Unicast** for standard client-server traffic.
 
 <div align="center">
-  <img src="diagrams/cast_types.svg" width="800" />
+  <img src="diagrams/cast_types.svg" width="1000" />
 </div>

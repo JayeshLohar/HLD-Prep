@@ -1,108 +1,126 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1650" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1790" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
-<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}.m{font-family:Consolas,'Courier New',monospace}.t{fill:#fff;font-weight:700;font-size:12px}</style>
-<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#333"/></marker>
-<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4fbf"/></marker>
-<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a8a3a"/></marker>
-<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
-<marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6a2fa0"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<g id="sg"><rect width="60" height="70" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><g fill="#fff" stroke="#2f855a" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
 </defs>
-<rect width="1100" height="1650" fill="#fbfaf6"/>
-<text x="40" y="92" font-size="44">🔒</text>
-<text x="1000" y="92" font-size="44">📜</text>
-<text x="550" y="78" class="c b dk" font-size="40">HTTPS, TLS <tspan font-size="28">&amp;</tspan> Certificates</text>
-<text x="550" y="112" class="c g" font-size="20">Encrypt, verify, and decide where to terminate</text>
-<path d="M330 126 Q550 136 770 124" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+<rect width="1600" height="1790" fill="#f6f7f9"/>
 
-<!-- HTTPS -->
-<rect x="30" y="174" width="1040" height="130" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="45" y="160" width="110" height="30" rx="6" fill="#1f4fbf"/><text x="60" y="181" class="w">HTTPS</text>
-<text x="55" y="216"><tspan class="b">HTTP</tspan> layered over <tspan class="b">TLS</tspan> (Transport Layer Security) → provides:</text>
-<rect x="55" y="232" width="310" height="34" rx="17" fill="#e8eefc" stroke="#1f4fbf"/><text x="210" y="254" class="c b bl">🙈 Encryption (confidentiality)</text>
-<rect x="385" y="232" width="310" height="34" rx="17" fill="#e3f6f0" stroke="#1a8a3a"/><text x="540" y="254" class="c b gr">🧾 Integrity (tamper detection)</text>
-<rect x="715" y="232" width="330" height="34" rx="17" fill="#f3ecfa" stroke="#6a2fa0"/><text x="880" y="254" class="c b pu">🪪 Server / client authentication</text>
-<text x="55" y="290" class="g" font-size="12">Asymmetric crypto (key exchange + certificate signature) sets up the keys; symmetric ciphers do fast bulk encryption.</text>
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#2f855a"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔒 📜 HTTPS, TLS &amp; Certificates</text>
+<text x="30" y="94" class="g" font-size="15.5">Encrypt, verify, and decide where to terminate.</text>
 
-<!-- TLS 1.2 vs 1.3 -->
-<rect x="30" y="348" width="1040" height="408" rx="14" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
-<rect x="45" y="334" width="430" height="30" rx="6" fill="#c62828"/><text x="60" y="355" class="w">SEE THE DIFFERENCE: TLS 1.2 vs TLS 1.3</text>
-<rect x="50" y="372" width="490" height="340" rx="10" fill="#fdecea"/>
-<text x="295" y="394" class="c b rd" font-size="14">TLS 1.2 · 2-RTT handshake</text>
-<rect x="70" y="404" width="90" height="26" rx="7" fill="#fff" stroke="#333"/><text x="115" y="422" class="c b">💻 client</text>
-<rect x="420" y="404" width="100" height="26" rx="7" fill="#fff" stroke="#333"/><text x="470" y="422" class="c b">🖥️ server</text>
-<path d="M115 430V640M470 430V640" stroke="#999" stroke-dasharray="4 4"/>
-<path d="M117 450H466" stroke="#1f4fbf" stroke-width="2" marker-end="url(#ab)"/><text x="292" y="443" class="c m" font-size="11">ClientHello (versions, ciphers)</text>
-<path d="M468 492H119" stroke="#6a2fa0" stroke-width="2" marker-end="url(#ap)"/><text x="292" y="471" class="c m" font-size="11">ServerHello · Certificate</text><text x="292" y="485" class="c m" font-size="11">ServerKeyExchange · ServerHelloDone</text>
-<path d="M117 542H466" stroke="#1f4fbf" stroke-width="2" marker-end="url(#ab)"/><text x="292" y="521" class="c m" font-size="11">ClientKeyExchange</text><text x="292" y="535" class="c m" font-size="11">ChangeCipherSpec · Finished</text>
-<path d="M468 580H119" stroke="#6a2fa0" stroke-width="2" marker-end="url(#ap)"/><text x="292" y="573" class="c m" font-size="11">ChangeCipherSpec · Finished</text>
-<path d="M117 624H466" stroke="#1a8a3a" stroke-width="2.5" marker-end="url(#ag)"/><text x="292" y="617" class="c b gr" font-size="12">🔒 HTTP request (encrypted)</text>
-<path d="M98 450V492M98 542V580" stroke="#c62828" stroke-width="3"/>
-<text x="60" y="476" class="b rd" font-size="11">RTT 1</text><text x="60" y="566" class="b rd" font-size="11">RTT 2</text>
-<text x="295" y="668" class="c b rd">2 round trips before the first request</text>
-<text x="295" y="690" class="c g" font-size="11">(plus 1 RTT for the TCP handshake before this)</text>
-<rect x="560" y="372" width="490" height="340" rx="10" fill="#e3f6f0"/>
-<text x="805" y="394" class="c b gr" font-size="14">TLS 1.3 · 1-RTT handshake</text>
-<rect x="580" y="404" width="90" height="26" rx="7" fill="#fff" stroke="#333"/><text x="625" y="422" class="c b">💻 client</text>
-<rect x="930" y="404" width="100" height="26" rx="7" fill="#fff" stroke="#333"/><text x="980" y="422" class="c b">🖥️ server</text>
-<path d="M625 430V580M980 430V580" stroke="#999" stroke-dasharray="4 4"/>
-<path d="M627 450H976" stroke="#1f4fbf" stroke-width="2" marker-end="url(#ab)"/><text x="802" y="443" class="c m" font-size="11">ClientHello + key_share</text>
-<path d="M978 500H629" stroke="#6a2fa0" stroke-width="2" marker-end="url(#ap)"/><text x="802" y="479" class="c m" font-size="11">ServerHello + key_share</text><text x="802" y="493" class="c m" font-size="11">{Cert · CertVerify · Finished} encrypted</text>
-<path d="M627 552H976" stroke="#1a8a3a" stroke-width="2.5" marker-end="url(#ag)"/><text x="802" y="545" class="c b gr" font-size="12">{Finished} + 🔒 HTTP request</text>
-<path d="M608 450V500" stroke="#1a8a3a" stroke-width="3"/><text x="570" y="480" class="b gr" font-size="11">RTT</text>
-<text x="805" y="608" class="c b gr">1 round trip: saves 1 RTT vs TLS 1.2</text>
-<text x="805" y="640" class="c pu" font-size="12"><tspan class="b">0-RTT</tspan> on resumption: early data rides with ClientHello</text>
-<text x="805" y="662" class="c rd" font-size="11">⚠ early data can be replayed → only idempotent requests (GET),</text>
-<text x="805" y="678" class="c rd" font-size="11">never non-idempotent ones like POST /payments</text>
-<text x="55" y="738" font-size="12">🤝 Both negotiate the <tspan class="b">protocol version</tspan> and <tspan class="b">cipher suite</tspan>, verify the server's <tspan class="b">certificate chain</tspan>, and derive <tspan class="b">symmetric session keys</tspan>.</text>
+<!-- ========== HTTPS ========== -->
+<rect x="30" y="140" width="1540" height="160" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="110" height="30" rx="6" fill="#3b65c4"/><text x="100" y="147" class="c w">HTTPS</text>
+<text x="50" y="188"><tspan class="b">HTTP</tspan> layered over <tspan class="b">TLS</tspan> (Transport Layer Security) → provides:</text>
+<g class="c b" font-size="15">
+<rect x="50" y="206" width="480" height="36" rx="18" fill="#eef3fc"/><text x="290" y="229" class="bl">🙈 Encryption (confidentiality)</text>
+<rect x="560" y="206" width="480" height="36" rx="18" fill="#eef7f1"/><text x="800" y="229" class="gr">🧾 Integrity (tamper detection)</text>
+<rect x="1070" y="206" width="480" height="36" rx="18" fill="#f4f0fb"/><text x="1310" y="229" class="pu">🪪 Server / client authentication</text>
+</g>
+<text x="50" y="276" class="g" font-size="14">Asymmetric crypto (key exchange + certificate signature) sets up the keys; symmetric ciphers do fast bulk encryption.</text>
 
-<!-- CERTIFICATES -->
-<rect x="30" y="800" width="1040" height="280" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
-<rect x="45" y="786" width="250" height="30" rx="6" fill="#6a2fa0"/><text x="60" y="807" class="w">CERTIFICATES &amp; PKI</text>
-<text x="55" y="842">📜 <tspan class="b">X.509 certificates</tspan> bind a domain name (<tspan class="b">SAN</tspan>) to a <tspan class="b">public key</tspan>, signed by a <tspan class="b">Certificate Authority (CA)</tspan></text>
-<text x="55" y="862">up to a trusted <tspan class="b">Root CA</tspan> (via intermediate CAs).</text>
-<rect x="55" y="880" width="230" height="60" rx="10" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2"/><text x="170" y="905" class="c b pu">🏛️ Root CA</text><text x="170" y="925" class="c" font-size="11">in OS / browser trust store</text>
-<rect x="345" y="880" width="230" height="60" rx="10" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2"/><text x="460" y="905" class="c b pu">🏢 Intermediate CA</text><text x="460" y="925" class="c" font-size="11">signed by the Root CA</text>
-<rect x="635" y="880" width="410" height="60" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="840" y="905" class="c b gr">📜 Leaf: www.example.com</text><text x="840" y="925" class="c m" font-size="11">SAN: example.com, www.example.com · public key</text>
-<path d="M288 910H341M578 910H631" stroke="#6a2fa0" stroke-width="2" marker-end="url(#ap)"/>
-<text x="315" y="902" class="c pu" font-size="10">signs</text><text x="605" y="902" class="c pu" font-size="10">signs</text>
-<text x="55" y="976" class="b">✅ Clients validate:</text>
-<rect x="55" y="988" width="140" height="30" rx="15" fill="#fff3e0" stroke="#c26a00"/><text x="125" y="1008" class="c" font-size="12">⏳ expiry</text>
-<rect x="210" y="988" width="210" height="30" rx="15" fill="#fff3e0" stroke="#c26a00"/><text x="315" y="1008" class="c" font-size="12">🌐 domain match (SAN)</text>
-<rect x="435" y="988" width="180" height="30" rx="15" fill="#fff3e0" stroke="#c26a00"/><text x="525" y="1008" class="c" font-size="12">🔗 signature chain</text>
-<rect x="630" y="988" width="250" height="30" rx="15" fill="#fff3e0" stroke="#c26a00"/><text x="755" y="1008" class="c" font-size="12">🚫 revocation (OCSP / CRL)</text>
-<text x="55" y="1052" class="g" font-size="12">💡 Ops tip: automate renewal (ACME / Let's Encrypt, cloud certificate managers); expired certificates are a classic outage.</text>
+<!-- ========== TLS 1.2 vs 1.3 ========== -->
+<rect x="30" y="350" width="1540" height="445" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="336" width="430" height="30" rx="6" fill="#c0504d"/><text x="260" y="357" class="c w">SEE THE DIFFERENCE: TLS 1.2 vs TLS 1.3</text>
+<rect x="50" y="380" width="740" height="360" rx="10" fill="#fbefee"/>
+<rect x="810" y="380" width="740" height="360" rx="10" fill="#eef7f1"/>
+<text x="420" y="406" class="c b rd" font-size="16">TLS 1.2 · 2-RTT handshake</text>
+<text x="1180" y="406" class="c b gr" font-size="16">TLS 1.3 · 1-RTT handshake</text>
+<!-- actor boxes -->
+<g fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="115" y="418" width="110" height="34" rx="8"/><rect x="625" y="418" width="130" height="34" rx="8"/><rect x="875" y="418" width="110" height="34" rx="8"/><rect x="1385" y="418" width="130" height="34" rx="8"/></g>
+<use href="#sb" transform="translate(640,421) scale(.4)"/><use href="#sb" transform="translate(1400,421) scale(.4)"/>
+<g class="b dk" font-size="14"><text x="170" y="440" class="c">💻 client</text><text x="672" y="440">server</text><text x="930" y="440" class="c">💻 client</text><text x="1432" y="440">server</text></g>
+<path d="M170 452V680M690 452V680M930 452V600M1450 452V600" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<!-- TLS 1.2 -->
+<g class="c m" font-size="13">
+<path d="M172 480H686" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/><text x="430" y="472">ClientHello (versions, ciphers)</text>
+<path d="M688 526H174" stroke="#7c5cbf" stroke-width="2" marker-end="url(#au)"/><text x="430" y="504">ServerHello · Certificate</text><text x="430" y="518">ServerKeyExchange · ServerHelloDone</text>
+<path d="M172 580H686" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/><text x="430" y="558">ClientKeyExchange</text><text x="430" y="572">ChangeCipherSpec · Finished</text>
+<path d="M688 620H174" stroke="#7c5cbf" stroke-width="2" marker-end="url(#au)"/><text x="430" y="612">ChangeCipherSpec · Finished</text>
+</g>
+<path d="M172 664H686" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/><text x="430" y="656" class="c b gr" font-size="14">🔒 HTTP request (encrypted)</text>
+<path d="M148 480V526M148 580V620" stroke="#c0504d" stroke-width="3"/>
+<text x="66" y="508" class="b rd" font-size="13">RTT 1</text><text x="66" y="605" class="b rd" font-size="13">RTT 2</text>
+<text x="420" y="708" class="c b rd">2 round trips before the first request</text>
+<text x="420" y="728" class="c g" font-size="13">(plus 1 RTT for the TCP handshake before this)</text>
+<!-- TLS 1.3 -->
+<g class="c m" font-size="13">
+<path d="M932 480H1446" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/><text x="1190" y="472">ClientHello + key_share</text>
+<path d="M1448 532H934" stroke="#7c5cbf" stroke-width="2" marker-end="url(#au)"/><text x="1190" y="510">ServerHello + key_share</text><text x="1190" y="524">{Cert · CertVerify · Finished} encrypted</text>
+</g>
+<path d="M932 586H1446" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/><text x="1190" y="578" class="c b gr" font-size="14">{Finished} + 🔒 HTTP request</text>
+<path d="M908 480V532" stroke="#2f855a" stroke-width="3"/><text x="862" y="511" class="b gr" font-size="13">RTT</text>
+<text x="1180" y="630" class="c b gr">1 round trip: saves 1 RTT vs TLS 1.2</text>
+<text x="1180" y="662" class="c pu" font-size="14"><tspan class="b">0-RTT</tspan> on resumption: early data rides with ClientHello</text>
+<text x="1180" y="690" class="c rd" font-size="13.5">⚠️ early data can be replayed → only idempotent requests (GET),</text>
+<text x="1180" y="710" class="c rd" font-size="13.5">never non-idempotent ones like <tspan class="m">POST /payments</tspan></text>
+<text x="50" y="772" font-size="14.5">🤝 Both negotiate the <tspan class="b">protocol version</tspan> and <tspan class="b">cipher suite</tspan>, verify the server's <tspan class="b">certificate chain</tspan>, and derive <tspan class="b">symmetric session keys</tspan>.</text>
 
-<!-- TERMINATION -->
-<rect x="30" y="1124" width="1040" height="436" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
-<rect x="45" y="1110" width="270" height="30" rx="6" fill="#1a8a3a"/><text x="60" y="1131" class="w">SSL / TLS TERMINATION</text>
-<text x="55" y="1164">✂️ Decrypting incoming TLS traffic at an <tspan class="b">edge proxy, CDN, or load balancer</tspan> so internal traffic either runs over plain HTTP</text>
-<text x="55" y="1184">within a trusted VPC or <tspan class="b">re-encrypts</tspan> (TLS re-encryption / end-to-end TLS) to backend services.</text>
-<text x="55" y="1216" class="b bl" font-size="12">A) Terminate at the edge → plain HTTP inside the VPC</text>
-<rect x="215" y="1228" width="320" height="112" rx="10" fill="none" stroke="#1f4fbf" stroke-dasharray="6 4"/><text x="525" y="1332" class="e bl" font-size="10">VPC (trusted)</text>
-<rect x="60" y="1258" width="90" height="44" rx="8" fill="#e8eefc" stroke="#1f4fbf"/><text x="105" y="1285" class="c b bl">💻 client</text>
-<rect x="235" y="1252" width="110" height="56" rx="8" fill="#fff3e0" stroke="#c26a00"/><text x="290" y="1276" class="c b or">⚖️ LB / edge</text><text x="290" y="1294" class="c" font-size="11">decrypts here</text>
-<rect x="420" y="1258" width="100" height="44" rx="8" fill="#e3f6f0" stroke="#1a8a3a"/><text x="470" y="1285" class="c b gr">⚙️ app</text>
-<path d="M152 1280H231" stroke="#1a8a3a" stroke-width="3" marker-end="url(#ag)"/><text x="191" y="1272" class="c gr" font-size="11">🔒 HTTPS</text>
-<path d="M347 1280H416" stroke="#999" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#ak)"/><text x="381" y="1272" class="c g" font-size="11">HTTP</text>
-<text x="565" y="1216" class="b pu" font-size="12">B) Re-encrypt → end-to-end TLS</text>
-<rect x="570" y="1258" width="90" height="44" rx="8" fill="#e8eefc" stroke="#1f4fbf"/><text x="615" y="1285" class="c b bl">💻 client</text>
-<rect x="745" y="1252" width="110" height="56" rx="8" fill="#fff3e0" stroke="#c26a00"/><text x="800" y="1276" class="c b or">⚖️ LB / edge</text><text x="800" y="1294" class="c" font-size="11">decrypt + inspect</text>
-<rect x="940" y="1258" width="100" height="44" rx="8" fill="#e3f6f0" stroke="#1a8a3a"/><text x="990" y="1285" class="c b gr">⚙️ app</text>
-<path d="M662 1280H741" stroke="#1a8a3a" stroke-width="3" marker-end="url(#ag)"/><text x="701" y="1272" class="c gr" font-size="11">🔒 HTTPS</text>
-<path d="M857 1280H936" stroke="#1a8a3a" stroke-width="3" marker-end="url(#ag)"/><text x="896" y="1272" class="c gr" font-size="11">🔒 TLS again</text>
-<text x="805" y="1330" class="c g" font-size="11">used when policy / compliance wants encryption everywhere</text>
-<rect x="55" y="1364" width="485" height="176" rx="10" fill="#e3f6f0" stroke="#1a8a3a"/>
-<text x="70" y="1390" class="b gr" font-size="14">✔ Benefits</text>
-<text x="70" y="1416" font-size="12">• Offloads expensive crypto / handshake CPU from app servers</text>
-<text x="70" y="1438" font-size="12">• Lets L7 proxies inspect headers / paths (routing, WAF)</text>
-<text x="70" y="1460" font-size="12">• One place to manage and rotate certificates</text>
-<rect x="560" y="1364" width="485" height="176" rx="10" fill="#fdecea" stroke="#c62828"/>
-<text x="575" y="1390" class="b rd" font-size="14">⚠ Trade-offs</text>
-<text x="575" y="1416" font-size="12">• Requires clear trust boundaries inside the network</text>
-<text x="575" y="1438" font-size="12">• Careful handling of client IP / scheme headers:</text>
-<text x="590" y="1458" class="m" font-size="12">X-Forwarded-Proto · X-Forwarded-For</text>
-<text x="575" y="1482" font-size="12">• Apps must trust these only from the proxy (spoofable)</text>
-<text x="575" y="1504" font-size="12">• Compliance (e.g., PCI) may require option B</text>
+<!-- ========== CERTIFICATES ========== -->
+<rect x="30" y="845" width="1540" height="290" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="831" width="240" height="30" rx="6" fill="#7c5cbf"/><text x="165" y="852" class="c w">CERTIFICATES &amp; PKI</text>
+<text x="50" y="893">📜 <tspan class="b">X.509 certificates</tspan> bind a domain name (<tspan class="b">SAN</tspan>) to a <tspan class="b">public key</tspan>, signed by a <tspan class="b">Certificate Authority (CA)</tspan></text>
+<text x="50" y="915">up to a trusted <tspan class="b">Root CA</tspan> (via intermediate CAs).</text>
+<g stroke-width="1.5" stroke-opacity=".55">
+<rect x="50" y="935" width="340" height="64" rx="10" fill="#f4f0fb" stroke="#7c5cbf"/>
+<rect x="470" y="935" width="340" height="64" rx="10" fill="#f4f0fb" stroke="#7c5cbf"/>
+<rect x="890" y="935" width="660" height="64" rx="10" fill="#eef7f1" stroke="#2f855a"/>
+</g>
+<g class="c"><text x="220" y="962" class="b pu">🏛️ Root CA</text><text x="220" y="984" font-size="13">in OS / browser trust store</text>
+<text x="640" y="962" class="b pu">🏢 Intermediate CA</text><text x="640" y="984" font-size="13">signed by the Root CA</text>
+<text x="1220" y="962" class="b gr">📜 Leaf: www.example.com</text><text x="1220" y="984" class="m" font-size="13">SAN: example.com, www.example.com · public key</text></g>
+<path d="M392 967H466M812 967H886" stroke="#7c5cbf" stroke-width="2" marker-end="url(#au)"/>
+<g class="c pu" font-size="12.5"><text x="429" y="959">signs</text><text x="849" y="959">signs</text></g>
+<text x="50" y="1035" class="b">✅ Clients validate:</text>
+<g class="c or" font-size="14">
+<rect x="50" y="1049" width="170" height="32" rx="16" fill="#fdf4e8"/><text x="135" y="1070">⏳ expiry</text>
+<rect x="240" y="1049" width="260" height="32" rx="16" fill="#fdf4e8"/><text x="370" y="1070">🌐 domain match (SAN)</text>
+<rect x="520" y="1049" width="220" height="32" rx="16" fill="#fdf4e8"/><text x="630" y="1070">🔗 signature chain</text>
+<rect x="760" y="1049" width="300" height="32" rx="16" fill="#fdf4e8"/><text x="910" y="1070">🚫 revocation (OCSP / CRL)</text>
+</g>
+<text x="50" y="1112" class="g" font-size="14">💡 Ops tip: automate renewal (ACME / Let's Encrypt, cloud certificate managers); expired certificates are a classic outage.</text>
 
-<text x="550" y="1610" class="c b dk" font-size="18">“TLS is cheap after the handshake: terminate it where you can trust the network behind.”</text>
+<!-- ========== TERMINATION ========== -->
+<rect x="30" y="1185" width="1540" height="485" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1171" width="270" height="30" rx="6" fill="#2f855a"/><text x="180" y="1192" class="c w">SSL / TLS TERMINATION</text>
+<text x="50" y="1233">✂️ Decrypting incoming TLS traffic at an <tspan class="b">edge proxy, CDN, or load balancer</tspan> so internal traffic either runs over plain HTTP</text>
+<text x="50" y="1255">within a trusted VPC or <tspan class="b">re-encrypts</tspan> (TLS re-encryption / end-to-end TLS) to backend services.</text>
+<text x="50" y="1291" class="b bl">A) Terminate at the edge → plain HTTP inside the VPC</text>
+<text x="810" y="1291" class="b pu">B) Re-encrypt → end-to-end TLS</text>
+<!-- A -->
+<rect x="260" y="1305" width="510" height="130" rx="10" fill="none" stroke="#3b65c4" stroke-opacity=".6" stroke-dasharray="6 4"/><text x="760" y="1426" class="e bl" font-size="12.5">VPC (trusted)</text>
+<rect x="60" y="1335" width="120" height="50" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/><text x="120" y="1365" class="c b bl">💻 client</text>
+<rect x="290" y="1325" width="170" height="70" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/><text x="375" y="1355" class="c b or">⚖️ LB / edge</text><text x="375" y="1376" class="c" font-size="13">decrypts here</text>
+<use href="#sg" transform="translate(640,1336) scale(.7)"/><text x="661" y="1406" class="c b gr" font-size="14">app</text>
+<path d="M182 1360H286" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/><text x="234" y="1350" class="c gr" font-size="13">🔒 HTTPS</text>
+<path d="M462 1360H632" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#ag)"/><text x="547" y="1350" class="c g" font-size="13">HTTP</text>
+<!-- B -->
+<rect x="820" y="1335" width="120" height="50" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/><text x="880" y="1365" class="c b bl">💻 client</text>
+<rect x="1050" y="1325" width="170" height="70" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/><text x="1135" y="1355" class="c b or">⚖️ LB / edge</text><text x="1135" y="1376" class="c" font-size="13">decrypt + inspect</text>
+<use href="#sg" transform="translate(1400,1336) scale(.7)"/><text x="1421" y="1406" class="c b gr" font-size="14">app</text>
+<path d="M942 1360H1046" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/><text x="994" y="1350" class="c gr" font-size="13">🔒 HTTPS</text>
+<path d="M1222 1360H1392" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/><text x="1307" y="1350" class="c gr" font-size="13">🔒 TLS again</text>
+<text x="1180" y="1426" class="c g" font-size="13">used when policy / compliance wants encryption everywhere</text>
+<!-- benefits / trade-offs -->
+<rect x="50" y="1455" width="740" height="190" rx="10" fill="#eef7f1"/>
+<text x="70" y="1485" class="b gr" font-size="16">✅ Benefits</text>
+<g font-size="14.5"><text x="70" y="1513">• Offloads expensive crypto / handshake CPU from app servers</text>
+<text x="70" y="1539">• Lets L7 proxies inspect headers / paths (routing, WAF)</text>
+<text x="70" y="1565">• One place to manage and rotate certificates</text></g>
+<rect x="810" y="1455" width="740" height="190" rx="10" fill="#fbefee"/>
+<text x="830" y="1485" class="b rd" font-size="16">⚠️ Trade-offs</text>
+<g font-size="14.5"><text x="830" y="1513">• Requires clear trust boundaries inside the network</text>
+<text x="830" y="1539">• Careful handling of client IP / scheme headers:</text>
+<text x="848" y="1561" class="m b" font-size="13.5">X-Forwarded-Proto · X-Forwarded-For</text>
+<text x="830" y="1589">• Apps must trust these only from the proxy (spoofable)</text>
+<text x="830" y="1615">• Compliance (e.g., PCI) may require option B</text></g>
+
+<text x="800" y="1730" class="c dk" font-size="18" font-weight="600">“TLS is cheap after the handshake: terminate it where you can trust the network behind.”</text>
 </svg>

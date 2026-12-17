@@ -1,168 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1860" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
-<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}.m{font-family:Consolas,'Courier New',monospace}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1990" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
-<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a8a3a"/></marker>
-<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c26a00"/></marker>
-<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6a2fa0"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<g id="dbg"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#2f855a" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#2f855a" stroke-opacity=".5" stroke-width="1.5"/></g>
 </defs>
-<rect width="1100" height="1860" fill="#fbfaf6"/>
+<rect width="1600" height="1990" fill="#f6f7f9"/>
 
-<!-- TITLE -->
-<text x="40" y="82" font-size="44">🌍</text>
-<text x="1000" y="82" font-size="44">🔒</text>
-<text x="550" y="70" class="c b" font-size="40"><tspan class="or">PUBLIC IP</tspan><tspan class="dk" font-size="28"> vs </tspan><tspan class="bl">PRIVATE IP</tspan></text>
-<text x="550" y="110" class="c dk" font-size="20">…and the VPC that holds them</text>
-<path d="M330 126 Q550 136 770 124" stroke="#1f4fbf" stroke-width="3" fill="none"/>
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🌍 🔒 <tspan class="or">Public IP</tspan> <tspan class="g" font-weight="400">vs</tspan> <tspan class="bl">Private IP</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">…and the VPC that holds them</text>
 
-<!-- PUBLIC -->
-<rect x="30" y="170" width="510" height="300" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
-<rect x="45" y="156" width="200" height="30" rx="6" fill="#c26a00"/><text x="145" y="177" class="c w">🌍 PUBLIC IP</text>
-<text x="50" y="208" class="b or" font-size="16">Globally routable on the public internet</text>
-<text x="50" y="232">→ Required for direct internet reachability</text>
-<text x="50" y="262">e.g. <tspan class="m b" font-size="18">203.0.113.7</tspan></text>
-<g class="c">
-<rect x="50" y="276" width="200" height="26" rx="13" fill="#fff3e0" stroke="#c26a00"/><text x="150" y="294">⚖️ public load balancers</text>
-<rect x="260" y="276" width="215" height="26" rx="13" fill="#fff3e0" stroke="#c26a00"/><text x="367" y="294">🚪 bastion / edge endpoints</text>
+<!-- ========== PUBLIC ========== -->
+<rect x="30" y="140" width="760" height="320" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="170" height="30" rx="6" fill="#b8741f"/><text x="130" y="147" class="c w">🌍 PUBLIC IP</text>
+<text x="50" y="184" class="b or" font-size="16">Globally routable on the public internet</text>
+<text x="50" y="208">→ Required for direct internet reachability</text>
+<text x="50" y="240">e.g. <tspan class="m b" font-size="18">203.0.113.7</tspan></text>
+<g class="c or" font-size="14">
+<rect x="50" y="254" width="220" height="28" rx="14" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".55"/><text x="160" y="273">⚖️ public load balancers</text>
+<rect x="280" y="254" width="240" height="28" rx="14" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".55"/><text x="400" y="273">🚪 bastion / edge endpoints</text>
 </g>
-<rect x="50" y="322" width="470" height="132" rx="10" fill="#fff3e0"/>
-<text x="65" y="346" class="b gr">✅ Reachable from anywhere</text>
-<text x="65" y="372" class="b rd">⚠️ Exposed: every public IP is attack surface</text>
-<text x="89" y="394">→ keep as few as possible, only at the edge</text>
-<text x="65" y="420" class="b rd">⚠️ Public IPv4 is scarce</text>
-<text x="89" y="442">→ that's why private ranges + NAT exist</text>
+<rect x="50" y="296" width="720" height="144" rx="10" fill="#fdf4e8"/>
+<text x="70" y="322" class="b gr">✅ Reachable from anywhere</text>
+<text x="70" y="350" class="b rd">⚠️ Exposed: every public IP is attack surface</text>
+<text x="96" y="372">→ keep as few as possible, only at the edge</text>
+<text x="70" y="400" class="b rd">⚠️ Public IPv4 is scarce</text>
+<text x="96" y="422">→ that's why private ranges + NAT exist</text>
 
-<!-- PRIVATE -->
-<rect x="560" y="170" width="510" height="300" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="575" y="156" width="210" height="30" rx="6" fill="#1f4fbf"/><text x="680" y="177" class="c w">🔒 PRIVATE IP</text>
-<text x="580" y="208" class="b bl" font-size="16">Routable only within private / internal networks</text>
-<text x="580" y="232">→ internal service-to-service traffic:</text>
-<g class="c">
-<rect x="580" y="244" width="115" height="26" rx="13" fill="#e8eefc" stroke="#1f4fbf"/><text x="637" y="262">🗄️ databases</text>
-<rect x="705" y="244" width="90" height="26" rx="13" fill="#e8eefc" stroke="#1f4fbf"/><text x="750" y="262">⚡ caches</text>
-<rect x="805" y="244" width="165" height="26" rx="13" fill="#e8eefc" stroke="#1f4fbf"/><text x="887" y="262">📨 internal brokers</text>
+<!-- ========== PRIVATE ========== -->
+<rect x="810" y="140" width="760" height="320" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="180" height="30" rx="6" fill="#3b65c4"/><text x="915" y="147" class="c w">🔒 PRIVATE IP</text>
+<text x="830" y="184" class="b bl" font-size="16">Routable only within private / internal networks</text>
+<text x="830" y="208">→ internal service-to-service traffic:</text>
+<g class="c bl" font-size="14">
+<rect x="830" y="220" width="130" height="28" rx="14" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".55"/><text x="895" y="239">🗄️ databases</text>
+<rect x="970" y="220" width="100" height="28" rx="14" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".55"/><text x="1020" y="239">⚡ caches</text>
+<rect x="1080" y="220" width="180" height="28" rx="14" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".55"/><text x="1170" y="239">📨 internal brokers</text>
 </g>
-<rect x="580" y="284" width="470" height="170" rx="10" fill="#e8eefc"/>
-<text x="595" y="308" class="b bl">📜 RFC 1918 private ranges</text>
-<g class="m" font-size="14">
-<text x="595" y="336" class="b">10.0.0.0/8</text><text x="790" y="336">→ 16,777,216 IPs</text>
-<text x="595" y="362" class="b">172.16.0.0/12</text><text x="790" y="362">→ 1,048,576 IPs</text>
-<text x="595" y="388" class="b">192.168.0.0/16</text><text x="790" y="388">→ 65,536 IPs</text>
+<rect x="830" y="262" width="720" height="178" rx="10" fill="#eef3fc"/>
+<text x="850" y="288" class="b bl">📜 RFC 1918 private ranges</text>
+<g class="m" font-size="15">
+<text x="850" y="318" class="b">10.0.0.0/8</text><text x="1080" y="318">→ 16,777,216 IPs</text>
+<text x="850" y="344" class="b">172.16.0.0/12</text><text x="1080" y="344">→ 1,048,576 IPs</text>
+<text x="850" y="370" class="b">192.168.0.0/16</text><text x="1080" y="370">→ 65,536 IPs</text>
 </g>
-<text x="595" y="416" class="g" font-size="12">Every company / VPC reuses these ranges → not unique,</text>
-<text x="595" y="436" class="g" font-size="12">so the internet never routes them.</text>
+<text x="850" y="404" class="g" font-size="13.5">Every company / VPC reuses these ranges → not unique,</text>
+<text x="850" y="424" class="g" font-size="13.5">so the internet never routes them.</text>
 
-<!-- VPC DIAGRAM -->
-<rect x="30" y="520" width="1040" height="600" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
-<rect x="45" y="506" width="280" height="30" rx="6" fill="#222"/><text x="185" y="527" class="c w">SEE IT: INSIDE A VPC</text>
-<text x="50" y="558"><tspan class="b pu">VPC (Virtual Private Cloud)</tspan> = an isolated virtual network in a cloud provider where you define</text>
-<text x="50" y="578">your own IP address space (CIDR), subnets, route tables, and security boundaries.</text>
-
-<rect x="50" y="690" width="110" height="80" rx="10" fill="#f7f7f7" stroke="#777" stroke-width="2"/>
-<text x="105" y="722" class="c" font-size="24">🌐</text><text x="105" y="744" class="c b dk">Internet</text><text x="105" y="761" class="c g" font-size="11">👤 users</text>
-<rect x="178" y="700" width="84" height="60" rx="8" fill="#fff3e0" stroke="#c26a00" stroke-width="2.5"/>
-<text x="220" y="724" class="c b or">🚪 IGW</text><text x="220" y="740" class="c g" font-size="10">internet</text><text x="220" y="752" class="c g" font-size="10">gateway</text>
-
-<rect x="280" y="600" width="770" height="400" rx="14" fill="#faf7fd" stroke="#6a2fa0" stroke-width="2.5" stroke-dasharray="8 5"/>
-<text x="295" y="624" class="b pu" font-size="14">☁️ VPC  <tspan class="m">10.0.0.0/16</tspan></text>
-
-<!-- public subnet -->
-<rect x="292" y="636" width="240" height="264" rx="10" fill="#fffaf2" stroke="#c26a00" stroke-width="2"/>
-<text x="412" y="658" class="c b or">🌍 Public subnet</text><text x="412" y="676" class="c m" font-size="12">10.0.1.0/24</text>
-<rect x="302" y="688" width="220" height="30" rx="6" fill="#fff" stroke="#bbb"/><text x="412" y="707" class="c m" font-size="11">route: 0.0.0.0/0 → IGW</text>
-<g class="c" font-size="12">
-<rect x="307" y="730" width="210" height="40" rx="8" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="412" y="755">⚖️ Public load balancer</text>
-<rect x="307" y="782" width="210" height="40" rx="8" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="412" y="807">🔁 NAT gateway</text>
-<rect x="307" y="834" width="210" height="40" rx="8" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="412" y="859">🚪 Bastion host</text>
-</g>
-<!-- app subnet -->
-<rect x="544" y="636" width="240" height="264" rx="10" fill="#f5f8ff" stroke="#1f4fbf" stroke-width="2"/>
-<text x="664" y="658" class="c b bl">🔒 Private app subnet</text><text x="664" y="676" class="c m" font-size="12">10.0.2.0/24</text>
-<rect x="554" y="688" width="220" height="30" rx="6" fill="#fff" stroke="#bbb"/><text x="664" y="707" class="c m" font-size="11">route: 0.0.0.0/0 → NAT GW</text>
-<g class="c" font-size="12">
-<rect x="559" y="730" width="210" height="40" rx="8" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/><text x="664" y="755">🖥️ app-1  <tspan class="m">10.0.2.11</tspan></text>
-<rect x="559" y="782" width="210" height="40" rx="8" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/><text x="664" y="807">🖥️ app-2  <tspan class="m">10.0.2.12</tspan></text>
-</g>
-<text x="664" y="866" class="c g" font-size="11">no public IPs here</text>
-<!-- data subnet -->
-<rect x="796" y="636" width="240" height="264" rx="10" fill="#f3fbf6" stroke="#1a8a3a" stroke-width="2"/>
-<text x="916" y="658" class="c b gr">🗄️ Isolated data subnet</text><text x="916" y="676" class="c m" font-size="12">10.0.3.0/24</text>
-<rect x="806" y="688" width="220" height="30" rx="6" fill="#fff" stroke="#bbb"/><text x="916" y="707" class="c m" font-size="11">route: local only</text>
-<g class="c" font-size="12">
-<rect x="811" y="730" width="210" height="40" rx="8" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="916" y="755">🗄️ Postgres</text>
-<rect x="811" y="782" width="210" height="40" rx="8" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="916" y="807">⚡ Redis cache</text>
-<rect x="811" y="834" width="210" height="40" rx="8" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/><text x="916" y="859">📨 Kafka broker</text>
-</g>
-
-<!-- inbound arrows -->
-<g stroke="#1a8a3a" stroke-width="2.5" marker-end="url(#ag)">
-<line x1="160" y1="715" x2="176" y2="715"/>
-<line x1="262" y1="722" x2="304" y2="746"/>
-<line x1="517" y1="750" x2="556" y2="750"/>
-<line x1="769" y1="750" x2="808" y2="750"/>
-</g>
-<!-- outbound arrows -->
-<g stroke="#c26a00" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ao)">
-<line x1="559" y1="802" x2="520" y2="802"/>
-<line x1="307" y1="800" x2="264" y2="754"/>
-<line x1="178" y1="745" x2="162" y2="745"/>
-</g>
+<!-- ========== VPC DIAGRAM ========== -->
+<rect x="30" y="510" width="1540" height="640" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="496" width="250" height="30" rx="6" fill="#475569"/><text x="170" y="517" class="c w">SEE IT: INSIDE A VPC</text>
+<text x="50" y="560"><tspan class="b pu">VPC (Virtual Private Cloud)</tspan> = an isolated virtual network in a cloud provider where you define your own IP address space (CIDR), subnets, route tables, and security boundaries.</text>
+<!-- internet + IGW -->
+<rect x="50" y="730" width="150" height="120" rx="10" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="125" y="772" class="c" font-size="26">🌐</text><text x="125" y="802" class="c b dk">Internet</text><text x="125" y="826" class="c g" font-size="13">👤 users</text>
+<rect x="240" y="736" width="120" height="96" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6" stroke-width="2"/>
+<text x="300" y="776" class="c b or">🚪 IGW</text><text x="300" y="798" class="c g" font-size="12.5">internet</text><text x="300" y="814" class="c g" font-size="12.5">gateway</text>
+<!-- VPC -->
+<rect x="420" y="596" width="1130" height="414" rx="14" fill="#faf8fd" stroke="#7c5cbf" stroke-opacity=".6" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="438" y="622" class="b pu">☁️ VPC  <tspan class="m">10.0.0.0/16</tspan></text>
+<!-- subnets -->
+<rect x="436" y="636" width="358" height="324" rx="10" fill="#fffaf3" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="806" y="636" width="358" height="324" rx="10" fill="#f7f9fe" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1176" y="636" width="358" height="324" rx="10" fill="#f5fbf7" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<g class="c b"><text x="615" y="662" class="or">🌍 Public subnet</text><text x="985" y="662" class="bl">🔒 Private app subnet</text><text x="1355" y="662" class="gr">🗄️ Isolated data subnet</text></g>
+<g class="c m" font-size="13.5"><text x="615" y="684">10.0.1.0/24</text><text x="985" y="684">10.0.2.0/24</text><text x="1355" y="684">10.0.3.0/24</text></g>
+<g fill="#fff" stroke="#cbd5e1"><rect x="452" y="696" width="326" height="32" rx="6"/><rect x="822" y="696" width="326" height="32" rx="6"/><rect x="1192" y="696" width="326" height="32" rx="6"/></g>
+<g class="c m g" font-size="13"><text x="615" y="717">route: 0.0.0.0/0 → IGW</text><text x="985" y="717">route: 0.0.0.0/0 → NAT GW</text><text x="1355" y="717">route: local only</text></g>
+<!-- public subnet items -->
+<g fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6" stroke-width="1.5"><rect x="456" y="744" width="318" height="56" rx="8"/><rect x="456" y="814" width="318" height="56" rx="8"/><rect x="456" y="884" width="318" height="56" rx="8"/></g>
+<g class="c"><text x="615" y="778">⚖️ Public load balancer</text><text x="615" y="848">🔁 NAT gateway</text><text x="615" y="918">🚪 Bastion host</text></g>
+<!-- app subnet items -->
+<g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.5"><rect x="826" y="744" width="318" height="56" rx="8"/><rect x="826" y="814" width="318" height="56" rx="8"/></g>
+<use href="#sb" transform="translate(846,756) scale(.45)"/><use href="#sb" transform="translate(846,826) scale(.45)"/>
+<text x="1000" y="778" class="c">app-1  <tspan class="m">10.0.2.11</tspan></text>
+<text x="1000" y="848" class="c">app-2  <tspan class="m">10.0.2.12</tspan></text>
+<text x="826" y="944" class="g" font-size="13">no public IPs here</text>
+<!-- data subnet items -->
+<g fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"><rect x="1196" y="744" width="318" height="56" rx="8"/><rect x="1196" y="814" width="318" height="56" rx="8"/><rect x="1196" y="884" width="318" height="56" rx="8"/></g>
+<use href="#dbg" transform="translate(1222,757) scale(.42)"/>
+<rect x="1214" y="899" width="48" height="26" rx="4" fill="#fff" stroke="#2f855a" stroke-width="1.5"/>
+<g fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6"><rect x="1219" y="904" width="10" height="16" rx="2"/><rect x="1233" y="904" width="10" height="16" rx="2"/><rect x="1247" y="904" width="10" height="16" rx="2"/></g>
+<g class="c"><text x="1370" y="778">Postgres</text><text x="1355" y="848">⚡ Redis cache</text><text x="1370" y="918">Kafka broker</text></g>
+<!-- inbound -->
+<g stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"><path d="M200 764H236"/><path d="M362 764L452 768"/><path d="M776 772H822"/><path d="M1146 772H1192"/></g>
+<!-- outbound -->
+<g stroke="#b8741f" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ao)"><path d="M824 842H778"/><path d="M454 842L364 812"/><path d="M240 804H204"/></g>
 <!-- endpoint -->
-<line x1="664" y1="822" x2="664" y2="980" stroke="#6a2fa0" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ap)"/>
-<rect x="599" y="984" width="130" height="32" rx="8" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2.5"/><text x="664" y="1005" class="c b pu" font-size="12">🔌 VPC endpoint</text>
-<line x1="664" y1="1016" x2="664" y2="1044" stroke="#6a2fa0" stroke-width="2.5" marker-end="url(#ap)"/>
-<rect x="564" y="1048" width="200" height="54" rx="10" fill="#fff" stroke="#6a2fa0" stroke-width="2"/>
-<text x="664" y="1070" class="c b pu">☁️ Cloud services</text><text x="664" y="1090" class="c g" font-size="11">e.g. S3, queues (PrivateLink)</text>
-<text x="785" y="1068" font-size="12">private access to cloud services,</text>
-<text x="785" y="1088" font-size="12">without the public internet</text>
+<path d="M985 872V988" stroke="#7c5cbf" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#au)"/>
+<rect x="905" y="994" width="160" height="36" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="2"/><text x="985" y="1017" class="c b pu" font-size="14">🔌 VPC endpoint</text>
+<path d="M985 1030V1054" stroke="#7c5cbf" stroke-width="2.5" marker-end="url(#au)"/>
+<rect x="865" y="1060" width="240" height="64" rx="10" fill="#fff" stroke="#7c5cbf" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="985" y="1086" class="c b pu">☁️ Cloud services</text><text x="985" y="1108" class="c g" font-size="13">e.g. S3, queues (PrivateLink)</text>
+<text x="1130" y="1086">private access to cloud services,</text>
+<text x="1130" y="1108">without the public internet</text>
 <!-- legend -->
-<line x1="60" y1="1046" x2="100" y2="1046" stroke="#1a8a3a" stroke-width="2.5"/><text x="110" y="1050" font-size="12">inbound request</text>
-<line x1="60" y1="1072" x2="100" y2="1072" stroke="#c26a00" stroke-width="2.5" stroke-dasharray="6 4"/><text x="110" y="1076" font-size="12">outbound to internet (via NAT)</text>
-<line x1="60" y1="1098" x2="100" y2="1098" stroke="#6a2fa0" stroke-width="2.5" stroke-dasharray="6 4"/><text x="110" y="1102" font-size="12">private path to cloud services</text>
+<rect x="50" y="1032" width="340" height="96" rx="8" fill="#f8fafc"/>
+<path d="M66 1056H106" stroke="#2f855a" stroke-width="2.5"/><text x="118" y="1061" font-size="14">inbound request</text>
+<path d="M66 1080H106" stroke="#b8741f" stroke-width="2.5" stroke-dasharray="6 4"/><text x="118" y="1085" font-size="14">outbound to internet (via NAT)</text>
+<path d="M66 1104H106" stroke="#7c5cbf" stroke-width="2.5" stroke-dasharray="6 4"/><text x="118" y="1109" font-size="14">private path to cloud services</text>
 
-<!-- SUBNET TABLE -->
-<rect x="30" y="1170" width="1040" height="275" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="45" y="1156" width="310" height="30" rx="6" fill="#1f4fbf"/><text x="200" y="1177" class="c w">PUBLIC vs PRIVATE SUBNET</text>
-<rect x="50" y="1188" width="1000" height="34" fill="#e8eefc"/>
-<g class="b" font-size="12.5"><text x="60" y="1210" class="dk">Trait</text><text x="300" y="1210" class="or">🌍 Public subnet</text><text x="680" y="1210" class="bl">🔒 Private subnet</text></g>
-<g stroke="#e5e5e5"><line x1="50" y1="1256" x2="1050" y2="1256"/><line x1="50" y1="1290" x2="1050" y2="1290"/><line x1="50" y1="1324" x2="1050" y2="1324"/><line x1="50" y1="1358" x2="1050" y2="1358"/><line x1="50" y1="1392" x2="1050" y2="1392"/><line x1="50" y1="1426" x2="1050" y2="1426"/>
-<line x1="290" y1="1188" x2="290" y2="1426"/><line x1="670" y1="1188" x2="670" y2="1426"/></g>
-<g font-size="12.5">
-<text x="60" y="1244" class="b dk">Default route</text><text x="300" y="1244" class="m" font-size="12">0.0.0.0/0 → Internet Gateway</text><text x="680" y="1244" class="m" font-size="12">0.0.0.0/0 → NAT gateway (or none)</text>
-<text x="60" y="1278" class="b dk">Instance IPs</text><text x="300" y="1278">public + private</text><text x="680" y="1278">private only</text>
-<text x="60" y="1312" class="b dk">Inbound from internet</text><text x="300" y="1312">✅ yes (if security rules allow)</text><text x="680" y="1312">❌ no direct path</text>
-<text x="60" y="1346" class="b dk">Outbound to internet</text><text x="300" y="1346">direct via IGW</text><text x="680" y="1346">via NAT gateway</text>
-<text x="60" y="1380" class="b dk">Cloud services</text><text x="300" y="1380">via internet or endpoint</text><text x="680" y="1380">VPC endpoints / PrivateLink</text>
-<text x="60" y="1414" class="b dk">Typical residents</text><text x="300" y="1414">public LBs, NAT GW, bastion</text><text x="680" y="1414">app servers, DBs, caches, brokers</text>
-</g>
+<!-- ========== SUBNET TABLE ========== -->
+<rect x="30" y="1200" width="1540" height="326" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1186" width="290" height="30" rx="6" fill="#3b65c4"/><text x="190" y="1207" class="c w">PUBLIC vs PRIVATE SUBNET</text>
+<rect x="50" y="1226" width="1500" height="40" rx="6" fill="#eef3fc"/>
+<g class="b"><text x="70" y="1252" class="dk">Trait</text><text x="440" y="1252" class="or">🌍 Public subnet</text><text x="980" y="1252" class="bl">🔒 Private subnet</text></g>
+<path d="M50 1306H1550M50 1346H1550M50 1386H1550M50 1426H1550M50 1466H1550M420 1226V1506M960 1226V1506" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="b dk"><text x="70" y="1292">Default route</text><text x="70" y="1332">Instance IPs</text><text x="70" y="1372">Inbound from internet</text><text x="70" y="1412">Outbound to internet</text><text x="70" y="1452">Cloud services</text><text x="70" y="1492">Typical residents</text></g>
+<text x="440" y="1292" class="m" font-size="14">0.0.0.0/0 → Internet Gateway</text><text x="980" y="1292" class="m" font-size="14">0.0.0.0/0 → NAT gateway (or none)</text>
+<text x="440" y="1332">public + private</text><text x="980" y="1332">private only</text>
+<text x="440" y="1372">✅ yes (if security rules allow)</text><text x="980" y="1372">❌ no direct path</text>
+<text x="440" y="1412">direct via IGW</text><text x="980" y="1412">via NAT gateway</text>
+<text x="440" y="1452">via internet or endpoint</text><text x="980" y="1452">VPC endpoints / PrivateLink</text>
+<text x="440" y="1492">public LBs, NAT GW, bastion</text><text x="980" y="1492">app servers, DBs, caches, brokers</text>
 
-<!-- SECURITY -->
-<rect x="30" y="1495" width="1040" height="280" rx="14" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
-<rect x="45" y="1481" width="370" height="30" rx="6" fill="#c62828"/><text x="230" y="1502" class="c w">🛡️ SECURITY &amp; TRAFFIC CONTROL</text>
-<rect x="50" y="1516" width="480" height="134" rx="10" fill="#e8eefc"/>
-<text x="65" y="1540" class="b bl" font-size="15">🛡️ Security groups</text>
-<text x="65" y="1563">• <tspan class="b">Stateful</tspan>: return traffic is auto-allowed</text>
-<text x="65" y="1585">• Instance / ENI-level rules</text>
-<text x="65" y="1607">• Allow rules only (AWS)</text>
-<text x="65" y="1629">• Can reference other SGs as the source</text>
-<rect x="570" y="1516" width="480" height="134" rx="10" fill="#fff3e0"/>
-<text x="585" y="1540" class="b or" font-size="15">🚧 Network ACLs</text>
-<text x="585" y="1563">• <tspan class="b">Stateless</tspan>: must allow return traffic explicitly</text>
-<text x="585" y="1585">• Subnet-level rules</text>
-<text x="585" y="1607">• Allow + deny, evaluated in rule order</text>
-<text x="585" y="1629">• Good for coarse blocks (e.g. a bad IP range)</text>
+<!-- ========== SECURITY ========== -->
+<rect x="30" y="1576" width="1540" height="310" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1562" width="340" height="30" rx="6" fill="#c0504d"/><text x="215" y="1583" class="c w">🛡️ SECURITY &amp; TRAFFIC CONTROL</text>
+<rect x="50" y="1602" width="740" height="150" rx="12" fill="#eef3fc"/>
+<text x="70" y="1630" class="b bl" font-size="16">🛡️ Security groups</text>
+<text x="70" y="1656">• <tspan class="b">Stateful</tspan>: return traffic is auto-allowed</text>
+<text x="70" y="1680">• Instance / ENI-level rules</text>
+<text x="70" y="1704">• Allow rules only (AWS)</text>
+<text x="70" y="1728">• Can reference other SGs as the source</text>
+<rect x="810" y="1602" width="740" height="150" rx="12" fill="#fdf4e8"/>
+<text x="830" y="1630" class="b or" font-size="16">🚧 Network ACLs</text>
+<text x="830" y="1656">• <tspan class="b">Stateless</tspan>: must allow return traffic explicitly</text>
+<text x="830" y="1680">• Subnet-level rules</text>
+<text x="830" y="1704">• Allow + deny, evaluated in rule order</text>
+<text x="830" y="1728">• Good for coarse blocks (e.g. a bad IP range)</text>
+<g stroke-opacity=".6" stroke-width="1.5" fill="#fff"><rect x="50" y="1776" width="440" height="64" rx="10" stroke="#b8741f"/><rect x="580" y="1776" width="440" height="64" rx="10" stroke="#3b65c4"/><rect x="1110" y="1776" width="440" height="64" rx="10" stroke="#2f855a"/></g>
+<g class="c"><text x="270" y="1802" class="b or">⚖️ Public ingress · ALB-SG</text><text x="270" y="1826" class="m" font-size="14">443 from 0.0.0.0/0</text>
+<text x="800" y="1802" class="b bl">🖥️ Private app tier · App-SG</text><text x="800" y="1826" class="m" font-size="14">8080 from ALB-SG only</text>
+<text x="1330" y="1802" class="b gr">🗄️ Isolated data tier · DB-SG</text><text x="1330" y="1826" class="m" font-size="14">5432 from App-SG only</text></g>
+<g stroke="#94a3b8" stroke-width="2.5" marker-end="url(#ag)"><path d="M494 1808H574"/><path d="M1024 1808H1104"/></g>
+<text x="800" y="1866" class="c g" font-size="13">illustrative ports &amp; rules: each tier only accepts traffic from the tier in front of it</text>
 
-<g class="c">
-<rect x="50" y="1670" width="300" height="58" rx="10" fill="#fff" stroke="#c26a00" stroke-width="2"/>
-<text x="200" y="1693" class="b or">⚖️ Public ingress · ALB-SG</text><text x="200" y="1715" class="m" font-size="12">443 from 0.0.0.0/0</text>
-<rect x="400" y="1670" width="300" height="58" rx="10" fill="#fff" stroke="#1f4fbf" stroke-width="2"/>
-<text x="550" y="1693" class="b bl">🖥️ Private app tier · App-SG</text><text x="550" y="1715" class="m" font-size="12">8080 from ALB-SG only</text>
-<rect x="750" y="1670" width="300" height="58" rx="10" fill="#fff" stroke="#1a8a3a" stroke-width="2"/>
-<text x="900" y="1693" class="b gr">🗄️ Isolated data tier · DB-SG</text><text x="900" y="1715" class="m" font-size="12">5432 from App-SG only</text>
-</g>
-<line x1="352" y1="1699" x2="396" y2="1699" stroke="#222" stroke-width="2.5" marker-end="url(#ak)"/>
-<line x1="702" y1="1699" x2="746" y2="1699" stroke="#222" stroke-width="2.5" marker-end="url(#ak)"/>
-<text x="550" y="1756" class="c g" font-size="11">illustrative ports &amp; rules: each tier only accepts traffic from the tier in front of it</text>
-
-<text x="550" y="1822" class="c b dk" font-size="18">"Public at the edge, private everywhere else, least privilege between tiers."</text>
+<text x="800" y="1950" class="c dk" font-size="18" font-weight="600">“Public at the edge, private everywhere else, least privilege between tiers.”</text>
 </svg>

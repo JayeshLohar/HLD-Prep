@@ -1,98 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1710" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
-<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}</style>
-<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker></defs>
-<rect width="1100" height="1710" fill="#fbfaf6"/>
-<text x="40" y="85" font-size="44">👥</text>
-<text x="1000" y="85" font-size="44">⚡</text>
-<text x="550" y="66" class="c b" font-size="42"><tspan class="bl">DAU / MAU</tspan><tspan class="dk"> → </tspan><tspan class="gr">QPS</tspan></text>
-<text x="550" y="108" class="c b rd" font-size="30">&amp; PEAK QPS</text>
-<text x="550" y="140" class="c dk" font-size="16">Back-of-the-envelope traffic estimation</text>
-<path d="M390 152 Q550 162 710 150" stroke="#1f4fbf" stroke-width="3" fill="none"/>
-<rect x="30" y="205" width="510" height="175" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="45" y="191" width="200" height="30" rx="6" fill="#1f4fbf"/><text x="145" y="212" class="c w">👥 DAU &amp; MAU</text>
-<text x="50" y="245" class="b bl" font-size="14">Daily Active Users &amp; Monthly Active Users</text>
-<text x="50" y="268">→ establishes active user base and stickiness</text>
-<text x="50" y="288">(DAU / MAU ratio).</text>
-<rect x="50" y="302" width="470" height="62" rx="10" fill="#e8eefc"/>
-<text x="285" y="326" class="c b bl" font-size="15">Stickiness = DAU ÷ MAU</text>
-<text x="285" y="350" class="c" font-size="12">e.g., 3M DAU ÷ 10M MAU = 30% (illustrative)</text>
-<rect x="560" y="205" width="510" height="175" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
-<rect x="575" y="191" width="240" height="30" rx="6" fill="#6a2fa0"/><text x="695" y="212" class="c w">⏱️ SECONDS PER DAY</text>
-<text x="815" y="262" class="c b pu" font-size="24">24 × 60 × 60 = 86,400 s</text>
-<text x="815" y="292" class="c">≈ <tspan class="b pu">10⁵ s</tspan> for quick back-of-the-envelope math</text>
-<rect x="580" y="310" width="470" height="54" rx="10" fill="#f3ecfa"/>
-<text x="815" y="333" class="c" font-size="12">Dividing by 10⁵ instead of 86,400 gives ~14% lower QPS</text>
-<text x="815" y="352" class="c" font-size="12">→ fine for estimates; just say which one you used</text>
-<rect x="30" y="425" width="1040" height="190" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
-<rect x="45" y="411" width="300" height="30" rx="6" fill="#222"/><text x="195" y="432" class="c w">FROM USERS TO PEAK QPS</text>
-<rect x="50" y="455" width="190" height="100" rx="12" fill="#e8eefc" stroke="#1f4fbf" stroke-width="2"/>
-<text x="145" y="482" class="c b bl">👥 DAU</text><text x="145" y="517" class="c b bl" font-size="26">10M</text><text x="145" y="540" class="c g" font-size="11">active users / day</text>
-<line x1="242" y1="505" x2="316" y2="505" stroke="#222" stroke-width="2.5" marker-end="url(#ak)"/>
-<text x="279" y="495" class="c b dk" font-size="12">× 5 reads</text>
-<rect x="320" y="455" width="190" height="100" rx="12" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2"/>
-<text x="415" y="482" class="c b pu">📅 Reads / day</text><text x="415" y="517" class="c b pu" font-size="26">50M</text><text x="415" y="540" class="c g" font-size="11">requests / day</text>
-<line x1="512" y1="505" x2="586" y2="505" stroke="#222" stroke-width="2.5" marker-end="url(#ak)"/>
-<text x="549" y="495" class="c b dk" font-size="12">÷ 86,400</text>
-<rect x="590" y="455" width="190" height="100" rx="12" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="2"/>
-<text x="685" y="482" class="c b gr">⚖️ Avg Read QPS</text><text x="685" y="517" class="c b gr" font-size="26">~579</text><text x="685" y="540" class="c g" font-size="11">requests / sec</text>
-<line x1="782" y1="505" x2="856" y2="505" stroke="#222" stroke-width="2.5" marker-end="url(#ak)"/>
-<text x="819" y="495" class="c b dk" font-size="12">× 3 peak</text>
-<rect x="860" y="455" width="190" height="100" rx="12" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
-<text x="955" y="482" class="c b rd">🔥 Peak Read QPS</text><text x="955" y="517" class="c b rd" font-size="26">~1,736</text><text x="955" y="540" class="c g" font-size="11">requests / sec at peak</text>
-<text x="550" y="592" class="c g">Example: 10M DAU · 5 reads per user per day · 3x peak multiplier</text>
-<rect x="30" y="660" width="510" height="295" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
-<rect x="45" y="646" width="220" height="30" rx="6" fill="#1a8a3a"/><text x="155" y="667" class="c w">⚖️ AVERAGE QPS</text>
-<rect x="50" y="688" width="470" height="84" rx="10" fill="#e3f6f0"/>
-<text x="65" y="736" class="b gr" font-size="16">Avg QPS =</text>
-<text x="340" y="720" class="c" font-size="14">DAU × Actions per user per day</text>
-<line x1="190" y1="729" x2="490" y2="729" stroke="#222" stroke-width="2"/>
-<text x="340" y="752" class="c" font-size="14">86,400</text>
-<text x="50" y="800">📖✍️ Separate <tspan class="b">Read QPS</tspan> and <tspan class="b">Write QPS</tspan> when</text>
-<text x="50" y="820">read/write ratios differ sharply.</text>
-<text x="50" y="858" class="b bl">📖 Reads</text>
-<rect x="140" y="845" width="300" height="18" rx="5" fill="#1f4fbf"/><text x="448" y="859" class="b bl">~579 QPS</text>
-<text x="50" y="890" class="b or">✍️ Writes</text>
-<rect x="140" y="877" width="30" height="18" rx="5" fill="#c26a00"/><text x="178" y="891" class="b or">~58 QPS</text>
-<text x="50" y="930" class="g" font-size="11">(example: 5 reads vs 0.5 writes per user per day → 10:1)</text>
-<rect x="560" y="660" width="510" height="295" rx="14" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
-<rect x="575" y="646" width="200" height="30" rx="6" fill="#c62828"/><text x="675" y="667" class="c w">🔥 PEAK QPS</text>
-<rect x="580" y="688" width="470" height="50" rx="10" fill="#fdecea"/>
-<text x="815" y="719" class="c b rd" font-size="16">Peak QPS = Average QPS × Peak Multiplier</text>
-<text x="580" y="762">Real traffic is uneven across hours, time zones,</text>
-<text x="580" y="780">campaigns, or flash events → apply a peak multiplier:</text>
-<text x="580" y="798" class="b rd">2x to 5x+ average QPS depending on workload.</text>
-<line x1="600" y1="840" x2="600" y2="925" stroke="#555" stroke-width="1.5"/><line x1="600" y1="925" x2="1040" y2="925" stroke="#555" stroke-width="1.5"/>
-<line x1="600" y1="890" x2="1040" y2="890" stroke="#1a8a3a" stroke-width="1.5" stroke-dasharray="6 5"/>
-<text x="606" y="884" class="gr" font-size="11">avg</text>
-<path d="M600 915 C650 919 690 909 730 891 C770 873 800 875 840 881 C880 887 910 825 950 821 C990 818 1010 897 1040 911" stroke="#c62828" stroke-width="3" fill="none"/>
-<circle cx="950" cy="821" r="5" fill="#c62828"/>
-<text x="938" y="809" class="e b rd" font-size="12">peak ≈ 3× avg 🔥</text>
-<text x="600" y="942" class="g" font-size="10">00:00</text><text x="1040" y="942" class="e g" font-size="10">24:00</text>
-<rect x="30" y="1000" width="1040" height="145" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
-<rect x="45" y="986" width="300" height="30" rx="6" fill="#c26a00"/><text x="195" y="1007" class="c w">🧠 QUICK MENTAL SHORTCUTS</text>
-<rect x="50" y="1035" width="325" height="92" rx="10" fill="#fff3e0"/>
-<text x="212" y="1063" class="c b or" font-size="16">100,000 writes/day</text><text x="212" y="1087" class="c">≈ ~1.16 writes/sec average</text><text x="212" y="1108" class="c g" font-size="12">(~3–5 writes/sec peak)</text>
-<rect x="387" y="1035" width="325" height="92" rx="10" fill="#fff3e0"/>
-<text x="550" y="1063" class="c b or" font-size="16">86.4M requests/day</text><text x="550" y="1087" class="c">≈ 1,000 QPS average</text><text x="550" y="1108" class="c g" font-size="12">(86.4M ÷ 86,400)</text>
-<rect x="724" y="1035" width="325" height="92" rx="10" fill="#fff3e0"/>
-<text x="887" y="1063" class="c b or" font-size="16">1M requests/day</text><text x="887" y="1087" class="c">≈ ~12 QPS average</text><text x="887" y="1108" class="c g" font-size="12">(handy unit to scale from)</text>
-<rect x="30" y="1190" width="1040" height="255" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="45" y="1176" width="240" height="30" rx="6" fill="#1f4fbf"/><text x="165" y="1197" class="c w">📋 WORKED EXAMPLE</text>
-<text x="550" y="1227" class="c g">10M DAU · 5 reads + 0.5 writes per user per day · 3x peak</text>
-<rect x="45" y="1238" width="1010" height="34" rx="6" fill="#e8eefc"/>
-<g class="b bl" font-size="14"><text x="55" y="1260">Metric / Step</text><text x="245" y="1260">Formula / Rule of Thumb</text><text x="605" y="1260">Example</text></g>
-<g stroke="#e5e5e5" stroke-width="1.5"><line x1="45" y1="1312" x2="1055" y2="1312"/><line x1="45" y1="1352" x2="1055" y2="1352"/><line x1="45" y1="1392" x2="1055" y2="1392"/><line x1="235" y1="1238" x2="235" y2="1432"/><line x1="595" y1="1238" x2="595" y2="1432"/></g>
-<g class="b"><text x="55" y="1297" class="gr">Avg Read QPS</text><text x="55" y="1337" class="rd">Peak Read QPS</text><text x="55" y="1377" class="gr">Avg Write QPS</text><text x="55" y="1417" class="rd">Peak Write QPS</text></g>
-<text x="245" y="1297">(DAU × Reads/day) ÷ 86,400</text><text x="605" y="1297">(10M × 5) ÷ 86,400 ≈ <tspan class="b gr">~579 QPS</tspan></text>
-<text x="245" y="1337">Avg Read QPS × Peak Factor</text><text x="605" y="1337">579 × 3 ≈ <tspan class="b rd">~1,736 QPS</tspan></text>
-<text x="245" y="1377">(DAU × Writes/day) ÷ 86,400</text><text x="605" y="1377">(10M × 0.5) ÷ 86,400 ≈ <tspan class="b gr">~58 QPS</tspan></text>
-<text x="245" y="1417">Avg Write QPS × Peak Factor</text><text x="605" y="1417">58 × 3 ≈ <tspan class="b rd">~174 QPS</tspan></text>
-<rect x="30" y="1490" width="1040" height="135" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
-<rect x="45" y="1476" width="220" height="30" rx="6" fill="#6a2fa0"/><text x="155" y="1497" class="c w">💡 INTERVIEW TIP</text>
-<text x="50" y="1532" font-size="15" class="dk"><tspan class="b pu">State assumptions openly</tspan> (e.g., 86,400 s/day vs 10⁵ s/day, peak factor 3x)</text>
-<text x="50" y="1554" font-size="15" class="dk">and <tspan class="b pu">round cleanly</tspan> so arithmetic stays fast and error-free.</text>
-<rect x="50" y="1572" width="300" height="32" rx="16" fill="#f3ecfa"/><text x="200" y="1593" class="c b pu">📌 State assumptions</text>
-<rect x="400" y="1572" width="300" height="32" rx="16" fill="#f3ecfa"/><text x="550" y="1593" class="c b pu">🔢 Round cleanly</text>
-<rect x="750" y="1572" width="300" height="32" rx="16" fill="#f3ecfa"/><text x="900" y="1593" class="c b pu">⚡ Fast, error-free math</text>
-<text x="550" y="1670" class="c b dk" font-size="18">"Users → actions → ÷ 86,400 → × peak. Say your assumptions out loud."</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1740" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
+</defs>
+<rect width="1600" height="1740" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">👥 ⚡ <tspan class="bl">DAU / MAU</tspan> <tspan class="g" font-weight="400">→</tspan> <tspan class="gr">QPS</tspan> <tspan class="rd">&amp; Peak QPS</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">Back-of-the-envelope traffic estimation</text>
+
+<!-- ========== DAU & MAU ========== -->
+<rect x="30" y="140" width="760" height="190" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="190" height="30" rx="6" fill="#3b65c4"/><text x="140" y="147" class="c w">👥 DAU &amp; MAU</text>
+<text x="50" y="182" class="b bl" font-size="16">Daily Active Users &amp; Monthly Active Users</text>
+<text x="50" y="206">→ establishes active user base and stickiness (DAU / MAU ratio).</text>
+<rect x="50" y="224" width="720" height="84" rx="10" fill="#eef3fc"/>
+<text x="410" y="256" class="c b bl" font-size="16">Stickiness = DAU ÷ MAU</text>
+<text x="410" y="286" class="c" font-size="13.5">e.g., 3M DAU ÷ 10M MAU = 30% (illustrative)</text>
+
+<!-- ========== SECONDS PER DAY ========== -->
+<rect x="810" y="140" width="760" height="190" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="240" height="30" rx="6" fill="#7c5cbf"/><text x="945" y="147" class="c w">⏱️ SECONDS PER DAY</text>
+<text x="1190" y="198" class="c b pu" font-size="26">24 × 60 × 60 = 86,400 s</text>
+<text x="1190" y="230" class="c">≈ <tspan class="b pu">10⁵ s</tspan> for quick back-of-the-envelope math</text>
+<rect x="830" y="246" width="720" height="62" rx="10" fill="#f4f0fb"/>
+<text x="1190" y="272" class="c" font-size="13.5">Dividing by 10⁵ instead of 86,400 gives ~14% lower QPS</text>
+<text x="1190" y="294" class="c" font-size="13.5">→ fine for estimates; just say which one you used</text>
+
+<!-- ========== FROM USERS TO PEAK QPS ========== -->
+<rect x="30" y="380" width="1540" height="200" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="366" width="300" height="30" rx="6" fill="#475569"/><text x="195" y="387" class="c w">FROM USERS TO PEAK QPS</text>
+<g stroke-opacity=".6" stroke-width="1.5"><rect x="50" y="410" width="280" height="110" rx="12" fill="#eef3fc" stroke="#3b65c4"/><rect x="457" y="410" width="280" height="110" rx="12" fill="#f4f0fb" stroke="#7c5cbf"/><rect x="864" y="410" width="280" height="110" rx="12" fill="#eef7f1" stroke="#2f855a"/><rect x="1270" y="410" width="280" height="110" rx="12" fill="#fbefee" stroke="#c0504d"/></g>
+<g class="c b"><text x="190" y="440" class="bl">👥 DAU</text><text x="597" y="440" class="pu">📅 Reads / day</text><text x="1004" y="440" class="gr">⚖️ Avg Read QPS</text><text x="1410" y="440" class="rd">🔥 Peak Read QPS</text></g>
+<g class="c b" font-size="28"><text x="190" y="478" class="bl">10M</text><text x="597" y="478" class="pu">50M</text><text x="1004" y="478" class="gr">~579</text><text x="1410" y="478" class="rd">~1,736</text></g>
+<g class="c g" font-size="13"><text x="190" y="502">active users / day</text><text x="597" y="502">requests / day</text><text x="1004" y="502">requests / sec</text><text x="1410" y="502">requests / sec at peak</text></g>
+<g stroke="#64748b" stroke-width="2.5" marker-end="url(#ad)"><path d="M332 465H453"/><path d="M739 465H860"/><path d="M1146 465H1266"/></g>
+<g class="c b dk" font-size="13.5"><text x="393" y="455">× 5 reads</text><text x="800" y="455">÷ 86,400</text><text x="1207" y="455">× 3 peak</text></g>
+<text x="800" y="556" class="c g">Example: 10M DAU · 5 reads per user per day · 3x peak multiplier</text>
+
+<!-- ========== AVERAGE QPS ========== -->
+<rect x="30" y="630" width="760" height="320" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="616" width="210" height="30" rx="6" fill="#2f855a"/><text x="150" y="637" class="c w">⚖️ AVERAGE QPS</text>
+<rect x="50" y="656" width="720" height="84" rx="10" fill="#eef7f1"/>
+<text x="70" y="704" class="b gr" font-size="17">Avg QPS =</text>
+<text x="470" y="690" class="c">DAU × Actions per user per day</text>
+<path d="M250 699H690" stroke="#334155" stroke-width="1.5"/>
+<text x="470" y="722" class="c">86,400</text>
+<text x="50" y="772">📖✍️ Separate <tspan class="b">Read QPS</tspan> and <tspan class="b">Write QPS</tspan> when read/write ratios differ sharply.</text>
+<text x="50" y="819" class="b bl">📖 Reads</text>
+<rect x="150" y="804" width="500" height="20" rx="5" fill="#3b65c4"/><text x="660" y="819" class="b bl">~579 QPS</text>
+<text x="50" y="859" class="b or">✍️ Writes</text>
+<rect x="150" y="844" width="50" height="20" rx="5" fill="#b8741f"/><text x="210" y="859" class="b or">~58 QPS</text>
+<text x="50" y="902" class="g" font-size="13">(example: 5 reads vs 0.5 writes per user per day → 10:1)</text>
+
+<!-- ========== PEAK QPS ========== -->
+<rect x="810" y="630" width="760" height="320" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="616" width="190" height="30" rx="6" fill="#c0504d"/><text x="920" y="637" class="c w">🔥 PEAK QPS</text>
+<rect x="830" y="656" width="720" height="50" rx="10" fill="#fbefee"/>
+<text x="1190" y="687" class="c b rd" font-size="17">Peak QPS = Average QPS × Peak Multiplier</text>
+<text x="830" y="730">Real traffic is uneven across hours, time zones, campaigns, or flash events</text>
+<text x="830" y="752">→ apply a peak multiplier: <tspan class="b rd">2x to 5x+ average QPS depending on workload.</tspan></text>
+<path d="M850 780V924H1530" stroke="#64748b" stroke-width="1.5" fill="none"/>
+<path d="M850 879H1530" stroke="#2f855a" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="856" y="873" class="gr" font-size="13">avg</text>
+<path d="M850 911C927.3 916.2 989 903.3 1050.9 880C1112.7 856.7 1159 859.3 1220.8 867C1282.6 874.8 1329 794.6 1390.8 789.4C1452.6 785.5 1483.5 887.8 1530 905.9" stroke="#c0504d" stroke-width="3" fill="none"/>
+<circle cx="1391" cy="789" r="5" fill="#c0504d"/>
+<text x="1378" y="777" class="e b rd" font-size="13.5">peak ≈ 3× avg 🔥</text>
+<text x="850" y="940" class="g" font-size="12.5">00:00</text><text x="1530" y="940" class="e g" font-size="12.5">24:00</text>
+
+<!-- ========== MENTAL SHORTCUTS ========== -->
+<rect x="30" y="1000" width="1540" height="150" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="986" width="310" height="30" rx="6" fill="#b8741f"/><text x="200" y="1007" class="c w">🧠 QUICK MENTAL SHORTCUTS</text>
+<g fill="#fdf4e8"><rect x="50" y="1028" width="486" height="104" rx="10"/><rect x="557" y="1028" width="486" height="104" rx="10"/><rect x="1064" y="1028" width="486" height="104" rx="10"/></g>
+<g class="c b or" font-size="17"><text x="293" y="1060">100,000 writes/day</text><text x="800" y="1060">86.4M requests/day</text><text x="1307" y="1060">1M requests/day</text></g>
+<g class="c"><text x="293" y="1086">≈ ~1.16 writes/sec average</text><text x="800" y="1086">≈ 1,000 QPS average</text><text x="1307" y="1086">≈ ~12 QPS average</text></g>
+<g class="c g" font-size="13"><text x="293" y="1110">(~3–5 writes/sec peak)</text><text x="800" y="1110">(86.4M ÷ 86,400)</text><text x="1307" y="1110">(handy unit to scale from)</text></g>
+
+<!-- ========== WORKED EXAMPLE ========== -->
+<rect x="30" y="1200" width="1540" height="260" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1186" width="240" height="30" rx="6" fill="#3b65c4"/><text x="165" y="1207" class="c w">📋 WORKED EXAMPLE</text>
+<text x="800" y="1232" class="c g">10M DAU · 5 reads + 0.5 writes per user per day · 3x peak</text>
+<rect x="50" y="1244" width="1500" height="40" rx="6" fill="#eef3fc"/>
+<g class="b bl"><text x="70" y="1270">Metric / Step</text><text x="360" y="1270">Formula / Rule of Thumb</text><text x="840" y="1270">Example</text></g>
+<path d="M50 1324H1550M50 1364H1550M50 1404H1550M340 1244V1444M820 1244V1444" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="b"><text x="70" y="1310" class="gr">Avg Read QPS</text><text x="70" y="1350" class="rd">Peak Read QPS</text><text x="70" y="1390" class="gr">Avg Write QPS</text><text x="70" y="1430" class="rd">Peak Write QPS</text></g>
+<g><text x="360" y="1310">(DAU × Reads/day) ÷ 86,400</text><text x="360" y="1350">Avg Read QPS × Peak Factor</text><text x="360" y="1390">(DAU × Writes/day) ÷ 86,400</text><text x="360" y="1430">Avg Write QPS × Peak Factor</text></g>
+<text x="840" y="1310">(10M × 5) ÷ 86,400 ≈ <tspan class="b gr">~579 QPS</tspan></text>
+<text x="840" y="1350">579 × 3 ≈ <tspan class="b rd">~1,736 QPS</tspan></text>
+<text x="840" y="1390">(10M × 0.5) ÷ 86,400 ≈ <tspan class="b gr">~58 QPS</tspan></text>
+<text x="840" y="1430">58 × 3 ≈ <tspan class="b rd">~174 QPS</tspan></text>
+
+<!-- ========== INTERVIEW TIP ========== -->
+<rect x="30" y="1510" width="1540" height="120" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1496" width="220" height="30" rx="6" fill="#7c5cbf"/><text x="155" y="1517" class="c w">💡 INTERVIEW TIP</text>
+<text x="50" y="1552" class="dk"><tspan class="b pu">State assumptions openly</tspan> (e.g., 86,400 s/day vs 10⁵ s/day, peak factor 3x) and <tspan class="b pu">round cleanly</tspan> so arithmetic stays fast and error-free.</text>
+<g fill="#f4f0fb"><rect x="50" y="1574" width="486" height="34" rx="17"/><rect x="557" y="1574" width="486" height="34" rx="17"/><rect x="1064" y="1574" width="486" height="34" rx="17"/></g>
+<g class="c b pu"><text x="293" y="1596">📌 State assumptions</text><text x="800" y="1596">🔢 Round cleanly</text><text x="1307" y="1596">⚡ Fast, error-free math</text></g>
+
+<text x="800" y="1696" class="c dk" font-size="18" font-weight="600">“Users → actions → ÷ 86,400 → × peak. Say your assumptions out loud.”</text>
 </svg>

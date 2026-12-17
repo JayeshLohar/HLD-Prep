@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.pk{fill:#c2508a}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}.sans{font-family:Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:400}</style>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b8a87"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2508a"/></marker>
+<marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#b8741f"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">SOAP — Simple Object Access Protocol</text>
+<rect x="690" y="36" width="150" height="28" rx="14" fill="#fdf0dc" stroke="#b8741f" stroke-opacity=".5"/><text x="765" y="55" class="c b or" font-size="13.5">awareness only</text>
+<text x="30" y="94" class="g" font-size="15.5">An older, protocol-heavy messaging standard (typically over HTTP or SMTP) — a protocol, not an architectural style like REST.</text>
+
+<!-- ========== ROW 1 ========== -->
+<!-- Envelope -->
+<rect x="30" y="140" width="760" height="420" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="220" height="30" rx="6" fill="#b8741f"/><text x="155" y="147" class="c w">THE XML ENVELOPE</text>
+<text x="50" y="186">Every message is a strict XML <tspan class="b or">Envelope</tspan>; nothing goes outside it.</text>
+<!-- nested boxes -->
+<rect x="50" y="206" width="300" height="330" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="66" y="232" class="b or">Envelope</text><text x="334" y="232" class="e g" font-size="12.5">root wrapper</text>
+<rect x="68" y="248" width="264" height="74" rx="8" fill="#fff" stroke="#7c5cbf" stroke-opacity=".5"/>
+<text x="82" y="272" class="b pu">Header</text><text x="318" y="272" class="e g" font-size="12.5">optional</text>
+<text x="82" y="296" class="g" font-size="13">security token, transaction id,</text>
+<text x="82" y="313" class="g" font-size="13">routing (WS-* extensions)</text>
+<rect x="68" y="334" width="264" height="184" rx="8" fill="#fff" stroke="#2f855a" stroke-opacity=".5"/>
+<text x="82" y="358" class="b gr">Body</text><text x="318" y="358" class="e g" font-size="12.5">required</text>
+<text x="82" y="382" class="g" font-size="13">the operation + its arguments</text>
+<rect x="84" y="396" width="232" height="44" rx="6" fill="#eef7f1"/><text x="200" y="423" class="c m gr" font-size="13">GetOrder(orderId=42)</text>
+<rect x="84" y="452" width="232" height="52" rx="6" fill="#fbefee" stroke="#c0504d" stroke-opacity=".45"/>
+<text x="98" y="474" class="b rd" font-size="14">Fault</text><text x="302" y="474" class="e g" font-size="12">on error only</text>
+<text x="98" y="494" class="g" font-size="12.5">faultcode · faultstring · detail</text>
+<!-- XML -->
+<rect x="370" y="206" width="400" height="330" rx="10" fill="#f1f5f9"/>
+<text x="384" y="232" class="m or b" font-size="13">&lt;soap:Envelope</text>
+<text x="384" y="251" class="m g" font-size="13">  xmlns:soap="…/soap-envelope"&gt;</text>
+<text x="384" y="276" class="m pu b" font-size="13">  &lt;soap:Header&gt;</text>
+<text x="384" y="295" class="m" font-size="13">    &lt;wsse:Security&gt;…&lt;/wsse:Security&gt;</text>
+<text x="384" y="314" class="m pu b" font-size="13">  &lt;/soap:Header&gt;</text>
+<text x="384" y="339" class="m gr b" font-size="13">  &lt;soap:Body&gt;</text>
+<text x="384" y="358" class="m" font-size="13">    &lt;m:GetOrder&gt;</text>
+<text x="384" y="377" class="m" font-size="13">      &lt;m:orderId&gt;42&lt;/m:orderId&gt;</text>
+<text x="384" y="396" class="m" font-size="13">    &lt;/m:GetOrder&gt;</text>
+<text x="384" y="415" class="m gr b" font-size="13">  &lt;/soap:Body&gt;</text>
+<text x="384" y="434" class="m or b" font-size="13">&lt;/soap:Envelope&gt;</text>
+<line x1="384" y1="452" x2="756" y2="452" stroke="#cbd5e1"/>
+<text x="384" y="476" class="g" font-size="13">Same request in REST:</text>
+<text x="384" y="498" class="m b bl" font-size="14">GET /orders/42</text>
+<text x="756" y="520" class="e g" font-size="12.5">far more bytes for the same call</text>
+
+<!-- WSDL -->
+<rect x="810" y="140" width="760" height="200" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="230" height="30" rx="6" fill="#7c5cbf"/><text x="940" y="147" class="c w">WSDL CONTRACT</text>
+<text x="830" y="186"><tspan class="b pu">W</tspan>eb <tspan class="b pu">S</tspan>ervices <tspan class="b pu">D</tspan>escription <tspan class="b pu">L</tspan>anguage — a formal, machine-readable XML contract.</text>
+<g font-size="13.5">
+<rect x="830" y="206" width="170" height="64" rx="8" fill="#f4f0fb"/><text x="915" y="232" class="c b pu">types</text><text x="915" y="252" class="c g" font-size="12.5">XSD data schemas</text>
+<rect x="1012" y="206" width="170" height="64" rx="8" fill="#f4f0fb"/><text x="1097" y="232" class="c b pu">portType</text><text x="1097" y="252" class="c g" font-size="12.5">operations (in/out)</text>
+<rect x="1194" y="206" width="170" height="64" rx="8" fill="#f4f0fb"/><text x="1279" y="232" class="c b pu">binding</text><text x="1279" y="252" class="c g" font-size="12.5">protocol + encoding</text>
+<rect x="1376" y="206" width="174" height="64" rx="8" fill="#f4f0fb"/><text x="1463" y="232" class="c b pu">service</text><text x="1463" y="252" class="c g" font-size="12.5">endpoint address</text>
+</g>
+<text x="830" y="306" font-size="14.5">Tools generate client proxies from the WSDL — the same idea as gRPC's <tspan class="m" font-size="13.5">.proto</tspan> → stubs.</text>
+
+<!-- WS-* + transports -->
+<rect x="810" y="380" width="760" height="180" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="366" width="260" height="30" rx="6" fill="#2b8a87"/><text x="955" y="387" class="c w">WS-* &amp; TRANSPORTS</text>
+<text x="830" y="424" class="b dk" font-size="14.5">Enterprise extensions, standardised in the Header</text>
+<g font-size="13.5">
+<rect x="830" y="438" width="170" height="30" rx="15" fill="#eaf6f5"/><text x="915" y="458" class="c b te">WS-Security</text>
+<rect x="1010" y="438" width="200" height="30" rx="15" fill="#eaf6f5"/><text x="1110" y="458" class="c b te">WS-AtomicTransaction</text>
+<rect x="1220" y="438" width="200" height="30" rx="15" fill="#eaf6f5"/><text x="1320" y="458" class="c b te">WS-ReliableMessaging</text>
+<rect x="1430" y="438" width="120" height="30" rx="15" fill="#eaf6f5"/><text x="1490" y="458" class="c b te">WS-Policy</text>
+</g>
+<text x="830" y="500" class="b dk" font-size="14.5">Transport-independent</text>
+<g font-size="13.5">
+<rect x="830" y="512" width="90" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="875" y="532" class="c m b">HTTP</text>
+<rect x="930" y="512" width="90" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="975" y="532" class="c m b">SMTP</text>
+<rect x="1030" y="512" width="90" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="1075" y="532" class="c m b">JMS</text>
+<rect x="1130" y="512" width="90" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="1175" y="532" class="c m b">TCP</text>
+</g>
+<text x="1240" y="532" class="g" font-size="13.5">Built-in security &amp; transactions — at a cost</text>
+
+<!-- ========== ROW 2 ========== -->
+<rect x="30" y="610" width="1540" height="290" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="596" width="220" height="30" rx="6" fill="#475569"/><text x="155" y="617" class="c w">WHERE IT'S STILL SEEN</text>
+<g font-size="14.5">
+<rect x="50" y="646" width="280" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><text x="66" y="676" class="b dk">Banking &amp; payments</text><text x="66" y="700" class="g" font-size="13.5">gateways, card networks,</text><text x="66" y="718" class="g" font-size="13.5">interbank integrations</text>
+<rect x="346" y="646" width="280" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><text x="362" y="676" class="b dk">Telecoms</text><text x="362" y="700" class="g" font-size="13.5">provisioning &amp; billing</text><text x="362" y="718" class="g" font-size="13.5">systems</text>
+<rect x="642" y="646" width="280" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><text x="658" y="676" class="b dk">Government</text><text x="658" y="700" class="g" font-size="13.5">tax, customs, healthcare</text><text x="658" y="718" class="g" font-size="13.5">exchanges</text>
+<rect x="50" y="746" width="280" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><text x="66" y="776" class="b dk">ERP / B2B</text><text x="66" y="800" class="g" font-size="13.5">SAP, Oracle, older</text><text x="66" y="818" class="g" font-size="13.5">partner ecosystems</text>
+<rect x="346" y="746" width="576" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><text x="362" y="776" class="b dk">Legacy enterprise integrations</text><text x="362" y="800" class="g" font-size="13.5">long-lived systems where contracts, auditability and</text><text x="362" y="818" class="g" font-size="13.5">WS-Security matter more than payload size</text>
+</g>
+<rect x="950" y="646" width="600" height="186" rx="10" fill="#fbefee"/>
+<text x="970" y="678" class="b rd" font-size="16">✗ Rarely chosen for new work</text>
+<text x="970" y="708" font-size="14.5">• Greenfield microservices → gRPC or REST</text>
+<text x="970" y="734" font-size="14.5">• Web / mobile APIs → REST or GraphQL</text>
+<text x="970" y="760" font-size="14.5">• Verbose XML, heavy tooling, slow parsing</text>
+<text x="970" y="800" class="g" font-size="14">You'll mostly <tspan class="b">consume</tspan> SOAP, not design it —</text>
+<text x="970" y="820" class="g" font-size="14">know how to read a WSDL and handle a Fault.</text>
+<text x="800" y="872" class="c g" font-size="14">Recognise it, integrate with it — don't start new systems on it</text>
+
+<text x="800" y="950" class="c dk" font-size="18" font-weight="600">“Strict XML envelopes, formal WSDL contracts — legacy enterprise's protocol.”</text>
+</svg>

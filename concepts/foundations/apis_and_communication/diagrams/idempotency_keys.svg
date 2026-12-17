@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1680" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<g id="dbp"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#7c5cbf" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#7c5cbf" stroke-opacity=".5" stroke-width="1.5"/></g>
+</defs>
+<rect width="1600" height="1680" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#7c5cbf"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔑 🔁 <tspan class="pu">Idempotency</tspan> Keys</text>
+<text x="30" y="94" class="g" font-size="15.5">Retry safely: the same request, executed once</text>
+
+<!-- ========== PURPOSE ========== -->
+<rect x="30" y="140" width="1540" height="330" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="170" height="30" rx="6" fill="#7c5cbf"/><text x="130" y="147" class="c w">🎯 PURPOSE</text>
+<text x="50" y="186" class="b rd">❌ Without an idempotency key</text>
+<text x="830" y="186" class="b gr">✅ With an idempotency key</text>
+<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="70" y="198" width="120" height="30" rx="6"/><rect x="560" y="198" width="120" height="30" rx="6"/><rect x="850" y="198" width="120" height="30" rx="6"/><rect x="1340" y="198" width="120" height="30" rx="6"/></g>
+<g class="c b" font-size="14"><text x="130" y="218">💻 Client</text><text x="620" y="218">API server</text><text x="910" y="218">💻 Client</text><text x="1400" y="218">API server</text></g>
+<path d="M130 230V370M620 230V370M910 230V370M1400 230V370" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 5"/>
+<g stroke="#64748b" stroke-width="2" marker-end="url(#ad)"><path d="M134 255H614"/><path d="M134 320H614"/><path d="M914 255H1394"/><path d="M914 320H1394"/></g>
+<g class="c m" font-size="13"><text x="375" y="248">POST /payments</text><text x="375" y="313">retry: POST /payments</text><text x="1155" y="248">POST /payments · Idempotency-Key: abc</text><text x="1155" y="313">retry: same key abc</text></g>
+<path d="M616 285H330M1396 285H1110" stroke="#c0504d" stroke-width="2" stroke-dasharray="6 5"/>
+<g class="c rd" font-size="13"><text x="470" y="279">⏱️ timeout / lost</text><text x="1250" y="279">⏱️ timeout / lost</text></g>
+<g class="b rd" font-size="16"><text x="312" y="291">❌</text><text x="1092" y="291">❌</text></g>
+<g class="b" font-size="13"><text x="630" y="270" class="gr">💳 charge #1</text><text x="630" y="338" class="rd">💳 charge #2</text><text x="1410" y="270" class="gr">💳 charge #1</text><text x="1410" y="338" class="pu">♻️ replay stored</text></g>
+<path d="M616 356H134" stroke="#64748b" stroke-width="2" marker-end="url(#ad)"/><path d="M1396 356H914" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
+<g class="c" font-size="13"><text x="375" y="350" class="m">201 (a 2nd payment!)</text><text x="1155" y="350" class="m gr">201 (original stored response)</text></g>
+<rect x="50" y="378" width="720" height="34" rx="8" fill="#fbefee"/><text x="410" y="400" class="c b rd">💳💳 Double charge: duplicate side effect</text>
+<rect x="830" y="378" width="720" height="34" rx="8" fill="#eef7f1"/><text x="1190" y="400" class="c b gr">💳 Charged once, the retry gets the same answer</text>
+<path d="M800 170V412" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="50" y="446" class="b dk" font-size="14">🔄 Retries after:</text>
+<g fill="#f4f0fb"><rect x="180" y="426" width="130" height="30" rx="15"/><rect x="320" y="426" width="170" height="30" rx="15"/><rect x="500" y="426" width="150" height="30" rx="15"/></g>
+<g class="c b pu" font-size="14"><text x="245" y="446">⏱️ Timeouts</text><text x="405" y="446">📡 Network drops</text><text x="575" y="446">🔥 5xx responses</text></g>
+<text x="700" y="446" class="b dk" font-size="14">🚫 Prevents:</text>
+<g fill="#fbefee"><rect x="800" y="426" width="180" height="30" rx="15"/><rect x="990" y="426" width="200" height="30" rx="15"/><rect x="1200" y="426" width="280" height="30" rx="15"/></g>
+<g class="c b rd" font-size="14"><text x="890" y="446">💳 Double charges</text><text x="1090" y="446">📦 Duplicate orders</text><text x="1340" y="446">🔁 Repeated state transitions</text></g>
+
+<!-- ========== MECHANISM ========== -->
+<rect x="30" y="520" width="1540" height="400" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="506" width="200" height="30" rx="6" fill="#3b65c4"/><text x="145" y="527" class="c w">⚙️ MECHANISM</text>
+<rect x="90" y="540" width="120" height="44" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/><text x="150" y="568" class="c b">💻 Client</text>
+<use href="#sb" transform="translate(502,536) scale(.6)"/><text x="520" y="596" class="c b" font-size="14">API server</text>
+<use href="#dbp" transform="translate(872,536) scale(.6)"/><text x="890" y="596" class="c b" font-size="14">Idempotency store</text>
+<path d="M150 586V900M520 604V900M890 604V900" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="160" y="632" font-size="13.5"><tspan class="b">1️⃣</tspan> generate a unique key (UUIDv4)</text>
+<g stroke="#64748b" stroke-width="2" marker-end="url(#ad)"><path d="M154 680H514"/><path d="M524 730H884"/><path d="M524 830H884"/></g>
+<path d="M516 880H156" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
+<g class="c" font-size="13"><text x="335" y="672"><tspan class="b">2️⃣</tspan> <tspan class="m">POST /orders · Idempotency-Key: &lt;uuid&gt;</tspan></text>
+<text x="705" y="722"><tspan class="b">3️⃣</tspan> save key + fingerprint · <tspan class="m or">in_progress</tspan></text>
+<text x="705" y="822"><tspan class="b">5️⃣</tspan> <tspan class="m gr">completed</tspan> + stored response</text>
+<text x="335" y="872"><tspan class="b">6️⃣</tspan> <tspan class="m gr">201 Created</tspan> (same reply on every retry)</text></g>
+<rect x="530" y="760" width="300" height="32" rx="6" fill="#eef3fc"/><text x="680" y="781" class="c" font-size="13.5"><tspan class="b">4️⃣</tspan> execute the side effect once</text>
+<text x="1090" y="560" class="b pu">🗂️ What the server records</text>
+<rect x="1080" y="574" width="470" height="200" rx="10" fill="#f4f0fb"/>
+<g class="m b pu" font-size="13.5"><text x="1100" y="606">key</text><text x="1100" y="642">fingerprint</text><text x="1100" y="678">state</text><text x="1100" y="714">response</text><text x="1100" y="750">expires_at</text></g>
+<g class="m" font-size="13.5"><text x="1230" y="606">3f2c9a1e-…-b7d4</text><text x="1230" y="642">hash(method + path + body)</text><text x="1230" y="678">in_progress | completed</text><text x="1230" y="714">status + body (stored)</text><text x="1230" y="750">now + TTL (24–72 h)</text></g>
+<path d="M1090 624H1540M1090 660H1540M1090 696H1540M1090 732H1540" stroke="#fff" stroke-width="1.5"/>
+<rect x="1110" y="796" width="160" height="32" rx="16" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6" stroke-width="1.5"/><text x="1190" y="817" class="c b m or" font-size="13.5">⏳ in_progress</text>
+<path d="M1274 812H1356" stroke="#64748b" stroke-width="2" marker-end="url(#ad)"/>
+<rect x="1360" y="796" width="160" height="32" rx="16" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/><text x="1440" y="817" class="c b m gr" font-size="13.5">✅ completed</text>
+<g class="c g" font-size="13"><text x="1315" y="862">Sent on non-idempotent writes (mainly POST, or guarded mutations)</text><text x="1315" y="886">Fingerprint catches a reused key with a different body</text></g>
+
+<!-- ========== EDGE CASES ========== -->
+<rect x="30" y="970" width="1540" height="340" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="956" width="310" height="30" rx="6" fill="#b8741f"/><text x="200" y="977" class="c w">🧩 KEY EDGE CASES &amp; RULES</text>
+<rect x="50" y="1030" width="200" height="60" rx="10" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="150" y="1056" class="c b">📨 Request + key</text><text x="150" y="1077" class="c m g" font-size="12.5">Idempotency-Key: k</text>
+<g fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".7" stroke-width="1.5"><path d="M300 1060L420 1010L540 1060L420 1110Z"/><path d="M660 1060L780 1010L900 1060L780 1110Z"/><path d="M1040 1060L1140 1010L1240 1060L1140 1110Z"/></g>
+<g class="c b" font-size="14"><text x="420" y="1056">Key seen</text><text x="420" y="1074">before?</text><text x="780" y="1056">Same payload</text><text x="780" y="1074">fingerprint?</text><text x="1140" y="1065">State?</text></g>
+<g stroke="#64748b" stroke-width="2" marker-end="url(#ad)"><path d="M252 1060H296"/><path d="M542 1060H656"/><path d="M902 1060H1036"/><path d="M1242 1060H1296"/><path d="M420 1112V1166"/><path d="M780 1112V1166"/><path d="M1140 1112V1166"/></g>
+<g class="b" font-size="13"><text x="598" y="1052" class="c gr">Yes</text><text x="968" y="1052" class="c gr">Yes</text><text x="1268" y="1048" class="c gr" font-size="11.5">completed</text><text x="430" y="1144" class="rd">No</text><text x="790" y="1144" class="rd">No</text><text x="1150" y="1144" class="or">in_progress</text></g>
+<rect x="1300" y="1020" width="250" height="80" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="1425" y="1052" class="c b gr">✅ Return cached</text><text x="1425" y="1074" class="c b gr">original response</text>
+<text x="1425" y="1124" class="c g" font-size="13">same key + same payload, done</text>
+<rect x="290" y="1170" width="260" height="90" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="420" y="1198" class="c b bl">🆕 New request</text><text x="420" y="1222" class="c" font-size="13.5">record <tspan class="m">in_progress</tspan> → execute</text><text x="420" y="1244" class="c" font-size="13.5">store response → <tspan class="m">completed</tspan></text>
+<rect x="650" y="1170" width="260" height="90" rx="10" fill="#fbefee" stroke="#c0504d" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="780" y="1198" class="c b rd">❌ 422 Unprocessable</text><text x="780" y="1222" class="c b rd">or 409 Conflict</text><text x="780" y="1244" class="c" font-size="13">prevents silent payload mismatch</text>
+<rect x="1010" y="1170" width="260" height="90" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="1140" y="1198" class="c b or">⏳ 409 Conflict</text><text x="1140" y="1222" class="c b or">or short wait</text><text x="1140" y="1244" class="c" font-size="13">no two workers run it at once</text>
+<g class="c g" font-size="13"><text x="420" y="1284">first time this key is seen</text><text x="780" y="1284">same key + different payload</text><text x="1140" y="1284">same key + same payload, in flight</text></g>
+
+<!-- ========== TTL & STORAGE ========== -->
+<rect x="30" y="1360" width="1540" height="210" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1346" width="220" height="30" rx="6" fill="#2f855a"/><text x="155" y="1367" class="c w">⏳ TTL &amp; STORAGE</text>
+<text x="50" y="1402">Define a retention window (e.g., <tspan class="b gr">24–72 hours</tspan>) aligned with client retry windows and financial / business requirements.</text>
+<rect x="100" y="1420" width="360" height="34" rx="6" fill="#2f855a"/><text x="280" y="1442" class="c b" fill="#fff" font-size="14">keep at least as long as clients retry</text>
+<rect x="460" y="1420" width="720" height="34" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5" stroke-dasharray="6 4"/><text x="820" y="1442" class="c b gr" font-size="14">extend up to 72 h for business / financial needs</text>
+<rect x="1180" y="1420" width="320" height="34" rx="6" fill="#f1f5f9"/><text x="1340" y="1442" class="c g" font-size="14">🗑️ expired → purged</text>
+<g class="c g" font-size="12.5"><text x="100" y="1474">0 h</text><text x="460" y="1474">24 h</text><text x="1180" y="1474">72 h</text></g>
+<text x="50" y="1522" class="b dk" font-size="14">🤝 Pair with:</text>
+<g fill="#eef7f1"><rect x="160" y="1502" width="240" height="30" rx="15"/><rect x="410" y="1502" width="190" height="30" rx="15"/></g>
+<g class="c b gr" font-size="14"><text x="280" y="1522">🔒 DB unique constraints</text><text x="505" y="1522">📤 Outbox pattern</text></g>
+<text x="620" y="1522" class="g" font-size="13.5">(where applicable)</text>
+
+<text x="800" y="1630" class="c dk" font-size="18" font-weight="600">“Same key, same payload, same answer: the side effect happens exactly once.”</text>
+</svg>

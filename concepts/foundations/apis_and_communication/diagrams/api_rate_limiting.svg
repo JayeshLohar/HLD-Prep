@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 3110" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b8a87"/></marker>
+<g id="dbr"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#fbefee" stroke="#c0504d" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#c0504d" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#c0504d" stroke-opacity=".5" stroke-width="1.5"/></g>
+<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+</defs>
+<rect width="1600" height="3110" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#b8741f"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🚦 🪣 API <tspan class="or">Rate Limiting</tspan> &amp; <tspan class="pu">Quotas</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">Short-term burst &amp; throughput control vs. sustained allocation over longer periods</text>
+
+<!-- ========== RATE LIMITING ========== -->
+<rect x="30" y="140" width="760" height="300" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="330" height="30" rx="6" fill="#b8741f"/><text x="210" y="147" class="c w">🚦 RATE LIMITING · SHORT-TERM</text>
+<text x="50" y="186">Protects upstream services and databases from <tspan class="b">spikes</tspan>, <tspan class="b">noisy neighbors</tspan></text>
+<text x="50" y="208">and <tspan class="b">abuse</tspan> over short windows (per second / minute).</text>
+<path d="M90 410H770" stroke="#64748b" stroke-width="1.5"/>
+<g fill="#ebcfa9"><rect x="100" y="370" width="44" height="40" rx="3"/><rect x="160" y="355" width="44" height="55" rx="3"/><rect x="220" y="340" width="44" height="70" rx="3"/><rect x="400" y="350" width="44" height="60" rx="3"/><rect x="460" y="365" width="44" height="45" rx="3"/><rect x="580" y="362" width="44" height="48" rx="3"/><rect x="640" y="374" width="44" height="36" rx="3"/><rect x="700" y="358" width="44" height="52" rx="3"/></g>
+<g fill="#ebcfa9"><rect x="280" y="320" width="44" height="90" rx="3"/><rect x="340" y="320" width="44" height="90" rx="3"/><rect x="520" y="320" width="44" height="90" rx="3"/></g>
+<g fill="#c0504d"><rect x="280" y="270" width="44" height="50" rx="3"/><rect x="340" y="250" width="44" height="70" rx="3"/><rect x="520" y="290" width="44" height="30" rx="3"/></g>
+<path d="M90 320H770" stroke="#b8741f" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="770" y="314" class="e b or" font-size="13">limit (e.g. 100 req/s)</text>
+<g class="c b rd" font-size="12.5"><text x="302" y="262">429</text><text x="362" y="242">429</text><text x="542" y="282">429</text></g>
+<text x="86" y="330" class="e g" font-size="12">req/s</text><text x="770" y="430" class="e g" font-size="12">time (seconds) →</text>
+
+<!-- ========== QUOTAS ========== -->
+<rect x="810" y="140" width="760" height="300" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="270" height="30" rx="6" fill="#7c5cbf"/><text x="960" y="147" class="c w">📅 QUOTAS · LONG-TERM</text>
+<text x="830" y="186">Caps <tspan class="b">total usage</tspan> per consumer / API key / plan over hourly, daily, monthly</text>
+<text x="830" y="208">windows or billing cycles: <tspan class="b pu">💰 monetization</tspan>, <tspan class="b pu">🏷️ tier enforcement</tspan>, <tspan class="b pu">⚖️ fair share</tspan>.</text>
+<g class="b" font-size="14"><text x="830" y="260">🆓 Free</text><text x="830" y="320">💼 Pro</text><text x="830" y="380">🏢 Enterprise</text></g>
+<g class="g" font-size="12.5"><text x="830" y="279">1,000 calls / day</text><text x="830" y="339">100,000 calls / day</text><text x="830" y="399">custom / billing cycle</text></g>
+<g fill="#f4f0fb"><rect x="980" y="248" width="480" height="24" rx="12"/><rect x="980" y="308" width="480" height="24" rx="12"/><rect x="980" y="368" width="480" height="24" rx="12"/></g>
+<rect x="980" y="248" width="432" height="24" rx="12" fill="#c0504d"/><rect x="980" y="308" width="192" height="24" rx="12" fill="#7c5cbf"/><rect x="980" y="368" width="96" height="24" rx="12" fill="#7c5cbf"/>
+<g class="b" font-size="13"><text x="1470" y="265" class="rd">90% ⚠️</text><text x="1470" y="325" class="pu">40%</text><text x="1470" y="385" class="pu">20%</text></g>
+<text x="1550" y="426" class="e g" font-size="12.5">illustrative plans · resets each window</text>
+
+<!-- ========== TOKEN BUCKET ========== -->
+<rect x="30" y="490" width="1540" height="400" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="476" width="210" height="30" rx="6" fill="#b8741f"/><text x="150" y="497" class="c w">🪣 TOKEN BUCKET</text>
+<text x="210" y="540" class="c b gr" font-size="14">💧 refill <tspan class="m">r</tspan> tokens / sec</text>
+<path d="M210 548V594" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
+<path d="M120 606L140 770H280L300 606" fill="#fdf4e8" stroke="#b8741f" stroke-width="2.5"/>
+<path d="M104 606V770M98 606H110M98 770H110" stroke="#64748b" stroke-width="1.5"/>
+<text x="94" y="684" class="e b or" font-size="14">capacity</text><text x="94" y="704" class="e b or m" font-size="15">B</text>
+<g fill="#b8741f"><circle cx="160" cy="755" r="9"/><circle cx="182" cy="755" r="9"/><circle cx="204" cy="755" r="9"/><circle cx="226" cy="755" r="9"/><circle cx="248" cy="755" r="9"/><circle cx="170" cy="734" r="9"/><circle cx="192" cy="734" r="9"/><circle cx="214" cy="734" r="9"/><circle cx="236" cy="734" r="9"/><circle cx="181" cy="713" r="9"/><circle cx="203" cy="713" r="9"/><circle cx="225" cy="713" r="9"/></g>
+<text x="210" y="796" class="c g" font-size="13">🪙 tokens available</text>
+<rect x="330" y="560" width="140" height="40" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/><text x="400" y="585" class="c b">📨 request</text>
+<path d="M400 602V641" stroke="#64748b" stroke-width="2" marker-end="url(#ad)"/>
+<path d="M320 690L400 645L480 690L400 735Z" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".7" stroke-width="1.5"/>
+<text x="400" y="686" class="c b" font-size="13.5">tokens ≥ k?</text><text x="400" y="704" class="c g" font-size="12">(k = 1 or cost)</text>
+<path d="M302 690H318" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 3"/>
+<path d="M482 690H540" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/><text x="510" y="682" class="c b gr" font-size="13">yes</text>
+<rect x="545" y="650" width="220" height="80" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="655" y="682" class="c b gr">✅ Allowed</text><text x="655" y="706" class="c m" font-size="13.5">tokens −= k</text>
+<path d="M400 737V776" stroke="#c0504d" stroke-width="2" marker-end="url(#ar)"/><text x="410" y="762" class="b rd" font-size="13">no</text>
+<rect x="320" y="780" width="200" height="64" rx="10" fill="#fbefee" stroke="#c0504d" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="420" y="806" class="c b rd">❌ 429 Too Many</text><text x="420" y="828" class="c b rd">Requests</text>
+<path d="M800 516V870" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="830" y="546" class="b dk">⚡ Lazy refill on arrival · no per-bucket background timers</text>
+<rect x="830" y="560" width="720" height="50" rx="10" fill="#fdf4e8"/>
+<text x="1190" y="592" class="c m b or" font-size="16">tokens = min(B, tokens + Δt × r)</text>
+<text x="830" y="640" font-size="14">🔒 Check-and-decrement <tspan class="b">atomically</tspan> (e.g., Redis Lua script) to prevent race conditions.</text>
+<text x="830" y="682" class="b dk">📊 Burst vs. sustained rate</text>
+<path d="M860 850H1540" stroke="#64748b" stroke-width="1.5"/>
+<g fill="#ebcfa9"><rect x="870" y="842" width="40" height="8" rx="2"/><rect x="925" y="842" width="40" height="8" rx="2"/><rect x="1035" y="810" width="40" height="40" rx="2"/><rect x="1090" y="810" width="40" height="40" rx="2"/><rect x="1145" y="810" width="40" height="40" rx="2"/><rect x="1200" y="810" width="40" height="40" rx="2"/><rect x="1255" y="834" width="40" height="16" rx="2"/><rect x="1310" y="842" width="40" height="8" rx="2"/><rect x="1420" y="810" width="40" height="40" rx="2"/><rect x="1475" y="810" width="40" height="40" rx="2"/></g>
+<g fill="#b8741f"><rect x="980" y="720" width="40" height="130" rx="2"/><rect x="1365" y="750" width="40" height="100" rx="2"/></g>
+<path d="M860 810H1540" stroke="#2f855a" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1540" y="804" class="e b gr" font-size="12.5">r = sustained average</text>
+<g class="c b or" font-size="12.5"><text x="1000" y="712">burst ≤ B</text><text x="1385" y="742">refilled → burst</text></g>
+<text x="945" y="834" class="c g" font-size="11.5">idle</text>
+<text x="1540" y="872" class="e g" font-size="12">time →</text>
+
+<!-- ========== WATCH-OUTS ========== -->
+<rect x="30" y="940" width="1540" height="190" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="926" width="330" height="30" rx="6" fill="#c0504d"/><text x="210" y="947" class="c w">⚠️ TOKEN BUCKET WATCH-OUTS</text>
+<g fill="#fbefee"><rect x="50" y="966" width="360" height="144" rx="10"/><rect x="430" y="966" width="360" height="144" rx="10"/><rect x="810" y="966" width="360" height="144" rx="10"/><rect x="1190" y="966" width="360" height="144" rx="10"/></g>
+<g class="b rd"><text x="70" y="996">🎛️ Tune the bucket</text><text x="450" y="996">🕰️ Clock skew</text><text x="830" y="996">🔑 Scope the keys</text><text x="1290" y="996">🔒 Atomic updates</text></g>
+<g font-size="14"><text x="70" y="1026"><tspan class="m">capacity</tspan> vs. <tspan class="m">refill_rate</tspan></text><text x="70" y="1050">to protect downstream</text><text x="70" y="1074">bottlenecks</text>
+<text x="450" y="1026">Use consistent server /</text><text x="450" y="1050">store timestamps, not</text><text x="450" y="1074">client clocks</text>
+<text x="830" y="1026" class="m" font-size="13.5">user_id · api_key · ip · route</text><text x="830" y="1050">to isolate noisy neighbors</text>
+<text x="1290" y="1026">Redis Lua script:</text><text x="1290" y="1050">check + decrement</text><text x="1290" y="1074">in one step</text></g>
+<use href="#dbr" transform="translate(1210,1000) scale(.9)"/>
+<text x="1237" y="1086" class="c b rd" font-size="12.5">Redis</text>
+
+<!-- ========== LEAKY BUCKET ========== -->
+<rect x="30" y="1180" width="1540" height="440" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1166" width="220" height="30" rx="6" fill="#2b8a87"/><text x="155" y="1187" class="c w">💧 LEAKY BUCKET</text>
+<text x="50" y="1226">Requests enter a <tspan class="b">fixed-size queue</tspan> that drains ("leaks") at a <tspan class="b te">constant outbound rate</tspan> (e.g., 10 requests/sec) to downstream processors.</text>
+<text x="240" y="1262" class="c b" font-size="13">📨 bursty arrivals</text>
+<g fill="#2b8a87"><circle cx="200" cy="1280" r="5"/><circle cx="214" cy="1280" r="5"/><circle cx="228" cy="1280" r="5"/><circle cx="242" cy="1280" r="5"/><circle cx="256" cy="1280" r="5"/><circle cx="270" cy="1280" r="5"/><circle cx="226" cy="1296" r="5"/><circle cx="240" cy="1296" r="5"/><circle cx="254" cy="1296" r="5"/></g>
+<path d="M240 1303V1316" stroke="#64748b" stroke-width="2" marker-end="url(#ad)"/>
+<path d="M150 1320V1482Q150 1500 168 1500H312Q330 1500 330 1482V1320" fill="#eaf6f5" stroke="#2b8a87" stroke-width="2.5"/>
+<path d="M142 1320H158M322 1320H338" stroke="#2b8a87" stroke-width="2.5"/>
+<g fill="#9fd0cd"><rect x="166" y="1330" width="148" height="20" rx="4"/><rect x="166" y="1354" width="148" height="20" rx="4"/><rect x="166" y="1378" width="148" height="20" rx="4"/><rect x="166" y="1402" width="148" height="20" rx="4"/><rect x="166" y="1426" width="148" height="20" rx="4"/><rect x="166" y="1450" width="148" height="20" rx="4"/></g>
+<rect x="166" y="1474" width="148" height="20" rx="4" fill="#2b8a87"/>
+<text x="240" y="1488" class="c b" font-size="11.5" fill="#fff">▼ next out (FIFO)</text>
+<path d="M134 1324V1496M128 1324H140M128 1496H140" stroke="#64748b" stroke-width="1.5"/>
+<text x="124" y="1404" class="e b te" font-size="13">queue</text><text x="124" y="1422" class="e b te" font-size="13">capacity</text>
+<rect x="232" y="1500" width="16" height="14" fill="#2b8a87"/>
+<path d="M240 1514V1546H650" stroke="#2b8a87" stroke-width="2.5" fill="none" marker-end="url(#at)"/>
+<g fill="#2b8a87"><circle cx="300" cy="1546" r="6"/><circle cx="360" cy="1546" r="6"/><circle cx="420" cy="1546" r="6"/><circle cx="480" cy="1546" r="6"/><circle cx="540" cy="1546" r="6"/><circle cx="600" cy="1546" r="6"/></g>
+<text x="450" y="1532" class="c b te" font-size="13">💧 constant drain · e.g. 10 req/s, evenly spaced</text>
+<use href="#sb" transform="translate(660,1512) scale(.8)"/>
+<text x="684" y="1590" class="c b" font-size="12.5">downstream</text>
+<g fill="#c0504d"><circle cx="342" cy="1314" r="5"/><circle cx="355" cy="1326" r="5"/><circle cx="364" cy="1341" r="5"/></g>
+<path d="M374 1330H416" stroke="#c0504d" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="422" y="1300" width="230" height="60" rx="10" fill="#fbefee" stroke="#c0504d" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="537" y="1325" class="c b rd" font-size="14">❌ Queue full → overflow</text><text x="537" y="1347" class="c" font-size="13">dropped / rejected (429) or delayed</text>
+<text x="350" y="1430" class="g" font-size="13">⬅ absorbs bursts up to queue capacity</text>
+<text x="350" y="1452" class="g" font-size="13">⬅ excess waits in line (adds latency)</text>
+<path d="M800 1246V1600" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="830" y="1262" class="b dk">📊 In vs. out rate</text>
+<path d="M860 1400H1540" stroke="#64748b" stroke-width="1.5"/>
+<g fill="#cfe7e5"><rect x="870" y="1380" width="40" height="20" rx="2"/><rect x="926" y="1310" width="40" height="90" rx="2"/><rect x="982" y="1290" width="40" height="110" rx="2"/><rect x="1038" y="1370" width="40" height="30" rx="2"/><rect x="1150" y="1320" width="40" height="80" rx="2"/><rect x="1206" y="1280" width="40" height="120" rx="2"/><rect x="1262" y="1360" width="40" height="40" rx="2"/><rect x="1318" y="1390" width="40" height="10" rx="2"/><rect x="1374" y="1340" width="40" height="60" rx="2"/><rect x="1430" y="1300" width="40" height="100" rx="2"/><rect x="1486" y="1380" width="40" height="20" rx="2"/></g>
+<path d="M860 1350H1540" stroke="#2b8a87" stroke-width="3"/>
+<rect x="860" y="1414" width="14" height="12" fill="#cfe7e5"/><text x="880" y="1425" font-size="12.5">in: bursty arrivals</text>
+<path d="M1040 1420H1070" stroke="#2b8a87" stroke-width="3"/><text x="1078" y="1425" font-size="12.5">out: constant drain rate (excess above the line is queued)</text>
+<text x="1540" y="1425" class="e g" font-size="12">time →</text>
+<text x="830" y="1466" class="b dk">⚖️ Traffic smoothing vs. queue overflow</text>
+<g font-size="14"><text x="830" y="1490">Absorbs bursts up to queue capacity while enforcing a steady output pace;</text><text x="830" y="1510">excess beyond capacity is dropped / rejected (<tspan class="m">429</tspan>) or delayed.</text>
+<text x="830" y="1544">✅ Great for protecting rate-sensitive downstream workers or third-party APIs</text>
+<text x="830" y="1568">⚠️ Adds queuing latency under sustained load</text>
+<text x="830" y="1592">⚠️ Can starve bursty traffic if the drain rate is too low</text></g>
+
+<!-- ========== FIXED WINDOW ========== -->
+<rect x="30" y="1670" width="760" height="360" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1656" width="290" height="30" rx="6" fill="#3b65c4"/><text x="190" y="1677" class="c w">🪟 FIXED WINDOW COUNTER</text>
+<text x="50" y="1720">Discrete, non-overlapping windows; one counter per key that resets at each boundary.</text>
+<path d="M70 1870H750" stroke="#64748b" stroke-width="1.5"/>
+<path d="M410 1756V1876" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M70 1790H750" stroke="#b8741f" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="74" y="1784" class="b or" font-size="12">limit 100 / window</text>
+<text x="418" y="1768" class="b bl" font-size="12">↺ counter resets</text>
+<text x="750" y="1768" class="e b rd" font-size="12.5">⚠️ 200 in ~2 s = 2× limit</text>
+<rect x="362" y="1790" width="44" height="80" fill="#c0504d" opacity=".85"/><rect x="414" y="1790" width="44" height="80" fill="#c0504d" opacity=".85"/>
+<g class="c b" font-size="12" fill="#fff"><text x="384" y="1835">100</text><text x="436" y="1835">100</text></g>
+<text x="230" y="1850" class="c g" font-size="12">quiet most of window 1…</text>
+<text x="600" y="1850" class="c rd" font-size="12">rest of window 2 → 429</text>
+<g class="c m" font-size="12.5"><text x="240" y="1890">10:00:00–10:00:59</text><text x="580" y="1890">10:01:00–10:01:59</text></g>
+<rect x="50" y="1906" width="350" height="64" rx="8" fill="#1e293b"/>
+<g class="m" font-size="13.5" fill="#e2e8f0"><text x="66" y="1932">INCR   rl:{key}:10:01</text><text x="66" y="1956">EXPIRE rl:{key}:10:01 60</text></g>
+<g font-size="14"><text x="420" y="1928">✅ Very easy to implement in Redis</text><text x="420" y="1952">✅ Minimal memory per active key</text><text x="420" y="1976">❌ Boundary spike ≈ 2× throughput</text></g>
+<text x="50" y="2010" class="g" font-size="13">Full limit at the end of window 1 + full limit right at the start of window 2.</text>
+
+<!-- ========== SLIDING WINDOW LOG ========== -->
+<rect x="810" y="1670" width="760" height="360" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="1656" width="260" height="30" rx="6" fill="#7c5cbf"/><text x="955" y="1677" class="c w">📜 SLIDING WINDOW LOG</text>
+<text x="830" y="1720">One timestamp per accepted request in <tspan class="m">[t − W, t]</tspan>; evict older, count the rest.</text>
+<rect x="1060" y="1776" width="440" height="96" rx="8" fill="#7c5cbf" fill-opacity=".08" stroke="#7c5cbf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1280" y="1796" class="c b pu" font-size="12.5">rolling window [t − W, t]</text>
+<text x="1280" y="1826" class="c b pu" font-size="12.5">count = 9 → allow if &lt; limit</text>
+<text x="935" y="1826" class="c g" font-size="12">🗑️ evicted (older than t − W)</text>
+<path d="M850 1860H1530" stroke="#64748b" stroke-width="1.5"/>
+<g fill="#cbd5e1"><circle cx="870" cy="1846" r="6"/><circle cx="910" cy="1846" r="6"/><circle cx="955" cy="1846" r="6"/><circle cx="1000" cy="1846" r="6"/></g>
+<g fill="#7c5cbf"><circle cx="1090" cy="1846" r="6"/><circle cx="1135" cy="1846" r="6"/><circle cx="1180" cy="1846" r="6"/><circle cx="1230" cy="1846" r="6"/><circle cx="1275" cy="1846" r="6"/><circle cx="1330" cy="1846" r="6"/><circle cx="1380" cy="1846" r="6"/><circle cx="1430" cy="1846" r="6"/><circle cx="1480" cy="1846" r="6"/></g>
+<g class="c m" font-size="12.5"><text x="1060" y="1880">t − W</text><text x="1500" y="1880">t = now</text></g>
+<text x="1280" y="1880" class="c g" font-size="12">→ slides continuously</text>
+<rect x="830" y="1906" width="370" height="74" rx="8" fill="#1e293b"/>
+<g class="m" font-size="13" fill="#e2e8f0"><text x="846" y="1928">ZREMRANGEBYSCORE k 0 (t-W)</text><text x="846" y="1950">ZCARD k</text><text x="846" y="1972">ZADD k t t</text></g>
+<g font-size="14"><text x="1220" y="1928">✅ Exact rolling accuracy</text><text x="1220" y="1952">✅ No boundary burst loophole</text><text x="1220" y="1976">❌ 1 entry per request: more memory</text></g>
+<text x="830" y="2010" class="g" font-size="13">Sorted-set insert / trim overhead grows with the request rate per key.</text>
+
+<!-- ========== SLIDING WINDOW COUNTER ========== -->
+<rect x="30" y="2080" width="1540" height="320" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="2066" width="390" height="30" rx="6" fill="#2f855a"/><text x="240" y="2087" class="c w">🧮 SLIDING WINDOW COUNTER (HYBRID)</text>
+<text x="50" y="2126">Approximates a rolling window from just two counters: the <tspan class="b">previous window's count</tspan> weighted by its overlap, plus the <tspan class="b">current window's count</tspan>.</text>
+<text x="325" y="2152" class="c b gr" font-size="12.5">rolling window W = 60 s</text>
+<rect x="100" y="2170" width="300" height="60" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
+<rect x="175" y="2170" width="225" height="60" fill="#2f855a" fill-opacity=".22"/>
+<rect x="400" y="2170" width="75" height="60" fill="#2f855a" fill-opacity=".38" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
+<rect x="475" y="2170" width="225" height="60" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="175" y="2160" width="300" height="80" rx="6" fill="none" stroke="#2f855a" stroke-width="2" stroke-dasharray="7 5"/>
+<g class="c g" font-size="12"><text x="250" y="2190">previous window</text><text x="587" y="2190">current window</text></g>
+<g class="c m b" font-size="13"><text x="250" y="2216">prev_count = 80</text><text x="587" y="2216">curr_count = 30</text></g>
+<g class="c m" font-size="12.5"><text x="175" y="2262">t − W</text><text x="475" y="2262">t = now</text></g>
+<path d="M175 2276V2284H400V2276" stroke="#2f855a" stroke-width="1.5" fill="none"/>
+<path d="M400 2276V2284H475V2276" stroke="#b8741f" stroke-width="1.5" fill="none"/>
+<text x="287" y="2302" class="c b gr" font-size="12.5">overlap = (W − Δt) / W = 45/60 = 0.75</text>
+<text x="440" y="2302" class="b or" font-size="12.5">Δt = 15 s</text>
+<path d="M800 2150V2300" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="830" y="2160" class="b dk">📐 Estimate</text>
+<rect x="830" y="2172" width="720" height="46" rx="10" fill="#eef7f1"/>
+<text x="1190" y="2201" class="c m b gr" font-size="15">count ≈ prev_count × (W − Δt) / W + curr_count</text>
+<text x="830" y="2248" class="m" font-size="14">= 80 × 45/60 + 30 = 60 + 30 = 90</text>
+<text x="830" y="2274" class="b gr" font-size="14">90 &lt; limit 100 → ✅ allow</text>
+<text x="1550" y="2274" class="e g" font-size="12.5">example values (illustrative)</text>
+<g fill="#eef7f1"><rect x="50" y="2322" width="486" height="62" rx="10"/><rect x="557" y="2322" width="486" height="62" rx="10"/></g>
+<rect x="1064" y="2322" width="486" height="62" rx="10" fill="#fdf4e8"/>
+<g class="b" font-size="14"><text x="70" y="2346" class="gr">✅ Balanced accuracy &amp; efficiency</text><text x="577" y="2346" class="gr">✅ Tiny, predictable memory</text><text x="1084" y="2346" class="or">⚠️ Approximation trade-off</text></g>
+<g font-size="13"><text x="70" y="2370">Smooths boundary spikes far better than a fixed window</text><text x="577" y="2370">Only two counter keys per window pair</text><text x="1084" y="2370">Assumes uniform prior window: end bursts → minor drift</text></g>
+
+<!-- ========== AT A GLANCE ========== -->
+<rect x="30" y="2450" width="1540" height="260" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="2436" width="300" height="30" rx="6" fill="#475569"/><text x="195" y="2457" class="c w">⚖️ ALGORITHMS AT A GLANCE</text>
+<rect x="50" y="2474" width="1500" height="40" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="14"><text x="70" y="2499">Algorithm</text><text x="360" y="2499">Bursts</text><text x="680" y="2499">Memory per key</text><text x="960" y="2499">Accuracy</text><text x="1180" y="2499">Best for</text></g>
+<path d="M50 2556H1550M50 2592H1550M50 2628H1550M50 2664H1550" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="b" font-size="14"><text x="70" y="2542" class="or">🪣 Token bucket</text><text x="70" y="2578" class="te">💧 Leaky bucket</text><text x="70" y="2614" class="bl">🪟 Fixed window</text><text x="70" y="2650" class="pu">📜 Sliding window log</text><text x="70" y="2686" class="gr">🧮 Sliding window counter</text></g>
+<g font-size="14"><text x="360" y="2542">✅ bursts up to B, average ≤ r</text><text x="360" y="2578">queued, constant output</text><text x="360" y="2614">⚠️ up to 2× at a boundary</text><text x="360" y="2650">✅ exact, no loophole</text><text x="360" y="2686">✅ mostly smoothed</text>
+<text x="680" y="2542">2 values (tokens, last refill)</text><text x="680" y="2578">queue up to capacity</text><text x="680" y="2614">1 counter</text><text x="680" y="2650">1 entry per request</text><text x="680" y="2686">2 counters</text>
+<text x="960" y="2542">good</text><text x="960" y="2578">strict pacing</text><text x="960" y="2614">coarse</text><text x="960" y="2650">exact</text><text x="960" y="2686">approximate</text>
+<text x="1180" y="2542">general APIs tolerating short bursts</text><text x="1180" y="2578">rate-sensitive workers, third-party APIs</text><text x="1180" y="2614">simple, cheap limits</text><text x="1180" y="2650">strict limits on low-volume keys</text><text x="1180" y="2686">high-volume keys, tight memory</text></g>
+
+<!-- ========== CLIENT SIGNALING ========== -->
+<rect x="30" y="2760" width="1540" height="250" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="2746" width="310" height="30" rx="6" fill="#2f855a"/><text x="200" y="2767" class="c w">📡 CLIENT SIGNALING &amp; HEADERS</text>
+<rect x="50" y="2792" width="560" height="196" rx="10" fill="#1e293b"/>
+<g class="m" font-size="14" fill="#e2e8f0"><text x="70" y="2822"><tspan fill="#f0a3a1">HTTP/1.1 429 Too Many Requests</tspan></text><text x="70" y="2852">Retry-After: 30</text><text x="70" y="2880">RateLimit-Limit: 100</text><text x="70" y="2908">RateLimit-Remaining: 0</text><text x="70" y="2936">RateLimit-Reset: 30</text><text x="70" y="2970" fill="#94a3b8"># or legacy X-RateLimit-* headers</text></g>
+<text x="640" y="2810" class="b dk">How clients should retry</text>
+<g class="b" font-size="14"><text x="640" y="2852" class="rd">❌ Tight retry loop</text><text x="640" y="2906" class="gr">✅ Backoff + jitter</text><text x="640" y="2960" class="gr">✅ Respect Retry-After</text></g>
+<path d="M830 2846H1540M830 2900H1540M830 2954H1540" stroke="#cbd5e1" stroke-width="1.5"/>
+<g fill="#c0504d"><rect x="840" y="2834" width="6" height="24"/><rect x="860" y="2834" width="6" height="24"/><rect x="880" y="2834" width="6" height="24"/><rect x="900" y="2834" width="6" height="24"/><rect x="920" y="2834" width="6" height="24"/><rect x="940" y="2834" width="6" height="24"/><rect x="960" y="2834" width="6" height="24"/><rect x="980" y="2834" width="6" height="24"/><rect x="1000" y="2834" width="6" height="24"/><rect x="1020" y="2834" width="6" height="24"/></g>
+<text x="1050" y="2852" class="rd" font-size="13">hammers the server, keeps getting 429</text>
+<g fill="#2f855a"><rect x="840" y="2888" width="6" height="24"/><rect x="895" y="2888" width="6" height="24"/><rect x="1003" y="2888" width="6" height="24"/><rect x="1232" y="2888" width="6" height="24"/><rect x="1530" y="2888" width="6" height="24"/></g>
+<g class="c g" font-size="11.5"><text x="868" y="2928">1 s</text><text x="949" y="2928">2 s</text><text x="1118" y="2928">4 s</text><text x="1384" y="2928">8 s (± jitter)</text></g>
+<g fill="#2f855a"><rect x="840" y="2942" width="6" height="24"/><rect x="1400" y="2942" width="6" height="24"/></g>
+<path d="M850 2954H1394" stroke="#2f855a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ak)"/>
+<text x="1122" y="2946" class="c b gr" font-size="12.5">wait 30 s (Retry-After), then retry</text>
+
+<text x="800" y="3070" class="c dk" font-size="18" font-weight="600">“Token buckets allow bursts, leaky buckets smooth them, windows count them, and 429 + Retry-After says when to come back.”</text>
+</svg>

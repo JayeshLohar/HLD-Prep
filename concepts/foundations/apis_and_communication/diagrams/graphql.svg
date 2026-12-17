@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1220" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.pk{fill:#c2508a}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}.sans{font-family:Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:400}</style>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b8a87"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2508a"/></marker>
+<marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+</defs>
+<rect width="1600" height="1220" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#c2508a"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">GraphQL — Ask for exactly what you need</text>
+<text x="30" y="94" class="g" font-size="15.5">Query language and runtime (typically over HTTP): clients declare the exact shape of data they need against a strongly typed schema.</text>
+
+<!-- ========== ROW 1 ========== -->
+<!-- The problem -->
+<rect x="30" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="170" height="30" rx="6" fill="#c0504d"/><text x="130" y="147" class="c w">THE PROBLEM</text>
+<text x="50" y="186">REST endpoints return fixed shapes, so clients either</text>
+<text x="50" y="208">make extra round-trips or receive more than they need.</text>
+<text x="50" y="240" class="b rd" font-size="14.5">Under-fetching — 3 round-trips for one view</text>
+<rect x="50" y="252" width="76" height="100" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".35"/>
+<text x="88" y="307" class="c b dk" font-size="14">Client</text>
+<rect x="210" y="254" width="300" height="26" rx="6" fill="#f8fafc" stroke="#e2e8f0"/><text x="222" y="272" class="m" font-size="13.5">GET /orders/42</text>
+<rect x="210" y="288" width="300" height="26" rx="6" fill="#f8fafc" stroke="#e2e8f0"/><text x="222" y="306" class="m" font-size="13.5">GET /customers/7</text>
+<rect x="210" y="322" width="300" height="26" rx="6" fill="#f8fafc" stroke="#e2e8f0"/><text x="222" y="340" class="m" font-size="13.5">GET /orders/42/items</text>
+<line x1="128" y1="267" x2="206" y2="267" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ag)"/>
+<line x1="128" y1="301" x2="206" y2="301" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ag)"/>
+<line x1="128" y1="335" x2="206" y2="335" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ag)"/>
+<circle cx="168" cy="267" r="9" fill="#f8e4e3"/><text x="168" y="271" class="c b rd" font-size="12">1</text>
+<circle cx="168" cy="301" r="9" fill="#f8e4e3"/><text x="168" y="305" class="c b rd" font-size="12">2</text>
+<circle cx="168" cy="335" r="9" fill="#f8e4e3"/><text x="168" y="339" class="c b rd" font-size="12">3</text>
+<text x="50" y="380" class="b rd" font-size="14.5">Over-fetching — 40 fields sent, 3 used</text>
+<g fill="#e2e8f0">
+<rect x="50" y="392" width="14" height="14" rx="3"/><rect x="68" y="392" width="14" height="14" rx="3"/><rect x="86" y="392" width="14" height="14" rx="3"/><rect x="104" y="392" width="14" height="14" rx="3"/><rect x="122" y="392" width="14" height="14" rx="3"/><rect x="140" y="392" width="14" height="14" rx="3"/><rect x="158" y="392" width="14" height="14" rx="3"/><rect x="176" y="392" width="14" height="14" rx="3"/><rect x="194" y="392" width="14" height="14" rx="3"/><rect x="212" y="392" width="14" height="14" rx="3"/><rect x="230" y="392" width="14" height="14" rx="3"/><rect x="248" y="392" width="14" height="14" rx="3"/><rect x="266" y="392" width="14" height="14" rx="3"/><rect x="284" y="392" width="14" height="14" rx="3"/><rect x="302" y="392" width="14" height="14" rx="3"/><rect x="320" y="392" width="14" height="14" rx="3"/><rect x="338" y="392" width="14" height="14" rx="3"/><rect x="356" y="392" width="14" height="14" rx="3"/><rect x="374" y="392" width="14" height="14" rx="3"/><rect x="392" y="392" width="14" height="14" rx="3"/><rect x="50" y="410" width="14" height="14" rx="3"/><rect x="68" y="410" width="14" height="14" rx="3"/><rect x="86" y="410" width="14" height="14" rx="3"/><rect x="104" y="410" width="14" height="14" rx="3"/><rect x="122" y="410" width="14" height="14" rx="3"/><rect x="140" y="410" width="14" height="14" rx="3"/><rect x="158" y="410" width="14" height="14" rx="3"/><rect x="176" y="410" width="14" height="14" rx="3"/><rect x="194" y="410" width="14" height="14" rx="3"/><rect x="212" y="410" width="14" height="14" rx="3"/><rect x="230" y="410" width="14" height="14" rx="3"/><rect x="248" y="410" width="14" height="14" rx="3"/><rect x="266" y="410" width="14" height="14" rx="3"/><rect x="284" y="410" width="14" height="14" rx="3"/><rect x="302" y="410" width="14" height="14" rx="3"/><rect x="320" y="410" width="14" height="14" rx="3"/><rect x="338" y="410" width="14" height="14" rx="3"/><rect x="356" y="410" width="14" height="14" rx="3"/><rect x="374" y="410" width="14" height="14" rx="3"/><rect x="392" y="410" width="14" height="14" rx="3"/></g>
+<rect x="50" y="392" width="14" height="14" rx="3" fill="#c2508a"/><rect x="68" y="392" width="14" height="14" rx="3" fill="#c2508a"/><rect x="86" y="392" width="14" height="14" rx="3" fill="#c2508a"/>
+<text x="420" y="405" class="g" font-size="13">← card uses 3</text>
+<text x="280" y="456" class="c g" font-size="14">Wasted bandwidth and latency — worst on mobile</text>
+
+<!-- Queries -->
+<rect x="550" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#c2508a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="565" y="126" width="140" height="30" rx="6" fill="#c2508a"/><text x="635" y="147" class="c w">QUERIES</text>
+<text x="570" y="186">One request, <tspan class="b pk">client-shaped</tspan>; the response mirrors it.</text>
+<rect x="570" y="204" width="210" height="162" rx="10" fill="#fbeff5"/>
+<text x="584" y="230" class="m" font-size="14"><tspan class="b pk">query</tspan> {</text>
+<text x="584" y="250" class="m" font-size="14">  order(id: 42) {</text>
+<text x="584" y="270" class="m" font-size="14">    status</text>
+<text x="584" y="290" class="m" font-size="14">    customer { name }</text>
+<text x="584" y="310" class="m" font-size="14">    items { sku qty }</text>
+<text x="584" y="330" class="m" font-size="14">  }</text>
+<text x="584" y="350" class="m" font-size="14">}</text>
+<line x1="784" y1="285" x2="816" y2="285" stroke="#c2508a" stroke-width="2" marker-end="url(#ap)"/>
+<rect x="820" y="204" width="210" height="162" rx="10" fill="#f1f5f9"/>
+<text x="832" y="228" class="m" font-size="13">{"order": {</text>
+<text x="832" y="247" class="m" font-size="13">  "status": "paid",</text>
+<text x="832" y="266" class="m" font-size="13">  "customer":</text>
+<text x="832" y="285" class="m" font-size="13">    {"name": "Ada"},</text>
+<text x="832" y="304" class="m" font-size="13">  "items": [</text>
+<text x="832" y="323" class="m" font-size="13">    {"sku":"A1","qty":2}</text>
+<text x="832" y="342" class="m" font-size="13">  ]}}</text>
+<text x="570" y="398" class="gr" font-size="14.5"><tspan class="b">✓</tspan> 1 round-trip</text>
+<text x="800" y="398" class="gr" font-size="14.5"><tspan class="b">✓</tspan> only requested fields</text>
+<text x="570" y="422" class="gr" font-size="14.5"><tspan class="b">✓</tspan> nested relations</text>
+<text x="800" y="422" class="gr" font-size="14.5"><tspan class="b">✓</tspan> typed &amp; validated</text>
+<text x="800" y="456" class="c g" font-size="14">Response shape = query shape → no surprises</text>
+
+<!-- Mutations -->
+<rect x="1070" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1085" y="126" width="160" height="30" rx="6" fill="#7c5cbf"/><text x="1165" y="147" class="c w">MUTATIONS</text>
+<text x="1090" y="186">Writes (create, update, delete, domain actions) that</text>
+<text x="1090" y="208">return <tspan class="b pu">updated fields</tspan> in the same response.</text>
+<rect x="1090" y="224" width="460" height="78" rx="10" fill="#f4f0fb"/>
+<text x="1104" y="248" class="m" font-size="14"><tspan class="b pu">mutation</tspan> {</text>
+<text x="1104" y="268" class="m" font-size="14">  cancelOrder(id: 42) { id status }</text>
+<text x="1104" y="288" class="m" font-size="14">}</text>
+<line x1="1320" y1="304" x2="1320" y2="320" stroke="#7c5cbf" stroke-width="2" marker-end="url(#au)"/>
+<rect x="1090" y="326" width="460" height="40" rx="10" fill="#f1f5f9"/>
+<text x="1104" y="351" class="m" font-size="14">{"cancelOrder":{"id":42,"status":"cancelled"}}</text>
+<text x="1090" y="398" class="gr" font-size="14.5"><tspan class="b">✓</tspan> State change + fresh data in one round-trip</text>
+<text x="1090" y="422" class="gr" font-size="14.5"><tspan class="b">✓</tspan> No follow-up GET to refresh the UI</text>
+<text x="1320" y="456" class="c g" font-size="14">Top-level mutation fields execute serially, in order</text>
+
+<!-- ========== ROW 2 ========== -->
+<!-- N+1 -->
+<rect x="30" y="530" width="760" height="360" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="516" width="210" height="30" rx="6" fill="#c0504d"/><text x="150" y="537" class="c w">THE N+1 PROBLEM</text>
+<text x="50" y="576">Fetching <tspan class="b">N</tspan> parent records triggers <tspan class="b">1</tspan> query for the list</text>
+<text x="50" y="598">plus <tspan class="b rd">N separate resolver queries</tspan> for a nested field.</text>
+<text x="50" y="632" class="m g" font-size="13.5">query { orders(first: N) { customer { name } } }</text>
+<rect x="50" y="648" width="430" height="28" rx="5" fill="#f1f5f9"/><text x="62" y="667" class="m" font-size="13.5">1 × SELECT * FROM orders LIMIT N</text>
+<rect x="50" y="686" width="430" height="26" rx="5" fill="#f8e4e3"/><text x="62" y="704" class="m" font-size="13.5">SELECT * FROM customers WHERE id = 7</text>
+<rect x="50" y="716" width="430" height="26" rx="5" fill="#f8e4e3"/><text x="62" y="734" class="m" font-size="13.5">SELECT * FROM customers WHERE id = 9</text>
+<rect x="50" y="746" width="430" height="26" rx="5" fill="#f8e4e3"/><text x="62" y="764" class="m" font-size="13.5">SELECT * FROM customers WHERE id = 12</text>
+<text x="62" y="796" class="m rd" font-size="13.5">… one query per order (N times)</text>
+<path d="M486 688 h6 v84 h-6" fill="none" stroke="#c0504d" stroke-width="1.5"/>
+<text x="500" y="735" class="b rd">N</text>
+<text x="640" y="704" class="c b rd" font-size="44">N + 1</text>
+<text x="640" y="732" class="c g">round-trips</text>
+<text x="640" y="758" class="c" font-size="14">N = 100 → 101 queries</text>
+<text x="410" y="860" class="c g" font-size="14">Each resolver looks innocent alone — the cost hides in the loop</text>
+
+<!-- DataLoader -->
+<rect x="810" y="530" width="760" height="360" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="516" width="230" height="30" rx="6" fill="#2f855a"/><text x="940" y="537" class="c w">FIX: DATALOADER</text>
+<text x="830" y="576">Request-scoped <tspan class="b gr">batching + caching</tspan>: collect IDs from sibling</text>
+<text x="830" y="598">resolvers, then run a single batched lookup.</text>
+<rect x="830" y="648" width="430" height="28" rx="5" fill="#f1f5f9"/><text x="842" y="667" class="m" font-size="13.5">1 × SELECT * FROM orders LIMIT N</text>
+<rect x="850" y="690" width="62" height="28" rx="14" fill="#fbeff5" stroke="#c2508a" stroke-opacity=".4"/><text x="881" y="709" class="c b pk" font-size="13.5">id 7</text>
+<rect x="922" y="690" width="62" height="28" rx="14" fill="#fbeff5" stroke="#c2508a" stroke-opacity=".4"/><text x="953" y="709" class="c b pk" font-size="13.5">id 9</text>
+<rect x="994" y="690" width="70" height="28" rx="14" fill="#fbeff5" stroke="#c2508a" stroke-opacity=".4"/><text x="1029" y="709" class="c b pk" font-size="13.5">id 12</text>
+<rect x="1074" y="690" width="46" height="28" rx="14" fill="#fbeff5" stroke="#c2508a" stroke-opacity=".4"/><text x="1097" y="709" class="c b pk" font-size="13.5">…</text>
+<path d="M881 718 L1045 744 M953 718 L1045 744 M1029 718 L1045 744 M1097 718 L1045 744" fill="none" stroke="#c2508a" stroke-opacity=".7"/>
+<line x1="1045" y1="744" x2="1045" y2="756" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="830" y="760" width="430" height="28" rx="5" fill="#e3f2e8"/><text x="840" y="779" class="m" font-size="13">SELECT * FROM customers WHERE id IN (7, 9, 12, …)</text>
+<text x="1420" y="704" class="c b gr" font-size="44">2</text>
+<text x="1420" y="732" class="c g">round-trips</text>
+<text x="1420" y="758" class="c" font-size="14">regardless of N</text>
+<text x="1190" y="860" class="c g" font-size="14">Bonus: the per-request cache dedupes repeated IDs</text>
+
+<!-- ========== ROW 3 ========== -->
+<rect x="30" y="940" width="1540" height="190" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="926" width="160" height="30" rx="6" fill="#475569"/><text x="125" y="947" class="c w">TRADE-OFFS</text>
+<text x="50" y="986" class="b gr" font-size="16">✓ Great for</text>
+<text x="50" y="1014" font-size="14.5">• Aggregating many services for complex UIs</text>
+<text x="50" y="1038" font-size="14.5">• Evolving front-ends without new endpoints</text>
+<text x="50" y="1062" font-size="14.5">• Mobile clients sensitive to payload size</text>
+<text x="50" y="1086" font-size="14.5">• Strong typing + introspection tooling</text>
+<text x="560" y="986" class="b or" font-size="16">⚠ Watch out</text>
+<text x="560" y="1014" font-size="14.5">• HTTP caching is harder (mostly POST, one URL)</text>
+<text x="560" y="1038" font-size="14.5">• N+1 and expensive queries need guarding</text>
+<text x="560" y="1062" font-size="14.5">• Needs query depth / complexity limits</text>
+<text x="560" y="1086" font-size="14.5">• Errors often return 200 + an "errors" array</text>
+<rect x="1070" y="962" width="480" height="148" rx="10" fill="#fbeff5"/>
+<text x="1086" y="984" class="g" font-size="13">Schema (SDL)</text>
+<text x="1086" y="1008" class="m" font-size="14"><tspan class="b pk">type</tspan> Order {</text>
+<text x="1086" y="1026" class="m" font-size="14">  id: ID!</text>
+<text x="1086" y="1044" class="m" font-size="14">  status: String!</text>
+<text x="1086" y="1062" class="m" font-size="14">  customer: Customer!</text>
+<text x="1086" y="1080" class="m" font-size="14">  items: [Item!]!</text>
+<text x="1086" y="1098" class="m" font-size="14">}</text>
+
+<text x="800" y="1180" class="c dk" font-size="18" font-weight="600">“Ask for exactly what you need — and batch what you fetch.”</text>
+</svg>

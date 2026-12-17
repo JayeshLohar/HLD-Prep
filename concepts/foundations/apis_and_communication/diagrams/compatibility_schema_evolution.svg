@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1280" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<g id="dbg"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#2f855a" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#2f855a" stroke-opacity=".5" stroke-width="1.5"/></g>
+</defs>
+<rect width="1600" height="1280" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#2f855a"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔄 ⏪ ⏩ Compatibility &amp; Schema Evolution</text>
+<text x="30" y="94" class="g" font-size="15.5">Can a reader on one schema version still handle data written with another? Example: v2 adds an optional <tspan class="m" font-size="14">email</tspan></text>
+
+<!-- ========== BACKWARD ========== -->
+<rect x="30" y="140" width="486" height="330" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="230" height="30" rx="6" fill="#3b65c4"/><text x="160" y="147" class="c w">⏪ BACKWARD</text>
+<text x="50" y="186" class="b">New schema reads <tspan class="bl">old</tspan> data</text>
+<g class="c g" font-size="12.5"><text x="140" y="220">written with v1</text><text x="398" y="220">read with v2</text></g>
+<rect x="50" y="230" width="180" height="110" rx="10" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="300" y="230" width="196" height="110" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.5"/>
+<g class="m" font-size="13"><text x="66" y="262">📄 id: 42</text><text x="66" y="290">   name: "Ada"</text><text x="316" y="262">id    ✅</text><text x="316" y="290">name  ✅</text><text x="316" y="318" class="or">email → null</text></g>
+<path d="M232 285H296" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<text x="50" y="380" font-size="14">Missing optional fields are filled from <tspan class="b">defaults</tspan>.</text>
+<text x="50" y="410" font-size="14">✅ v2 consumers keep reading old records</text>
+<text x="50" y="446" class="g" font-size="13">👉 typically: upgrade consumers first</text>
+
+<!-- ========== FORWARD ========== -->
+<rect x="557" y="140" width="486" height="330" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="572" y="126" width="230" height="30" rx="6" fill="#7c5cbf"/><text x="687" y="147" class="c w">⏩ FORWARD</text>
+<text x="577" y="186" class="b">Old schema reads <tspan class="pu">new</tspan> data</text>
+<g class="c g" font-size="12.5"><text x="672" y="220">written with v2</text><text x="925" y="220">read with v1</text></g>
+<rect x="577" y="230" width="190" height="110" rx="10" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="827" y="230" width="196" height="110" rx="10" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".6" stroke-width="1.5"/>
+<g class="m" font-size="13"><text x="593" y="262">📄 id: 42</text><text x="593" y="290">   name: "Ada"</text><text x="593" y="318">   email: "a@x.io"</text><text x="843" y="262">id    ✅</text><text x="843" y="290">name  ✅</text><text x="843" y="318" class="g">email ignored</text></g>
+<path d="M769 285H823" stroke="#7c5cbf" stroke-width="2" marker-end="url(#au)"/>
+<text x="577" y="380" font-size="14">Unknown new fields are <tspan class="b">safely ignored</tspan>, no crash.</text>
+<text x="577" y="410" font-size="14">✅ v1 consumers survive new producers</text>
+<text x="577" y="446" class="g" font-size="13">👉 typically: upgrade producers first</text>
+
+<!-- ========== FULL ========== -->
+<rect x="1084" y="140" width="486" height="330" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1099" y="126" width="230" height="30" rx="6" fill="#2f855a"/><text x="1214" y="147" class="c w">🔁 FULL</text>
+<text x="1104" y="186" class="b">Both backward <tspan class="g">and</tspan> forward</text>
+<g class="c b" font-size="13"><text x="1310" y="222">reader v1</text><text x="1450" y="222">reader v2</text></g>
+<g class="b" font-size="13"><text x="1110" y="262">writer v1</text><text x="1110" y="322">writer v2</text></g>
+<g fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5" stroke-width="1.2"><rect x="1250" y="234" width="120" height="48" rx="8"/><rect x="1390" y="234" width="120" height="48" rx="8"/><rect x="1250" y="294" width="120" height="48" rx="8"/><rect x="1390" y="294" width="120" height="48" rx="8"/></g>
+<g class="c" font-size="13"><text x="1310" y="263">✅ same</text><text x="1450" y="263" class="bl b">✅ backward</text><text x="1310" y="323" class="pu b">✅ forward</text><text x="1450" y="323">✅ same</text></g>
+<text x="1104" y="380" font-size="14">Every writer / reader pairing works, so you can</text>
+<text x="1104" y="404" font-size="14">do <tspan class="b gr">rolling upgrades in either order</tspan>.</text>
+<text x="1104" y="446" class="g" font-size="13">👉 producers and consumers deploy independently</text>
+
+<!-- ========== SAFE ========== -->
+<rect x="30" y="520" width="760" height="330" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="506" width="230" height="30" rx="6" fill="#2f855a"/><text x="160" y="527" class="c w">✅ SAFE CHANGES</text>
+<text x="50" y="566">Safe <tspan class="g">(when done carefully)</tspan>: <tspan class="b gr">add a new optional / nullable field</tspan> with a default.</text>
+<rect x="50" y="586" width="360" height="140" rx="10" fill="#1e293b"/>
+<rect x="56" y="666" width="348" height="24" rx="4" fill="#2f855a" fill-opacity=".45"/>
+<g class="m" font-size="13.5" fill="#e2e8f0"><text x="70" y="614">record User {</text><text x="70" y="638">  id:    long</text><text x="70" y="662">  name:  string</text><text x="70" y="684" fill="#b7e4c7">+ email: string? = null</text><text x="70" y="712">}</text></g>
+<g font-size="14"><text x="440" y="614" class="b dk">Why it's safe</text><text x="440" y="644">⏪ New readers: missing → default</text><text x="440" y="672">⏩ Old readers: unknown → ignored</text><text x="440" y="700">🔁 So it is fully compatible</text></g>
+<rect x="50" y="750" width="720" height="80" rx="10" fill="#fdf4e8"/>
+<text x="70" y="780" font-size="14">⚠️ The default must make sense in <tspan class="b">readers and downstream logic</tspan>,</text>
+<text x="70" y="806" font-size="14">e.g., don't let a null <tspan class="m" font-size="13">email</tspan> silently skip notifications.</text>
+
+<!-- ========== BREAKING ========== -->
+<rect x="810" y="520" width="760" height="330" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="506" width="270" height="30" rx="6" fill="#c0504d"/><text x="960" y="527" class="c w">❌ BREAKING CHANGES</text>
+<text x="830" y="566">Unsafe while old and new producers / consumers <tspan class="b">coexist</tspan>:</text>
+<g fill="#fbefee"><rect x="830" y="580" width="720" height="58" rx="10"/><rect x="830" y="644" width="720" height="58" rx="10"/><rect x="830" y="708" width="720" height="58" rx="10"/><rect x="830" y="772" width="720" height="58" rx="10"/></g>
+<g class="b rd" font-size="14"><text x="846" y="604">✏️ Rename a field</text><text x="846" y="668">♻️ Reuse a removed tag / ID</text><text x="846" y="732">🔀 Incompatible type change</text><text x="846" y="796">🗑️ Remove a required field</text></g>
+<g class="g" font-size="12.5"><text x="846" y="624">name-based formats (JSON, Avro w/o aliases)</text><text x="846" y="688">Protobuf / Thrift</text><text x="846" y="752">e.g., string → integer</text><text x="846" y="816">old readers still expect it</text></g>
+<g class="m" font-size="13"><text x="1150" y="604">name → fullName</text><text x="1150" y="668">3: email  ⇒  3: phone</text><text x="1150" y="732">id: "42"  ⇒  id: 42</text><text x="1150" y="796">- name (required)</text></g>
+<g class="rd" font-size="12.5"><text x="1150" y="624">readers can't find "name"</text><text x="1150" y="688">old emails decode as phones</text><text x="1150" y="752">deserialisation fails</text><text x="1150" y="816">old readers reject records</text></g>
+
+<!-- ========== REGISTRY ========== -->
+<rect x="30" y="900" width="1540" height="280" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="886" width="330" height="30" rx="6" fill="#475569"/><text x="210" y="907" class="c w">🗂️ SCHEMA REGISTRY &amp; GOVERNANCE</text>
+<use href="#sb" transform="translate(70,990) scale(.8)"/><text x="94" y="1066" class="c b" font-size="13">Producer</text>
+<path d="M125 1018H300" stroke="#64748b" stroke-width="2" marker-end="url(#ad)"/><text x="212" y="1008" class="c" font-size="13">1️⃣ register v3</text>
+<rect x="305" y="975" width="260" height="90" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
+<use href="#dbg" transform="translate(320,990) scale(.6)"/>
+<text x="370" y="1005" class="b" font-size="14">Schema registry</text><text x="370" y="1027" font-size="13">compatibility check</text><text x="370" y="1049" class="m gr" font-size="12.5">mode: BACKWARD</text>
+<path d="M567 1018H676" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/><text x="621" y="1008" class="c b gr" font-size="13">2️⃣ ✅ publish</text>
+<rect x="680" y="995" width="220" height="46" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"/>
+<g fill="#e6def5" stroke="#7c5cbf" stroke-opacity=".5"><rect x="690" y="1003" width="30" height="30" rx="3"/><rect x="726" y="1003" width="30" height="30" rx="3"/><rect x="762" y="1003" width="30" height="30" rx="3"/><rect x="798" y="1003" width="30" height="30" rx="3"/></g>
+<text x="790" y="1062" class="c" font-size="12.5">topic · <tspan class="m">[schema ID | bytes]</tspan></text>
+<path d="M902 1018H1000" stroke="#64748b" stroke-width="2" marker-end="url(#ad)"/><text x="951" y="1008" class="c" font-size="13">3️⃣ consume</text>
+<use href="#sb" transform="translate(1006,990) scale(.8)"/><text x="1030" y="1066" class="c b" font-size="13">Consumer</text>
+<path d="M1030 988C1000 940 480 940 440 971" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" fill="none" marker-end="url(#ad)"/>
+<text x="735" y="934" class="c g" font-size="12.5">4️⃣ fetch schema by ID (cached)</text>
+<path d="M435 1067V1098" stroke="#c0504d" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="305" y="1102" width="260" height="44" rx="10" fill="#fbefee" stroke="#c0504d" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="435" y="1129" class="c b rd" font-size="13.5">❌ incompatible → rejected</text>
+<text x="590" y="1129" class="g" font-size="13">checked <tspan class="b">before</tspan> producers publish</text>
+<path d="M1095 930V1160" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="1120" y="960" class="b dk" font-size="14">Compatibility modes</text>
+<g class="m b" font-size="13"><text x="1120" y="996" class="bl">BACKWARD</text><text x="1120" y="1030" class="pu">FORWARD</text><text x="1120" y="1064" class="gr">FULL</text><text x="1120" y="1098" class="dk">*_TRANSITIVE</text></g>
+<g font-size="13"><text x="1240" y="996">new reads old · consumers first</text><text x="1240" y="1030">old reads new · producers first</text><text x="1240" y="1064">both · any order</text><text x="1240" y="1098">vs. all prior versions, not just latest</text></g>
+<text x="1120" y="1146" class="g" font-size="12.5">upgrade-order hints follow common registry practice</text>
+
+<text x="800" y="1240" class="c dk" font-size="18" font-weight="600">“Add optional fields with defaults, never reuse tags or rename blindly, and let a registry enforce the rules.”</text>
+</svg>

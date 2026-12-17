@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.pk{fill:#c2508a}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}.sans{font-family:Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:400}</style>
+<rect width="1600" height="980" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#475569"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">API styles — Quick comparison</text>
+<text x="30" y="94" class="g" font-size="15.5">REST · gRPC · GraphQL · SOAP side by side: what each models, what goes on the wire, how it travels, and where it fits best.</text>
+
+<!-- Column cards -->
+<rect x="300" y="140" width="310" height="580" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="620" y="140" width="310" height="580" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="940" y="140" width="310" height="580" rx="14" fill="#fff" stroke="#c2508a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1260" y="140" width="310" height="580" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="380" y="126" width="150" height="30" rx="6" fill="#3b65c4"/><text x="455" y="147" class="c w">REST</text>
+<rect x="680" y="126" width="190" height="30" rx="6" fill="#2b8a87"/><text x="775" y="147" class="c w">gRPC (PROTOBUF)</text>
+<rect x="1020" y="126" width="150" height="30" rx="6" fill="#c2508a"/><text x="1095" y="147" class="c w">GRAPHQL</text>
+<rect x="1340" y="126" width="150" height="30" rx="6" fill="#b8741f"/><text x="1415" y="147" class="c w">SOAP</text>
+
+<!-- Row separators -->
+<g stroke="#e2e8f0" stroke-width="1"><line x1="30" y1="310" x2="1570" y2="310"/><line x1="30" y1="440" x2="1570" y2="440"/><line x1="30" y1="570" x2="1570" y2="570"/></g>
+
+<!-- Dimension labels -->
+<rect x="30" y="192" width="250" height="106" rx="10" fill="#f1f5f9"/><text x="50" y="236" class="b dk" font-size="17">Core model</text><text x="50" y="260" class="g" font-size="13.5">what you design around</text>
+<rect x="30" y="322" width="250" height="106" rx="10" fill="#f1f5f9"/><text x="50" y="366" class="b dk" font-size="17">Payload format</text><text x="50" y="390" class="g" font-size="13.5">what goes on the wire</text>
+<rect x="30" y="452" width="250" height="106" rx="10" fill="#f1f5f9"/><text x="50" y="496" class="b dk" font-size="17">Transport</text><text x="50" y="520" class="g" font-size="13.5">how it travels</text>
+<rect x="30" y="582" width="250" height="106" rx="10" fill="#f1f5f9"/><text x="50" y="626" class="b dk" font-size="17">Strongest fit</text><text x="50" y="650" class="g" font-size="13.5">where it shines</text>
+
+<!-- Row 1: Core model -->
+<text x="455" y="222" class="c b bl" font-size="16">Resources &amp;</text><text x="455" y="246" class="c b bl" font-size="16">HTTP verbs</text>
+<rect x="330" y="262" width="250" height="30" rx="6" fill="#eef3fc"/><text x="455" y="282" class="c m" font-size="13.5">GET /orders/42</text>
+<text x="775" y="222" class="c b te" font-size="16">RPC methods &amp;</text><text x="775" y="246" class="c b te" font-size="16">.proto contracts</text>
+<rect x="650" y="262" width="250" height="30" rx="6" fill="#eaf6f5"/><text x="775" y="282" class="c m" font-size="13.5">GetOrder({id: 42})</text>
+<text x="1095" y="222" class="c b pk" font-size="16">Typed graph &amp;</text><text x="1095" y="246" class="c b pk" font-size="16">client-shaped queries</text>
+<rect x="970" y="262" width="250" height="30" rx="6" fill="#fbeff5"/><text x="1095" y="282" class="c m" font-size="13.5">{ order(id:42){status} }</text>
+<text x="1415" y="222" class="c b or" font-size="16">XML operations &amp;</text><text x="1415" y="246" class="c b or" font-size="16">WSDL contracts</text>
+<rect x="1290" y="262" width="250" height="30" rx="6" fill="#fdf4e8"/><text x="1415" y="282" class="c m" font-size="13.5">&lt;m:GetOrder&gt;…</text>
+
+<!-- Row 2: Payload -->
+<text x="455" y="368" class="c b dk" font-size="16">Typically JSON</text><text x="455" y="394" class="c g" font-size="14">(or XML / other)</text>
+<text x="775" y="368" class="c b dk" font-size="16">Binary (Protobuf)</text><text x="775" y="394" class="c g" font-size="14">compact · field numbers, not names</text>
+<text x="1095" y="368" class="c b dk" font-size="16">JSON</text><text x="1095" y="394" class="c g" font-size="14">(query is GraphQL text)</text>
+<text x="1415" y="368" class="c b dk" font-size="16">Strictly XML</text><text x="1415" y="394" class="c g" font-size="14">Envelope · Header · Body · Fault</text>
+
+<!-- Row 3: Transport -->
+<text x="455" y="498" class="c b dk" font-size="16">HTTP/1.1, HTTP/2,</text><text x="455" y="522" class="c b dk" font-size="16">HTTP/3</text>
+<text x="775" y="498" class="c b dk" font-size="16">Primarily HTTP/2</text><text x="775" y="522" class="c g" font-size="14">streaming in 4 modes</text>
+<text x="1095" y="498" class="c b dk" font-size="16">Typically HTTP</text><text x="1095" y="522" class="c g" font-size="14">(WebSockets for subscriptions)</text>
+<text x="1415" y="498" class="c b dk" font-size="16">HTTP, SMTP,</text><text x="1415" y="522" class="c b dk" font-size="16">JMS, etc.</text>
+
+<!-- Row 4: Strongest fit -->
+<rect x="320" y="586" width="270" height="98" rx="10" fill="#eef3fc"/>
+<text x="455" y="628" class="c b bl" font-size="16">Public / CRUD APIs,</text><text x="455" y="652" class="c b bl" font-size="16">HTTP caching</text>
+<rect x="640" y="586" width="270" height="98" rx="10" fill="#eaf6f5"/>
+<text x="775" y="628" class="c b te" font-size="16">Low-latency internal</text><text x="775" y="652" class="c b te" font-size="16">microservices, streaming</text>
+<rect x="960" y="586" width="270" height="98" rx="10" fill="#fbeff5"/>
+<text x="1095" y="628" class="c b pk" font-size="16">Aggregation for</text><text x="1095" y="652" class="c b pk" font-size="16">complex / evolving UIs</text>
+<rect x="1280" y="586" width="270" height="98" rx="10" fill="#fdf4e8"/>
+<text x="1415" y="628" class="c b or" font-size="16">Legacy enterprise &amp;</text><text x="1415" y="652" class="c b or" font-size="16">regulated B2B systems</text>
+
+<!-- Quick pick -->
+<rect x="30" y="770" width="1540" height="120" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="756" width="160" height="30" rx="6" fill="#475569"/><text x="125" y="777" class="c w">QUICK PICK</text>
+<rect x="50" y="806" width="365" height="62" rx="10" fill="#eef3fc"/><text x="70" y="832" class="g" font-size="13.5">Public or CRUD API, cacheable?</text><text x="70" y="855" class="b bl" font-size="16">→ REST</text>
+<rect x="430" y="806" width="365" height="62" rx="10" fill="#eaf6f5"/><text x="450" y="832" class="g" font-size="13.5">Internal, low-latency, streaming?</text><text x="450" y="855" class="b te" font-size="16">→ gRPC</text>
+<rect x="810" y="806" width="365" height="62" rx="10" fill="#fbeff5"/><text x="830" y="832" class="g" font-size="13.5">Many sources, complex / evolving UI?</text><text x="830" y="855" class="b pk" font-size="16">→ GraphQL</text>
+<rect x="1190" y="806" width="360" height="62" rx="10" fill="#fdf4e8"/><text x="1210" y="832" class="g" font-size="13.5">Integrating a legacy enterprise partner?</text><text x="1210" y="855" class="b or" font-size="16">→ SOAP (consume, don't build)</text>
+</svg>

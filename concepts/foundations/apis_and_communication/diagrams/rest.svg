@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1240" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+</defs>
+<rect width="1600" height="1240" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">REST — Representational State Transfer</text>
+<text x="30" y="94" class="g" font-size="15.5">Domain entities as resources (nouns, URIs) manipulated with standard HTTP verbs; clients exchange representations, not DB rows.</text>
+
+<!-- ========== ROW 1 ========== -->
+<!-- Resources -->
+<rect x="30" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="170" height="30" rx="6" fill="#3b65c4"/><text x="130" y="147" class="c w">RESOURCES</text>
+<text x="50" y="186">Nouns identified by <tspan class="b bl">URIs</tspan>. Clients exchange</text>
+<text x="50" y="208"><tspan class="b">representations</tspan> of state (usually JSON), not DB rows.</text>
+<rect x="50" y="228" width="460" height="116" rx="10" fill="#eef3fc"/>
+<text x="72" y="260" class="m b bl" font-size="15">/orders</text>
+<text x="72" y="288" class="m b bl" font-size="15">  └─ /orders/{order_id}</text>
+<text x="72" y="316" class="m b bl" font-size="15">       └─ /items</text>
+<text x="495" y="260" class="e g" font-size="13.5">collection</text>
+<text x="495" y="288" class="e g" font-size="13.5">one resource</text>
+<text x="495" y="316" class="e g" font-size="13.5">sub-collection</text>
+<rect x="50" y="364" width="220" height="34" rx="17" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5"/><text x="160" y="386" class="c m b gr" font-size="14">✓ GET /orders/42</text>
+<rect x="290" y="364" width="220" height="34" rx="17" fill="#fbefee" stroke="#c0504d" stroke-opacity=".5"/><text x="400" y="386" class="c m b rd" font-size="14">✗ GET /getOrder?id=42</text>
+<text x="280" y="450" class="c g" font-size="14">Nouns in the URL, verbs in the HTTP method</text>
+
+<!-- Statelessness -->
+<rect x="550" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="565" y="126" width="200" height="30" rx="6" fill="#2f855a"/><text x="665" y="147" class="c w">STATELESSNESS</text>
+<text x="570" y="186">Every request carries <tspan class="b gr">all the context</tspan> needed;</text>
+<text x="570" y="208">the server holds no client session between requests.</text>
+<rect x="570" y="230" width="212" height="104" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".4"/>
+<text x="582" y="254" class="m b dk" font-size="13">GET /orders/42</text>
+<text x="582" y="276" class="m" font-size="13">Authorization: Bearer …</text>
+<text x="582" y="298" class="m" font-size="13">Accept: application/json</text>
+<text x="582" y="322" class="g" font-size="12.5">all context inside the request</text>
+<line x1="784" y1="282" x2="824" y2="282" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="830" y="258" width="56" height="48" rx="8" fill="#475569"/><text x="858" y="288" class="c b" fill="#fff">LB</text>
+<path d="M886 282 L914 248 M886 282 L914 282 M886 282 L914 316" stroke="#2f855a" stroke-opacity=".7" stroke-width="1.6" fill="none"/>
+<rect x="916" y="234" width="112" height="28" rx="6" fill="#fff" stroke="#2f855a" stroke-opacity=".5"/><text x="972" y="253" class="c gr b" font-size="14">node A</text>
+<rect x="916" y="268" width="112" height="28" rx="6" fill="#fff" stroke="#2f855a" stroke-opacity=".5"/><text x="972" y="287" class="c gr b" font-size="14">node B</text>
+<rect x="916" y="302" width="112" height="28" rx="6" fill="#fff" stroke="#2f855a" stroke-opacity=".5"/><text x="972" y="321" class="c gr b" font-size="14">node C</text>
+<rect x="570" y="356" width="460" height="44" rx="10" fill="#eef7f1"/>
+<text x="800" y="384" class="c b gr">Any node can serve any request → easy scaling</text>
+<text x="800" y="450" class="c g" font-size="14">No sticky sessions · simple load balancing</text>
+
+<!-- HATEOAS -->
+<rect x="1070" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1085" y="126" width="150" height="30" rx="6" fill="#7c5cbf"/><text x="1160" y="147" class="c w">HATEOAS</text>
+<text x="1090" y="186"><tspan class="b pu">H</tspan>ypermedia <tspan class="b pu">a</tspan>s <tspan class="b pu">t</tspan>he <tspan class="b pu">E</tspan>ngine <tspan class="b pu">o</tspan>f <tspan class="b pu">A</tspan>pplication <tspan class="b pu">S</tspan>tate —</text>
+<text x="1090" y="208">responses tell the client what it can do next.</text>
+<rect x="1090" y="224" width="460" height="196" rx="10" fill="#f4f0fb"/>
+<rect x="1096" y="353" width="448" height="21" rx="4" fill="#e3f2e8"/>
+<text x="1104" y="248" class="m" font-size="14">{</text>
+<text x="1104" y="268" class="m" font-size="14">  "id": 42,</text>
+<text x="1104" y="288" class="m" font-size="14">  "status": "paid",</text>
+<text x="1104" y="308" class="m b pu" font-size="14">  "_links": {</text>
+<text x="1104" y="328" class="m" font-size="14">    "self":   { "href": "/orders/42" },</text>
+<text x="1104" y="348" class="m" font-size="14">    "items":  { "href": "/orders/42/items" },</text>
+<text x="1104" y="368" class="m b gr" font-size="14">    "refund": { "href": "/orders/42/refund" }</text>
+<text x="1104" y="388" class="m" font-size="14">  }</text>
+<text x="1104" y="408" class="m" font-size="14">}</text>
+<text x="1540" y="288" class="e g" font-size="13.5">paid → no <tspan class="b rd">cancel</tspan> link</text>
+<text x="1540" y="408" class="e gr b" font-size="13.5">↑ refund only when eligible</text>
+<rect x="1090" y="432" width="460" height="36" rx="8" fill="#fbefee"/>
+<text x="1320" y="456" class="c" font-size="14"><tspan class="b rd">⚠ Reality:</tspan> most REST APIs stop at JSON-over-HTTP</text>
+
+<!-- ========== ROW 2 ========== -->
+<!-- See it in action -->
+<rect x="30" y="530" width="760" height="360" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="516" width="210" height="30" rx="6" fill="#475569"/><text x="150" y="537" class="c w">SEE IT IN ACTION</text>
+<rect x="50" y="570" width="120" height="280" rx="12" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".45"/>
+<text x="110" y="705" class="c b bl" font-size="16">CLIENT</text><text x="110" y="727" class="c g" font-size="13.5">app / service</text>
+<rect x="650" y="570" width="120" height="280" rx="12" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".45"/>
+<text x="710" y="705" class="c b gr" font-size="16">SERVER</text><text x="710" y="727" class="c g" font-size="13.5">stateless</text>
+
+<text x="194" y="598" class="m" font-size="13.5"><tspan class="b bl">GET</tspan>  /orders/42</text>
+<line x1="180" y1="606" x2="638" y2="606" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<text x="630" y="630" class="e m" font-size="13.5"><tspan class="b gr">200 OK</tspan> · JSON representation of order 42</text>
+<line x1="638" y1="638" x2="182" y2="638" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+
+<text x="194" y="686" class="m" font-size="13.5"><tspan class="b bl">PUT</tspan>  /orders/42   { full order body }</text>
+<line x1="180" y1="694" x2="638" y2="694" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<text x="630" y="718" class="e m" font-size="13.5"><tspan class="b gr">204 No Content</tspan> · replaced</text>
+<line x1="638" y1="726" x2="182" y2="726" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+
+<text x="194" y="774" class="m" font-size="13.5"><tspan class="b bl">POST</tspan> /orders      { new order }</text>
+<line x1="180" y1="782" x2="638" y2="782" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<text x="630" y="806" class="e m" font-size="13.5"><tspan class="b gr">201 Created</tspan> · Location: /orders/43</text>
+<line x1="638" y1="814" x2="182" y2="814" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+<text x="410" y="872" class="c g" font-size="14">200 OK · 201 Created · 204 No Content · 404 Not Found</text>
+
+<!-- Idempotent methods -->
+<rect x="810" y="530" width="760" height="360" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="516" width="240" height="30" rx="6" fill="#b8741f"/><text x="945" y="537" class="c w">IDEMPOTENT METHODS</text>
+<rect x="830" y="556" width="720" height="40" rx="10" fill="#fdf4e8"/>
+<text x="1190" y="581" class="c b or" font-size="14">Idempotent = once or N times → same state · status codes may differ (201 vs 200/204)</text>
+<rect x="830" y="608" width="720" height="32" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="14"><text x="845" y="629">Method</text><text x="985" y="629">Idempotent?</text><text x="1095" y="629">Safe?</text><text x="1170" y="629">Semantics &amp; retry</text></g>
+<g stroke="#e2e8f0" stroke-width="1"><line x1="830" y1="678" x2="1550" y2="678"/><line x1="830" y1="716" x2="1550" y2="716"/><line x1="830" y1="754" x2="1550" y2="754"/><line x1="830" y1="792" x2="1550" y2="792"/><line x1="830" y1="830" x2="1550" y2="830"/></g>
+
+<text x="845" y="665" class="m b dk" font-size="14">GET</text>
+<rect x="985" y="648" width="52" height="24" rx="12" fill="#e3f2e8"/><text x="1011" y="665" class="c b gr" font-size="13">Yes</text>
+<rect x="1095" y="648" width="52" height="24" rx="12" fill="#e3f2e8"/><text x="1121" y="665" class="c b gr" font-size="13">Yes</text>
+<text x="1170" y="665" font-size="13.5">Read resource(s) — retry freely</text>
+
+<text x="845" y="703" class="m b dk" font-size="14">HEAD / OPTIONS</text>
+<rect x="985" y="686" width="52" height="24" rx="12" fill="#e3f2e8"/><text x="1011" y="703" class="c b gr" font-size="13">Yes</text>
+<rect x="1095" y="686" width="52" height="24" rx="12" fill="#e3f2e8"/><text x="1121" y="703" class="c b gr" font-size="13">Yes</text>
+<text x="1170" y="703" font-size="13.5">Metadata / capability checks — retry freely</text>
+
+<text x="845" y="741" class="m b dk" font-size="14">PUT</text>
+<rect x="985" y="724" width="52" height="24" rx="12" fill="#e3f2e8"/><text x="1011" y="741" class="c b gr" font-size="13">Yes</text>
+<rect x="1095" y="724" width="52" height="24" rx="12" fill="#f8e4e3"/><text x="1121" y="741" class="c b rd" font-size="13">No</text>
+<text x="1170" y="741" font-size="13.5">Full replacement at a known URI — same state</text>
+
+<text x="845" y="779" class="m b dk" font-size="14">DELETE</text>
+<rect x="985" y="762" width="52" height="24" rx="12" fill="#e3f2e8"/><text x="1011" y="779" class="c b gr" font-size="13">Yes</text>
+<rect x="1095" y="762" width="52" height="24" rx="12" fill="#f8e4e3"/><text x="1121" y="779" class="c b rd" font-size="13">No</text>
+<text x="1170" y="779" font-size="13.5">Remove resource — repeating leaves it absent</text>
+
+<text x="845" y="817" class="m b dk" font-size="14">POST</text>
+<rect x="985" y="800" width="52" height="24" rx="12" fill="#f8e4e3"/><text x="1011" y="817" class="c b rd" font-size="13">No</text>
+<rect x="1095" y="800" width="52" height="24" rx="12" fill="#f8e4e3"/><text x="1121" y="817" class="c b rd" font-size="13">No</text>
+<text x="1170" y="817" font-size="13.5">Create / action — duplicates unless <tspan class="b">Idempotency-Key</tspan></text>
+
+<text x="845" y="855" class="m b dk" font-size="14">PATCH</text>
+<rect x="985" y="838" width="104" height="24" rx="12" fill="#fdf0dc"/><text x="1037" y="855" class="c b or" font-size="13">Generally no</text>
+<rect x="1095" y="838" width="52" height="24" rx="12" fill="#f8e4e3"/><text x="1121" y="855" class="c b rd" font-size="13">No</text>
+<text x="1170" y="855" font-size="13.5">Partial update — <tspan class="b">set</tspan> (idempotent) vs <tspan class="b">increment</tspan> (not)</text>
+
+<!-- ========== ROW 3 ========== -->
+<rect x="30" y="940" width="1540" height="210" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="926" width="290" height="30" rx="6" fill="#c0504d"/><text x="190" y="947" class="c w">MAKING POST SAFE TO RETRY</text>
+<text x="50" y="992">Client sends a unique <tspan class="b rd">Idempotency-Key</tspan>;</text>
+<text x="50" y="1015">the server stores the first result and</text>
+<text x="50" y="1038">replays it on retries.</text>
+<text x="50" y="1078" class="g" font-size="14">Same key → same stored response:</text>
+<text x="50" y="1099" class="g" font-size="14">the payment is processed exactly once.</text>
+
+<rect x="460" y="970" width="120" height="160" rx="12" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".45"/>
+<text x="520" y="1056" class="c b bl" font-size="16">CLIENT</text>
+<rect x="1380" y="970" width="170" height="160" rx="12" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".45"/>
+<text x="1465" y="1015" class="c b gr" font-size="16">SERVER</text>
+<text x="1465" y="1037" class="c g" font-size="13.5">stores result by key</text>
+<rect x="1395" y="1056" width="140" height="28" rx="6" fill="#fff" stroke="#2f855a" stroke-opacity=".5"/><text x="1465" y="1075" class="c m b gr" font-size="13">abc123 → 201</text>
+
+<text x="610" y="990" class="m" font-size="13.5"><tspan class="b bl">1. POST</tspan> /payments   Idempotency-Key: abc123</text>
+<line x1="590" y1="998" x2="1368" y2="998" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<text x="1360" y="1028" class="e m" font-size="13.5">201 Created — <tspan class="b rd">response lost (timeout)</tspan></text>
+<line x1="1368" y1="1036" x2="900" y2="1036" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="885" y="1042" class="c b rd" font-size="18">✗</text>
+<text x="610" y="1066" class="m" font-size="13.5"><tspan class="b bl">2. retry POST</tspan> /payments   Idempotency-Key: abc123</text>
+<line x1="590" y1="1074" x2="1368" y2="1074" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<text x="1360" y="1104" class="e m b gr" font-size="13.5">201 Created (replayed) — no double charge ✓</text>
+<line x1="1368" y1="1112" x2="592" y2="1112" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+
+<text x="800" y="1200" class="c dk" font-size="18" font-weight="600">“Nouns in the URL, verbs in the method, all context in the request.”</text>
+</svg>

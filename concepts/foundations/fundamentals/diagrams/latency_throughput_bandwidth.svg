@@ -1,151 +1,143 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1825" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
-<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1220" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
-<g id="pk"><rect width="18" height="22" rx="3" fill="#fff" stroke="#222" stroke-width="1.6"/><line x1="4" y1="8" x2="14" y2="8" stroke="#222" stroke-width="1.4"/><line x1="4" y1="12" x2="14" y2="12" stroke="#222" stroke-width="1.4"/><line x1="4" y1="16" x2="11" y2="16" stroke="#222" stroke-width="1.4"/></g>
-<g id="srv"><rect x="-30" y="0" width="60" height="18" rx="7" stroke="#222" stroke-width="2"/><rect x="-30" y="22" width="60" height="18" rx="7" stroke="#222" stroke-width="2"/><line x1="-16" y1="9" x2="16" y2="9" stroke="#222" stroke-width="2"/><line x1="-16" y1="31" x2="16" y2="31" stroke="#222" stroke-width="2"/></g>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
 </defs>
-<rect width="1100" height="1825" fill="#fbfaf6"/>
-<text x="40" y="82" font-size="44">⏱️</text>
-<text x="1000" y="82" font-size="44">🚀</text>
-<text x="550" y="72" text-anchor="middle" font-size="34" class="b"><tspan class="bl">LATENCY</tspan><tspan class="dk" font-size="26"> vs </tspan><tspan class="gr">THROUGHPUT</tspan><tspan class="dk" font-size="26"> vs </tspan><tspan class="pu">BANDWIDTH</tspan></text>
-<text x="550" y="118" text-anchor="middle" font-size="20" class="dk">How fast?  ·  How much?  ·  How wide?</text>
-<path d="M330 132 Q550 142 770 130" stroke="#1f4fbf" stroke-width="3" fill="none"/>
-<rect x="30" y="200" width="333" height="280" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="45" y="186" width="130" height="30" rx="6" fill="#1f4fbf"/><text x="110" y="207" text-anchor="middle" class="w">LATENCY</text>
-<text x="48" y="275" font-size="34">⏱️</text>
-<text x="100" y="258" font-size="16" class="b bl">How FAST?</text><text x="100" y="278">(one request)</text>
-<text x="50" y="315">Time for a single request to travel</text>
-<text x="50" y="335">from client to server and back.</text>
-<text x="50" y="365" class="b bl">📏 Measured in ms or µs</text>
-<rect x="45" y="390" width="303" height="78" rx="10" fill="#fdecea"/>
-<text x="58" y="413" class="b rd">⚠️ Track tail latency (p95, p99),</text>
-<text x="58" y="434">not averages. Tail spikes hurt UX</text>
-<text x="58" y="455">and amplify across fan-out calls.</text>
-<rect x="383" y="200" width="333" height="280" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
-<rect x="398" y="186" width="160" height="30" rx="6" fill="#1a8a3a"/><text x="478" y="207" text-anchor="middle" class="w">THROUGHPUT</text>
-<text x="401" y="275" font-size="34">🚚</text>
-<text x="453" y="258" font-size="16" class="b gr">How MUCH?</text><text x="453" y="278">(work per second)</text>
-<text x="403" y="315">Rate at which useful operations or</text>
-<text x="403" y="335">data are processed over time.</text>
-<text x="403" y="365" class="b gr">📊 req/sec · writes/sec · MB/s</text>
-<rect x="398" y="390" width="303" height="78" rx="10" fill="#e3f6f0"/>
-<text x="411" y="420">💡 Counts useful work actually</text>
-<text x="411" y="442">done, not raw capacity.</text>
-<rect x="737" y="200" width="333" height="280" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
-<rect x="752" y="186" width="150" height="30" rx="6" fill="#6a2fa0"/><text x="827" y="207" text-anchor="middle" class="w">BANDWIDTH</text>
-<text x="755" y="275" font-size="34">🛣️</text>
-<text x="807" y="258" font-size="16" class="b pu">How WIDE?</text><text x="807" y="278">(link capacity)</text>
-<text x="757" y="315">Max theoretical or sustained data</text>
-<text x="757" y="335">transfer capacity of a network link</text>
-<text x="757" y="355">or interface over time.</text>
-<text x="757" y="380" class="b pu">📏 e.g. 10 Gbps</text>
-<rect x="752" y="390" width="303" height="78" rx="10" fill="#f3ecfa"/>
-<text x="765" y="420">💡 What the link can carry,</text>
-<text x="765" y="442">not what actually flows.</text>
-<rect x="30" y="530" width="1040" height="425" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
-<rect x="45" y="516" width="430" height="30" rx="6" fill="#222"/><text x="260" y="537" text-anchor="middle" class="w">SENDER → RECEIVER: SEE THE DIFFERENCE</text>
-<line x1="376" y1="565" x2="376" y2="935" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>
-<line x1="723" y1="565" x2="723" y2="935" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>
-<use href="#srv" transform="translate(105,568)" fill="#e8eefc"/>
-<text x="105" y="630" text-anchor="middle" class="b dk">Sender</text>
-<rect x="77" y="642" width="56" height="210" rx="10" fill="#e8eefc" stroke="#1f4fbf" stroke-width="1.5"/>
-<line x1="105" y1="612" x2="105" y2="866" stroke="#222" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ak)"/>
-<use href="#pk" transform="translate(96,662)"/>
-<text x="105" y="905" text-anchor="middle" font-size="28">🌐</text>
-<text x="105" y="935" text-anchor="middle" class="b dk">Receiver</text>
-<line x1="133" y1="740" x2="193" y2="740" stroke="#999" stroke-width="1.5" stroke-dasharray="4 4"/>
-<rect x="193" y="575" width="165" height="28" rx="6" fill="#1f4fbf"/><text x="275" y="594" text-anchor="middle" class="w" style="font-size:14px">Delay</text>
-<text x="275" y="630" text-anchor="middle" class="bl">End-to-end delay:</text>
-<text x="275" y="667" text-anchor="middle" font-size="30" class="b bl">40 ms</text>
-<rect x="193" y="700" width="165" height="80" rx="10" fill="#e8eefc" stroke="#1f4fbf" stroke-width="1.5"/>
-<text x="275" y="728" text-anchor="middle">Time for one</text><text x="275" y="748" text-anchor="middle">packet to reach</text><text x="275" y="768" text-anchor="middle">the receiver</text>
-<rect x="193" y="795" width="165" height="28" rx="14" fill="#e8eefc"/><text x="275" y="814" text-anchor="middle">Units: ms, µs</text>
-<text x="275" y="870" text-anchor="middle" class="b bl">⚡ Lower = faster</text>
-<use href="#srv" transform="translate(452,568)" fill="#e3f6f0"/>
-<text x="452" y="630" text-anchor="middle" class="b dk">Sender</text>
-<rect x="424" y="642" width="56" height="210" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="1.5"/>
-<line x1="452" y1="612" x2="452" y2="866" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
-<use href="#pk" transform="translate(443,652)"/><use href="#pk" transform="translate(443,680)"/><use href="#pk" transform="translate(443,708)"/><use href="#pk" transform="translate(443,736)"/><use href="#pk" transform="translate(443,764)"/><use href="#pk" transform="translate(443,792)"/><use href="#pk" transform="translate(443,820)"/>
-<text x="452" y="905" text-anchor="middle" font-size="28">💻</text>
-<text x="452" y="935" text-anchor="middle" class="b dk">Receiver</text>
-<line x1="480" y1="740" x2="540" y2="740" stroke="#999" stroke-width="1.5" stroke-dasharray="4 4"/>
-<rect x="540" y="575" width="165" height="28" rx="6" fill="#1a8a3a"/><text x="622" y="594" text-anchor="middle" class="w" style="font-size:14px">Delivered rate</text>
-<text x="622" y="630" text-anchor="middle" class="gr">Delivered rate:</text>
-<text x="622" y="667" text-anchor="middle" font-size="30" class="b gr">62 Mbps</text>
-<rect x="540" y="700" width="165" height="80" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="1.5"/>
-<text x="622" y="728" text-anchor="middle">Actual data</text><text x="622" y="748" text-anchor="middle">delivered</text><text x="622" y="768" text-anchor="middle">per second</text>
-<rect x="540" y="795" width="165" height="28" rx="14" fill="#e3f6f0"/><text x="622" y="814" text-anchor="middle" font-size="12">Units: bps, Mbps, Gbps</text>
-<text x="622" y="870" text-anchor="middle" class="b gr">📦 Always ≤ bandwidth</text>
-<use href="#srv" transform="translate(798,568)" fill="#f3ecfa"/>
-<text x="798" y="630" text-anchor="middle" class="b dk">Sender</text>
-<line x1="798" y1="612" x2="798" y2="642" stroke="#222" stroke-width="2"/>
-<rect x="753" y="642" width="90" height="210" rx="10" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="1.5"/>
-<text x="798" y="758" text-anchor="middle" font-size="34" class="b pu">⟷</text>
-<line x1="798" y1="852" x2="798" y2="866" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
-<text x="798" y="905" text-anchor="middle" font-size="28">🌐</text>
-<text x="798" y="935" text-anchor="middle" class="b dk">Receiver</text>
-<line x1="843" y1="740" x2="886" y2="740" stroke="#999" stroke-width="1.5" stroke-dasharray="4 4"/>
-<rect x="886" y="575" width="165" height="28" rx="6" fill="#6a2fa0"/><text x="968" y="594" text-anchor="middle" class="w" style="font-size:14px">Link capacity</text>
-<text x="968" y="630" text-anchor="middle" class="pu">Link capacity:</text>
-<text x="968" y="667" text-anchor="middle" font-size="30" class="b pu">100 Mbps</text>
-<rect x="886" y="700" width="165" height="80" rx="10" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="1.5"/>
-<text x="968" y="728" text-anchor="middle">Maximum rate</text><text x="968" y="748" text-anchor="middle">the link</text><text x="968" y="768" text-anchor="middle">can carry</text>
-<rect x="886" y="795" width="165" height="28" rx="14" fill="#f3ecfa"/><text x="968" y="814" text-anchor="middle" font-size="12">Units: bps, Mbps, Gbps</text>
-<text x="968" y="870" text-anchor="middle" class="b pu">🛣️ The upper limit</text>
-<g transform="translate(0,485)">
-<rect x="30" y="530" width="1040" height="200" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
-<rect x="45" y="516" width="330" height="30" rx="6" fill="#c26a00"/><text x="210" y="537" text-anchor="middle" class="w">BANDWIDTH vs THROUGHPUT</text>
-<text x="280" y="575" text-anchor="middle" class="b pu">Pipe width = BANDWIDTH</text>
-<rect x="70" y="588" width="420" height="86" rx="43" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2.5"/>
-<rect x="95" y="611" width="370" height="40" rx="20" fill="#1a8a3a" opacity="0.85"/>
-<text x="280" y="636" text-anchor="middle" class="w" style="font-size:14px">Useful flow = THROUGHPUT</text>
-<text x="280" y="705" text-anchor="middle" class="b bl">Time for one drop end-to-end = LATENCY</text>
-<line x1="525" y1="565" x2="525" y2="710" stroke="#eee" stroke-width="2"/>
-<text x="555" y="580" font-size="15" class="b or">High bandwidth ≠ high throughput</text>
-<text x="555" y="605">Bandwidth is the width of the pipe; throughput is how</text>
-<text x="555" y="624">much useful work actually flows through it. It drops if</text>
-<text x="555" y="643">requests suffer from:</text>
-<text x="565" y="670">🔒 Lock contention</text>
-<text x="565" y="692">📦 Heavy serialization overhead</text>
-<text x="565" y="714">🐢 Slow downstream round trips</text>
-<rect x="30" y="780" width="1040" height="250" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="45" y="766" width="440" height="30" rx="6" fill="#1f4fbf"/><text x="265" y="787" text-anchor="middle" class="w">LATENCY vs THROUGHPUT: LITTLE'S LAW</text>
-<rect x="60" y="815" width="420" height="80" rx="12" fill="#e8eefc"/>
-<text x="270" y="870" text-anchor="middle" font-size="44" class="f dk">L = λ × W</text>
-<text x="70" y="930"><tspan class="b f bl" font-size="16">L</tspan>  = average concurrency (in-flight requests)</text>
-<text x="70" y="956"><tspan class="b f gr" font-size="16">λ</tspan>  = throughput (arrival rate)</text>
-<text x="70" y="982"><tspan class="b f rd" font-size="16">W</tspan>  = average latency</text>
-<rect x="520" y="815" width="530" height="90" rx="10" fill="#e8eefc"/>
-<text x="535" y="840" class="b bl">🔒 If worker concurrency L is fixed</text>
-<text x="535" y="863">↑ higher latency W  →  ↓ caps achievable throughput λ</text>
-<text x="535" y="886" class="bl">e.g. 100 workers ÷ 0.2 s latency = max 500 req/s</text>
-<rect x="520" y="917" width="530" height="98" rx="10" fill="#fdecea"/>
-<text x="535" y="942" class="b rd">🔥 Push throughput near saturation</text>
-<text x="535" y="966">→ queues build up</text>
-<text x="535" y="988">→ latency spikes non-linearly</text>
-<line x1="890" y1="1000" x2="1030" y2="1000" stroke="#555" stroke-width="1.5"/>
-<line x1="890" y1="1000" x2="890" y2="930" stroke="#555" stroke-width="1.5"/>
-<path d="M890 992 C960 990 990 978 1022 934" stroke="#c62828" stroke-width="3" fill="none"/>
-<text x="896" y="940" font-size="10">latency</text>
-<text x="1035" y="1011" font-size="10" text-anchor="end">load →</text>
-<rect x="30" y="1080" width="1040" height="180" rx="14" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
-<rect x="45" y="1066" width="260" height="30" rx="6" fill="#c62828"/><text x="175" y="1087" text-anchor="middle" class="w">COMMON BOTTLENECKS</text>
-<rect x="50" y="1110" width="315" height="130" rx="10" fill="#fdecea"/>
-<text x="65" y="1138" font-size="14" class="b rd">🌐 Network &amp; Queries</text>
-<text x="70" y="1165">• Sequential network hops</text>
-<text x="70" y="1188">• N+1 database queries</text>
-<text x="70" y="1211">• Missing indexes</text>
-<rect x="393" y="1110" width="315" height="130" rx="10" fill="#fdecea"/>
-<text x="408" y="1138" font-size="14" class="b rd">⚙️ Resource Contention</text>
-<text x="413" y="1165">• Connection pool exhaustion</text>
-<text x="413" y="1188">• Lock contention</text>
-<text x="413" y="1211">• GC pauses</text>
-<rect x="736" y="1110" width="315" height="130" rx="10" fill="#fdecea"/>
-<text x="751" y="1138" font-size="14" class="b rd">📦 Payload Size</text>
-<text x="756" y="1165">• Oversized payloads saturating</text>
-<text x="768" y="1185">network I/O</text>
-<text x="756" y="1210">• Heavy serialization CPU</text>
-</g>
-<text x="550" y="1795" text-anchor="middle" font-size="18" class="b dk">"Latency = how fast. Throughput = how much. Bandwidth = how wide."</text>
+<rect width="1600" height="1220" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">⏱️ 🚀 Latency · Throughput · Bandwidth</text>
+<text x="30" y="94" class="g" font-size="15.5">How fast? · How much? · How wide? Three different questions about the same network path.</text>
+
+<!-- ========== ROW 1 ========== -->
+<!-- Latency -->
+<rect x="30" y="140" width="500" height="380" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="170" height="30" rx="6" fill="#3b65c4"/><text x="130" y="147" class="c w">⏱️ LATENCY</text>
+<text x="495" y="194" class="e" font-size="30">⏱️</text>
+<text x="50" y="186" class="b bl" font-size="19">How FAST? <tspan class="g" font-size="14" font-weight="400">(one request)</tspan></text>
+<text x="50" y="212" font-size="14.5">Time for a <tspan class="b bl">single request</tspan> to travel from client</text>
+<text x="50" y="232" font-size="14.5">to server and back.</text>
+<rect x="50" y="246" width="460" height="110" rx="10" fill="#eef3fc"/>
+<rect x="66" y="284" width="80" height="36" rx="8" fill="#fff" stroke="#3b65c4" stroke-opacity=".5"/><text x="106" y="307" class="c b bl" font-size="14">Sender</text>
+<rect x="414" y="284" width="80" height="36" rx="8" fill="#fff" stroke="#3b65c4" stroke-opacity=".5"/><text x="454" y="307" class="c b bl" font-size="14">Receiver</text>
+<line x1="150" y1="302" x2="406" y2="302" stroke="#3b65c4" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ab)"/>
+<rect x="176" y="292" width="16" height="20" rx="3" fill="#3b65c4"/>
+<circle cx="280" cy="302" r="14" fill="#eef3fc"/><text x="280" y="309" class="c" font-size="18">🌐</text>
+<text x="280" y="276" class="c b bl" font-size="22">40 ms</text>
+<text x="280" y="342" class="c g" font-size="13.5">time for one packet to arrive</text>
+<text x="50" y="382" font-size="14.5">📏 <tspan class="b">Units:</tspan> ms, µs  ·  <tspan class="b bl">⚡ lower = faster</tspan></text>
+<rect x="50" y="398" width="460" height="64" rx="10" fill="#fdf4e8"/>
+<text x="66" y="424" font-size="14"><tspan class="b or">⚠️ Track tail latency (p95, p99)</tspan>, not averages.</text>
+<text x="66" y="446" font-size="14">Tail spikes hurt UX and amplify across fan-out calls.</text>
+<text x="280" y="496" class="c g" font-size="14">One request, end to end</text>
+
+<!-- Throughput -->
+<rect x="550" y="140" width="500" height="380" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="565" y="126" width="200" height="30" rx="6" fill="#2f855a"/><text x="665" y="147" class="c w">🚚 THROUGHPUT</text>
+<text x="1015" y="194" class="e" font-size="30">🚚</text>
+<text x="570" y="186" class="b gr" font-size="19">How MUCH? <tspan class="g" font-size="14" font-weight="400">(work per second)</tspan></text>
+<text x="570" y="212" font-size="14.5">Rate at which <tspan class="b gr">useful operations</tspan> or data are</text>
+<text x="570" y="232" font-size="14.5">processed over time.</text>
+<rect x="570" y="246" width="460" height="110" rx="10" fill="#eef7f1"/>
+<rect x="586" y="284" width="80" height="36" rx="8" fill="#fff" stroke="#2f855a" stroke-opacity=".5"/><text x="626" y="307" class="c b gr" font-size="14">Sender</text>
+<rect x="934" y="284" width="80" height="36" rx="8" fill="#fff" stroke="#2f855a" stroke-opacity=".5"/><text x="974" y="307" class="c b gr" font-size="14">Receiver</text>
+<line x1="670" y1="302" x2="926" y2="302" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
+<g fill="#2f855a"><rect x="682" y="292" width="14" height="20" rx="3"/><rect x="708" y="292" width="14" height="20" rx="3"/><rect x="734" y="292" width="14" height="20" rx="3"/><rect x="852" y="292" width="14" height="20" rx="3"/><rect x="878" y="292" width="14" height="20" rx="3"/></g>
+<circle cx="800" cy="302" r="14" fill="#eef7f1"/><text x="800" y="309" class="c" font-size="18">💻</text>
+<text x="800" y="276" class="c b gr" font-size="22">62 Mbps</text>
+<text x="800" y="342" class="c g" font-size="13.5">data actually delivered per second</text>
+<text x="570" y="382" font-size="14.5">📊 req/s · writes/s · MB/s  ·  <tspan class="b gr">📦 always ≤ bandwidth</tspan></text>
+<rect x="570" y="398" width="460" height="64" rx="10" fill="#eef7f1"/>
+<text x="586" y="424" font-size="14"><tspan class="b gr">💡 Counts useful work actually done</tspan>,</text>
+<text x="586" y="446" font-size="14">not raw capacity.</text>
+<text x="800" y="496" class="c g" font-size="14">Work per second</text>
+
+<!-- Bandwidth -->
+<rect x="1070" y="140" width="500" height="380" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1085" y="126" width="190" height="30" rx="6" fill="#7c5cbf"/><text x="1180" y="147" class="c w">🛣️ BANDWIDTH</text>
+<text x="1535" y="194" class="e" font-size="30">🛣️</text>
+<text x="1090" y="186" class="b pu" font-size="19">How WIDE? <tspan class="g" font-size="14" font-weight="400">(link capacity)</tspan></text>
+<text x="1090" y="212" font-size="14.5">Max theoretical or sustained <tspan class="b pu">transfer capacity</tspan></text>
+<text x="1090" y="232" font-size="14.5">of a network link or interface.</text>
+<rect x="1090" y="246" width="460" height="110" rx="10" fill="#f4f0fb"/>
+<rect x="1106" y="284" width="80" height="36" rx="8" fill="#fff" stroke="#7c5cbf" stroke-opacity=".5"/><text x="1146" y="307" class="c b pu" font-size="14">Sender</text>
+<rect x="1454" y="284" width="80" height="36" rx="8" fill="#fff" stroke="#7c5cbf" stroke-opacity=".5"/><text x="1494" y="307" class="c b pu" font-size="14">Receiver</text>
+<rect x="1192" y="286" width="256" height="32" rx="16" fill="#fff" stroke="#7c5cbf" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1206 292 v20 M1434 292 v20" stroke="#7c5cbf" stroke-width="1.5"/><text x="1320" y="307" class="c g" font-size="12.5">🌐 ⟷ link capacity</text>
+<text x="1320" y="276" class="c b pu" font-size="22">100 Mbps</text>
+<text x="1320" y="342" class="c g" font-size="13.5">maximum rate the link can carry</text>
+<text x="1090" y="382" font-size="14.5">📏 <tspan class="b">Units:</tspan> bps, Mbps, Gbps  ·  <tspan class="b pu">🛣️ the upper limit</tspan></text>
+<rect x="1090" y="398" width="460" height="64" rx="10" fill="#f4f0fb"/>
+<text x="1106" y="424" font-size="14"><tspan class="b pu">💡 What the link can carry</tspan>, not what</text>
+<text x="1106" y="446" font-size="14">actually flows (e.g. a 10 Gbps NIC).</text>
+<text x="1320" y="496" class="c g" font-size="14">Capacity of the pipe</text>
+
+<!-- ========== ROW 2 ========== -->
+<!-- Bandwidth vs throughput -->
+<rect x="30" y="570" width="760" height="350" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="556" width="300" height="30" rx="6" fill="#2f855a"/><text x="195" y="577" class="c w">BANDWIDTH vs THROUGHPUT</text>
+<text x="50" y="616" class="b dk" font-size="16">High bandwidth ≠ high throughput</text>
+<!-- pipe -->
+<rect x="70" y="640" width="600" height="80" rx="40" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".6" stroke-width="1.5"/>
+<rect x="70" y="664" width="600" height="32" rx="16" fill="#cfe9d9"/>
+<g fill="#2f855a"><circle cx="130" cy="680" r="7"/><circle cx="200" cy="680" r="7"/><circle cx="270" cy="680" r="7"/><circle cx="340" cy="680" r="7"/><circle cx="410" cy="680" r="7"/><circle cx="480" cy="680" r="7"/><circle cx="550" cy="680" r="7"/><circle cx="620" cy="680" r="7"/></g>
+<line x1="690" y1="680" x2="690" y2="644" stroke="#7c5cbf" stroke-width="1.5" marker-end="url(#au)"/><line x1="690" y1="680" x2="690" y2="716" stroke="#7c5cbf" stroke-width="1.5" marker-end="url(#au)"/>
+<text x="702" y="676" class="b pu" font-size="13.5">pipe width</text><text x="702" y="694" class="pu" font-size="13.5">= bandwidth</text>
+<text x="370" y="744" class="c b gr" font-size="14">useful flow = THROUGHPUT</text>
+<text x="370" y="764" class="c b bl" font-size="14">time for one drop end-to-end = LATENCY</text>
+<text x="50" y="802" font-size="14.5">Throughput drops below bandwidth when requests suffer from:</text>
+<rect x="50" y="818" width="220" height="34" rx="17" fill="#fbefee"/><text x="160" y="840" class="c b rd" font-size="14">🔒 Lock contention</text>
+<rect x="280" y="818" width="250" height="34" rx="17" fill="#fbefee"/><text x="405" y="840" class="c b rd" font-size="14">📦 Heavy serialization</text>
+<rect x="540" y="818" width="230" height="34" rx="17" fill="#fbefee"/><text x="655" y="840" class="c b rd" font-size="14">🐢 Slow downstream hops</text>
+<text x="410" y="896" class="c g" font-size="14">Bandwidth is the width of the pipe; throughput is what actually flows through it</text>
+
+<!-- Little's law -->
+<rect x="810" y="570" width="760" height="350" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="556" width="300" height="30" rx="6" fill="#b8741f"/><text x="975" y="577" class="c w">LITTLE'S LAW</text>
+<rect x="830" y="600" width="330" height="64" rx="10" fill="#fdf4e8"/>
+<text x="995" y="642" class="c b or" font-size="30">L = λ × W</text>
+<text x="830" y="690" font-size="13.5"><tspan class="b">L</tspan> concurrency (in flight)</text>
+<text x="830" y="710" font-size="13.5"><tspan class="b">λ</tspan> throughput (req/s)</text>
+<text x="830" y="730" font-size="13.5"><tspan class="b">W</tspan> latency (s)</text>
+<text x="830" y="764" font-size="14">🔒 <tspan class="b">If concurrency L is fixed:</tspan></text>
+<text x="830" y="786" font-size="14">↑ latency W → ↓ max throughput λ</text>
+<rect x="830" y="800" width="330" height="54" rx="8" fill="#f1f5f9"/>
+<text x="846" y="823" class="m" font-size="13">100 workers ÷ 0.2 s</text>
+<text x="846" y="843" class="m b or" font-size="13">= max 500 req/s</text>
+<!-- curve -->
+<rect x="1180" y="600" width="370" height="254" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<line x1="1210" y1="826" x2="1530" y2="826" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#ag)"/>
+<line x1="1210" y1="826" x2="1210" y2="616" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#ag)"/>
+<text x="1520" y="846" class="e g" font-size="12.5">load / throughput →</text>
+<text x="1218" y="628" class="g" font-size="12.5">latency</text>
+<path d="M1214 812 C1330 808 1400 800 1440 772 C1470 750 1488 700 1500 636" fill="none" stroke="#c0504d" stroke-width="2.5"/>
+<line x1="1440" y1="640" x2="1440" y2="826" stroke="#c0504d" stroke-opacity=".4" stroke-dasharray="5 4"/>
+<text x="1432" y="680" class="e b rd" font-size="13">saturation</text>
+<text x="1300" y="796" class="c gr" font-size="12.5">flat while queues are empty</text>
+<text x="1190" y="896" class="c g" font-size="14">🔥 Near saturation, queues build and latency spikes non-linearly</text>
+
+<!-- ========== ROW 3 ========== -->
+<rect x="30" y="970" width="1540" height="170" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="956" width="240" height="30" rx="6" fill="#c0504d"/><text x="165" y="977" class="c w">COMMON BOTTLENECKS</text>
+<rect x="50" y="1002" width="490" height="118" rx="10" fill="#eef3fc"/>
+<text x="70" y="1030" class="b bl" font-size="16">🌐 Network &amp; queries</text>
+<text x="70" y="1056" font-size="14.5">• Sequential network hops</text>
+<text x="70" y="1078" font-size="14.5">• N+1 database queries</text>
+<text x="70" y="1100" font-size="14.5">• Missing indexes</text>
+<rect x="555" y="1002" width="490" height="118" rx="10" fill="#fdf4e8"/>
+<text x="575" y="1030" class="b or" font-size="16">⚙️ Resource contention</text>
+<text x="575" y="1056" font-size="14.5">• Connection pool exhaustion</text>
+<text x="575" y="1078" font-size="14.5">• Lock contention</text>
+<text x="575" y="1100" font-size="14.5">• GC pauses</text>
+<rect x="1060" y="1002" width="490" height="118" rx="10" fill="#f4f0fb"/>
+<text x="1080" y="1030" class="b pu" font-size="16">📦 Payload size</text>
+<text x="1080" y="1056" font-size="14.5">• Oversized payloads saturating network I/O</text>
+<text x="1080" y="1078" font-size="14.5">• Heavy serialization CPU</text>
+<text x="1080" y="1100" font-size="14.5">• Uncompressed responses</text>
+
+<text x="800" y="1185" class="c dk" font-size="18" font-weight="600">“Latency = how fast. Throughput = how much. Bandwidth = how wide.”</text>
 </svg>

@@ -1,102 +1,109 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1840" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
-<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}</style>
-<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker></defs>
-<rect width="1100" height="1840" fill="#fbfaf6"/>
-<text x="40" y="82" font-size="44">💡</text>
-<text x="1000" y="82" font-size="44">🎯</text>
-<text x="550" y="68" text-anchor="middle" font-size="40" class="b"><tspan class="bl">FUNCTIONAL</tspan><tspan class="dk" font-size="28"> vs </tspan><tspan class="gr">NON-FUNCTIONAL</tspan></text>
-<text x="550" y="122" text-anchor="middle" font-size="44" class="b dk">REQUIREMENTS</text>
-<text x="550" y="160" text-anchor="middle" font-size="17">What the system does vs how well it operates under real-world load &amp; failure</text>
-<path d="M330 172 Q550 182 770 170" stroke="#1f4fbf" stroke-width="3" fill="none"/>
-<rect x="30" y="215" width="1040" height="195" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="45" y="201" width="380" height="30" rx="6" fill="#1f4fbf"/><text x="235" y="222" text-anchor="middle" class="w">FUNCTIONAL REQUIREMENTS (FRs)</text>
-<text x="50" y="268" font-size="16" class="dk">Define <tspan class="b bl">WHAT</tspan> the system does.</text>
-<text x="50" y="302">🧭  Core user journeys</text>
-<text x="50" y="330">🔄  Business workflows</text>
-<text x="50" y="358">📥  Inputs  →  📤  Expected outputs</text>
-<rect x="570" y="240" width="480" height="72" rx="10" fill="#e8eefc"/>
-<text x="585" y="262" class="b bl">EXAMPLE (URL shortener)</text>
-<text x="585" y="283">"Users can shorten a URL and redirect</text>
-<text x="585" y="301">to the original destination."</text>
-<rect x="570" y="322" width="480" height="72" rx="10" fill="#fff3e0"/>
-<text x="585" y="344" class="b or">✔ Keep FRs focused on APIs &amp; domain behavior</text>
-<text x="585" y="365">✘ Don't prescribe databases, caches, or queues</text>
-<text x="603" y="383">prematurely.</text>
-<rect x="30" y="455" width="1040" height="390" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
-<rect x="45" y="441" width="440" height="30" rx="6" fill="#1a8a3a"/><text x="265" y="462" text-anchor="middle" class="w">NON-FUNCTIONAL REQUIREMENTS (NFRs)</text>
-<text x="50" y="505" font-size="16" class="dk">Define <tspan class="b gr">HOW WELL</tspan> the system operates under real-world load and failure.</text>
-<rect x="50" y="525" width="1000" height="52" rx="8" fill="#f1faf5"/>
-<text x="62" y="560" font-size="24">🛡️</text><text x="105" y="557" font-size="14" class="b gr">Availability &amp; Reliability</text>
-<text x="390" y="547">Uptime SLAs (e.g., 99.9% vs 99.99%), fault tolerance,</text><text x="390" y="565">automatic failover, idempotency &amp; retries</text>
-<rect x="50" y="587" width="1000" height="52" rx="8" fill="#f1faf5"/>
-<text x="62" y="622" font-size="24">⏱️</text><text x="105" y="619" font-size="14" class="b gr">Latency &amp; Throughput</text>
-<text x="390" y="609">Tail latency budgets (p95, p99)</text><text x="390" y="627">Expected read/write QPS or events/sec</text>
-<rect x="50" y="649" width="1000" height="52" rx="8" fill="#f1faf5"/>
-<text x="62" y="684" font-size="24">💾</text><text x="105" y="681" font-size="14" class="b gr">Consistency &amp; Durability</text>
-<text x="390" y="671">Strong vs eventual consistency per endpoint</text><text x="390" y="689">RPO (Recovery Point Objective) &amp; RTO (Recovery Time Objective)</text>
-<rect x="50" y="711" width="1000" height="52" rx="8" fill="#f1faf5"/>
-<text x="62" y="746" font-size="24">📈</text><text x="105" y="743" font-size="14" class="b gr">Scalability &amp; Cost Efficiency</text>
-<text x="390" y="733">Traffic/storage growth headroom (10x–100x), multi-region readiness,</text><text x="390" y="751">infrastructure cost bounds</text>
-<rect x="50" y="773" width="1000" height="52" rx="8" fill="#f1faf5"/>
-<text x="62" y="808" font-size="24">🔒</text><text x="105" y="805" font-size="14" class="b gr">Security &amp; Compliance</text>
-<text x="390" y="795">AuthN/AuthZ, encryption in transit &amp; at rest,</text><text x="390" y="813">rate limiting, audit trails</text>
-<rect x="30" y="890" width="1040" height="335" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
-<rect x="45" y="876" width="470" height="30" rx="6" fill="#222"/><text x="280" y="897" text-anchor="middle" class="w">ONE FEATURE, TWO LENSES: URL SHORTENER</text>
-<line x1="550" y1="925" x2="550" y2="1205" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>
-<text x="160" y="945" text-anchor="middle" class="b dk" font-size="15">👤 User</text>
-<line x1="160" y1="952" x2="160" y2="966" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="55" y="970" width="210" height="46" rx="8" fill="#e8eefc" stroke="#1f4fbf" stroke-width="1.8"/><text x="160" y="989" text-anchor="middle" class="b dk">POST /shorten</text><text x="160" y="1007" text-anchor="middle" font-size="11.5" fill="#1f4fbf">input: long URL</text>
-<line x1="160" y1="1016" x2="160" y2="1032" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="55" y="1036" width="210" height="46" rx="8" fill="#e8eefc" stroke="#1f4fbf" stroke-width="1.8"/><text x="160" y="1055" text-anchor="middle" class="b dk">URL Service</text><text x="160" y="1073" text-anchor="middle" font-size="11.5" fill="#1f4fbf">create short code</text>
-<line x1="160" y1="1082" x2="160" y2="1098" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="55" y="1102" width="210" height="46" rx="8" fill="#e8eefc" stroke="#1f4fbf" stroke-width="1.8"/><text x="160" y="1121" text-anchor="middle" class="b dk">GET /{code}</text><text x="160" y="1139" text-anchor="middle" font-size="11.5" fill="#1f4fbf">output: 301 redirect</text>
-<line x1="160" y1="1148" x2="160" y2="1164" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
-<text x="160" y="1192" text-anchor="middle" class="b" fill="#1f4fbf" font-size="14">✅ Feature works</text>
-<rect x="292" y="930" width="230" height="28" rx="6" fill="#1f4fbf"/><text x="407" y="949" text-anchor="middle" class="w" style="font-size:14px">FUNCTIONAL</text>
-<text x="407" y="985" text-anchor="middle" fill="#1f4fbf">Core question:</text>
-<text x="407" y="1022" text-anchor="middle" font-size="30" class="b" fill="#1f4fbf">WHAT?</text>
-<rect x="292" y="1042" width="230" height="80" rx="10" fill="#e8eefc" stroke="#1f4fbf" stroke-width="1.5"/>
-<text x="407" y="1070" text-anchor="middle">Users can shorten a URL</text><text x="407" y="1090" text-anchor="middle">and get redirected to</text><text x="407" y="1110" text-anchor="middle">the original destination.</text>
-<rect x="292" y="1137" width="230" height="28" rx="14" fill="#e8eefc"/><text x="407" y="1156" text-anchor="middle">Verified: acceptance tests</text>
-<text x="407" y="1195" text-anchor="middle" class="b" fill="#1f4fbf">🧩 Shapes: endpoints, models</text>
-<text x="680" y="945" text-anchor="middle" class="b dk" font-size="15">👤 User</text>
-<line x1="680" y1="952" x2="680" y2="966" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="575" y="970" width="210" height="46" rx="8" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="1.8"/><text x="680" y="989" text-anchor="middle" class="b dk">POST /shorten</text><text x="680" y="1007" text-anchor="middle" font-size="11.5" fill="#1a8a3a">⏱️ p99 &lt; 150 ms</text>
-<line x1="680" y1="1016" x2="680" y2="1032" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="575" y="1036" width="210" height="46" rx="8" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="1.8"/><text x="680" y="1055" text-anchor="middle" class="b dk">URL Service</text><text x="680" y="1073" text-anchor="middle" font-size="11.5" fill="#1a8a3a">🛡️ 99.99% uptime, failover</text>
-<line x1="680" y1="1082" x2="680" y2="1098" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="575" y="1102" width="210" height="46" rx="8" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="1.8"/><text x="680" y="1121" text-anchor="middle" class="b dk">GET /{code}</text><text x="680" y="1139" text-anchor="middle" font-size="11.5" fill="#1a8a3a">📈 100x read QPS, cached</text>
-<line x1="680" y1="1148" x2="680" y2="1164" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
-<text x="680" y="1192" text-anchor="middle" class="b" fill="#1a8a3a" font-size="14">✅ Works well at scale</text>
-<rect x="812" y="930" width="230" height="28" rx="6" fill="#1a8a3a"/><text x="927" y="949" text-anchor="middle" class="w" style="font-size:14px">NON-FUNCTIONAL</text>
-<text x="927" y="985" text-anchor="middle" fill="#1a8a3a">Core question:</text>
-<text x="927" y="1022" text-anchor="middle" font-size="30" class="b" fill="#1a8a3a">HOW WELL?</text>
-<rect x="812" y="1042" width="230" height="80" rx="10" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="1.5"/>
-<text x="927" y="1070" text-anchor="middle">Fast, reliable, consistent,</text><text x="927" y="1090" text-anchor="middle">secure and scalable under</text><text x="927" y="1110" text-anchor="middle">real load and failure.</text>
-<rect x="812" y="1137" width="230" height="28" rx="14" fill="#e3f6f0"/><text x="927" y="1156" text-anchor="middle">Verified: load &amp; chaos tests</text>
-<text x="927" y="1195" text-anchor="middle" class="b" fill="#1a8a3a">🏗️ Shapes: cache, replicas, LB</text>
-<g transform="translate(0,410)">
-<rect x="30" y="890" width="1040" height="230" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
-<rect x="45" y="876" width="280" height="30" rx="6" fill="#6a2fa0"/><text x="185" y="897" text-anchor="middle" class="w">FR vs NFR AT A GLANCE</text>
-<rect x="45" y="918" width="1010" height="32" rx="6" fill="#f3ecfa"/>
-<text x="55" y="940" font-size="14" class="b pu">Dimension</text><text x="205" y="940" font-size="14" class="b bl">Functional</text><text x="565" y="940" font-size="14" class="b gr">Non-Functional</text>
-<g stroke="#e5e5e5" stroke-width="1.5"><line x1="45" y1="990" x2="1055" y2="990"/><line x1="45" y1="1030" x2="1055" y2="1030"/><line x1="45" y1="1070" x2="1055" y2="1070"/><line x1="192" y1="918" x2="192" y2="1110"/><line x1="552" y1="918" x2="552" y2="1110"/></g>
-<g class="b pu"><text x="55" y="975">Core Question</text><text x="55" y="1015">Driven By</text><text x="55" y="1055">Examples</text><text x="55" y="1095">HLD Impact</text></g>
-<text x="205" y="975">What features must exist?</text><text x="565" y="975">How fast, reliable, safe, and scalable must it be?</text>
-<text x="205" y="1015">Product specs &amp; user workflows</text><text x="565" y="1015">Traffic volume, SLAs, failure tolerance, business risk</text>
-<text x="205" y="1055">Search catalog, place order, send alert</text><text x="565" y="1055">p99 &lt; 150 ms, 99.99% availability, zero data loss</text>
-<text x="205" y="1095">Endpoints, domain models, core data flows</text><text x="565" y="1095">Caching, replication, sharding, async queues, load balancing</text>
-<rect x="30" y="1165" width="1040" height="185" rx="14" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
-<rect x="45" y="1151" width="220" height="30" rx="6" fill="#c62828"/><text x="155" y="1172" text-anchor="middle" class="w">💡 INTERVIEW TIP</text>
-<text x="50" y="1215" font-size="16" class="b dk">Tie NFRs to specific endpoints.</text>
-<rect x="50" y="1232" width="490" height="100" rx="10" fill="#e8eefc"/>
-<text x="68" y="1262" font-size="14" class="b bl">📖 READ PATHS</text>
-<text x="68" y="1288">Often accept eventual consistency</text>
-<text x="68" y="1310">→ in exchange for low latency</text>
-<rect x="560" y="1232" width="490" height="100" rx="10" fill="#fdecea"/>
-<text x="578" y="1262" font-size="14" class="b rd">💰 FINANCIAL / INVENTORY MUTATIONS</text>
-<text x="578" y="1288">Usually require stronger consistency</text>
-<text x="578" y="1310">→ plus idempotency (safe retries)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1300" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+</defs>
+<rect width="1600" height="1300" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#2b8a87"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🎯 Functional vs Non-Functional Requirements</text>
+<text x="30" y="94" class="g" font-size="15.5">What the system does vs how well it operates under real-world load &amp; failure.</text>
+
+<!-- ========== ROW 1 ========== -->
+<!-- FR -->
+<rect x="30" y="140" width="500" height="380" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="330" height="30" rx="6" fill="#3b65c4"/><text x="210" y="147" class="c w">FUNCTIONAL REQUIREMENTS (FRs)</text>
+<text x="50" y="190" class="b bl" font-size="17">Define WHAT the system does.</text>
+<g font-size="14.5">
+<rect x="50" y="206" width="460" height="40" rx="10" fill="#eef3fc"/><text x="66" y="232">🧭  Core user journeys</text>
+<rect x="50" y="254" width="460" height="40" rx="10" fill="#eef3fc"/><text x="66" y="280">🔄  Business workflows</text>
+<rect x="50" y="302" width="460" height="40" rx="10" fill="#eef3fc"/><text x="66" y="328">📥  Inputs  →  📤  Expected outputs</text>
 </g>
-<text x="550" y="1810" text-anchor="middle" font-size="18" class="b dk">"FRs shape the endpoints. NFRs shape the architecture."</text>
+<rect x="50" y="356" width="460" height="82" rx="10" fill="#f1f5f9"/>
+<text x="66" y="378" class="b g" font-size="12.5">EXAMPLE (URL shortener)</text>
+<text x="66" y="402" class="dk" font-size="14.5" font-style="italic">"Users can shorten a URL and redirect</text>
+<text x="66" y="424" class="dk" font-size="14.5" font-style="italic">to the original destination."</text>
+<text x="50" y="470" class="b gr" font-size="14">✔ Keep FRs focused on APIs &amp; domain behaviour</text>
+<text x="50" y="496" class="b rd" font-size="14">✘ Don't prescribe databases, caches, or queues prematurely.</text>
+
+<!-- NFR -->
+<rect x="550" y="140" width="1020" height="380" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="565" y="126" width="390" height="30" rx="6" fill="#7c5cbf"/><text x="760" y="147" class="c w">NON-FUNCTIONAL REQUIREMENTS (NFRs)</text>
+<text x="570" y="190" class="b pu" font-size="17">Define HOW WELL the system operates under real-world load and failure.</text>
+<rect x="570" y="204" width="980" height="54" rx="10" fill="#eef7f1"/><text x="598" y="239" class="c" font-size="22">🛡️</text>
+<text x="630" y="226" class="b gr" font-size="15">Availability &amp; Reliability</text><text x="630" y="247" class="g" font-size="13.5">Uptime SLAs (e.g., 99.9% vs 99.99%), fault tolerance, automatic failover, idempotency &amp; retries</text>
+<rect x="570" y="264" width="980" height="54" rx="10" fill="#fdf4e8"/><text x="598" y="299" class="c" font-size="22">⏱️</text>
+<text x="630" y="286" class="b or" font-size="15">Latency &amp; Throughput</text><text x="630" y="307" class="g" font-size="13.5">Tail latency budgets (p95, p99) · Expected read / write QPS or events/sec</text>
+<rect x="570" y="324" width="980" height="54" rx="10" fill="#f4f0fb"/><text x="598" y="359" class="c" font-size="22">💾</text>
+<text x="630" y="346" class="b pu" font-size="15">Consistency &amp; Durability</text><text x="630" y="367" class="g" font-size="13.5">Strong vs eventual consistency per endpoint · RPO (Recovery Point Objective) &amp; RTO (Recovery Time Objective)</text>
+<rect x="570" y="384" width="980" height="54" rx="10" fill="#eef3fc"/><text x="598" y="419" class="c" font-size="22">📈</text>
+<text x="630" y="406" class="b bl" font-size="15">Scalability &amp; Cost Efficiency</text><text x="630" y="427" class="g" font-size="13.5">Traffic / storage growth headroom (10x–100x), multi-region readiness, infrastructure cost bounds</text>
+<rect x="570" y="444" width="980" height="54" rx="10" fill="#fbefee"/><text x="598" y="479" class="c" font-size="22">🔒</text>
+<text x="630" y="466" class="b rd" font-size="15">Security &amp; Compliance</text><text x="630" y="487" class="g" font-size="13.5">AuthN / AuthZ, encryption in transit &amp; at rest, rate limiting, audit trails</text>
+
+<!-- ========== ROW 2: two lenses ========== -->
+<!-- Functional lens -->
+<rect x="30" y="570" width="760" height="320" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="556" width="270" height="30" rx="6" fill="#3b65c4"/><text x="180" y="577" class="c w">FUNCTIONAL LENS · WHAT?</text>
+<text x="770" y="600" class="e g" font-size="13.5">one feature: URL shortener</text>
+<rect x="50" y="620" width="90" height="50" rx="10" fill="#f1f5f9" stroke="#475569" stroke-opacity=".35"/><text x="95" y="650" class="c b dk" font-size="14">👤 User</text>
+<line x1="144" y1="645" x2="262" y2="645" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<text x="204" y="634" class="c m b bl" font-size="12">POST /shorten</text><text x="204" y="664" class="c g" font-size="11.5">input: long URL</text>
+<rect x="268" y="620" width="150" height="50" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".5"/><text x="343" y="641" class="c b bl" font-size="14">URL Service</text><text x="343" y="660" class="c g" font-size="12">create short code</text>
+<line x1="422" y1="645" x2="540" y2="645" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<text x="482" y="634" class="c m b bl" font-size="12">GET /{code}</text><text x="482" y="664" class="c g" font-size="11.5">output: 301 redirect</text>
+<rect x="546" y="620" width="224" height="50" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5"/><text x="658" y="650" class="c b gr" font-size="14.5">✅ Feature works</text>
+<rect x="50" y="702" width="150" height="82" rx="10" fill="#eef3fc"/>
+<text x="125" y="728" class="c g" font-size="13">Core question:</text><text x="125" y="764" class="c b bl" font-size="28">WHAT?</text>
+<text x="222" y="730" font-size="14.5">Users can shorten a URL and get</text>
+<text x="222" y="752" font-size="14.5">redirected to the original destination.</text>
+<rect x="50" y="808" width="350" height="40" rx="20" fill="#3b65c4" fill-opacity=".12"/><text x="225" y="833" class="c b bl" font-size="14">✔ Verified: acceptance tests</text>
+<rect x="420" y="808" width="350" height="40" rx="20" fill="#3b65c4" fill-opacity=".12"/><text x="595" y="833" class="c b bl" font-size="14">🧩 Shapes: endpoints, models</text>
+
+<!-- Non-functional lens -->
+<rect x="810" y="570" width="760" height="320" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="556" width="350" height="30" rx="6" fill="#7c5cbf"/><text x="1000" y="577" class="c w">NON-FUNCTIONAL LENS · HOW WELL?</text>
+<text x="1550" y="600" class="e g" font-size="13.5">same feature</text>
+<rect x="830" y="620" width="90" height="50" rx="10" fill="#f1f5f9" stroke="#475569" stroke-opacity=".35"/><text x="875" y="650" class="c b dk" font-size="14">👤 User</text>
+<line x1="924" y1="645" x2="1042" y2="645" stroke="#7c5cbf" stroke-width="2" marker-end="url(#au)"/>
+<text x="984" y="634" class="c m b pu" font-size="12">POST /shorten</text><text x="984" y="664" class="c b or" font-size="11.5">⏱️ p99 &lt; 150 ms</text>
+<rect x="1048" y="620" width="150" height="50" rx="10" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".5"/><text x="1123" y="641" class="c b pu" font-size="14">URL Service</text><text x="1123" y="660" class="c b gr" font-size="11.5">🛡️ 99.99%, failover</text>
+<line x1="1202" y1="645" x2="1320" y2="645" stroke="#7c5cbf" stroke-width="2" marker-end="url(#au)"/>
+<text x="1262" y="634" class="c m b pu" font-size="12">GET /{code}</text><text x="1262" y="664" class="c b bl" font-size="11.5">📈 100x read QPS</text><text x="1262" y="680" class="c g" font-size="11.5">cached</text>
+<rect x="1326" y="620" width="224" height="50" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5"/><text x="1438" y="650" class="c b gr" font-size="14.5">✅ Works well at scale</text>
+<rect x="830" y="702" width="150" height="82" rx="10" fill="#f4f0fb"/>
+<text x="905" y="728" class="c g" font-size="13">Core question:</text><text x="905" y="764" class="c b pu" font-size="24">HOW WELL?</text>
+<text x="1002" y="730" font-size="14.5">Fast, reliable, consistent, secure and</text>
+<text x="1002" y="752" font-size="14.5">scalable under real load and failure.</text>
+<rect x="830" y="808" width="350" height="40" rx="20" fill="#7c5cbf" fill-opacity=".12"/><text x="1005" y="833" class="c b pu" font-size="14">✔ Verified: load &amp; chaos tests</text>
+<rect x="1200" y="808" width="350" height="40" rx="20" fill="#7c5cbf" fill-opacity=".12"/><text x="1375" y="833" class="c b pu" font-size="14">🏗️ Shapes: cache, replicas, LB</text>
+
+<!-- ========== ROW 3 ========== -->
+<rect x="30" y="940" width="1020" height="270" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="926" width="250" height="30" rx="6" fill="#475569"/><text x="170" y="947" class="c w">FR vs NFR AT A GLANCE</text>
+<rect x="50" y="962" width="980" height="36" rx="6" fill="#f1f5f9"/>
+<g class="b" font-size="14"><text x="66" y="986" class="dk">Dimension</text><text x="240" y="986" class="bl">Functional</text><text x="620" y="986" class="pu">Non-functional</text></g>
+<g stroke="#e2e8f0"><line x1="50" y1="1052" x2="1030" y2="1052"/><line x1="50" y1="1102" x2="1030" y2="1102"/><line x1="50" y1="1152" x2="1030" y2="1152"/></g>
+<g font-size="13.5">
+<text x="66" y="1032" class="b dk">Core question</text><text x="240" y="1032">What features must exist?</text><text x="620" y="1032">How fast, reliable, safe and scalable must it be?</text>
+<text x="66" y="1082" class="b dk">Driven by</text><text x="240" y="1082">Product specs &amp; user workflows</text><text x="620" y="1082">Traffic volume, SLAs, failure tolerance, business risk</text>
+<text x="66" y="1132" class="b dk">Examples</text><text x="240" y="1132">Search catalog, place order, send alert</text><text x="620" y="1132">p99 &lt; 150 ms, 99.99% availability, zero data loss</text>
+<text x="66" y="1182" class="b dk">HLD impact</text><text x="240" y="1182">Endpoints, domain models, core data flows</text><text x="620" y="1182">Caching, replication, sharding, queues, load balancing</text>
+</g>
+
+<rect x="1070" y="940" width="500" height="270" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1085" y="926" width="210" height="30" rx="6" fill="#2f855a"/><text x="1190" y="947" class="c w">💡 INTERVIEW TIP</text>
+<text x="1090" y="986" class="b dk" font-size="15.5">Tie NFRs to specific endpoints.</text>
+<rect x="1090" y="1000" width="460" height="88" rx="10" fill="#eef3fc"/>
+<text x="1106" y="1026" class="b bl" font-size="14.5">📖 READ PATHS</text>
+<text x="1106" y="1050" font-size="14">Often accept eventual consistency</text>
+<text x="1106" y="1072" class="g" font-size="14">→ in exchange for low latency</text>
+<rect x="1090" y="1100" width="460" height="88" rx="10" fill="#fdf4e8"/>
+<text x="1106" y="1126" class="b or" font-size="14.5">💰 FINANCIAL / INVENTORY MUTATIONS</text>
+<text x="1106" y="1150" font-size="14">Usually require stronger consistency</text>
+<text x="1106" y="1172" class="g" font-size="14">→ plus idempotency (safe retries)</text>
+
+<text x="800" y="1260" class="c dk" font-size="18" font-weight="600">“FRs shape the endpoints. NFRs shape the architecture.”</text>
 </svg>

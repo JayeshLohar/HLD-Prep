@@ -25,7 +25,7 @@ Covers:
 > **Interview tip:** Push state down into dedicated stateful stores (DBs, caches, queues) so your compute/API tier stays stateless wherever possible.
 
 <div align="center">
-  <img src="diagrams/stateless_vs_stateful.svg" width="800" />
+  <img src="diagrams/stateless_vs_stateful.svg" width="1000" />
 </div>
 
 <br>
@@ -48,7 +48,7 @@ Covers:
 | **Watch-Outs** | Cache stampedes, stale data / replication lag | Shard hot-spots, backpressure, out-of-order/duplicate events |
 
 <div align="center">
-  <img src="diagrams/read_vs_write_heavy.svg" width="800" />
+  <img src="diagrams/read_vs_write_heavy.svg" width="1000" />
 </div>
 
 <br>
@@ -73,5 +73,5 @@ Strong HLD answers explicitly state **what you gain, what you give up, and under
 | **Cost vs. Performance** | Fast `p99`, high headroom, low lag | Higher compute, memory, & network bill | Lower infra spend & unit cost | Slower tail latency, tighter capacity limits |
 
 <div align="center">
-  <img src="diagrams/trade_off_thinking.svg" width="800" />
+  <img src="diagrams/trade_off_thinking.svg" width="1000" />
 </div>

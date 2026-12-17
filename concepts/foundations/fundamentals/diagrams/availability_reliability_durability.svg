@@ -1,135 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1660" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="13" fill="#333">
-<style>.b{font-weight:700}.bl{fill:#1f4fbf}.gr{fill:#1a8a3a}.pu{fill:#6a2fa0}.or{fill:#c26a00}.rd{fill:#c62828}.w{fill:#fff;font-weight:700;font-size:17px}.dk{fill:#222}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#777}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1250" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
-<g id="db"><path d="M0 6v34a20 6 0 0 0 40 0v-34" fill="#f3ecfa" stroke="#6a2fa0" stroke-width="2"/><ellipse cx="20" cy="6" rx="20" ry="6" fill="#fff" stroke="#6a2fa0" stroke-width="2"/></g>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
 </defs>
-<rect width="1100" height="1660" fill="#fbfaf6"/>
-<text x="40" y="95" font-size="44">🌐</text>
-<text x="1000" y="95" font-size="44">🛡️</text>
-<text x="550" y="68" class="c b" font-size="38"><tspan class="bl">AVAILABILITY</tspan><tspan class="dk"> · </tspan><tspan class="gr">RELIABILITY</tspan></text>
-<text x="550" y="118" class="c b" font-size="38"><tspan class="pu">DURABILITY</tspan><tspan class="dk"> · </tspan><tspan class="or">FAULT TOLERANCE</tspan></text>
-<text x="550" y="156" class="c dk" font-size="18">(and how they differ)</text>
-<path d="M400 168 Q550 178 700 166" stroke="#1f4fbf" stroke-width="3" fill="none"/>
-<rect x="30" y="215" width="510" height="160" rx="14" fill="#fff" stroke="#1f4fbf" stroke-width="2.5"/>
-<rect x="45" y="201" width="210" height="30" rx="6" fill="#1f4fbf"/><text x="150" y="222" class="c w">🌐 AVAILABILITY</text>
-<text x="50" y="250" font-size="14">Proportion of time a system is <tspan class="b bl">operational</tspan> and able</text>
-<text x="50" y="270" font-size="14">to serve valid requests when needed.</text>
-<rect x="50" y="300" width="470" height="60" rx="10" fill="#e8eefc"/>
-<text x="65" y="322" class="b bl" font-size="12">USUALLY EXPRESSED AS A PERCENTAGE</text>
-<text x="285" y="350" class="c b bl" font-size="22">99.9%   ·   99.99%</text>
-<rect x="560" y="215" width="510" height="160" rx="14" fill="#fff" stroke="#1a8a3a" stroke-width="2.5"/>
-<rect x="575" y="201" width="200" height="30" rx="6" fill="#1a8a3a"/><text x="675" y="222" class="c w">🔁 RELIABILITY</text>
-<text x="580" y="250" font-size="14">Probability that a system operates <tspan class="b gr">without failure</tspan></text>
-<text x="580" y="270" font-size="14">over a specified time period under stated conditions.</text>
-<rect x="580" y="300" width="470" height="60" rx="10" fill="#e3f6f0"/>
-<text x="595" y="322" class="b gr" font-size="12">EXAMPLE</text>
-<text x="815" y="347" class="c b gr" font-size="14">"Runs for 30 days without a crash or data corruption"</text>
-<rect x="30" y="425" width="510" height="160" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
-<rect x="45" y="411" width="200" height="30" rx="6" fill="#6a2fa0"/><text x="145" y="432" class="c w">💾 DURABILITY</text>
-<text x="50" y="460" font-size="14">Likelihood that stored data is <tspan class="b pu">not lost, corrupted,</tspan></text>
-<text x="50" y="480" font-size="14"><tspan class="b pu">or silently altered</tspan> over time.</text>
-<rect x="50" y="510" width="470" height="60" rx="10" fill="#f3ecfa"/>
-<text x="65" y="532" class="b pu" font-size="12">EXAMPLE: OBJECT STORAGE</text>
-<text x="285" y="560" class="c b pu" font-size="20">99.999999999%  (11 nines)</text>
-<rect x="560" y="425" width="510" height="160" rx="14" fill="#fff" stroke="#c26a00" stroke-width="2.5"/>
-<rect x="575" y="411" width="240" height="30" rx="6" fill="#c26a00"/><text x="695" y="432" class="c w">🛡️ FAULT TOLERANCE</text>
-<text x="580" y="460" font-size="14">Ability to <tspan class="b or">continue operating</tspan> without interruption or</text>
-<text x="580" y="480" font-size="14">degraded core service even when one or more</text>
-<text x="580" y="500" font-size="14">components fail.</text>
-<rect x="580" y="510" width="470" height="60" rx="10" fill="#fff3e0"/>
-<text x="595" y="532" class="b or" font-size="12">IN SHORT</text>
-<text x="815" y="557" class="c b or" font-size="14">A part fails → core service keeps running</text>
-<rect x="30" y="605" width="1040" height="42" rx="10" fill="#fff3e0" stroke="#c26a00" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="550" y="631" class="c" font-size="14">⚠️ A service can have <tspan class="b bl">high availability</tspan> overall yet <tspan class="b rd">low reliability</tspan> if it flaps/restarts frequently and recovers fast.</text>
-<g transform="translate(0,60)">
-<rect x="30" y="630" width="1040" height="330" rx="14" fill="#fff" stroke="#222" stroke-width="2.5"/>
-<rect x="45" y="616" width="260" height="30" rx="6" fill="#222"/><text x="175" y="637" class="c w">SEE THE DIFFERENCE</text>
-<g stroke="#999" stroke-width="2" stroke-dasharray="6 6"><line x1="290" y1="655" x2="290" y2="945"/><line x1="550" y1="655" x2="550" y2="945"/><line x1="810" y1="655" x2="810" y2="945"/></g>
-<text x="160" y="670" class="c b bl" font-size="14">🌐 Is it UP now?</text>
-<text x="160" y="690" class="c g" font-size="12">Uptime over 1 year</text>
-<rect x="45" y="700" width="230" height="26" rx="6" fill="#3cb371"/>
-<rect x="120" y="700" width="3" height="26" fill="#c62828"/><rect x="210" y="700" width="4" height="26" fill="#c62828"/>
-<text x="45" y="742" font-size="11" class="g">Jan</text><text x="275" y="742" font-size="11" class="e g">Dec</text>
-<rect x="45" y="755" width="230" height="84" rx="8" fill="#e8eefc"/>
-<text x="58" y="778" class="b bl">99.9%</text><text x="262" y="778" class="e">~8.8 h down/yr</text>
-<text x="58" y="803" class="b bl">99.99%</text><text x="262" y="803" class="e">~52.6 min/yr</text>
-<text x="58" y="828" class="b bl">99.999%</text><text x="262" y="828" class="e">~5.3 min/yr</text>
-<text x="160" y="885" class="c">Reachable &amp; responding now</text>
-<rect x="60" y="905" width="200" height="28" rx="14" fill="#e8eefc"/><text x="160" y="924" class="c b bl">📏 Uptime %</text>
-<text x="420" y="670" class="c b gr" font-size="14">🔁 Does it KEEP working?</text>
-<text x="420" y="690" class="c g" font-size="12">Same 30 days, two services</text>
-<text x="305" y="713" class="b" font-size="12">A: flaps &amp; auto-restarts</text>
-<rect x="305" y="720" width="230" height="22" rx="5" fill="#3cb371"/>
-<g fill="#c62828"><rect x="320" y="720" width="2" height="22"/><rect x="339" y="720" width="2" height="22"/><rect x="358" y="720" width="2" height="22"/><rect x="377" y="720" width="2" height="22"/><rect x="396" y="720" width="2" height="22"/><rect x="415" y="720" width="2" height="22"/><rect x="434" y="720" width="2" height="22"/><rect x="453" y="720" width="2" height="22"/><rect x="472" y="720" width="2" height="22"/><rect x="491" y="720" width="2" height="22"/><rect x="510" y="720" width="2" height="22"/></g>
-<text x="305" y="760" font-size="12">Up 99.95%, restarts 12×/day</text>
-<text x="305" y="778" class="b rd" font-size="12">High avail · LOW reliability ❌</text>
-<text x="305" y="805" class="b" font-size="12">B: stable</text>
-<rect x="305" y="812" width="230" height="22" rx="5" fill="#3cb371"/>
-<text x="420" y="828" class="c b" fill="#fff" font-size="12">30 days, 0 failures</text>
-<text x="305" y="855" class="b gr" font-size="12">HIGH reliability ✅</text>
-<text x="420" y="885" class="c">Works cleanly over time</text>
-<rect x="320" y="905" width="200" height="28" rx="14" fill="#e3f6f0"/><text x="420" y="924" class="c b gr">📏 MTBF, failure rate</text>
-<text x="680" y="670" class="c b pu" font-size="14">💾 Is the data SAFE?</text>
-<text x="680" y="690" class="c g" font-size="12">Write once → keep many copies</text>
-<text x="680" y="724" class="c" font-size="24">📄</text>
-<g stroke="#222" stroke-width="1.8"><line x1="672" y1="730" x2="614" y2="752" marker-end="url(#ak)"/><line x1="680" y1="730" x2="680" y2="752" marker-end="url(#ak)"/><line x1="688" y1="730" x2="746" y2="752" marker-end="url(#ak)"/></g>
-<use xlink:href="#db" href="#db" transform="translate(590,756)"/><use xlink:href="#db" href="#db" transform="translate(660,756)"/><use xlink:href="#db" href="#db" transform="translate(730,756)"/>
-<text x="750" y="792" class="c" font-size="18">❌</text>
-<text x="610" y="818" class="c g" font-size="11">AZ-1</text><text x="680" y="818" class="c g" font-size="11">AZ-2</text><text x="750" y="818" class="c g" font-size="11">AZ-3</text>
-<text x="680" y="845" class="c b gr" font-size="12">1 copy lost → data intact ✅</text>
-<text x="680" y="885" class="c">Written data survives later</text>
-<rect x="580" y="905" width="200" height="28" rx="14" fill="#f3ecfa"/><text x="680" y="924" class="c b pu">📏 11 nines / year</text>
-<text x="940" y="670" class="c b or" font-size="14">🛡️ Survives FAILURES?</text>
-<text x="940" y="690" class="c g" font-size="12">One node dies mid-traffic</text>
-<text x="835" y="742" font-size="22">👥</text>
-<line x1="868" y1="733" x2="902" y2="733" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="906" y="718" width="44" height="30" rx="6" fill="#fff3e0" stroke="#c26a00" stroke-width="2"/><text x="928" y="738" class="c b or">LB</text>
-<line x1="950" y1="733" x2="993" y2="711" stroke="#1a8a3a" stroke-width="2"/>
-<line x1="950" y1="733" x2="993" y2="739" stroke="#c62828" stroke-width="2" stroke-dasharray="4 3"/>
-<line x1="950" y1="733" x2="993" y2="767" stroke="#1a8a3a" stroke-width="2"/>
-<rect x="995" y="700" width="50" height="22" rx="5" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="1.8"/><text x="1020" y="715" class="c gr" font-size="11">node ✓</text>
-<rect x="995" y="728" width="50" height="22" rx="5" fill="#fdecea" stroke="#c62828" stroke-width="1.8"/><text x="1020" y="743" class="c rd" font-size="11">❌ down</text>
-<rect x="995" y="756" width="50" height="22" rx="5" fill="#e3f6f0" stroke="#1a8a3a" stroke-width="1.8"/><text x="1020" y="771" class="c gr" font-size="11">node ✓</text>
-<text x="940" y="805" class="c" font-size="12">Requests rerouted to healthy</text>
-<text x="940" y="822" class="c" font-size="12">nodes; quorum still met</text>
-<text x="940" y="848" class="c b gr" font-size="12">Users notice nothing ✅</text>
-<text x="940" y="885" class="c">Keeps serving through failures</text>
-<rect x="840" y="905" width="200" height="28" rx="14" fill="#fff3e0"/><text x="940" y="924" class="c b or">📏 Zero/minimal impact</text>
-<rect x="30" y="1005" width="1040" height="255" rx="14" fill="#fff" stroke="#6a2fa0" stroke-width="2.5"/>
-<rect x="45" y="991" width="260" height="30" rx="6" fill="#6a2fa0"/><text x="175" y="1012" class="c w">HOW THEY DIFFER</text>
-<rect x="45" y="1025" width="1010" height="34" rx="6" fill="#f3ecfa"/>
-<g class="b pu" font-size="14"><text x="55" y="1048">Concept</text><text x="210" y="1048">Core Question</text><text x="465" y="1048">Primary Metric / Target</text><text x="710" y="1048">Typical HLD Mechanism</text></g>
-<g stroke="#e5e5e5" stroke-width="1.5"><line x1="45" y1="1105" x2="1055" y2="1105"/><line x1="45" y1="1151" x2="1055" y2="1151"/><line x1="45" y1="1197" x2="1055" y2="1197"/><line x1="200" y1="1025" x2="200" y2="1243"/><line x1="455" y1="1025" x2="455" y2="1243"/><line x1="700" y1="1025" x2="700" y2="1243"/></g>
-<g class="b" font-size="14"><text x="55" y="1087" class="bl">Availability</text><text x="55" y="1133" class="gr">Reliability</text><text x="55" y="1179" class="pu">Durability</text><text x="55" y="1225" class="or">Fault Tolerance</text></g>
-<text x="210" y="1079">Is the system up and</text><text x="210" y="1097">responding now?</text>
-<text x="465" y="1079">Uptime %</text><text x="465" y="1097">(99.9%–99.999%)</text>
-<text x="710" y="1079">Health checks, load balancers,</text><text x="710" y="1097">multi-AZ failover</text>
-<text x="210" y="1125">Does it keep working cleanly</text><text x="210" y="1143">over a time window?</text>
-<text x="465" y="1125">MTBF (Mean Time Between</text><text x="465" y="1143">Failures), failure rate</text>
-<text x="710" y="1125">Bug-free rollouts, retries,</text><text x="710" y="1143">circuit breakers, stability</text>
-<text x="210" y="1171">Will written data still exist</text><text x="210" y="1189">intact later?</text>
-<text x="465" y="1171">Data loss % over a year</text><text x="465" y="1189">(11 nines)</text>
-<text x="710" y="1171">Multi-copy replication, erasure coding,</text><text x="710" y="1189">backups, WAL</text>
-<text x="210" y="1217">Does it survive component</text><text x="210" y="1235">failures smoothly?</text>
-<text x="465" y="1217">Zero/minimal impact</text><text x="465" y="1235">during failures</text>
-<text x="710" y="1217">Redundant nodes, quorum writes,</text><text x="710" y="1235">graceful degradation</text>
-<rect x="30" y="1305" width="1040" height="200" rx="14" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
-<rect x="45" y="1291" width="220" height="30" rx="6" fill="#c62828"/><text x="155" y="1312" class="c w">💡 INTERVIEW TIP</text>
-<text x="50" y="1348" font-size="16" class="b dk">Separate these three in your answer:</text>
-<rect x="50" y="1362" width="320" height="100" rx="10" fill="#e8eefc"/>
-<text x="210" y="1392" class="c b bl" font-size="15">🌐 Being reachable</text>
-<text x="210" y="1418" class="c">Up &amp; responding to requests</text>
-<text x="210" y="1444" class="c b bl" font-size="14">= AVAILABILITY</text>
-<rect x="390" y="1362" width="320" height="100" rx="10" fill="#f3ecfa"/>
-<text x="550" y="1392" class="c b pu" font-size="15">💾 Not losing data</text>
-<text x="550" y="1418" class="c">Written data stays intact</text>
-<text x="550" y="1444" class="c b pu" font-size="14">= DURABILITY</text>
-<rect x="730" y="1362" width="320" height="100" rx="10" fill="#fff3e0"/>
-<text x="890" y="1392" class="c b or" font-size="15">🛡️ Surviving failures</text>
-<text x="890" y="1418" class="c">without dropping user requests</text>
-<text x="890" y="1444" class="c b or" font-size="14">= FAULT TOLERANCE</text>
-<text x="550" y="1488" class="c">Bonus: <tspan class="b gr">Reliability</tspan> = how long it runs cleanly between failures (MTBF).</text>
+<rect width="1600" height="1250" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🌐 🛡️ Availability · Reliability · Durability · Fault Tolerance</text>
+<text x="30" y="94" class="g" font-size="15.5">Four related but different guarantees: up now, up for long, data kept, failures absorbed.</text>
+
+<!-- ========== ROW 1 ========== -->
+<!-- Availability -->
+<rect x="30" y="140" width="370" height="440" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="196" height="30" rx="6" fill="#3b65c4"/><text x="143" y="147" class="c w">🌐 AVAILABILITY</text>
+<text x="50" y="190" class="b bl" font-size="19">Is it UP now?</text>
+<text x="50" y="216" font-size="14">Proportion of time a system is operational</text>
+<text x="50" y="236" font-size="14">and able to serve valid requests when needed.</text>
+<rect x="50" y="258" width="330" height="200" rx="10" fill="#eef3fc"/>
+<text x="66" y="282" class="g" font-size="13">Uptime over 1 year</text>
+<rect x="66" y="292" width="298" height="20" rx="5" fill="#2f855a" fill-opacity=".75"/>
+<g fill="#c0504d"><rect x="120" y="292" width="3" height="20"/><rect x="236" y="292" width="4" height="20"/><rect x="318" y="292" width="3" height="20"/></g>
+<text x="66" y="330" class="m g" font-size="11.5">Jan</text><text x="364" y="330" class="e m g" font-size="11.5">Dec</text>
+<g font-size="13.5">
+<rect x="66" y="344" width="298" height="30" rx="6" fill="#fff"/><text x="80" y="364" class="m b dk">99.9%</text><text x="350" y="364" class="e g">~8.8 h down/yr</text>
+<rect x="66" y="380" width="298" height="30" rx="6" fill="#fff"/><text x="80" y="400" class="m b dk">99.99%</text><text x="350" y="400" class="e g">~52.6 min/yr</text>
+<rect x="66" y="416" width="298" height="30" rx="6" fill="#fff"/><text x="80" y="436" class="m b dk">99.999%</text><text x="350" y="436" class="e g">~5.3 min/yr</text>
 </g>
-<text x="550" y="1615" class="c b dk" font-size="18">"Up now. Up for long. Data kept. Failures absorbed."</text>
+<text x="215" y="488" class="c g" font-size="14">Reachable &amp; responding now</text>
+<rect x="50" y="508" width="330" height="40" rx="20" fill="#3b65c4" fill-opacity=".12"/><text x="215" y="533" class="c b bl" font-size="14.5">📏 Metric: uptime %</text>
+
+<!-- Reliability -->
+<rect x="420" y="140" width="370" height="440" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="435" y="126" width="186" height="30" rx="6" fill="#2f855a"/><text x="528" y="147" class="c w">🔁 RELIABILITY</text>
+<text x="440" y="190" class="b gr" font-size="19">Does it KEEP working?</text>
+<text x="440" y="216" font-size="14">Probability it operates without failure over</text>
+<text x="440" y="236" font-size="14">a specified period under stated conditions.</text>
+<rect x="440" y="258" width="330" height="200" rx="10" fill="#eef7f1"/>
+<text x="456" y="282" class="g" font-size="13">Same 30 days, two services</text>
+<text x="456" y="306" class="b dk" font-size="13.5">A: flaps &amp; auto-restarts</text>
+<rect x="456" y="314" width="298" height="18" rx="5" fill="#2f855a" fill-opacity=".75"/>
+<g fill="#c0504d"><rect x="470" y="314" width="2" height="18"/><rect x="494" y="314" width="2" height="18"/><rect x="518" y="314" width="2" height="18"/><rect x="542" y="314" width="2" height="18"/><rect x="566" y="314" width="2" height="18"/><rect x="590" y="314" width="2" height="18"/><rect x="614" y="314" width="2" height="18"/><rect x="638" y="314" width="2" height="18"/><rect x="662" y="314" width="2" height="18"/><rect x="686" y="314" width="2" height="18"/><rect x="710" y="314" width="2" height="18"/><rect x="734" y="314" width="2" height="18"/></g>
+<text x="456" y="352" class="g" font-size="13">Up 99.95%, restarts 12×/day</text>
+<text x="456" y="372" class="b rd" font-size="13.5">❌ High availability · LOW reliability</text>
+<text x="456" y="400" class="b dk" font-size="13.5">B: stable</text>
+<rect x="456" y="408" width="298" height="18" rx="5" fill="#2f855a" fill-opacity=".75"/>
+<text x="456" y="446" class="b gr" font-size="13.5">✅ 30 days, 0 failures → HIGH reliability</text>
+<text x="605" y="488" class="c g" font-size="14">Works cleanly over time</text>
+<rect x="440" y="508" width="330" height="40" rx="20" fill="#2f855a" fill-opacity=".12"/><text x="605" y="533" class="c b gr" font-size="14.5">📏 Metric: MTBF, failure rate</text>
+
+<!-- Durability -->
+<rect x="810" y="140" width="370" height="440" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="186" height="30" rx="6" fill="#7c5cbf"/><text x="918" y="147" class="c w">💾 DURABILITY</text>
+<text x="830" y="190" class="b pu" font-size="19">Is the data SAFE?</text>
+<text x="830" y="216" font-size="14">Likelihood that stored data is not lost,</text>
+<text x="830" y="236" font-size="14">corrupted or destroyed once written.</text>
+<rect x="830" y="258" width="330" height="200" rx="10" fill="#f4f0fb"/>
+<text x="846" y="282" class="g" font-size="13">Write once → keep many copies</text>
+<text x="995" y="340" class="c" font-size="38">📄</text>
+<path d="M995 354 L885 382 M995 354 L995 382 M995 354 L1105 382" fill="none" stroke="#7c5cbf" stroke-opacity=".6" stroke-width="1.5"/>
+<rect x="848" y="384" width="90" height="34" rx="8" fill="#fff" stroke="#2f855a" stroke-opacity=".6"/><text x="893" y="406" class="c b gr" font-size="13.5">AZ-1 ✅</text>
+<rect x="950" y="384" width="90" height="34" rx="8" fill="#fbefee" stroke="#c0504d" stroke-opacity=".6" stroke-dasharray="4 3"/><text x="995" y="406" class="c b rd" font-size="13.5">AZ-2 ❌</text>
+<rect x="1052" y="384" width="90" height="34" rx="8" fill="#fff" stroke="#2f855a" stroke-opacity=".6"/><text x="1097" y="406" class="c b gr" font-size="13.5">AZ-3 ✅</text>
+<text x="995" y="444" class="c b gr" font-size="13.5">1 copy lost → data intact ✅</text>
+<text x="995" y="488" class="c g" font-size="14">Written data survives later</text>
+<rect x="830" y="508" width="330" height="40" rx="20" fill="#7c5cbf" fill-opacity=".12"/><text x="995" y="533" class="c b pu" font-size="14.5">📏 Metric: 11 nines / year</text>
+
+<!-- Fault tolerance -->
+<rect x="1200" y="140" width="370" height="440" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1215" y="126" width="236" height="30" rx="6" fill="#b8741f"/><text x="1333" y="147" class="c w">🛡️ FAULT TOLERANCE</text>
+<text x="1220" y="190" class="b or" font-size="19">Survives FAILURES?</text>
+<text x="1220" y="216" font-size="14">Keeps operating without interruption even</text>
+<text x="1220" y="236" font-size="14">when one or more components fail.</text>
+<rect x="1220" y="258" width="330" height="200" rx="10" fill="#fdf4e8"/>
+<text x="1236" y="282" class="g" font-size="13">One node dies mid-traffic</text>
+<rect x="1236" y="330" width="64" height="40" rx="8" fill="#fff" stroke="#475569" stroke-opacity=".4"/><text x="1268" y="355" class="c b dk" font-size="20">👥</text>
+<line x1="1302" y1="350" x2="1322" y2="350" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="1326" y="330" width="48" height="40" rx="8" fill="#475569"/><text x="1350" y="355" class="c b" fill="#fff" font-size="13">LB</text>
+<path d="M1374 350 L1416 310 M1374 350 L1416 390" stroke="#2f855a" stroke-width="1.8" fill="none"/>
+<path d="M1374 350 L1416 350" stroke="#c0504d" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+<rect x="1418" y="296" width="116" height="28" rx="6" fill="#fff" stroke="#2f855a" stroke-opacity=".6"/><text x="1476" y="315" class="c b gr" font-size="13">node ✅</text>
+<rect x="1418" y="336" width="116" height="28" rx="6" fill="#fbefee" stroke="#c0504d" stroke-opacity=".6" stroke-dasharray="4 3"/><text x="1476" y="355" class="c b rd" font-size="13">❌ down</text>
+<rect x="1418" y="376" width="116" height="28" rx="6" fill="#fff" stroke="#2f855a" stroke-opacity=".6"/><text x="1476" y="395" class="c b gr" font-size="13">node ✅</text>
+<text x="1385" y="426" class="c g" font-size="13">Rerouted to healthy nodes; quorum met</text>
+<text x="1385" y="446" class="c b gr" font-size="13.5">Users notice nothing ✅</text>
+<text x="1385" y="488" class="c g" font-size="14">Keeps serving through failures</text>
+<rect x="1220" y="508" width="330" height="40" rx="20" fill="#b8741f" fill-opacity=".12"/><text x="1385" y="533" class="c b or" font-size="14.5">📏 Metric: zero / minimal impact</text>
+
+<!-- ========== ROW 2: table ========== -->
+<rect x="30" y="630" width="1540" height="310" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="616" width="190" height="30" rx="6" fill="#475569"/><text x="140" y="637" class="c w">HOW THEY DIFFER</text>
+<rect x="50" y="662" width="1500" height="36" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="14.5"><text x="70" y="686">Concept</text><text x="260" y="686">Core question</text><text x="660" y="686">Primary metric / target</text><text x="1040" y="686">Typical HLD mechanism</text></g>
+<g stroke="#e2e8f0"><line x1="50" y1="756" x2="1550" y2="756"/><line x1="50" y1="814" x2="1550" y2="814"/><line x1="50" y1="872" x2="1550" y2="872"/></g>
+<g font-size="14">
+<text x="70" y="733" class="b bl" font-size="15">🌐 Availability</text><text x="260" y="733">Is the system up and responding now?</text><text x="660" y="733">Uptime % (99.9%–99.999%)</text><text x="1040" y="733">Health checks, load balancers, multi-AZ failover</text>
+<text x="70" y="791" class="b gr" font-size="15">🔁 Reliability</text><text x="260" y="791">Does it keep working cleanly over a time window?</text><text x="660" y="791">MTBF (mean time between failures), failure rate</text><text x="1040" y="791">Safe rollouts, retries, circuit breakers</text>
+<text x="70" y="849" class="b pu" font-size="15">💾 Durability</text><text x="260" y="849">Will written data still exist intact later?</text><text x="660" y="849">Data loss % over a year (11 nines)</text><text x="1040" y="849">Replication, erasure coding, backups, WAL</text>
+<text x="70" y="907" class="b or" font-size="15">🛡️ Fault tolerance</text><text x="260" y="907">Does it survive component failures smoothly?</text><text x="660" y="907">Zero / minimal impact during failures</text><text x="1040" y="907">Redundant nodes, quorum writes, graceful degradation</text>
+</g>
+
+<!-- ========== ROW 3 ========== -->
+<rect x="30" y="990" width="1540" height="180" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="976" width="210" height="30" rx="6" fill="#3b65c4"/><text x="150" y="997" class="c w">💡 INTERVIEW TIP</text>
+<text x="50" y="1034" class="b dk">Separate these in your answer:</text>
+<rect x="50" y="1048" width="300" height="64" rx="10" fill="#eef3fc"/><text x="66" y="1074" class="b bl">🌐 Being reachable</text><text x="66" y="1096" class="g" font-size="13.5">up &amp; responding = <tspan class="b bl">AVAILABILITY</tspan></text>
+<rect x="362" y="1048" width="300" height="64" rx="10" fill="#f4f0fb"/><text x="378" y="1074" class="b pu">💾 Not losing data</text><text x="378" y="1096" class="g" font-size="13.5">written data intact = <tspan class="b pu">DURABILITY</tspan></text>
+<rect x="674" y="1048" width="340" height="64" rx="10" fill="#fdf4e8"/><text x="690" y="1074" class="b or">🛡️ Surviving failures</text><text x="690" y="1096" class="g" font-size="13.5">no dropped requests = <tspan class="b or">FAULT TOLERANCE</tspan></text>
+<text x="50" y="1146" class="g" font-size="14"><tspan class="b gr">Bonus:</tspan> Reliability = how long it runs cleanly between failures (MTBF).</text>
+<rect x="1034" y="1028" width="516" height="120" rx="10" fill="#fbefee"/>
+<text x="1052" y="1058" class="b rd" font-size="15">⚠️ High availability ≠ high reliability</text>
+<text x="1052" y="1086" font-size="14">A service can show high availability overall yet</text>
+<text x="1052" y="1108" font-size="14">low reliability if it flaps / restarts frequently</text>
+<text x="1052" y="1130" font-size="14">and recovers fast.</text>
+
+<text x="800" y="1220" class="c dk" font-size="18" font-weight="600">“Up now. Up for long. Data kept. Failures absorbed.”</text>
 </svg>

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1726" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<g id="dbg"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#2f855a" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#2f855a" stroke-opacity=".5" stroke-width="1.5"/></g>
+</defs>
+<rect width="1600" height="1726" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#2b8a87"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🌍 🧭 Global Server Load Balancing (GSLB): <tspan class="bl">across regions</tspan>, not just one cluster</text>
+<text x="30" y="94" class="g" font-size="15.5">Pick the right site first (data center, cloud region or provider), then let that site's local load balancer pick the server.</text>
+
+<!-- ========== HOW IT STEERS ========== -->
+<rect x="30" y="140" width="1540" height="440" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="290" height="30" rx="6" fill="#3b65c4"/><text x="190" y="147" class="c w">🗺️ HOW GSLB STEERS CLIENTS</text>
+<text x="50" y="186">Distributes traffic across <tspan class="b bl">multiple geographically separated data centers, cloud regions, or providers</tspan> rather than only within a single zone or cluster.</text>
+<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="50" y="240" width="150" height="44" rx="8"/><rect x="50" y="320" width="150" height="44" rx="8"/><rect x="50" y="400" width="150" height="44" rx="8"/></g>
+<g class="c b" font-size="13"><text x="125" y="267">🌍 Users · Europe</text><text x="125" y="347">🌎 Users · US</text><text x="125" y="427">🌏 Users · Asia</text></g>
+<g stroke="#3b65c4" stroke-width="1.6"><path d="M202 262L396 290" marker-end="url(#ab)"/><path d="M202 342L396 344" marker-end="url(#ab)"/><path d="M202 422L396 398" marker-end="url(#ab)"/></g>
+<text x="300" y="250" class="c" font-size="12">1️⃣ resolve <tspan class="m">app.example.com</tspan></text>
+<rect x="400" y="236" width="300" height="216" rx="12" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/>
+<text x="550" y="262" class="c b" font-size="14">🧭 GSLB · authoritative DNS</text>
+<use href="#sb" transform="translate(420,284) scale(.8)"/>
+<g font-size="12.5"><text x="486" y="300">🗺️ GeoDNS</text><text x="486" y="320">⏱️ latency-based routing</text><text x="486" y="340">💚 health-aware answers</text></g>
+<g class="c g" font-size="12"><text x="550" y="372">+ regional health probes</text><text x="550" y="392">+ sometimes Anycast routing</text></g>
+<text x="550" y="420" class="c b bl" font-size="12.5">2️⃣ pick a suitable site</text>
+<g stroke="#3b65c4" stroke-width="2"><path d="M702 258H876" marker-end="url(#ab)"/><path d="M702 338H876" marker-end="url(#ab)"/></g>
+<path d="M702 418H876" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ad)"/>
+<g stroke="#2f855a" stroke-width="1.4" stroke-dasharray="3 3"><path d="M704 282H876" marker-start="url(#ak)" marker-end="url(#ak)"/><path d="M704 362H876" marker-start="url(#ak)" marker-end="url(#ak)"/></g>
+<path d="M704 442H876" stroke="#c0504d" stroke-width="1.4" stroke-dasharray="3 3" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<g class="c" font-size="11.5"><text x="790" y="250" class="bl">3️⃣ answer: eu-west IP</text><text x="790" y="330" class="bl">3️⃣ answer: us-east IP</text><text x="790" y="410" class="rd">❌ not returned (down)</text></g>
+<g class="c" font-size="10.5"><text x="790" y="300" class="gr">💓 probe ✅</text><text x="790" y="380" class="gr">💓 probe ✅</text><text x="790" y="460" class="rd">💓 probe ❌</text></g>
+<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="880" y="236" width="670" height="66" rx="10"/><rect x="880" y="316" width="670" height="66" rx="10"/></g>
+<rect x="880" y="396" width="670" height="66" rx="10" fill="#fbefee" stroke="#c0504d" stroke-width="1.5"/>
+<g class="b" font-size="13.5"><text x="900" y="264">🌍 Europe · eu-west</text><text x="900" y="344">🌎 US · us-east</text><text x="900" y="424" class="rd">🌏 Asia · ap-south</text></g>
+<g class="g" font-size="11.5"><text x="900" y="282">on-prem data center</text><text x="900" y="362">cloud region</text><text x="900" y="442">another provider</text></g>
+<g fill="#fff" stroke="#3b65c4" stroke-width="1.5"><rect x="1090" y="251" width="110" height="36" rx="8"/><rect x="1090" y="331" width="110" height="36" rx="8"/><rect x="1090" y="411" width="110" height="36" rx="8"/></g>
+<g class="c b" font-size="12.5"><text x="1145" y="274">local LB</text><text x="1145" y="354">local LB</text><text x="1145" y="434">local LB</text></g>
+<g stroke="#3b65c4" stroke-width="1.6"><path d="M1202 269H1234" marker-end="url(#ab)"/><path d="M1202 349H1234" marker-end="url(#ab)"/><path d="M1202 429H1234" marker-end="url(#ab)"/></g>
+<use href="#sb" transform="translate(1240,253) scale(.45)"/><use href="#sb" transform="translate(1278,253) scale(.45)"/><use href="#sb" transform="translate(1316,253) scale(.45)"/>
+<use href="#sb" transform="translate(1240,333) scale(.45)"/><use href="#sb" transform="translate(1278,333) scale(.45)"/><use href="#sb" transform="translate(1316,333) scale(.45)"/>
+<use href="#sb" transform="translate(1240,413) scale(.45)"/><use href="#sb" transform="translate(1278,413) scale(.45)"/><use href="#sb" transform="translate(1316,413) scale(.45)"/>
+<rect x="1238" y="411" width="110" height="36" rx="4" fill="#c0504d" fill-opacity=".15"/>
+<g class="b" font-size="12.5"><text x="1370" y="266" class="gr">💚 healthy</text><text x="1370" y="346" class="gr">💚 healthy</text><text x="1370" y="426" class="rd">❌ site down</text></g>
+<g class="g" font-size="11.5"><text x="1370" y="284">latency + capacity OK</text><text x="1370" y="364">weight-based share</text><text x="1370" y="444">users sent to next best site</text></g>
+<text x="50" y="500" font-size="13.5">4️⃣ The client connects to the chosen site's IP → that region's local LB → servers. <tspan class="g">With Anycast, every site announces the same IP and network routing reaches a nearby one.</tspan></text>
+<g font-size="13.5"><text x="50" y="532">⚙️ <tspan class="b">How it works:</tspan> combines authoritative DNS traffic steering (such as GeoDNS, latency-based routing, or health-aware DNS responses) with regional health</text><text x="50" y="554">probes and sometimes Anycast routing to direct clients to a suitable site.</text></g>
+
+<!-- ========== ROUTING FACTORS ========== -->
+<rect x="30" y="630" width="760" height="350" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="616" width="230" height="30" rx="6" fill="#7c5cbf"/><text x="160" y="637" class="c w">⚖️ ROUTING FACTORS</text>
+<g fill="#f3effa"><rect x="50" y="660" width="355" height="48" rx="8"/><rect x="415" y="660" width="355" height="48" rx="8"/><rect x="50" y="718" width="355" height="48" rx="8"/><rect x="415" y="718" width="355" height="48" rx="8"/></g>
+<g class="b" font-size="13.5"><text x="64" y="680">📍 Location / latency</text><text x="429" y="680">💚 Health / failover</text><text x="64" y="738">⚖️ Capacity / weights</text><text x="429" y="738">📜 Data residency</text></g>
+<g class="g" font-size="12"><text x="64" y="698">client location or measured network latency</text><text x="429" y="698">regional or site health and failover status</text><text x="64" y="756">capacity or traffic weights</text><text x="429" y="756">data residency or regulatory boundaries</text></g>
+<text x="50" y="796" class="b dk" font-size="13.5">🧮 Worked example: user in Paris, EU data must stay in the EU <tspan class="g" font-weight="400">(illustrative)</tspan></text>
+<rect x="50" y="808" width="720" height="28" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="12.5"><text x="62" y="827">Site</text><text x="230" y="827">Latency</text><text x="430" y="827">Health</text><text x="530" y="827">Weight</text><text x="610" y="827">Residency</text><text x="700" y="827">Result</text></g>
+<path d="M50 866H770M50 894H770" stroke="#e2e8f0" stroke-width="1.2"/>
+<g font-size="12.5"><text x="62" y="856" class="b">🌍 eu-west</text><text x="62" y="884" class="b">🌎 us-east</text><text x="62" y="912" class="b">🌏 ap-south</text></g>
+<rect x="230" y="846" width="11" height="12" rx="2" fill="#2f855a"/><rect x="230" y="874" width="50" height="12" rx="2" fill="#b8741f"/><rect x="230" y="902" width="100" height="12" rx="2" fill="#c0504d"/>
+<g font-size="12"><text x="247" y="856">20 ms</text><text x="286" y="884">90 ms</text><text x="336" y="912">180 ms</text>
+<text x="430" y="856" class="gr">💚 up</text><text x="430" y="884" class="gr">💚 up</text><text x="430" y="912" class="rd">❌ down</text>
+<text x="530" y="856">50%</text><text x="530" y="884">50%</text><text x="530" y="912" class="g">n/a</text>
+<text x="610" y="856" class="gr">✅ EU</text><text x="610" y="884" class="rd">❌ non-EU</text><text x="610" y="912" class="rd">❌ non-EU</text>
+<text x="700" y="856" class="b gr">✅ chosen</text><text x="700" y="884" class="g">excluded</text><text x="700" y="912" class="g">excluded</text></g>
+<text x="50" y="948" class="b pu" font-size="13">→ GSLB answers with the eu-west IP (nearest, healthy, has capacity, inside the EU)</text>
+
+<!-- ========== DR FAILOVER ========== -->
+<rect x="810" y="630" width="760" height="350" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="616" width="300" height="30" rx="6" fill="#b8741f"/><text x="975" y="637" class="c w">🔁 DISASTER RECOVERY FAILOVER</text>
+<g font-size="13.5"><text x="830" y="676">When a region fails, health probes flip GSLB's answers, but cached DNS</text><text x="830" y="698">answers keep some clients on the dead site until their TTL expires.</text></g>
+<path d="M1084 734V728H1392V734" fill="none" stroke="#b8741f" stroke-width="1.5"/>
+<text x="1238" y="722" class="c or" font-size="11.5">⏳ cached answers until TTL expires (illustrative)</text>
+<g class="g" font-size="11"><text x="830" y="786">US</text><text x="830" y="800">traffic</text></g>
+<g fill="#2f855a"><rect x="1078" y="740" width="56" height="100"/><rect x="1144" y="740" width="56" height="100"/><rect x="1210" y="740" width="56" height="100"/><rect x="1276" y="740" width="56" height="100"/><rect x="1342" y="740" width="56" height="100"/><rect x="1408" y="740" width="56" height="100"/><rect x="1474" y="740" width="56" height="100"/></g>
+<rect x="880" y="740" width="56" height="100" fill="#3b65c4"/>
+<g fill="#c0504d"><rect x="946" y="740" width="56" height="100"/><rect x="1012" y="740" width="56" height="100"/><rect x="1078" y="740" width="56" height="80"/><rect x="1144" y="740" width="56" height="55"/><rect x="1210" y="740" width="56" height="30"/><rect x="1276" y="740" width="56" height="10"/></g>
+<g class="c" font-size="11"><text x="908" y="862" class="b bl">✅ normal</text><text x="974" y="862" class="b rd">💥 fails</text><text x="1040" y="862" class="rd">💓 detected</text><text x="1106" y="862" class="or">🧭 switch</text><text x="1370" y="862" class="b gr">✅ all moved</text></g>
+<g font-size="11.5"><rect x="880" y="880" width="14" height="12" fill="#3b65c4"/><text x="900" y="891">us-east healthy</text><rect x="1020" y="880" width="14" height="12" fill="#c0504d"/><text x="1040" y="891">sent to dead us-east (errors)</text><rect x="1230" y="880" width="14" height="12" fill="#2f855a"/><text x="1250" y="891">sent to fallback site</text></g>
+<text x="830" y="924" class="g" font-size="12">Shorter TTLs shrink the red window, at the cost of more DNS lookups.</text>
+<text x="830" y="948" class="b or" font-size="13">→ DR failover works, but cutover speed is bounded by DNS caching</text>
+
+<!-- ========== BEST FOR ========== -->
+<rect x="30" y="1030" width="760" height="280" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1016" width="170" height="30" rx="6" fill="#2f855a"/><text x="130" y="1037" class="c w">✅ BEST FOR</text>
+<g fill="#eef7f1"><rect x="50" y="1066" width="230" height="100" rx="10"/><rect x="295" y="1066" width="230" height="100" rx="10"/><rect x="540" y="1066" width="230" height="100" rx="10"/></g>
+<g class="c b" font-size="14"><text x="165" y="1094">🌐 Global user bases</text><text x="410" y="1094">⚡ Multi-region</text><text x="410" y="1114">active-active</text><text x="655" y="1094">🛟 Disaster recovery</text><text x="655" y="1114">failover</text></g>
+<g class="c g" font-size="12"><text x="165" y="1144">users steered to a nearby site</text><text x="410" y="1144">every region serves live traffic</text><text x="655" y="1144">lose a region, keep serving</text></g>
+<text x="50" y="1200" class="b dk" font-size="13">Site weights <tspan class="g" font-weight="400">(illustrative)</tspan></text>
+<g class="b" font-size="12.5"><text x="50" y="1233">⚡ active-active</text><text x="50" y="1271">🛟 DR failover</text></g>
+<rect x="200" y="1218" width="285" height="22" fill="#2f855a"/><rect x="485" y="1218" width="285" height="22" fill="#2b8a87"/>
+<rect x="200" y="1256" width="570" height="22" fill="#3b65c4"/>
+<g class="c b" font-size="12" fill="#fff"><text x="342" y="1233">eu-west · 50%</text><text x="627" y="1233">us-east · 50%</text><text x="485" y="1271">primary site · 100% · standby takes over on failover</text></g>
+
+<!-- ========== WATCH-OUTS ========== -->
+<rect x="810" y="1030" width="760" height="280" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="1016" width="200" height="30" rx="6" fill="#c0504d"/><text x="925" y="1037" class="c w">⚠️ WATCH-OUTS</text>
+<text x="830" y="1076" class="b rd" font-size="14">⏳ DNS caching (TTL)</text>
+<text x="830" y="1098" font-size="13.5">Client or resolver DNS caching (TTL) can slow cutover during outages (see 🔁 above).</text>
+<text x="830" y="1136" class="b rd" font-size="14">🔄 Cross-region data</text>
+<g font-size="13.5"><text x="830" y="1158">Sending traffic to multiple regions complicates cross-region data replication</text><text x="830" y="1178">and consistency for stateful services.</text></g>
+<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="830" y="1196" width="250" height="92" rx="10"/><rect x="1300" y="1196" width="250" height="92" rx="10"/></g>
+<g class="b" font-size="12.5"><text x="845" y="1216">🌍 eu-west</text><text x="1315" y="1216">🌎 us-east</text></g>
+<use href="#dbg" transform="translate(850,1224) scale(.8)"/><use href="#dbg" transform="translate(1320,1224) scale(.8)"/>
+<text x="910" y="1250" font-size="12">✍️ write <tspan class="m">x = 2</tspan></text><text x="910" y="1270" class="g" font-size="11">new value</text>
+<text x="1380" y="1250" class="rd" font-size="12">👀 read <tspan class="m">x = 1</tspan></text><text x="1380" y="1270" class="rd" font-size="11">⚠️ stale</text>
+<path d="M1082 1252H1296" stroke="#b8741f" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ao)"/>
+<text x="1189" y="1242" class="c or" font-size="12">🔁 replication</text><text x="1189" y="1270" class="c g" font-size="11">⏱️ lag (illustrative)</text>
+
+<!-- ========== AT A GLANCE ========== -->
+<rect x="30" y="1360" width="1540" height="266" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="1346" width="200" height="30" rx="6" fill="#475569"/><text x="145" y="1367" class="c w">⚖️ AT A GLANCE</text>
+<rect x="50" y="1400" width="1500" height="38" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="14"><text x="70" y="1424">Aspect</text><text x="330" y="1424" class="bl">🧭 GSLB</text><text x="950" y="1424" class="or">⚖️ Local load balancer</text></g>
+<path d="M50 1472H1550M50 1506H1550M50 1540H1550M50 1574H1550" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="b" font-size="14"><text x="70" y="1462">Scope</text><text x="70" y="1496">Decides</text><text x="70" y="1530">Mechanism</text><text x="70" y="1564">Routing factors</text><text x="70" y="1598">Main risk</text></g>
+<g font-size="14"><text x="330" y="1462">multiple data centers, cloud regions or providers</text><text x="330" y="1496">which site a client uses</text><text x="330" y="1530">authoritative DNS steering + regional probes, sometimes Anycast</text><text x="330" y="1564">location / latency, site health, capacity weights, data residency</text><text x="330" y="1598">DNS TTL slows cutover; cross-region data consistency</text>
+<text x="950" y="1462">one zone or cluster</text><text x="950" y="1496">which server inside that site</text><text x="950" y="1530">proxy / LB in the request path</text><text x="950" y="1564">server health, load, balancing algorithm</text><text x="950" y="1598">a whole-site outage takes it down with the site</text></g>
+
+<text x="800" y="1686" class="c dk" font-size="18" font-weight="600">“GSLB picks the right site before the first packet: steer by location, health, capacity and residency, but plan for DNS caches and cross-region data lag.”</text>
+</svg>

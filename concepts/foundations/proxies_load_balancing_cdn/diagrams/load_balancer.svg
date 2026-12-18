@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1250" width="1600" height="1250" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif" font-size="15" fill="#334155">
+<style>.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.w{fill:#fff;font-weight:700;font-size:14.5px;letter-spacing:.4px}.bl{fill:#3b65c4}.gr{fill:#2f855a}.rd{fill:#c0504d}.or{fill:#b8741f}.pu{fill:#7c5cbf}</style>
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+</defs>
+<rect width="1600" height="1250" fill="#f8fafc"/>
+
+<text x="800" y="62" class="c b dk" font-size="38">⚖️ LOAD BALANCER</text>
+<text x="800" y="92" class="c g" font-size="17">A traffic director that sits in front of many servers and spreads requests across the healthy ones</text>
+
+<g>
+<rect x="30" y="125" width="1540" height="445" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="50" y="111" width="210" height="30" rx="6" fill="#b8741f"/><text x="155" y="132" class="c w">🧭 HOW TRAFFIC FLOWS</text>
+<text x="50" y="168" class="dk">Every request enters through one address. The load balancer forwards it to a server that is passing health checks,</text>
+<text x="50" y="190" class="dk">so no single node is overwhelmed and a dead node simply stops receiving traffic.</text>
+<rect x="60" y="250" width="170" height="48" rx="8" fill="#fff" stroke="#cbd5e1"/><text x="145" y="280" class="c">👤 Browser</text>
+<rect x="60" y="320" width="170" height="48" rx="8" fill="#fff" stroke="#cbd5e1"/><text x="145" y="350" class="c">📱 Mobile app</text>
+<rect x="60" y="390" width="170" height="48" rx="8" fill="#fff" stroke="#cbd5e1"/><text x="145" y="420" class="c">💻 Partner API</text>
+<text x="145" y="468" class="c g" font-size="13">👥 …thousands more</text>
+<path d="M232 274L296 335" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#ad)"/>
+<path d="M232 344H296" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#ad)"/>
+<path d="M232 414L296 355" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#ad)"/>
+<rect x="300" y="300" width="175" height="90" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="387" y="326" class="c b bl" font-size="14">🌐 One entry point</text>
+<text x="387" y="350" class="c m dk" font-size="12.5">api.shop.com</text>
+<text x="387" y="372" class="c m g" font-size="12.5">VIP 10.0.0.10</text>
+<path d="M477 330L536 312" stroke="#3b65c4" stroke-width="1.6" fill="none" marker-end="url(#ab)"/>
+<path d="M477 362L536 425" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4" fill="none" marker-end="url(#ad)"/>
+<text x="470" y="430" class="g" font-size="11.5">failover path</text>
+<rect x="540" y="255" width="220" height="112" rx="12" fill="#fdf4e8" stroke="#b8741f" stroke-width="2"/>
+<text x="650" y="283" class="c b dk" font-size="16">⚖️ Load Balancer</text>
+<rect x="612" y="292" width="76" height="20" rx="10" fill="#2f855a"/><text x="650" y="306" class="c b" fill="#fff" font-size="11.5">ACTIVE</text>
+<text x="650" y="333" class="c g" font-size="12.5">picks a healthy node</text>
+<text x="650" y="352" class="c g" font-size="12.5">per request / connection</text>
+<path d="M650 369V393" stroke="#b8741f" stroke-width="1.5" stroke-dasharray="3 3" fill="none"/>
+<text x="660" y="386" class="or" font-size="11.5">💓 heartbeat</text>
+<rect x="540" y="395" width="220" height="72" rx="12" fill="#fff" stroke="#b8741f" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="650" y="423" class="c b dk" font-size="14.5">⚖️ Standby LB</text>
+<text x="650" y="447" class="c g" font-size="12.5">takes over the VIP if active dies</text>
+<text x="870" y="226" class="c b dk" font-size="13">🔀 spread across healthy nodes</text>
+<text x="870" y="532" class="c rd" font-size="12.5">🚫 pulled from rotation</text>
+<path d="M762 300L996 251" stroke="#2f855a" stroke-width="1.8" fill="none" marker-end="url(#ak)"/>
+<path d="M762 310L996 331" stroke="#2f855a" stroke-width="1.8" fill="none" marker-end="url(#ak)"/>
+<path d="M762 320L996 411" stroke="#2f855a" stroke-width="1.8" fill="none" marker-end="url(#ak)"/>
+<path d="M762 330L996 491" stroke="#c0504d" stroke-width="1.5" stroke-dasharray="6 5" fill="none" marker-end="url(#ar)"/>
+<circle cx="890" cy="418" r="11" fill="#fff" stroke="#c0504d" stroke-width="1.5"/><text x="890" y="423" class="c b rd" font-size="13">✕</text>
+<rect x="1000" y="220" width="230" height="62" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6"/>
+<text x="1016" y="245" class="b dk">🖥️ app-1 ✅</text><text x="1016" y="268" class="g" font-size="12.5">healthy · ~⅓ of requests</text>
+<rect x="1000" y="300" width="230" height="62" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6"/>
+<text x="1016" y="325" class="b dk">🖥️ app-2 ✅</text><text x="1016" y="348" class="g" font-size="12.5">healthy · ~⅓ of requests</text>
+<rect x="1000" y="380" width="230" height="62" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6"/>
+<text x="1016" y="405" class="b dk">🖥️ app-3 ✅</text><text x="1016" y="428" class="g" font-size="12.5">healthy · ~⅓ of requests</text>
+<rect x="1000" y="460" width="230" height="62" rx="10" fill="#fbefee" stroke="#c0504d" stroke-opacity=".7"/>
+<text x="1016" y="485" class="b rd">🖥️ app-4 💀</text><text x="1016" y="508" class="rd" font-size="12.5">failed health check · 0%</text>
+<text x="1260" y="208" class="b dk" font-size="13">📊 CPU per node (illustrative)</text>
+<rect x="1260" y="242" width="230" height="18" rx="4" fill="#e2e8f0"/><rect x="1260" y="242" width="127" height="18" rx="4" fill="#2f855a" fill-opacity=".75"/><text x="1498" y="256" class="g" font-size="12.5">55%</text>
+<rect x="1260" y="322" width="230" height="18" rx="4" fill="#e2e8f0"/><rect x="1260" y="322" width="120" height="18" rx="4" fill="#2f855a" fill-opacity=".75"/><text x="1498" y="336" class="g" font-size="12.5">52%</text>
+<rect x="1260" y="402" width="230" height="18" rx="4" fill="#e2e8f0"/><rect x="1260" y="402" width="133" height="18" rx="4" fill="#2f855a" fill-opacity=".75"/><text x="1498" y="416" class="g" font-size="12.5">58%</text>
+<rect x="1260" y="482" width="230" height="18" rx="4" fill="#fbefee" stroke="#c0504d" stroke-opacity=".5" stroke-dasharray="4 3"/><text x="1498" y="496" class="rd" font-size="12.5">—</text>
+<text x="1260" y="290" class="g" font-size="12">even load, no hot spot 🔥🚫</text>
+<text x="50" y="552" class="g" font-size="13">💓 health probe e.g. <tspan class="m" font-size="12.5">GET /health</tspan> every few seconds · when app-4 recovers and passes again, it rejoins the pool automatically</text>
+</g>
+
+<g>
+<rect x="30" y="600" width="493" height="90" rx="12" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".45"/>
+<text x="54" y="636" font-size="28">🧯</text>
+<text x="100" y="634" class="b bl" font-size="16">No server gets overwhelmed</text>
+<text x="100" y="660" class="dk" font-size="14">Load is shared across the whole pool</text>
+<rect x="553" y="600" width="493" height="90" rx="12" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".45"/>
+<text x="577" y="636" font-size="28">⚡</text>
+<text x="623" y="634" class="b pu" font-size="16">Lower latency</text>
+<text x="623" y="660" class="dk" font-size="14">Requests land on nodes with spare capacity</text>
+<rect x="1077" y="600" width="493" height="90" rx="12" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".45"/>
+<text x="1101" y="636" font-size="28">🛟</text>
+<text x="1147" y="634" class="b gr" font-size="16">No outage when a node dies</text>
+<text x="1147" y="660" class="dk" font-size="14">Unhealthy nodes are skipped; traffic reroutes</text>
+</g>
+
+<g>
+<rect x="30" y="720" width="493" height="160" rx="10" fill="#f1f5f9"/>
+<text x="50" y="748" class="b dk">⚙️ How it works</text>
+<text x="50" y="776" font-size="14.5">Clients call one address → the LB picks a healthy</text>
+<text x="50" y="800" font-size="14.5">server for each request or connection → health</text>
+<text x="50" y="824" font-size="14.5">checks remove failed nodes and re-add them</text>
+<text x="50" y="848" font-size="14.5">once they recover.</text>
+<rect x="553" y="720" width="493" height="160" rx="10" fill="#eef7f1"/>
+<text x="573" y="748" class="b gr">✅ Best for</text>
+<text x="573" y="776" font-size="14.5">📈 Scaling horizontally: add servers behind it</text>
+<text x="573" y="804" font-size="14.5">🎭 Hiding server pools behind one entry point</text>
+<text x="573" y="832" font-size="14.5">🛟 Surviving node failures</text>
+<rect x="1077" y="720" width="493" height="160" rx="10" fill="#fbefee"/>
+<text x="1097" y="748" class="b rd">⚠️ Watch-outs</text>
+<text x="1097" y="776" font-size="14.5">Needs redundancy of its own, or the load</text>
+<text x="1097" y="800" font-size="14.5">balancer itself becomes a single point of</text>
+<text x="1097" y="824" font-size="14.5">failure (SPOF).</text>
+</g>
+
+<g>
+<rect x="30" y="925" width="1540" height="245" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="50" y="911" width="420" height="30" rx="6" fill="#475569"/><text x="260" y="932" class="c w">🛡️ DON'T LET THE LB BECOME THE SPOF ✳️</text>
+<rect x="50" y="957" width="720" height="173" rx="10" fill="#fbefee"/>
+<text x="68" y="985" class="b rd">❌ One load balancer</text>
+<text x="68" y="1008" font-size="14">Servers are healthy, but nobody can reach them → full outage</text>
+<text x="80" y="1085" font-size="30">👥</text>
+<path d="M124 1075H196" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#ad)"/>
+<rect x="200" y="1050" width="140" height="50" rx="10" fill="#fff" stroke="#c0504d" stroke-width="2"/><text x="270" y="1081" class="c b rd">⚖️ LB 💥</text>
+<path d="M342 1075L416 1040" stroke="#c0504d" stroke-width="1.4" stroke-dasharray="5 4" fill="none"/>
+<path d="M342 1075H416" stroke="#c0504d" stroke-width="1.4" stroke-dasharray="5 4" fill="none"/>
+<path d="M342 1075L416 1110" stroke="#c0504d" stroke-width="1.4" stroke-dasharray="5 4" fill="none"/>
+<rect x="420" y="1026" width="130" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="485" y="1045" class="c" font-size="13">🖥️ app-1 ✅</text>
+<rect x="420" y="1061" width="130" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="485" y="1080" class="c" font-size="13">🖥️ app-2 ✅</text>
+<rect x="420" y="1096" width="130" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="485" y="1115" class="c" font-size="13">🖥️ app-3 ✅</text>
+<text x="580" y="1068" class="b rd" font-size="14">🔌 unreachable</text>
+<text x="580" y="1090" class="g" font-size="13">the fix just moved</text>
+<text x="580" y="1108" class="g" font-size="13">the SPOF one hop up</text>
+<rect x="830" y="957" width="720" height="173" rx="10" fill="#eef7f1"/>
+<text x="848" y="985" class="b gr">✅ Redundant pair + shared VIP</text>
+<text x="848" y="1008" font-size="14">Active / standby (or a managed multi-zone LB); the VIP moves to the survivor</text>
+<text x="855" y="1085" font-size="30">👥</text>
+<path d="M899 1075H951" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#ad)"/>
+<rect x="955" y="1055" width="100" height="40" rx="20" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".7"/><text x="1005" y="1080" class="c b bl" font-size="14">🌐 VIP</text>
+<path d="M1057 1068L1116 1043" stroke="#c0504d" stroke-width="1.4" stroke-dasharray="5 4" fill="none"/>
+<path d="M1057 1082L1116 1107" stroke="#2f855a" stroke-width="1.8" fill="none" marker-end="url(#ak)"/>
+<rect x="1120" y="1023" width="140" height="38" rx="8" fill="#fff" stroke="#c0504d" stroke-width="1.6"/><text x="1190" y="1047" class="c b rd" font-size="13.5">⚖️ LB-A 💥</text>
+<rect x="1120" y="1089" width="140" height="38" rx="8" fill="#fff" stroke="#2f855a" stroke-width="1.8"/><text x="1190" y="1113" class="c b gr" font-size="13.5">⚖️ LB-B ✅</text>
+<text x="1190" y="1080" class="c or" font-size="11.5">💓 heartbeat</text>
+<path d="M1262 1108L1316 1085" stroke="#2f855a" stroke-width="1.8" fill="none" marker-end="url(#ak)"/>
+<rect x="1320" y="1050" width="210" height="60" rx="10" fill="#fff" stroke="#2f855a" stroke-opacity=".6"/>
+<text x="1425" y="1075" class="c" font-size="14">🖥️🖥️🖥️ pool</text>
+<text x="1425" y="1097" class="c gr b" font-size="12.5">traffic keeps flowing</text>
+<text x="50" y="1155" class="g" font-size="13">✳️ Section added beyond the notes; it expands the watch-out.</text>
+</g>
+
+<text x="800" y="1215" class="c g" font-size="17" font-style="italic">“Spread the load across many servers, and never let the spreader be the only one.”</text>
+</svg>

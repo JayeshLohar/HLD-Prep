@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1310" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<g id="dbg"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#2f855a" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#2f855a" stroke-opacity=".5" stroke-width="1.5"/></g>
+</defs>
+<rect width="1600" height="1310" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#b8741f"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">⚖️ 📍 Load Balancer Placement: <tspan class="bl">Client-Side</tspan> vs <tspan class="or">Server-Side</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">Who picks the backend instance: the caller itself, or a load balancer / proxy tier in between?</text>
+
+<!-- ========== CLIENT-SIDE ========== -->
+<rect x="30" y="140" width="760" height="520" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="230" height="30" rx="6" fill="#3b65c4"/><text x="160" y="147" class="c w">🧭 CLIENT-SIDE</text>
+<text x="50" y="186">The client keeps a list of backend instances (service registry or DNS) and</text>
+<text x="50" y="208"><tspan class="b bl">picks a target locally</tspan> before sending the request.</text>
+<use href="#dbg" transform="translate(100,236) scale(.8)"/>
+<text x="160" y="262" class="b" font-size="13">Service registry / DNS</text><text x="160" y="280" class="g" font-size="12">instance list: A, B, C</text>
+<path d="M124 328V298" stroke="#64748b" stroke-width="1.6" marker-start="url(#ad)" marker-end="url(#ad)"/>
+<text x="134" y="318" font-size="12">1️⃣ discover</text>
+<rect x="60" y="330" width="240" height="110" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="180" y="356" class="c b">💻 Client</text>
+<rect x="80" y="368" width="200" height="56" rx="8" fill="#fff" stroke="#3b65c4" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="180" y="390" class="c b" font-size="13">⚙️ LB library / sidecar</text><text x="180" y="410" class="c g" font-size="12">picks the target locally</text>
+<g stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"><path d="M302 375L614 268"/><path d="M302 395L614 422"/></g>
+<path d="M302 385L612 346" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="460" y="352" class="c b bl" font-size="12.5">3️⃣ direct call · no LB hop</text>
+<use href="#sb" transform="translate(620,240) scale(.7)"/><use href="#sb" transform="translate(620,320) scale(.7)"/><use href="#sb" transform="translate(620,400) scale(.7)"/>
+<g class="b" font-size="13"><text x="672" y="270">A</text><text x="672" y="350">B</text><text x="672" y="430">C</text></g>
+<text x="60" y="470" font-size="13">2️⃣ select rule: <tspan class="b">round robin</tspan> · <tspan class="b">least connections</tspan> · <tspan class="b">zone-aware</tspan> routing</text>
+<rect x="50" y="490" width="345" height="96" rx="10" fill="#eef7f1"/><rect x="410" y="490" width="360" height="96" rx="10" fill="#fbefee"/>
+<g font-size="13.5"><text x="66" y="514" class="b gr" font-size="14">✅ Best for</text><text x="66" y="540">Lower latency: skips the central LB hop</text><text x="66" y="564">Smart client-local routing (locality)</text>
+<text x="426" y="514" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="426" y="540">Discovery + routing logic in client libraries</text><text x="426" y="564">or sidecars, across languages &amp; teams</text></g>
+<rect x="50" y="606" width="720" height="38" rx="8" fill="#eef3fc"/>
+<text x="66" y="630" font-size="13.5">🎯 <tspan class="b bl">Typical fit:</tspan> high-throughput internal service-to-service calls (gRPC / service mesh)</text>
+
+<!-- ========== SERVER-SIDE ========== -->
+<rect x="810" y="140" width="760" height="520" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="230" height="30" rx="6" fill="#b8741f"/><text x="940" y="147" class="c w">🔀 SERVER-SIDE</text>
+<text x="830" y="186">Clients send requests to <tspan class="b or">one VIP / endpoint</tspan>; the load balancer tier health-</text>
+<text x="830" y="208">checks backends and forwards each request to a healthy one.</text>
+<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="840" y="270" width="120" height="40" rx="8"/><rect x="840" y="350" width="120" height="40" rx="8"/></g>
+<g class="c b" font-size="14"><text x="900" y="295">💻 Web</text><text x="900" y="375">📱 Mobile</text></g>
+<g stroke="#b8741f" stroke-width="2"><path d="M962 290L1026 300" marker-end="url(#ao)"/><path d="M962 370L1026 340" marker-end="url(#ao)"/></g>
+<text x="995" y="330" class="c" font-size="12">1️⃣ to VIP</text>
+<rect x="1036" y="256" width="170" height="130" rx="10" fill="#fff" stroke="#b8741f" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="1030" y="250" width="170" height="130" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/>
+<text x="1115" y="276" class="c b">Load balancer</text><text x="1115" y="296" class="c g" font-size="12">single VIP / endpoint</text>
+<g class="c" font-size="12"><text x="1115" y="322">🔐 TLS termination</text><text x="1115" y="342">🛣️ routing rules</text><text x="1115" y="362">📊 metrics · 🔁 retries</text></g>
+<text x="1121" y="404" class="c g" font-size="12">redundant pair (no SPOF)</text>
+<g stroke="#b8741f" stroke-width="2"><path d="M1202 300L1434 266" marker-end="url(#ao)"/><path d="M1202 330L1434 344" marker-end="url(#ao)"/></g>
+<path d="M1202 360L1434 424" stroke="#2f855a" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ak)"/>
+<text x="1318" y="252" class="c b or" font-size="12.5">2️⃣ forward to a healthy backend</text>
+<text x="1300" y="412" class="c gr" font-size="12">♥ health checks</text>
+<use href="#sb" transform="translate(1440,240) scale(.7)"/><use href="#sb" transform="translate(1440,320) scale(.7)"/><use href="#sb" transform="translate(1440,400) scale(.7)"/>
+<rect x="1440" y="400" width="42" height="49" rx="4" fill="#c0504d" fill-opacity=".18"/>
+<g class="b" font-size="13"><text x="1492" y="270">A</text><text x="1492" y="350">B</text><text x="1492" y="430" class="rd">C</text></g>
+<text x="1461" y="468" class="c rd" font-size="12">❌ unhealthy → no traffic</text>
+<rect x="830" y="490" width="345" height="96" rx="10" fill="#eef7f1"/><rect x="1190" y="490" width="360" height="96" rx="10" fill="#fbefee"/>
+<g font-size="13.5"><text x="846" y="514" class="b gr" font-size="14">✅ Best for</text><text x="846" y="540">Simple clients; central TLS, routing, metrics,</text><text x="846" y="564">retries, auth / rate-limiting hooks</text>
+<text x="1206" y="514" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="1206" y="540">Extra network hop; LB layer needs redundancy</text><text x="1206" y="564">so it's not a bottleneck / single point of failure</text></g>
+<rect x="830" y="606" width="720" height="38" rx="8" fill="#fdf4e8"/>
+<text x="846" y="630" font-size="13.5">🎯 <tspan class="b or">Typical fit:</tspan> external north-south traffic, web / mobile clients, central TLS &amp; policies</text>
+
+<!-- ========== SIDE BY SIDE ========== -->
+<rect x="30" y="710" width="1540" height="500" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="696" width="220" height="30" rx="6" fill="#475569"/><text x="155" y="717" class="c w">⚖️ SIDE BY SIDE</text>
+<text x="50" y="760" class="b dk" font-size="14">Network hops per request</text>
+<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="230" y="790" width="110" height="36" rx="8"/><rect x="550" y="790" width="110" height="36" rx="8"/><rect x="230" y="850" width="110" height="36" rx="8"/><rect x="550" y="850" width="110" height="36" rx="8"/></g>
+<rect x="400" y="850" width="90" height="36" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/>
+<g class="c b" font-size="13.5"><text x="285" y="813">💻 Client</text><text x="605" y="813">Backend</text><text x="285" y="873">💻 Client</text><text x="445" y="873" class="or">LB</text><text x="605" y="873">Backend</text></g>
+<g class="b" font-size="14"><text x="50" y="813" class="bl">🧭 Client-side</text><text x="50" y="873" class="or">🔀 Server-side</text></g>
+<path d="M342 808H546" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<g stroke="#b8741f" stroke-width="2"><path d="M342 868H396" marker-end="url(#ao)"/><path d="M492 868H546" marker-end="url(#ao)"/></g>
+<g class="b" font-size="13.5"><text x="680" y="813" class="gr">1 hop</text><text x="680" y="873" class="or">2 hops</text></g>
+<text x="50" y="914" class="g" font-size="13">Client-side skips the central hop; server-side pays one extra hop for central control.</text>
+<path d="M800 740V920" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="830" y="760" class="b dk" font-size="14">Where the routing logic lives</text>
+<g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".5" stroke-width="1.2"><rect x="830" y="780" width="130" height="50" rx="8"/><rect x="972" y="780" width="130" height="50" rx="8"/><rect x="1114" y="780" width="130" height="50" rx="8"/></g>
+<g class="c" font-size="12.5"><text x="895" y="801" class="b">Go service</text><text x="1037" y="801" class="b">Java service</text><text x="1179" y="801" class="b">Python service</text><text x="895" y="820">⚙️ LB lib</text><text x="1037" y="820">⚙️ LB lib</text><text x="1179" y="820">⚙️ sidecar</text></g>
+<g font-size="13"><text x="1264" y="801" class="or">⚠️ logic copied per client</text><text x="1264" y="821" class="g">→ behaviour can drift</text></g>
+<rect x="830" y="850" width="414" height="50" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6" stroke-width="1.2"/>
+<text x="1037" y="880" class="c b" font-size="13">🔀 one LB tier: TLS · routing · metrics · retries · auth</text>
+<g font-size="13"><text x="1264" y="871" class="gr">✅ one place to change</text><text x="1264" y="891" class="g">⚠️ must scale + stay redundant</text></g>
+<rect x="50" y="950" width="1500" height="38" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="14"><text x="70" y="974">Aspect</text><text x="400" y="974" class="bl">🧭 Client-side</text><text x="980" y="974" class="or">🔀 Server-side</text></g>
+<path d="M50 1022H1550M50 1056H1550M50 1090H1550M50 1124H1550M50 1158H1550" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="b" font-size="14"><text x="70" y="1012">Network path</text><text x="70" y="1046">Routing logic</text><text x="70" y="1080">Clients</text><text x="70" y="1114">TLS, metrics, retries, auth</text><text x="70" y="1148">Main risk</text><text x="70" y="1182">Typical fit</text></g>
+<g font-size="14"><text x="400" y="1012">direct to backend (one less hop)</text><text x="400" y="1046">client library / sidecar</text><text x="400" y="1080">smarter, heavier</text><text x="400" y="1114">per client / sidecar</text><text x="400" y="1148">inconsistent behaviour across languages / teams</text><text x="400" y="1182">internal east-west calls, gRPC / service mesh</text>
+<text x="980" y="1012">client → LB → backend (+1 hop)</text><text x="980" y="1046">central LB / proxy tier</text><text x="980" y="1080">lightweight</text><text x="980" y="1114">centralised in the LB</text><text x="980" y="1148">LB bottleneck / SPOF if not redundant</text><text x="980" y="1182">external north-south, web / mobile clients</text></g>
+
+<text x="800" y="1270" class="c dk" font-size="18" font-weight="600">“Client-side LB saves a hop but copies routing into every client; server-side LB centralises control for one extra hop.”</text>
+</svg>

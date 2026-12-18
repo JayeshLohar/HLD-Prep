@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1740" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.tl{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b8a87"/></marker>
+<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<g id="dbp"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#f3effa" stroke="#7c5cbf" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#7c5cbf" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#7c5cbf" stroke-opacity=".5" stroke-width="1.5"/></g>
+<g id="dbo"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#fdf4e8" stroke="#b8741f" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#b8741f" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#b8741f" stroke-opacity=".5" stroke-width="1.5"/></g>
+<g id="ec"><rect width="40" height="34" rx="5" fill="#fff" stroke="#2b8a87" stroke-width="2"/><g fill="#2b8a87" fill-opacity=".55"><rect x="6" y="7" width="28" height="5" rx="1"/><rect x="6" y="15" width="28" height="5" rx="1"/><rect x="6" y="23" width="28" height="5" rx="1"/></g></g>
+</defs>
+<rect width="1600" height="1740" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#7c5cbf"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">⚡ 🧩 Edge Computing: run logic <tspan class="pu">at the edge</tspan>, close to the user</text>
+<text x="30" y="94" class="g" font-size="15.5">Short-lived workers or isolates at a nearby PoP handle routing, auth, experiments and transforms, then respond or forward to the origin.</text>
+
+<!-- ========== HOW IT FLOWS ========== -->
+<rect x="30" y="140" width="1540" height="410" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="300" height="30" rx="6" fill="#7c5cbf"/><text x="195" y="147" class="c w">🧭 HOW EDGE REQUESTS FLOW</text>
+<text x="50" y="186">Running <tspan class="b">application logic, routing, auth or token checks, A/B experimentation, request or response transforms,</tspan> or <tspan class="b">lightweight reads</tspan></text>
+<text x="50" y="208">directly on <tspan class="b pu">edge nodes or isolates close to the user</tspan> rather than in a <tspan class="b or">centralized origin region</tspan>.</text>
+<rect x="50" y="310" width="130" height="60" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="115" y="336" class="c b" font-size="13.5">💻 User</text><text x="115" y="354" class="c g" font-size="11">request in</text>
+<rect x="250" y="236" width="600" height="234" rx="12" fill="#fff" stroke="#2b8a87" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="630" y="258" class="b tl" font-size="13">📍 Nearby PoP (edge node)</text>
+<path d="M182 330H266" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/><text x="218" y="320" class="c b bl" font-size="11">1️⃣ request</text>
+<rect x="270" y="272" width="340" height="180" rx="10" fill="#f3effa" stroke="#7c5cbf" stroke-width="1.5"/>
+<text x="286" y="296" class="b" font-size="14">⚙️ Edge worker / isolate</text>
+<g fill="#fff" stroke="#7c5cbf" stroke-opacity=".6"><rect x="286" y="306" width="100" height="26" rx="5"/><rect x="396" y="306" width="100" height="26" rx="5"/><rect x="506" y="306" width="90" height="26" rx="5"/></g>
+<g class="c pu" font-size="11"><text x="336" y="323">isolate A</text><text x="446" y="323">isolate B</text><text x="551" y="323">isolate C</text></g>
+<text x="286" y="358" class="b" font-size="13">2️⃣ run short-lived logic on:</text>
+<g font-size="12.5"><text x="286" y="378">• request or response metadata</text><text x="286" y="396" class="g">  (headers, path, cookies, geo)</text><text x="286" y="414">• edge KV or state</text></g>
+<text x="286" y="438" class="g" font-size="11.5">⏱️ runs briefly, then exits</text>
+<path d="M614 328H654" stroke="#7c5cbf" stroke-width="2" marker-start="url(#ap)" marker-end="url(#ap)"/>
+<use href="#dbp" transform="translate(660,300) scale(.8)"/>
+<text x="684" y="376" class="c b" font-size="12">Edge KV</text><text x="684" y="392" class="c g" font-size="11">/ state</text>
+<path d="M612 412H840" stroke="#3b65c4" stroke-width="2" fill="none"/>
+<g stroke="#3b65c4" stroke-width="2"><path d="M840 412L896 300" marker-end="url(#ab)"/><path d="M840 412L896 415" marker-end="url(#ab)"/></g>
+<text x="730" y="404" class="c b bl" font-size="11.5">3️⃣ ↪ forward</text>
+<path d="M268 432H115V374" fill="none" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="56" y="452" class="b gr" font-size="11">3️⃣ ✅ respond at edge</text><text x="56" y="468" class="g" font-size="10.5">(redirect, 401, edge read)</text>
+<rect x="900" y="236" width="390" height="130" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/>
+<text x="916" y="258" class="b or" font-size="13">🏛️ Centralized origin region</text>
+<use href="#sb" transform="translate(916,272) scale(.6)"/><use href="#sb" transform="translate(958,272) scale(.6)"/><use href="#dbo" transform="translate(1004,274) scale(.6)"/>
+<g font-size="12"><text x="1060" y="292">app servers</text><text x="1060" y="310">central database</text></g><text x="1060" y="336" class="g" font-size="11">far from many users</text>
+<rect x="900" y="380" width="390" height="70" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/>
+<use href="#sb" transform="translate(916,394) scale(.6)"/>
+<text x="966" y="410" class="b" font-size="13">Downstream services / APIs</text><text x="966" y="428" class="g" font-size="11.5">other backend services</text>
+<rect x="1310" y="236" width="240" height="234" rx="10" fill="#f1f5f9"/>
+<text x="1326" y="262" class="b" font-size="13">⏱️ Round trip</text><text x="1326" y="280" class="g" font-size="11">from the user (illustrative)</text>
+<g font-size="12"><text x="1326" y="308">to the edge PoP</text><text x="1326" y="362">to the origin region</text></g>
+<rect x="1326" y="316" width="18" height="18" rx="3" fill="#2f855a"/><text x="1350" y="330" class="b gr" font-size="11.5">10 ms</text>
+<rect x="1326" y="370" width="216" height="18" rx="3" fill="#b8741f"/><text x="1434" y="383" class="c b" font-size="11.5" fill="#fff">120 ms</text>
+<g class="g" font-size="11"><text x="1326" y="420">logic that answers at the</text><text x="1326" y="436">edge skips the long trip</text></g>
+<g font-size="13.5"><text x="50" y="500">⚙️ <tspan class="b">How it works:</tspan> incoming requests hit an edge worker or isolate at a nearby PoP, run short-lived logic on request or response metadata or edge KV or state,</text><text x="50" y="522">and either respond directly or forward to origin or downstream services.</text></g>
+
+<!-- ========== BEST FOR ========== -->
+<rect x="30" y="600" width="1540" height="300" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="586" width="170" height="30" rx="6" fill="#2f855a"/><text x="130" y="607" class="c w">✅ BEST FOR</text>
+<rect x="50" y="636" width="288" height="244" rx="10" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/><rect x="50" y="636" width="288" height="40" rx="10" fill="#eef3fc"/>
+<rect x="353" y="636" width="288" height="244" rx="10" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/><rect x="353" y="636" width="288" height="40" rx="10" fill="#e8f5f4"/>
+<rect x="656" y="636" width="288" height="244" rx="10" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/><rect x="656" y="636" width="288" height="40" rx="10" fill="#f3effa"/>
+<rect x="959" y="636" width="288" height="244" rx="10" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/><rect x="959" y="636" width="288" height="40" rx="10" fill="#fdf4e8"/>
+<rect x="1262" y="636" width="288" height="244" rx="10" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/><rect x="1262" y="636" width="288" height="40" rx="10" fill="#eef7f1"/>
+<g class="b dk" font-size="13"><text x="66" y="662">🔐 Auth, JWT or signature checks</text><text x="369" y="662">🗺️ Geo or device routing</text><text x="672" y="662">🏷️ Header enrichment</text><text x="975" y="662">🧪 A/B splits</text><text x="1278" y="662">⚡ Low-latency edge reads</text></g>
+<!-- P1 auth -->
+<rect x="66" y="686" width="256" height="26" rx="6" fill="#f1f5f9"/><text x="76" y="704" class="m" font-size="11">Authorization: Bearer eyJhbGci…</text>
+<path d="M194 714V726" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<rect x="124" y="730" width="140" height="30" rx="15" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="194" y="750" class="c b" font-size="12">🔑 verify token</text>
+<path d="M164 762L126 790" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/><path d="M224 762L262 790" stroke="#c0504d" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="66" y="794" width="120" height="44" rx="8" fill="#eef7f1"/><rect x="202" y="794" width="120" height="44" rx="8" fill="#fbefee"/>
+<g class="c" font-size="11.5"><text x="126" y="812" class="b gr">✅ valid</text><text x="126" y="829">→ forward</text><text x="262" y="812" class="b rd">❌ invalid</text><text x="262" y="829">→ 401 at the edge</text></g>
+<text x="194" y="866" class="c g" font-size="11">bad requests never reach the origin</text>
+<!-- P2 geo / device -->
+<g fill="#f1f5f9"><rect x="369" y="680" width="110" height="28" rx="6"/><rect x="369" y="724" width="110" height="28" rx="6"/><rect x="369" y="768" width="110" height="28" rx="6"/><rect x="369" y="812" width="110" height="28" rx="6"/></g>
+<g fill="#e8f5f4" stroke="#2b8a87" stroke-opacity=".6"><rect x="515" y="680" width="120" height="28" rx="6"/><rect x="515" y="724" width="120" height="28" rx="6"/><rect x="515" y="768" width="120" height="28" rx="6"/><rect x="515" y="812" width="120" height="28" rx="6"/></g>
+<g stroke="#2b8a87" stroke-width="1.8"><path d="M481 694H511" marker-end="url(#at)"/><path d="M481 738H511" marker-end="url(#at)"/><path d="M481 782H511" marker-end="url(#at)"/><path d="M481 826H511" marker-end="url(#at)"/></g>
+<g class="c" font-size="11.5"><text x="424" y="699">📍 geo = DE</text><text x="424" y="743">📍 geo = US</text><text x="424" y="787">📱 mobile</text><text x="424" y="831">💻 desktop</text></g>
+<g class="c b" font-size="11.5"><text x="575" y="699">EU origin</text><text x="575" y="743">US origin</text><text x="575" y="787">mobile site</text><text x="575" y="831">desktop site</text></g>
+<text x="497" y="866" class="c g" font-size="11">edge picks the backend · illustrative</text>
+<!-- P3 header enrichment -->
+<rect x="672" y="676" width="256" height="50" rx="6" fill="#f1f5f9"/>
+<g class="m" font-size="11"><text x="682" y="696">GET /products</text><text x="682" y="714">Cookie: …</text></g>
+<path d="M800 728V750" stroke="#7c5cbf" stroke-width="2" marker-end="url(#ap)"/><text x="810" y="744" class="g" font-size="11">edge adds headers</text>
+<rect x="672" y="754" width="256" height="88" rx="6" fill="#f3effa" stroke="#7c5cbf" stroke-width="1.2"/>
+<g class="m" font-size="11"><text x="682" y="774">GET /products</text><text x="682" y="792" class="pu b">+ X-Geo: DE</text><text x="682" y="810" class="pu b">+ X-Device: mobile</text><text x="682" y="828" class="pu b">+ X-User-Id: 42</text></g>
+<text x="800" y="866" class="c g" font-size="11">origin gets context for free · illustrative</text>
+<!-- P4 A/B -->
+<rect x="975" y="690" width="128" height="28" fill="#3b65c4"/><rect x="1103" y="690" width="128" height="28" fill="#b8741f"/>
+<g class="c b" font-size="12" fill="#fff"><text x="1039" y="709">A · 50%</text><text x="1167" y="709">B · 50%</text></g>
+<g font-size="11.5"><text x="975" y="744">edge assigns a variant and</text><text x="975" y="760">pins it with a cookie:</text></g>
+<rect x="975" y="770" width="256" height="26" rx="6" fill="#fdf4e8"/><text x="985" y="788" class="m" font-size="11.5">Set-Cookie: ab=B</text>
+<text x="975" y="822" font-size="11.5">🔁 same user keeps seeing B</text>
+<text x="1103" y="866" class="c g" font-size="11">50/50 split illustrative</text>
+<!-- P5 edge reads -->
+<rect x="1278" y="678" width="80" height="30" rx="6" fill="#f1f5f9"/><rect x="1388" y="678" width="80" height="30" rx="6" fill="#f3effa" stroke="#7c5cbf" stroke-opacity=".6"/>
+<g class="c" font-size="11.5"><text x="1318" y="698">💻 User</text><text x="1428" y="698">worker</text></g>
+<path d="M1360 693H1384" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<path d="M1472 693H1494" stroke="#7c5cbf" stroke-width="1.8" marker-start="url(#ap)" marker-end="url(#ap)"/>
+<use href="#dbp" transform="translate(1498,672) scale(.55)"/><text x="1514" y="724" class="c g" font-size="10.5">Edge KV</text>
+<text x="1278" y="748" font-size="11.5"><tspan class="m">GET flags</tspan> → read from edge KV</text>
+<g font-size="11.5"><text x="1278" y="777">edge KV</text><text x="1278" y="805">central DB</text></g>
+<rect x="1360" y="765" width="8" height="16" rx="2" fill="#2f855a"/><text x="1374" y="778" class="b gr" font-size="11.5">≈ 5 ms</text>
+<rect x="1360" y="793" width="170" height="16" rx="2" fill="#b8741f"/><text x="1445" y="806" class="c b" font-size="11.5" fill="#fff">≈ 120 ms</text>
+<text x="1278" y="830" class="g" font-size="11">(illustrative)</text>
+<text x="1406" y="866" class="c g" font-size="11">lightweight reads close to the user</text>
+
+<!-- ========== WATCH-OUTS ========== -->
+<rect x="30" y="950" width="1540" height="330" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="936" width="200" height="30" rx="6" fill="#c0504d"/><text x="145" y="957" class="c w">⚠️ WATCH-OUTS</text>
+<g fill="#fff" stroke="#c0504d" stroke-opacity=".35" stroke-width="1.5"><rect x="50" y="980" width="488" height="284" rx="10"/><rect x="556" y="980" width="488" height="284" rx="10"/><rect x="1062" y="980" width="488" height="284" rx="10"/></g>
+<g class="b rd" font-size="14"><text x="66" y="1006">⏱️ CPU, memory and timeout limits</text><text x="572" y="1006">🐢 Round trips back to central databases</text><text x="1078" y="1006">🔍 Harder debugging &amp; observability</text></g>
+<g font-size="12.5"><text x="66" y="1028">Edge runtimes cap each request (illustrative limits):</text><text x="572" y="1028">Remote calls to the origin region can erase the latency gain:</text><text x="1078" y="1028">Logs, traces and errors are spread across many PoPs:</text></g>
+<!-- W1 limits -->
+<g class="b" font-size="12.5"><text x="66" y="1068">🧠 CPU time</text><text x="66" y="1118">💾 Memory</text><text x="66" y="1168">⏳ Timeout</text></g>
+<g fill="#f1f5f9"><rect x="200" y="1052" width="310" height="22" rx="4"/><rect x="200" y="1102" width="310" height="22" rx="4"/></g>
+<rect x="200" y="1052" width="93" height="22" rx="4" fill="#2f855a"/><rect x="200" y="1102" width="248" height="22" rx="4" fill="#b8741f"/><rect x="200" y="1152" width="310" height="22" rx="4" fill="#c0504d"/>
+<path d="M510 1046V1080M510 1096V1130M510 1146V1180" stroke="#1e293b" stroke-width="2"/>
+<g class="b" font-size="11.5"><text x="210" y="1067" fill="#fff">15 ms</text><text x="301" y="1067" class="gr">✅ fits</text><text x="210" y="1117" fill="#fff">100 MB</text><text x="456" y="1117" class="or">⚠️ near</text><text x="210" y="1167" fill="#fff">30 s → ❌ killed at the limit</text></g>
+<g class="e g" font-size="10.5"><text x="510" y="1092">limit · 50 ms CPU</text><text x="510" y="1142">limit · 128 MB</text><text x="510" y="1192">limit · 30 s</text></g>
+<g class="g" font-size="12"><text x="66" y="1228">Keep edge work short and small; heavy or long</text><text x="66" y="1246">jobs belong in the origin region.</text></g>
+<!-- W2 round trips -->
+<g class="b" font-size="12"><text x="572" y="1060" class="gr">✅ edge only (KV read)</text><text x="572" y="1124" class="rd">❌ edge worker + 3 calls to a central DB</text><text x="572" y="1188">origin direct (DB next to the app)</text></g>
+<rect x="572" y="1068" width="12" height="20" fill="#2f855a"/><text x="592" y="1083" class="b" font-size="11.5">≈ 10 ms</text>
+<rect x="572" y="1132" width="12" height="20" fill="#2f855a"/>
+<g fill="#b8741f"><rect x="584" y="1132" width="144" height="20"/><rect x="730" y="1132" width="144" height="20"/><rect x="876" y="1132" width="144" height="20"/><rect x="572" y="1196" width="144" height="20"/></g>
+<g class="c b" font-size="10.5" fill="#fff"><text x="656" y="1146">DB call · 120 ms</text><text x="802" y="1146">DB call · 120 ms</text><text x="948" y="1146">DB call · 120 ms</text><text x="644" y="1210">to origin · 120 ms</text></g>
+<text x="1020" y="1170" class="e b rd" font-size="11.5">≈ 370 ms total</text>
+<rect x="716" y="1196" width="8" height="20" fill="#2b8a87"/><text x="732" y="1211" class="b" font-size="11.5">≈ 126 ms (3 local calls ≈ 2 ms each)</text>
+<g class="g" font-size="12"><text x="572" y="1240">Chatty edge code can end up slower than just going</text><text x="572" y="1256">to the origin · numbers illustrative</text></g>
+<!-- W3 debugging -->
+<g fill="#e8f5f4" stroke="#2b8a87" stroke-opacity=".6"><rect x="1078" y="1046" width="210" height="70" rx="8"/><rect x="1078" y="1130" width="210" height="70" rx="8"/><rect x="1302" y="1130" width="210" height="70" rx="8"/></g>
+<rect x="1302" y="1046" width="210" height="70" rx="8" fill="#fbefee" stroke="#c0504d" stroke-width="1.5"/>
+<use href="#ec" transform="translate(1088,1064)"/><use href="#ec" transform="translate(1312,1064)"/><use href="#ec" transform="translate(1088,1148)"/><use href="#ec" transform="translate(1312,1148)"/>
+<g class="b" font-size="12"><text x="1138" y="1072">PoP London</text><text x="1362" y="1072" class="rd">PoP Tokyo</text><text x="1138" y="1156">PoP Frankfurt</text><text x="1362" y="1156">PoP São Paulo</text></g>
+<g class="m g" font-size="10.5"><text x="1138" y="1090">logs · traces</text><text x="1138" y="1106">OK</text><text x="1362" y="1090">logs · traces</text><text x="1138" y="1174">logs · traces</text><text x="1138" y="1190">OK</text><text x="1362" y="1174">logs · traces</text><text x="1362" y="1190">OK</text></g>
+<text x="1362" y="1106" class="b rd" font-size="11">❌ 1 error</text>
+<rect x="1078" y="1214" width="434" height="36" rx="8" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-dasharray="5 4"/>
+<text x="1295" y="1237" class="c b" font-size="12.5">❓ which PoP, isolate and request failed?</text>
+
+<!-- ========== AT A GLANCE ========== -->
+<rect x="30" y="1330" width="1540" height="300" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="1316" width="200" height="30" rx="6" fill="#475569"/><text x="145" y="1337" class="c w">⚖️ AT A GLANCE</text>
+<rect x="50" y="1370" width="1500" height="38" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="14"><text x="70" y="1394">Aspect</text><text x="330" y="1394" class="pu">⚡ Edge computing</text><text x="950" y="1394" class="or">🏛️ Centralized origin region</text></g>
+<path d="M50 1449H1550M50 1483H1550M50 1517H1550M50 1551H1550M50 1585H1550" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="b" font-size="14"><text x="70" y="1432">Where code runs</text><text x="70" y="1466">Distance to user</text><text x="70" y="1500">Typical work</text><text x="70" y="1534">Data / state</text><text x="70" y="1568">Limits</text><text x="70" y="1602">Debugging</text></g>
+<g font-size="13.5"><text x="330" y="1432">edge worker or isolate at a nearby PoP</text><text x="330" y="1466">short: close to the user</text><text x="330" y="1500">auth / JWT / signature checks, geo or device routing, headers, A/B splits</text><text x="330" y="1534">request or response metadata, edge KV or state</text><text x="330" y="1568">⚠️ CPU, memory and timeout limits</text><text x="330" y="1602">⚠️ spread across many PoPs</text>
+<text x="950" y="1432">one central region</text><text x="950" y="1466">long for far-away users</text><text x="950" y="1500">core application logic, heavy compute</text><text x="950" y="1534">central databases</text><text x="950" y="1568">full servers, long-running work</text><text x="950" y="1602">one place to look</text></g>
+
+<text x="800" y="1690" class="c dk" font-size="18" font-weight="600">“Make quick per-request decisions at the edge; keep heavy work and chatty data access next to the database.”</text>
+</svg>

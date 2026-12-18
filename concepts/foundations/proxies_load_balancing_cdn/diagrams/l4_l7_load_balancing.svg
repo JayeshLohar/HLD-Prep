@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1330" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
+<marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+</defs>
+<rect width="1600" height="1330" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">📦 🌐 <tspan class="bl">L4 (Transport)</tspan> vs <tspan class="pu">L7 (Application)</tspan> Load Balancing</text>
+<text x="30" y="94" class="g" font-size="15.5">How deep the load balancer looks: IP and port only, or the full HTTP / gRPC request</text>
+
+<!-- ========== L4 ========== -->
+<rect x="30" y="140" width="760" height="530" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="340" height="30" rx="6" fill="#3b65c4"/><text x="215" y="147" class="c w">📦 L4 · TRANSPORT (TCP / UDP)</text>
+<text x="50" y="186">Routes on network / transport metadata (<tspan class="b bl">IP, port, protocol</tspan>)</text>
+<text x="50" y="208">without parsing application payload semantics.</text>
+<rect x="50" y="228" width="150" height="36" rx="6" fill="#3b65c4"/><rect x="204" y="228" width="150" height="36" rx="6" fill="#3b65c4"/>
+<rect x="358" y="228" width="412" height="36" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="5 4"/>
+<g class="c b" font-size="13"><text x="125" y="251" fill="#fff">IP src / dst</text><text x="279" y="251" fill="#fff">TCP / UDP port</text><text x="564" y="251" class="g">🔒 payload (TLS) · not parsed</text></g>
+<text x="50" y="286" class="g" font-size="12.5">reads only the blue headers · encrypted payload passes straight through</text>
+<rect x="50" y="340" width="110" height="40" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/><text x="105" y="365" class="c b" font-size="14">💻 Client</text>
+<path d="M162 360H296" stroke="#3b65c4" stroke-width="10" stroke-opacity=".15"/>
+<path d="M162 360H296" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<g fill="#3b65c4"><rect x="176" y="326" width="30" height="18" rx="4"/><rect x="211" y="326" width="30" height="18" rx="4"/><rect x="246" y="326" width="30" height="18" rx="4"/></g>
+<g class="c b" font-size="11" fill="#fff"><text x="191" y="339">r1</text><text x="226" y="339">r2</text><text x="261" y="339">r3</text></g>
+<text x="229" y="396" class="c g" font-size="12">1 TCP conn · HTTP/2</text>
+<rect x="300" y="330" width="140" height="60" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/>
+<text x="370" y="355" class="c b">L4 LB</text><text x="370" y="375" class="c g" font-size="12">forward / NAT</text>
+<g stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"><path d="M442 345L622 300"/><path d="M442 375L622 420"/></g>
+<path d="M442 360H622" stroke="#3b65c4" stroke-width="10" stroke-opacity=".15"/>
+<path d="M442 360H622" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/>
+<g fill="#3b65c4"><rect x="470" y="326" width="30" height="18" rx="4"/><rect x="505" y="326" width="30" height="18" rx="4"/><rect x="540" y="326" width="30" height="18" rx="4"/></g>
+<g class="c b" font-size="11" fill="#fff"><text x="485" y="339">r1</text><text x="520" y="339">r2</text><text x="555" y="339">r3</text></g>
+<use href="#sb" transform="translate(630,280) scale(.6)"/><use href="#sb" transform="translate(630,338) scale(.6)"/><use href="#sb" transform="translate(630,396) scale(.6)"/>
+<g class="b" font-size="13"><text x="676" y="305">A</text><text x="676" y="363" class="bl">B ← all 3</text><text x="676" y="421">C</text></g>
+<text x="50" y="470" font-size="13.5">🔗 Whole connection pinned to one backend → <tspan class="b bl">connection / flow-level</tspan> routing</text>
+<text x="50" y="504" font-size="14">⚙️ <tspan class="b">How it works:</tspan> forwards or NATs packets / connections (or passes</text>
+<text x="50" y="524" font-size="14">through encrypted TLS) to a backend chosen by connection or flow state.</text>
+<rect x="50" y="542" width="345" height="108" rx="10" fill="#eef7f1"/><rect x="410" y="542" width="360" height="108" rx="10" fill="#fbefee"/>
+<g font-size="13.5"><text x="66" y="566" class="b gr" font-size="14">✅ Best for</text><text x="66" y="590">Raw TCP / UDP services</text><text x="66" y="612">High throughput / connection counts</text><text x="66" y="634">TLS passthrough with low overhead</text>
+<text x="426" y="566" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="426" y="590">Can't route by URL path, headers or cookies</text><text x="426" y="612">Can't split individual HTTP/2 requests</text><text x="426" y="634">multiplexed over one connection</text></g>
+
+<!-- ========== L7 ========== -->
+<rect x="810" y="140" width="760" height="530" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="370" height="30" rx="6" fill="#7c5cbf"/><text x="1010" y="147" class="c w">🌐 L7 · APPLICATION (HTTP / gRPC)</text>
+<text x="830" y="186">Routes after terminating or parsing application data:</text>
+<text x="830" y="208"><tspan class="b pu">URL, path, host, headers, cookies</tspan>, gRPC routes.</text>
+<rect x="830" y="228" width="90" height="36" rx="6" fill="#7c5cbf"/><rect x="924" y="228" width="90" height="36" rx="6" fill="#7c5cbf"/><rect x="1018" y="228" width="532" height="36" rx="6" fill="#7c5cbf"/>
+<g class="c b" font-size="13" fill="#fff"><text x="875" y="251">IP</text><text x="969" y="251">TCP</text></g>
+<text x="1284" y="251" class="c m" font-size="12.5" fill="#fff">🔓 GET /api/orders · Host: shop.com · Cookie: …</text>
+<text x="830" y="286" class="g" font-size="12.5">reads everything · terminates TLS (🔓) so it can see each request</text>
+<rect x="830" y="340" width="110" height="40" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/><text x="885" y="365" class="c b" font-size="14">💻 Client</text>
+<path d="M942 360H1066" stroke="#7c5cbf" stroke-width="10" stroke-opacity=".15"/>
+<path d="M942 360H1066" stroke="#7c5cbf" stroke-width="2" marker-end="url(#au)"/>
+<g fill="#7c5cbf"><rect x="952" y="326" width="30" height="18" rx="4"/><rect x="987" y="326" width="30" height="18" rx="4"/><rect x="1022" y="326" width="30" height="18" rx="4"/></g>
+<g class="c b" font-size="11" fill="#fff"><text x="967" y="339">r1</text><text x="1002" y="339">r2</text><text x="1037" y="339">r3</text></g>
+<text x="1004" y="396" class="c g" font-size="12">1 TCP conn · HTTP/2</text>
+<rect x="1070" y="330" width="150" height="60" rx="10" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"/>
+<text x="1145" y="355" class="c b">L7 LB</text><text x="1145" y="375" class="c g" font-size="12">terminate + parse</text>
+<g stroke="#7c5cbf" stroke-width="2"><path d="M1222 345L1452 304" marker-end="url(#au)"/><path d="M1222 360L1452 362" marker-end="url(#au)"/><path d="M1222 375L1452 420" marker-end="url(#au)"/></g>
+<g class="m" font-size="12"><text x="1270" y="314">r1 /api/* </text><text x="1290" y="354">r2 /static/*</text><text x="1290" y="428">r3 x-canary</text></g>
+<use href="#sb" transform="translate(1460,280) scale(.6)"/><use href="#sb" transform="translate(1460,338) scale(.6)"/><use href="#sb" transform="translate(1460,396) scale(.6)"/>
+<g class="b" font-size="12.5"><text x="1500" y="305">API</text><text x="1500" y="363">static</text><text x="1500" y="421" class="pu">v2 🐤</text></g>
+<text x="830" y="470" font-size="13.5">🎯 Same connection, each request routed separately → <tspan class="b pu">per-request</tspan> routing</text>
+<text x="830" y="504" font-size="14">⚙️ <tspan class="b">How it works:</tspan> accepts connections (often terminating TLS), parses each</text>
+<text x="830" y="524" font-size="14">request, applies routing / policy rules, forwards over separate or pooled upstreams.</text>
+<rect x="830" y="542" width="345" height="108" rx="10" fill="#eef7f1"/><rect x="1190" y="542" width="360" height="108" rx="10" fill="#fbefee"/>
+<g font-size="13.5"><text x="846" y="566" class="b gr" font-size="14">✅ Best for</text><text x="846" y="590">Web, REST, GraphQL or gRPC APIs</text><text x="846" y="612">Path / host routing, canary splits</text><text x="846" y="634">HTTP/2 per-request LB, central policies</text>
+<text x="1206" y="566" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="1206" y="590">Higher CPU + memory overhead per request</text><text x="1206" y="612">than L4</text><text x="1206" y="634">→ often placed behind an L4 layer</text></g>
+
+<!-- ========== L4 IN FRONT OF L7 ========== -->
+<rect x="30" y="720" width="1540" height="210" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="706" width="390" height="30" rx="6" fill="#475569"/><text x="240" y="727" class="c w">🧱 COMMON PATTERN: L4 IN FRONT OF L7</text>
+<rect x="60" y="800" width="150" height="50" rx="10" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/><text x="135" y="830" class="c b" font-size="14">🌍 Internet</text>
+<path d="M212 825H286" stroke="#64748b" stroke-width="2" marker-end="url(#ad)"/>
+<rect x="290" y="790" width="170" height="70" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/>
+<text x="375" y="818" class="c b bl">L4 LB</text><text x="375" y="840" class="c g" font-size="12">TCP · cheap · fast</text>
+<g stroke="#3b65c4" stroke-width="2"><path d="M462 812L566 776" marker-end="url(#ab)"/><path d="M462 825H566" marker-end="url(#ab)"/><path d="M462 838L566 874" marker-end="url(#ab)"/></g>
+<g fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"><rect x="570" y="756" width="170" height="38" rx="8"/><rect x="570" y="806" width="170" height="38" rx="8"/><rect x="570" y="856" width="170" height="38" rx="8"/></g>
+<g class="c b pu" font-size="13"><text x="655" y="780">L7 proxy 1</text><text x="655" y="830">L7 proxy 2</text><text x="655" y="880">L7 proxy 3</text></g>
+<g stroke="#7c5cbf" stroke-width="1.8"><path d="M742 800L866 790" marker-end="url(#au)"/><path d="M742 850L866 862" marker-end="url(#au)"/></g>
+<use href="#sb" transform="translate(872,762) scale(.6)"/><use href="#sb" transform="translate(872,832) scale(.6)"/>
+<g class="b" font-size="12.5"><text x="914" y="790">API pool</text><text x="914" y="860">Web pool</text></g>
+<path d="M1030 750V910" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+<g font-size="14"><text x="1060" y="790"><tspan class="b bl">L4</tspan> spreads raw connections cheaply across the L7 fleet.</text>
+<text x="1060" y="818"><tspan class="b pu">L7</tspan> nodes do the heavier per-request work:</text><text x="1060" y="840">TLS, path / host routing, canaries, policies.</text>
+<text x="1060" y="872" class="gr">✅ Scale each layer independently</text></g>
+
+<!-- ========== TABLE ========== -->
+<rect x="30" y="980" width="1540" height="250" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="966" width="300" height="30" rx="6" fill="#475569"/><text x="195" y="987" class="c w">⚖️ L4 VS L7 COMPARISON</text>
+<rect x="50" y="1004" width="1500" height="40" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="14"><text x="70" y="1029">Dimension</text><text x="330" y="1029" class="bl">📦 L4 load balancing</text><text x="900" y="1029" class="pu">🌐 L7 load balancing</text></g>
+<path d="M50 1088H1550M50 1132H1550M50 1176H1550" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="b" font-size="14"><text x="70" y="1072">Inspection level</text><text x="70" y="1116">Connection handling</text><text x="70" y="1160">Routing granularity</text><text x="70" y="1204">Typical fit</text></g>
+<g font-size="14"><text x="330" y="1072">IP, TCP / UDP ports, transport state</text><text x="330" y="1116">Forwards or NATs connections or streams</text><text x="330" y="1160">Connection or flow level</text><text x="330" y="1204">Raw TCP / UDP, high throughput, passthrough TLS</text>
+<text x="900" y="1072">HTTP / gRPC paths, headers, cookies, payload metadata</text><text x="900" y="1116">Terminates client connection; pools / reuses upstreams</text><text x="900" y="1160">Per-request (even multiplexed over HTTP/2)</text><text x="900" y="1204">Path / host routing, canary / header splits, HTTP / gRPC policies</text></g>
+
+<text x="800" y="1290" class="c dk" font-size="18" font-weight="600">“L4 moves connections fast without looking inside; L7 reads every request so it can route smartly, at a higher CPU cost.”</text>
+</svg>

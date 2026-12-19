@@ -20,7 +20,7 @@ A **load balancer** is a traffic director that sits in front of multiple servers
 - **Watch-outs:** Still needs redundancy of its own so the load balancer itself does not become a single point of failure.
 
 <div align="center">
-  <img src="diagrams/load_balancer.svg" width="1000" />
+  <img src="diagrams/load_balancer.svg" width="1200" />
 </div>
 
 <br>
@@ -46,7 +46,7 @@ Clients talk to a single load balancer or proxy tier, which finds healthy backen
 - **Watch-outs:** Adds an extra network hop, so the load balancer tier needs redundancy to avoid becoming a bottleneck or single point of failure.
 
 <div align="center">
-  <img src="diagrams/load_balancer_placement.svg" width="1000" />
+  <img src="diagrams/load_balancer_placement.svg" width="1200" />
 </div>
 
 <br>
@@ -81,7 +81,7 @@ Routes traffic after reading or terminating application details like paths, host
 | **Typical Fit** | Raw TCP or UDP, high throughput, TLS passthrough | Path or host routing, canary splits, HTTP or gRPC rules |
 
 <div align="center">
-  <img src="diagrams/l4_l7_load_balancing.svg" width="1000" />
+  <img src="diagrams/l4_l7_load_balancing.svg" width="1200" />
 </div>
 
 <br>
@@ -124,7 +124,7 @@ Routes traffic after reading or terminating application details like paths, host
   - **Watch-outs:** Adds telemetry overhead and needs damping or cooldowns so traffic does not bounce back and forth.
 
 <div align="center">
-  <img src="diagrams/load_balancer_algorithms.svg" width="1000" />
+  <img src="diagrams/load_balancer_algorithms.svg" width="1200" />
 </div>
 
 <br>
@@ -150,7 +150,7 @@ Watches real user traffic (like `5xx` errors, timeouts, or resets) instead of se
 - **Watch-outs:** Poorly tuned thresholds can eject too many nodes during a short spike.
 
 <div align="center">
-  <img src="diagrams/health_checks.svg" width="1000" />
+  <img src="diagrams/health_checks.svg" width="1200" />
 </div>
 
 <br>
@@ -167,7 +167,7 @@ Keeps requests from the same client or session pointed at the same backend for a
 - **Rule of thumb:** Keep backends stateless and store sessions in Redis or a database when you can.
 
 <div align="center">
-  <img src="diagrams/sticky_sessions.svg" width="1000" />
+  <img src="diagrams/sticky_sessions.svg" width="1200" />
 </div>
 
 <br>
@@ -190,7 +190,7 @@ Keeps requests from the same client or session pointed at the same backend for a
   - **Watch-outs:** Test failover speed, ARP or BGP settle times, and split-brain edge cases thoroughly.
 
 <div align="center">
-  <img src="diagrams/load_balancer_redundancy.svg" width="1000" />
+  <img src="diagrams/load_balancer_redundancy.svg" width="1200" />
 </div>
 
 <br>
@@ -229,7 +229,7 @@ Run on VMs, containers, or managed cloud infrastructure to balance L4 or L7 traf
 - **AWS NLB (Network Load Balancer):** Managed cloud **L4** balancer (TCP, UDP, TLS) built for high throughput, low latency, static or zonal IPs, and huge connection counts.
 
 <div align="center">
-  <img src="diagrams/dns_vs_hardware_vs_software_load_balancers.svg" width="1000" />
+  <img src="diagrams/dns_vs_hardware_vs_software_load_balancers.svg" width="1200" />
 </div>
 
 <br>
@@ -246,5 +246,5 @@ Spreads traffic across separate data centers, cloud regions, or providers rather
 - **Watch-outs:** DNS caching (TTL) can delay cutover in outages, and multi-region writes make cross-region data sync and consistency harder.
 
 <div align="center">
-  <img src="diagrams/global_server_load_balancing.svg" width="1000" />
+  <img src="diagrams/global_server_load_balancing.svg" width="1200" />
 </div>

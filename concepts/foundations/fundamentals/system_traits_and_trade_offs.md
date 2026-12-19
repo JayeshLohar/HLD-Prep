@@ -29,7 +29,7 @@ Covers:
 - **Rule of thumb:** Push state down into dedicated stateful stores (databases, caches, queues) → keep the compute or API tier stateless wherever possible.
 
 <div align="center">
-  <img src="diagrams/stateless_vs_stateful.svg" width="1000" />
+  <img src="diagrams/stateless_vs_stateful.svg" width="1200" />
 </div>
 
 <br>
@@ -56,7 +56,7 @@ Covers:
 | **Watch-Outs** | Cache stampedes, stale data or replication lag | Shard hot-spots, backpressure, out-of-order or duplicate events |
 
 <div align="center">
-  <img src="diagrams/read_vs_write_heavy.svg" width="1000" />
+  <img src="diagrams/read_vs_write_heavy.svg" width="1200" />
 </div>
 
 <br>
@@ -84,5 +84,5 @@ Strong system design answers explicitly state **what you gain, what you give up,
 | **Cost vs. Performance** | Fast `p99`, high headroom, low lag | Higher compute, memory, and network bill | Lower infra spend and unit cost | Slower tail latency, tighter capacity limits |
 
 <div align="center">
-  <img src="diagrams/trade_off_thinking.svg" width="1000" />
+  <img src="diagrams/trade_off_thinking.svg" width="1200" />
 </div>

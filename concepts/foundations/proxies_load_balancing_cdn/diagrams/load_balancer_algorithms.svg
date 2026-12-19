@@ -7,9 +7,11 @@
 </defs>
 <rect width="1600" height="1950" fill="#f8fafc"/>
 
-<text x="800" y="62" class="c b dk" font-size="38">⚖️ LOAD BALANCING ALGORITHMS</text>
-<text x="800" y="92" class="c g" font-size="17">How a load balancer decides which healthy server gets the next request</text>
-<text x="800" y="124" class="c g" font-size="13.5">✳️ Tags: <tspan class="b" fill="#64748b">STATIC</tspan> fixed rule, no live data · <tspan class="b gr">DYNAMIC</tspan> reads live load · <tspan class="b pu">STICKY</tspan> same key → same node · <tspan class="b or">RANDOM</tspan> chance-based pick</text>
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">⚖️ 🔀 Load Balancing <tspan class="bl">Algorithms</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">How a load balancer decides which healthy server gets the next request</text>
+<text x="30" y="124" class="g" font-size="13.5">✳️ Tags: <tspan class="b" fill="#64748b">STATIC</tspan> fixed rule, no live data · <tspan class="b gr">DYNAMIC</tspan> reads live load · <tspan class="b pu">STICKY</tspan> same key → same node · <tspan class="b or">RANDOM</tspan> chance-based pick</text>
 
 <!-- 1 ROUND ROBIN -->
 <g transform="translate(30,150)">

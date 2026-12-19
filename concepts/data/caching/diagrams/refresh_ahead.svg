@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 572" width="1600" height="572" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.h{font-weight:700;font-size:14px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.pu{fill:#7c5cbf}.or{fill:#b8741f}.tl{fill:#1f8a8a}.pk{fill:#b5487a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
+<defs>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="a-pu" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<marker id="a-tl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f8a8a"/></marker>
+<marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+<marker id="a-pk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5487a"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#3b65c4"/><stop offset=".5" stop-color="#b5487a"/><stop offset="1" stop-color="#475569"/></linearGradient>
+</defs>
+<rect width="1600" height="572" fill="#f6f7fb"/>
+
+<!-- ============ HEADER ============ -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔁 ⏳ Refresh-<tspan class="or">Ahead</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">Proactively reloads a cache entry before its TTL expires, based on predicted access</text>
+
+<g transform="translate(0,-28)">
+<rect x="30" y="160" width="1540" height="300" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="146" width="318" height="30" rx="6" fill="#b8741f"/><text x="209" y="167" class="c w">🔁 RELOAD BEFORE THE TTL EXPIRES</text>
+<g transform="translate(50,185)"><rect width="715" height="270" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="357" y="24" class="c b dk" font-size="12.5">⏳ one hot key over its TTL (60s) ✳️</text>
+<rect x="40" y="70" width="477" height="30" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="250" y="90" class="c b gr" font-size="12.5">v1 · cached</text>
+<rect x="472" y="70" width="45" height="30" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/>
+<rect x="517" y="70" width="163" height="30" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="610" y="90" class="c b gr" font-size="12.5">v2 · TTL reset</text>
+<text x="465" y="60" class="e b or" font-size="11.5">refresh window: remaining TTL &lt; threshold →</text>
+<circle cx="130" cy="85" r="7" fill="#2f855a" stroke="#fff" stroke-width="2"/><circle cx="265" cy="85" r="7" fill="#2f855a" stroke="#fff" stroke-width="2"/><circle cx="400" cy="85" r="7" fill="#2f855a" stroke="#fff" stroke-width="2"/>
+<circle cx="490" cy="85" r="7" fill="#b8741f" stroke="#fff" stroke-width="2"/><circle cx="600" cy="85" r="7" fill="#2f855a" stroke="#fff" stroke-width="2"/>
+<text x="40" y="118" class="g" font-size="11">0s</text><text x="580" y="118" class="c g" font-size="11">60s (old expiry)</text><text x="640" y="134" class="c b gr" font-size="11">✅ hit, no miss</text>
+<path d="M488 102 Q486 130 478 150" stroke="#b8741f" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#a-or)"/>
+<path d="M535 150 Q540 128 520 104" stroke="#2f855a" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#a-gr)"/>
+<rect x="430" y="152" width="130" height="26" rx="13" fill="#fff" stroke="#475569" stroke-width="1.5"/><text x="495" y="170" class="c b dk" font-size="12">🛢️ DB / loader</text>
+<text x="420" y="160" class="e b or" font-size="12">① read near expiry → ② return current value</text>
+<text x="420" y="177" class="e or" font-size="11.5">the caller never waits</text>
+<text x="572" y="170" class="b gr" font-size="12">③ async refresh</text>
+<line x1="20" y1="196" x2="695" y2="196" stroke="#e2e8f0"/>
+<text x="40" y="222" class="b rd" font-size="12.5">❌ without it: expiry → miss → caller waits on the DB (p99 spike)</text>
+<text x="40" y="248" class="b or" font-size="12.5">⚠️ same TTL on many keys → refresh storm (add jitter) · 🛟 keep a fallback</text>
+</g>
+<text x="800" y="222" class="b dk" font-size="13.5">⚙️ How it works</text>
+<text x="945" y="222" class="t">When a read hits an entry nearing expiration (e.g. remaining TTL below a threshold),</text>
+<text x="945" y="239" class="t">the system serves the current value and triggers an async refresh from the database.</text>
+<line x1="800" y1="259" x2="1550" y2="259" stroke="#e8edf3"/>
+<text x="800" y="280" class="b gr" font-size="13.5">✅ When to use</text>
+<text x="945" y="280" class="t">High-traffic keys with predictable read patterns and expensive queries where an</text>
+<text x="945" y="297" class="t">occasional miss hurts p99 latency.</text>
+<line x1="800" y1="317" x2="1550" y2="317" stroke="#e8edf3"/>
+<text x="800" y="338" class="b rd" font-size="13.5">❌ When to avoid</text>
+<text x="945" y="338" class="t">Sparse or unpredictable keys (wastes DB load refreshing unused items); strict</text>
+<text x="945" y="355" class="t">real-time consistency requirements where background lag is unacceptable.</text>
+<line x1="800" y1="375" x2="1550" y2="375" stroke="#e8edf3"/>
+<text x="800" y="396" class="b or" font-size="13.5">⚠️ Watch-outs</text>
+<text x="945" y="396" class="t">Background refresh storms if many keys share the same TTL (add jitter); keep a</text>
+<text x="945" y="413" class="t">fallback if the async reload fails.</text>
+<text x="50" y="500" class="g" font-size="13">✳️ The 60s TTL, refresh window and timeline positions are illustrative.</text>
+<text x="800" y="552" class="c g" font-size="17" font-style="italic">“Refresh the keys people are about to read, before they notice they expired.”</text>
+</g>
+</svg>

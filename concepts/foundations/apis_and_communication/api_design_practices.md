@@ -40,7 +40,7 @@ Covers:
 - **Deterministic tie-breaker:** Always append a deterministic tie-breaker (such as a unique `id`) to non-unique sort columns so pagination order never jitters across pages.
 
 <div align="center">
-  <img src="diagrams/api_design.svg" width="1000" />
+  <img src="diagrams/api_design.svg" width="1200" />
 </div>
 
 <br>
@@ -65,7 +65,7 @@ Prevents duplicate side effects (double charges, duplicate orders, repeated stat
 - **TTL and storage:** Define a retention window (such as 24 to 72 hours) aligned with client retry windows and business or financial requirements. Pair with downstream database constraints or outbox patterns where applicable.
 
 <div align="center">
-  <img src="diagrams/idempotency_keys.svg" width="1000" />
+  <img src="diagrams/idempotency_keys.svg" width="1200" />
 </div>
 
 <br>
@@ -114,7 +114,7 @@ Quotas cap total usage per consumer, API key, or plan over longer periods (hourl
 - **Client retry behavior:** Clients should use exponential backoff with jitter and respect `Retry-After` rather than running tight retry loops.
 
 <div align="center">
-  <img src="diagrams/api_rate_limiting.svg" width="1000" />
+  <img src="diagrams/api_rate_limiting.svg" width="1200" />
 </div>
 
 <br>
@@ -140,5 +140,5 @@ Compression is negotiated via HTTP headers. Clients send `Accept-Encoding: gzip,
 - **CPU and security:** High compression levels on dynamic traffic can saturate CPU. Avoid compressing sensitive secrets mixed with attacker-controlled input on TLS responses where compression side-channel attacks (such as CRIME or BREACH) apply.
 
 <div align="center">
-  <img src="diagrams/request_response_compression.svg" width="1000" />
+  <img src="diagrams/request_response_compression.svg" width="1200" />
 </div>

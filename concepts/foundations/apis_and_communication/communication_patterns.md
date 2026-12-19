@@ -26,7 +26,7 @@ The caller dispatches a message, event, or job—typically through a broker, que
 - **Watch-outs:** Requires handling retries, duplicate or out-of-order delivery, and dead-letter queues (DLQs).
 
 <div align="center">
-  <img src="diagrams/sync_vs_async_communication.svg" width="1000" />
+  <img src="diagrams/sync_vs_async_communication.svg" width="1200" />
 </div>
 
 <br>
@@ -59,7 +59,7 @@ The caller dispatches a message, event, or job—typically through a broker, que
 | **WebRTC** | Bidirectional / P2P or media relay | UDP / SRTP / SCTP (ICE/STUN/TURN) | Voice or video calls, streaming media, low-latency peer data |
 
 <div align="center">
-  <img src="diagrams/polling_longpolling_sse_websockets_webrtc.svg" width="1000" />
+  <img src="diagrams/polling_longpolling_sse_websockets_webrtc.svg" width="1200" />
 </div>
 
 <br>
@@ -83,5 +83,5 @@ Webhooks are **user-defined HTTP callbacks** (reverse APIs) where a provider pus
 - **Fast ACK + async processing:** Return `2xx` quickly after validation or enqueueing and run heavy work asynchronously so webhook timeouts do not trigger unnecessary retries.
 
 <div align="center">
-  <img src="diagrams/webhooks.svg" width="1000" />
+  <img src="diagrams/webhooks.svg" width="1200" />
 </div>

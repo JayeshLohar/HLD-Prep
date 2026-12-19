@@ -1,0 +1,478 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2510" width="1600" height="2510" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.h{font-weight:700;font-size:14px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.pu{fill:#7c5cbf}.or{fill:#b8741f}.tl{fill:#1f8a8a}.pk{fill:#b5487a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
+<defs>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="a-pu" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<marker id="a-tl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f8a8a"/></marker>
+<marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+<marker id="a-pk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5487a"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#3b65c4"/><stop offset=".5" stop-color="#b5487a"/><stop offset="1" stop-color="#475569"/></linearGradient>
+</defs>
+<rect width="1600" height="2510" fill="#f6f7fb"/>
+
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">⚡ 🧠 <tspan class="rd">Redis</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">An ultra-fast in-memory data store: data lives in RAM for sub-millisecond reads and writes, with optional copies on disk</text>
+<text x="30" y="124" class="sl" font-size="14">Unlike a plain key-value box → it understands <tspan class="b">rich data structures</tspan> and runs <tspan class="b">small atomic operations</tspan> right on the server</text>
+
+<!-- ============ DATA STRUCTURES ============ -->
+<rect x="30" y="170" width="1540" height="525" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="156" width="250" height="30" rx="6" fill="#475569"/><text x="175" y="177" class="c w">🧱 RICH DATA STRUCTURES</text>
+
+<!-- Strings -->
+<g transform="translate(50,195)">
+<rect width="490" height="150" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#eef3fc"/>
+<rect width="490" height="150" rx="10" fill="none" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🔤 Strings</text>
+<rect x="340" y="9" width="134" height="22" rx="11" fill="#fff" stroke="#3b65c4"/><text x="407" y="24.5" class="tag" fill="#3b65c4">SET · GET · INCR</text>
+<rect x="16" y="50" width="110" height="24" rx="5" fill="#f1f5f9" stroke="#94a3b8"/><text x="71" y="66" class="c m dk" font-size="11">session:42</text>
+<line x1="128" y1="62" x2="158" y2="62" stroke="#3b65c4" stroke-width="1.8" marker-end="url(#a-bl)"/>
+<rect x="162" y="50" width="140" height="24" rx="5" fill="#eef3fc" stroke="#3b65c4"/><text x="232" y="66" class="c m bl" font-size="11">"{json…}"</text>
+<text x="312" y="66" class="b bl" font-size="11">≤ 512 MB, binary-safe</text>
+<rect x="16" y="80" width="110" height="24" rx="5" fill="#f1f5f9" stroke="#94a3b8"/><text x="71" y="96" class="c m dk" font-size="11">views:home</text>
+<line x1="128" y1="92" x2="158" y2="92" stroke="#3b65c4" stroke-width="1.8" marker-end="url(#a-bl)"/>
+<rect x="162" y="80" width="70" height="24" rx="5" fill="#eef3fc" stroke="#3b65c4"/><text x="197" y="96" class="c m bl" font-size="11">1042</text>
+<text x="242" y="96" class="b gr" font-size="11">INCR → 1043 ⚛️ atomic</text>
+<text x="16" y="122" class="t" font-size="12.5">Binary-safe values up to 512 MB → JSON/protobuf blobs, atomic</text>
+<text x="16" y="140" class="t" font-size="12.5">counters (<tspan class="m">INCR</tspan>/<tspan class="m">DECR</tspan>), simple distributed locks (<tspan class="m">SET NX PX</tspan>).</text>
+</g>
+
+<!-- Hashes -->
+<g transform="translate(555,195)">
+<rect width="490" height="150" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#e9f6f6"/>
+<rect width="490" height="150" rx="10" fill="none" stroke="#1f8a8a" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🗂️ Hashes</text>
+<rect x="303" y="9" width="171" height="22" rx="11" fill="#fff" stroke="#1f8a8a"/><text x="388.5" y="24.5" class="tag" fill="#1f8a8a">HSET · HGET · HINCRBY</text>
+<rect x="16" y="64" width="90" height="24" rx="5" fill="#f1f5f9" stroke="#94a3b8"/><text x="61" y="80" class="c m dk" font-size="11">user:42</text>
+<line x1="108" y1="76" x2="138" y2="76" stroke="#1f8a8a" stroke-width="1.8" marker-end="url(#a-tl)"/>
+<rect x="142" y="48" width="80" height="18" fill="#e9f6f6" stroke="#1f8a8a"/><text x="150" y="61" class="m tl b" font-size="10.5">name</text>
+<rect x="222" y="48" width="120" height="18" fill="#fff" stroke="#1f8a8a"/><text x="230" y="61" class="m dk" font-size="10.5">"Ada"</text>
+<rect x="142" y="66" width="80" height="18" fill="#fdf4e8" stroke="#b8741f"/><text x="150" y="79" class="m or b" font-size="10.5">plan</text>
+<rect x="222" y="66" width="120" height="18" fill="#fdf4e8" stroke="#b8741f"/><text x="230" y="79" class="m or b" font-size="10.5">"free" → "pro"</text>
+<rect x="142" y="84" width="80" height="18" fill="#e9f6f6" stroke="#1f8a8a"/><text x="150" y="97" class="m tl b" font-size="10.5">visits</text>
+<rect x="222" y="84" width="120" height="18" fill="#fff" stroke="#1f8a8a"/><text x="230" y="97" class="m dk" font-size="10.5">17</text>
+<text x="352" y="72" class="b or" font-size="11">✎ HSET changes</text><text x="352" y="88" class="b or" font-size="11">one field only</text>
+<text x="16" y="122" class="t" font-size="12.5">Field-value maps under one key → user profiles or objects;</text>
+<text x="16" y="140" class="t" font-size="12.5">update single fields without rewriting the whole payload.</text>
+</g>
+
+<!-- Lists -->
+<g transform="translate(1060,195)">
+<rect width="490" height="150" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#eef7f1"/>
+<rect width="490" height="150" rx="10" fill="none" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">📜 Lists</text>
+<rect x="310" y="9" width="164" height="22" rx="11" fill="#fff" stroke="#2f855a"/><text x="392" y="24.5" class="tag" fill="#2f855a">LPUSH · RPOP · BLPOP</text>
+<text x="16" y="71" class="m b gr" font-size="11">LPUSH</text>
+<line x1="58" y1="67" x2="88" y2="67" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
+<rect x="92" y="52" width="50" height="30" rx="4" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="117" y="71" class="c m b gr" font-size="11">e5</text>
+<rect x="144" y="52" width="50" height="30" rx="4" fill="#fff" stroke="#2f855a" stroke-width="1.5"/><text x="169" y="71" class="c m dk" font-size="11">e4</text>
+<rect x="196" y="52" width="50" height="30" rx="4" fill="#fff" stroke="#2f855a" stroke-width="1.5"/><text x="221" y="71" class="c m dk" font-size="11">e3</text>
+<rect x="248" y="52" width="50" height="30" rx="4" fill="#fff" stroke="#2f855a" stroke-width="1.5"/><text x="273" y="71" class="c m dk" font-size="11">e2</text>
+<rect x="300" y="52" width="50" height="30" rx="4" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="325" y="71" class="c m b or" font-size="11">e1</text>
+<line x1="352" y1="67" x2="382" y2="67" stroke="#b8741f" stroke-width="1.8" marker-end="url(#a-or)"/>
+<text x="386" y="71" class="m b or" font-size="11">RPOP</text>
+<text x="221" y="100" class="c g" font-size="10.5">newest at the head · BLPOP blocks until an item arrives</text>
+<text x="16" y="122" class="t" font-size="12.5">Ordered sequences (backed by quicklists) → feeds, recent</text>
+<text x="16" y="140" class="t" font-size="12.5">activity, or simple queues (<tspan class="m">LPUSH</tspan>/<tspan class="m">RPOP</tspan>, <tspan class="m">BLPOP</tspan>).</text>
+</g>
+
+<!-- Sets -->
+<g transform="translate(50,360)">
+<rect width="490" height="150" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#fdf4e8"/>
+<rect width="490" height="150" rx="10" fill="none" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🎯 Sets</text>
+<rect x="273" y="9" width="201" height="22" rx="11" fill="#fff" stroke="#b8741f"/><text x="373.5" y="24.5" class="tag" fill="#b8741f">SADD · SISMEMBER · SINTER</text>
+<circle cx="80" cy="76" r="28" fill="#fdf4e8" fill-opacity=".8" stroke="#b8741f" stroke-width="1.5"/>
+<circle cx="132" cy="76" r="28" fill="#eef3fc" fill-opacity=".6" stroke="#3b65c4" stroke-width="1.5"/>
+<text x="68" y="72" class="c m dk" font-size="9.5">redis</text><text x="68" y="86" class="c m dk" font-size="9.5">db</text>
+<text x="106" y="80" class="c m b or" font-size="9.5">cache</text>
+<text x="146" y="80" class="c m dk" font-size="9.5">go</text>
+<text x="178" y="62" class="m dk" font-size="10.5">SISMEMBER A db → 1 ✅</text>
+<text x="178" y="80" class="m dk" font-size="10.5">SINTER A B → {cache}</text>
+<text x="178" y="98" class="m dk" font-size="10.5">SUNION A B → {redis, db, cache, go}</text>
+<text x="16" y="122" class="t" font-size="12.5">Unordered unique strings → tags, fast membership checks</text>
+<text x="16" y="140" class="t" font-size="12.5">(<tspan class="m">SISMEMBER</tspan>), and set intersections / unions.</text>
+</g>
+
+<!-- Sorted sets -->
+<g transform="translate(555,360)">
+<rect width="490" height="150" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#f4f0fb"/>
+<rect width="490" height="150" rx="10" fill="none" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🏆 Sorted sets (ZSET)</text>
+<rect x="288" y="9" width="186" height="22" rx="11" fill="#fff" stroke="#7c5cbf"/><text x="381" y="24.5" class="tag" fill="#7c5cbf">ZADD · ZRANGE · ZINCRBY</text>
+<text x="16" y="62" class="b pu" font-size="11">🥇</text><text x="36" y="62" class="m dk" font-size="11">ada</text><rect x="80" y="50" width="196" height="15" rx="4" fill="#7c5cbf"/><text x="282" y="62" class="m b pu" font-size="11">980</text>
+<text x="16" y="81" class="b pu" font-size="11">🥈</text><text x="36" y="81" class="m dk" font-size="11">bob</text><rect x="80" y="69" width="174" height="15" rx="4" fill="#7c5cbf" fill-opacity=".75"/><text x="260" y="81" class="m b pu" font-size="11">870</text>
+<text x="16" y="100" class="b pu" font-size="11">🥉</text><text x="36" y="100" class="m dk" font-size="11">cy</text><rect x="80" y="88" width="128" height="15" rx="4" fill="#7c5cbf" fill-opacity=".5"/><text x="214" y="100" class="m b pu" font-size="11">640</text>
+<text x="330" y="64" class="b pu" font-size="11">score → rank order</text>
+<text x="330" y="82" class="g" font-size="10.5">score = time → delay queue</text>
+<text x="330" y="99" class="g" font-size="10.5">score = ts → sliding window</text>
+<text x="16" y="122" class="t" font-size="12.5">Unique members ranked by a score → leaderboards, delayed /</text>
+<text x="16" y="140" class="t" font-size="12.5">priority queues, and sliding-window rate limiters.</text>
+</g>
+
+<!-- Streams -->
+<g transform="translate(1060,360)">
+<rect width="490" height="150" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#fbeef4"/>
+<rect width="490" height="150" rx="10" fill="none" stroke="#b5487a" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🌊 Streams</text>
+<rect x="280" y="9" width="194" height="22" rx="11" fill="#fff" stroke="#b5487a"/><text x="377" y="24.5" class="tag" fill="#b5487a">XADD · XREADGROUP · XACK</text>
+<rect x="16" y="50" width="64" height="26" rx="4" fill="#fff" stroke="#b5487a"/><text x="48" y="67" class="c m dk" font-size="10">1718-0</text>
+<rect x="82" y="50" width="64" height="26" rx="4" fill="#fff" stroke="#b5487a"/><text x="114" y="67" class="c m dk" font-size="10">1718-1</text>
+<rect x="148" y="50" width="64" height="26" rx="4" fill="#fff" stroke="#b5487a"/><text x="180" y="67" class="c m dk" font-size="10">1719-0</text>
+<rect x="214" y="50" width="64" height="26" rx="4" fill="#fbeef4" stroke="#b5487a" stroke-width="1.5"/><text x="246" y="67" class="c m b pk" font-size="10">1719-1</text>
+<line x1="318" y1="63" x2="283" y2="63" stroke="#b5487a" stroke-width="1.8" marker-end="url(#a-pk)"/><text x="322" y="67" class="m b pk" font-size="11">XADD (append)</text>
+<text x="16" y="99" class="b pk" font-size="11">group g1 →</text>
+<rect x="90" y="85" width="96" height="20" rx="4" fill="#eef7f1" stroke="#2f855a"/><text x="138" y="99" class="c b gr" font-size="10.5">c1 ✅ XACK'd</text>
+<rect x="192" y="85" width="96" height="20" rx="4" fill="#fdf4e8" stroke="#b8741f"/><text x="240" y="99" class="c b or" font-size="10.5">c2 ⏳ pending</text>
+<text x="300" y="99" class="g" font-size="10.5">IDs → replay from any point</text>
+<text x="16" y="122" class="t" font-size="12.5">Append-only logs with IDs and consumer groups → lightweight</text>
+<text x="16" y="140" class="t" font-size="12.5">event pipelines, audit trails, and ack-based workers.</text>
+</g>
+
+<!-- HyperLogLog -->
+<g transform="translate(50,525)">
+<rect width="490" height="150" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#f1f5f9"/>
+<rect width="490" height="150" rx="10" fill="none" stroke="#475569" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🔢 HyperLogLog</text>
+<rect x="347" y="9" width="127" height="22" rx="11" fill="#fff" stroke="#475569"/><text x="410.5" y="24.5" class="tag" fill="#475569">PFADD · PFCOUNT</text>
+<text x="16" y="64" class="m g" font-size="10.5">u:1 u:7 u:42 u:7 …</text>
+<text x="16" y="82" class="b sl" font-size="10.5">millions of user IDs</text>
+<line x1="140" y1="70" x2="175" y2="70" stroke="#475569" stroke-width="1.8" marker-end="url(#a-sl)"/>
+<rect x="180" y="52" width="90" height="36" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/><text x="225" y="75" class="c b dk" font-size="13">~12 KB</text>
+<line x1="274" y1="70" x2="304" y2="70" stroke="#475569" stroke-width="1.8" marker-end="url(#a-sl)"/>
+<text x="310" y="66" class="b dk" font-size="11.5">≈ 1,203,442 uniques</text>
+<text x="310" y="84" class="b or" font-size="11">±0.81% error</text>
+<text x="16" y="122" class="t" font-size="12.5">Estimates unique counts in ~12 KB per key with ~0.81% error</text>
+<text x="16" y="140" class="t" font-size="12.5">→ daily unique visitors without storing every user ID.</text>
+</g>
+
+<!-- Bitmaps -->
+<g transform="translate(555,525)">
+<rect width="490" height="150" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#fdf0f0"/>
+<rect width="490" height="150" rx="10" fill="none" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🧮 Bitmaps</text>
+<rect x="332" y="9" width="142" height="22" rx="11" fill="#fff" stroke="#c0504d"/><text x="403" y="24.5" class="tag" fill="#c0504d">SETBIT · BITCOUNT</text>
+<text x="16" y="64" class="m dk" font-size="10.5">dau:06-01</text>
+<rect x="90" y="50" width="20" height="22" rx="3" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.3"/><text x="100" y="65" class="c m b rd" font-size="11">1</text>
+<rect x="111" y="50" width="20" height="22" rx="3" fill="#fff" stroke="#cbd5e1" stroke-width="1.3"/><text x="121" y="65" class="c m g" font-size="11">0</text>
+<rect x="132" y="50" width="20" height="22" rx="3" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.3"/><text x="142" y="65" class="c m b rd" font-size="11">1</text>
+<rect x="153" y="50" width="20" height="22" rx="3" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.3"/><text x="163" y="65" class="c m b rd" font-size="11">1</text>
+<rect x="174" y="50" width="20" height="22" rx="3" fill="#fff" stroke="#cbd5e1" stroke-width="1.3"/><text x="184" y="65" class="c m g" font-size="11">0</text>
+<rect x="195" y="50" width="20" height="22" rx="3" fill="#fff" stroke="#cbd5e1" stroke-width="1.3"/><text x="205" y="65" class="c m g" font-size="11">0</text>
+<rect x="216" y="50" width="20" height="22" rx="3" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.3"/><text x="226" y="65" class="c m b rd" font-size="11">1</text>
+<rect x="237" y="50" width="20" height="22" rx="3" fill="#fff" stroke="#cbd5e1" stroke-width="1.3"/><text x="247" y="65" class="c m g" font-size="11">0</text>
+<rect x="258" y="50" width="20" height="22" rx="3" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.3"/><text x="268" y="65" class="c m b rd" font-size="11">1</text>
+<rect x="279" y="50" width="20" height="22" rx="3" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.3"/><text x="289" y="65" class="c m b rd" font-size="11">1</text>
+<rect x="300" y="50" width="20" height="22" rx="3" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.3"/><text x="310" y="65" class="c m b rd" font-size="11">1</text>
+<rect x="321" y="50" width="20" height="22" rx="3" fill="#fff" stroke="#cbd5e1" stroke-width="1.3"/><text x="331" y="65" class="c m g" font-size="11">0</text>
+<rect x="342" y="50" width="20" height="22" rx="3" fill="#fff" stroke="#cbd5e1" stroke-width="1.3"/><text x="352" y="65" class="c m g" font-size="11">0</text>
+<rect x="363" y="50" width="20" height="22" rx="3" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.3"/><text x="373" y="65" class="c m b rd" font-size="11">1</text>
+<rect x="384" y="50" width="20" height="22" rx="3" fill="#fff" stroke="#cbd5e1" stroke-width="1.3"/><text x="394" y="65" class="c m g" font-size="11">0</text>
+<rect x="405" y="50" width="20" height="22" rx="3" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.3"/><text x="415" y="65" class="c m b rd" font-size="11">1</text>
+<text x="90" y="88" class="g" font-size="10.5">bit offset = user id · SETBIT dau:06-01 &lt;uid&gt; 1</text>
+<text x="90" y="104" class="b rd" font-size="11">BITCOUNT → 9 active users</text>
+<text x="16" y="122" class="t" font-size="12.5">Bit-level flags on strings → compact DAU masks, feature</text>
+<text x="16" y="140" class="t" font-size="12.5">toggles, and presence checks (1 bit per user).</text>
+</g>
+
+<!-- Geo -->
+<g transform="translate(1060,525)">
+<rect width="490" height="150" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#eef7f1"/>
+<rect width="490" height="150" rx="10" fill="none" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">📍 Geo</text>
+<rect x="325" y="9" width="149" height="22" rx="11" fill="#fff" stroke="#2f855a"/><text x="399.5" y="24.5" class="tag" fill="#2f855a">GEOADD · GEOSEARCH</text>
+<circle cx="80" cy="76" r="27" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="80" y="81" class="c" font-size="14">📍</text>
+<text x="62" y="68" class="c" font-size="11">🚗</text><text x="98" y="94" class="c" font-size="11">🚗</text><text x="100" y="66" class="c" font-size="11">🚗</text>
+<text x="132" y="58" class="c" font-size="11" opacity=".35">🚗</text>
+<text x="150" y="62" class="m dk" font-size="10.5">GEOSEARCH drivers … BYRADIUS 2 km</text>
+<text x="150" y="80" class="b gr" font-size="11.5">→ 3 drivers nearby</text>
+<text x="150" y="98" class="g" font-size="10.5">stored on a sorted set (geohash as the score)</text>
+<text x="16" y="122" class="t" font-size="12.5">Coordinates stored on sorted sets → “find nearby drivers /</text>
+<text x="16" y="140" class="t" font-size="12.5">stores” and radius queries.</text>
+</g>
+
+<!-- ============ PERSISTENCE ============ -->
+<rect x="30" y="745" width="1540" height="530" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="731" width="270" height="30" rx="6" fill="#475569"/><text x="185" y="752" class="c w">💾 PERSISTENCE: RDB vs AOF</text>
+
+<g transform="translate(50,765)"><rect width="740" height="200" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="370" y="24" class="c b bl" font-size="13">📸 RDB: periodic binary snapshots</text>
+<rect x="30" y="44" width="150" height="54" rx="8" fill="#fbeef4" stroke="#b5487a" stroke-width="1.8"/><text x="105" y="76" class="c b dk" font-size="13">⚡ Redis (RAM)</text>
+<line x1="182" y1="71" x2="262" y2="71" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/><text x="222" y="64" class="c m b bl" font-size="11">fork()</text>
+<rect x="266" y="44" width="150" height="54" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="341" y="67" class="c b dk" font-size="12">👶 child process</text><text x="341" y="86" class="c g" font-size="10.5">copy-on-write memory</text>
+<line x1="418" y1="71" x2="498" y2="71" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/><text x="458" y="64" class="c b bl" font-size="11">dump</text>
+<rect x="502" y="44" width="180" height="54" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/><text x="592" y="67" class="c b dk" font-size="13">🗄️ dump.rdb</text><text x="592" y="86" class="c g" font-size="10.5">compact binary file</text>
+<line x1="30" y1="140" x2="700" y2="140" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="120" cy="140" r="7" fill="#3b65c4"/><text x="120" y="126" class="c b bl" font-size="10.5">📸 snapshot</text>
+<circle cx="330" cy="140" r="7" fill="#3b65c4"/><text x="330" y="126" class="c b bl" font-size="10.5">📸 snapshot</text>
+<circle cx="540" cy="140" r="7" fill="#3b65c4"/><text x="540" y="126" class="c b bl" font-size="10.5">📸 snapshot</text>
+<rect x="540" y="135" width="100" height="10" fill="#c0504d" fill-opacity=".25" stroke="#c0504d"/>
+<text x="650" y="146" class="c" font-size="16">💥</text><text x="650" y="126" class="c b rd" font-size="11">crash</text>
+<text x="30" y="178" class="b gr" font-size="11.5">⚡ fast restart: load the binary snapshot directly</text>
+<text x="590" y="178" class="c b rd" font-size="11.5">lost: every write since the last snapshot</text>
+</g>
+
+<g transform="translate(810,765)"><rect width="740" height="200" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="370" y="24" class="c b or" font-size="13">📝 AOF: log every write command</text>
+<rect x="20" y="48" width="100" height="50" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="70" y="78" class="c b dk" font-size="13">⚙️ Client</text>
+<line x1="122" y1="73" x2="170" y2="73" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/><text x="146" y="66" class="c b bl" font-size="10.5">write</text>
+<rect x="174" y="48" width="130" height="50" rx="8" fill="#fbeef4" stroke="#b5487a" stroke-width="1.8"/><text x="239" y="78" class="c b dk" font-size="13">⚡ Redis</text>
+<line x1="306" y1="73" x2="356" y2="73" stroke="#b8741f" stroke-width="2" marker-end="url(#a-or)"/><text x="331" y="66" class="c b or" font-size="10.5">append</text>
+<rect x="360" y="40" width="200" height="118" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.8"/>
+<text x="460" y="58" class="c b dk" font-size="12">📄 appendonly.aof</text>
+<text x="372" y="78" class="m dk" font-size="10.5">SET cart:7 {…}</text>
+<text x="372" y="94" class="m dk" font-size="10.5">INCR views:home</text>
+<text x="372" y="110" class="m dk" font-size="10.5">HSET user:42 plan pro</text>
+<text x="372" y="126" class="m dk" font-size="10.5">INCR views:home</text>
+<text x="372" y="144" class="m g" font-size="10.5">…</text>
+<text x="580" y="58" class="b dk" font-size="12">fsync policy</text>
+<text x="580" y="80" class="b gr" font-size="11"><tspan class="m">always</tspan> → ~0 loss, slowest</text>
+<text x="580" y="98" class="b or" font-size="11"><tspan class="m">everysec</tspan> → ~1 s loss</text>
+<text x="580" y="116" class="b rd" font-size="11"><tspan class="m">no</tspan> → OS decides</text>
+<text x="20" y="128" class="b or" font-size="11">🐢 restart replays</text><text x="20" y="144" class="or" font-size="11">every logged command</text>
+<text x="460" y="182" class="c b pu" font-size="11">♻️ AOF rewrite compacts: INCR ×2 → SET views:home 1044</text>
+</g>
+
+<rect x="50" y="985" width="1500" height="40" rx="8" fill="#475569"/>
+<text x="64" y="1010.5" class="w" font-size="14">Aspect</text>
+<text x="360" y="1010.5" class="w" font-size="14">📸 RDB (Snapshots)</text>
+<text x="950" y="1010.5" class="w" font-size="14">📝 AOF (Append-Only File)</text>
+<rect x="50" y="1025" width="1500" height="40" fill="#fff" stroke="#e2e8f0"/>
+<text x="64" y="1050" class="b dk" font-size="13.5">⚙️ How it works</text><text x="360" y="1050" class="t" font-size="13.5">Periodically forks and dumps a compact binary snapshot</text><text x="950" y="1050" class="t" font-size="13.5">Appends every write command to a log on disk</text>
+<rect x="50" y="1065" width="1500" height="40" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="64" y="1090" class="b dk" font-size="13.5">🔄 Recovery speed</text><text x="360" y="1090" class="t" font-size="13.5">✅ Faster: loads the binary snapshot directly</text><text x="950" y="1090" class="t" font-size="13.5">🐢 Slower: replays the recorded write commands</text>
+<rect x="50" y="1105" width="1500" height="40" fill="#fff" stroke="#e2e8f0"/>
+<text x="64" y="1130" class="b dk" font-size="13.5">⚠️ Data loss window</text><text x="360" y="1130" class="t" font-size="13.5">❌ Larger: everything since the last snapshot</text><text x="950" y="1130" class="t" font-size="13.5">✅ Smaller: <tspan class="m">everysec</tspan> → ~1 s; <tspan class="m">always</tspan> → near 0</text>
+<rect x="50" y="1145" width="1500" height="40" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="64" y="1170" class="b dk" font-size="13.5">📦 File size &amp; I/O</text><text x="360" y="1170" class="t" font-size="13.5">Smaller; occasional fork memory/CPU spikes</text><text x="950" y="1170" class="t" font-size="13.5">Larger; compacted periodically via AOF rewrite</text>
+<rect x="50" y="1185" width="1500" height="40" fill="#fff" stroke="#e2e8f0"/>
+<text x="64" y="1210" class="b dk" font-size="13.5">🎯 Best for</text><text x="360" y="1210" class="t" font-size="13.5">Backups, fast restarts, cold copies</text><text x="950" y="1210" class="t" font-size="13.5">Tighter durability needs (often combined with RDB)</text>
+<text x="800" y="1254" class="c b sl" font-size="13.5">💡 Common setup: RDB + AOF together → fast restarts from the snapshot and a small loss window from the log</text>
+
+<!-- ============ REPLICATION · SENTINEL · CLUSTER ============ -->
+<rect x="30" y="1293" width="5" height="22" rx="2.5" fill="#475569"/><text x="44" y="1310" class="b dk" font-size="18">🛡️ Replication, Sentinel &amp; Cluster</text>
+
+<g transform="translate(30,1325)">
+<rect width="500" height="430" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H486A14 14 0 0 1 500 14V56H0Z" fill="#eef3fc"/>
+<rect width="500" height="430" rx="14" fill="none" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#3b65c4"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">1</text>
+<text x="62" y="35" class="b dk" font-size="19">🔁 Replication</text>
+<rect x="346" y="16" width="134" height="24" rx="12" fill="#fff" stroke="#3b65c4"/><text x="413" y="32.5" class="tag" fill="#3b65c4">ASYNC · REPLICAS</text>
+<text x="20" y="82" class="dk" font-size="13.5">Primary streams updates asynchronously to replicas, keeping</text>
+<text x="20" y="100" class="dk" font-size="13.5">a backlog so a briefly disconnected replica can partially resync.</text>
+<g transform="translate(20,116)"><rect width="460" height="190" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="15" y="70" width="80" height="40" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="55" y="95" class="c b dk" font-size="12.5">⚙️ App</text>
+<line x1="97" y1="90" x2="151" y2="90" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/><text x="124" y="83" class="c b bl" font-size="10.5">writes</text>
+<rect x="155" y="62" width="120" height="56" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><text x="215" y="86" class="c b dk" font-size="13">👑 Primary</text><text x="215" y="104" class="c m g" font-size="10">offset 1042</text>
+<rect x="165" y="128" width="100" height="22" rx="5" fill="#fff" stroke="#3b65c4" stroke-dasharray="4 3"/><text x="215" y="143" class="c m bl" font-size="10">repl backlog</text>
+<rect x="330" y="22" width="115" height="50" rx="8" fill="#fff" stroke="#3b65c4" stroke-width="1.5"/><text x="387" y="43" class="c b dk" font-size="12">📖 Replica 1</text><text x="387" y="61" class="c m gr" font-size="10">offset 1042 ✅</text>
+<rect x="330" y="112" width="115" height="50" rx="8" fill="#fff" stroke="#3b65c4" stroke-width="1.5"/><text x="387" y="133" class="c b dk" font-size="12">📖 Replica 2</text><text x="387" y="151" class="c m or" font-size="10">offset 1037 ⏳ lag</text>
+<line x1="277" y1="78" x2="327" y2="50" stroke="#3b65c4" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#a-bl)"/>
+<line x1="277" y1="102" x2="327" y2="132" stroke="#3b65c4" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#a-bl)"/>
+<text x="296" y="56" class="c b bl" font-size="10">async</text><text x="296" y="136" class="c b bl" font-size="10">async</text>
+<text x="230" y="180" class="c b or" font-size="10.5">📖 reads can go to replicas · lagging replica = stale reads</text>
+</g>
+<text x="20" y="334" class="b gr" font-size="13">✅ Gives</text>
+<text x="128" y="334" class="t">Offloads reads and keeps warm standbys ready</text>
+<text x="128" y="351" class="t">to take over.</text>
+<line x1="20" y1="362" x2="480" y2="362" stroke="#e8edf3"/>
+<text x="20" y="382" class="b or" font-size="13">⚠️ Watch-outs</text>
+<text x="128" y="382" class="t">Lag can return stale reads, or lose recent</text>
+<text x="128" y="399" class="t">writes if a failover happens mid-flight.</text>
+</g>
+
+<g transform="translate(550,1325)">
+<rect width="500" height="430" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H486A14 14 0 0 1 500 14V56H0Z" fill="#fdf4e8"/>
+<rect width="500" height="430" rx="14" fill="none" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#b8741f"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">2</text>
+<text x="62" y="35" class="b dk" font-size="19">🛰️ Sentinel</text>
+<rect x="331" y="16" width="149" height="24" rx="12" fill="#fff" stroke="#b8741f"/><text x="405.5" y="32.5" class="tag" fill="#b8741f">MONITOR · FAILOVER</text>
+<text x="20" y="82" class="dk" font-size="13.5">A separate watcher group for standalone primary-replica</text>
+<text x="20" y="100" class="dk" font-size="13.5">setups: detects a dead primary and fails over automatically.</text>
+<g transform="translate(20,116)"><rect width="460" height="190" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<circle cx="150" cy="30" r="16" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="150" y="35" class="c" font-size="13">👁️</text>
+<circle cx="230" cy="30" r="16" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="230" y="35" class="c" font-size="13">👁️</text>
+<circle cx="310" cy="30" r="16" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="310" y="35" class="c" font-size="13">👁️</text>
+<text x="335" y="34" class="b or" font-size="11">sentinels (quorum)</text>
+<line x1="142" y1="45" x2="110" y2="86" stroke="#b8741f" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#a-or)"/>
+<line x1="318" y1="45" x2="355" y2="86" stroke="#b8741f" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#a-or)"/>
+<text x="20" y="62" class="b or" font-size="10.5">① detect</text>
+<rect x="40" y="90" width="120" height="50" rx="8" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.8" stroke-dasharray="5 3"/><text x="100" y="112" class="c b dk" font-size="12">👑 Primary</text><text x="100" y="130" class="c b rd" font-size="11">💥 down</text>
+<line x1="162" y1="115" x2="297" y2="115" stroke="#2f855a" stroke-width="2" marker-end="url(#a-gr)"/><text x="230" y="108" class="c b gr" font-size="10.5">② promote</text>
+<rect x="300" y="90" width="130" height="50" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><text x="365" y="112" class="c b gr" font-size="12">⭐ promoted</text><text x="365" y="130" class="c g" font-size="10.5">replica → new primary</text>
+<text x="230" y="174" class="c b bl" font-size="10.5">③ sentinels tell clients the new primary address 📣</text>
+</g>
+<text x="20" y="334" class="b gr" font-size="13">✅ Gives</text>
+<text x="128" y="334" class="t">Automatic failover for one primary + replicas;</text>
+<text x="128" y="351" class="t">clients discover the current primary address.</text>
+<line x1="20" y1="362" x2="480" y2="362" stroke="#e8edf3"/>
+<text x="20" y="382" class="b or" font-size="13">⚠️ Watch-outs</text>
+<text x="128" y="382" class="t">Run ≥ 3 sentinels so a quorum decides; it does</text>
+<text x="128" y="399" class="t">not scale writes or RAM beyond one primary.</text>
+</g>
+
+<g transform="translate(1070,1325)">
+<rect width="500" height="430" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H486A14 14 0 0 1 500 14V56H0Z" fill="#f4f0fb"/>
+<rect width="500" height="430" rx="14" fill="none" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#7c5cbf"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">3</text>
+<text x="62" y="35" class="b dk" font-size="19">🧩 Cluster</text>
+<rect x="301" y="16" width="179" height="24" rx="12" fill="#fff" stroke="#7c5cbf"/><text x="390.5" y="32.5" class="tag" fill="#7c5cbf">16,384 SLOTS · SHARDED</text>
+<text x="20" y="82" class="dk" font-size="13.5">Splits keys across multiple primaries using 16,384 hash</text>
+<text x="20" y="100" class="dk" font-size="13.5">slots, each primary backed by replicas for failover.</text>
+<g transform="translate(20,116)"><rect width="460" height="190" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="230" y="24" class="c m b dk" font-size="11">slot = CRC16(key) mod 16384</text>
+<rect x="18" y="40" width="124" height="44" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="80" y="58" class="c b dk" font-size="12">👑 P1</text><text x="80" y="76" class="c m bl" font-size="10">0–5460</text>
+<rect x="168" y="40" width="124" height="44" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-width="1.8"/><text x="230" y="58" class="c b dk" font-size="12">👑 P2</text><text x="230" y="76" class="c m gr" font-size="10">5461–10922</text>
+<rect x="318" y="40" width="124" height="44" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.8"/><text x="380" y="58" class="c b dk" font-size="12">👑 P3</text><text x="380" y="76" class="c m or" font-size="10">10923–16383</text>
+<g stroke-width="1.6" stroke-dasharray="4 3"><line x1="80" y1="86" x2="80" y2="115" stroke="#3b65c4" marker-end="url(#a-bl)"/><line x1="230" y1="86" x2="230" y2="115" stroke="#2f855a" marker-end="url(#a-gr)"/><line x1="380" y1="86" x2="380" y2="115" stroke="#b8741f" marker-end="url(#a-or)"/></g>
+<rect x="18" y="118" width="124" height="34" rx="8" fill="#fff" stroke="#3b65c4" stroke-width="1.5"/><text x="80" y="140" class="c b dk" font-size="11.5">📖 R1</text>
+<rect x="168" y="118" width="124" height="34" rx="8" fill="#fff" stroke="#2f855a" stroke-width="1.5"/><text x="230" y="140" class="c b dk" font-size="11.5">📖 R2</text>
+<rect x="318" y="118" width="124" height="34" rx="8" fill="#fff" stroke="#b8741f" stroke-width="1.5"/><text x="380" y="140" class="c b dk" font-size="11.5">📖 R3</text>
+<text x="230" y="178" class="c b pu" font-size="10.5">💥 P2 dies → R2 promoted; the other shards keep serving</text>
+</g>
+<text x="20" y="334" class="b gr" font-size="13">✅ Gives</text>
+<text x="128" y="334" class="t">Scales both RAM and write throughput beyond</text>
+<text x="128" y="351" class="t">one machine.</text>
+<line x1="20" y1="362" x2="480" y2="362" stroke="#e8edf3"/>
+<text x="20" y="382" class="b or" font-size="13">⚠️ Watch-outs</text>
+<text x="128" y="382" class="t">Multi-key commands / transactions need keys in</text>
+<text x="128" y="399" class="t">the same slot → hash tags like <tspan class="m">{user:42}</tspan>.</text>
+</g>
+
+<!-- ============ EXECUTION & MESSAGING ============ -->
+<rect x="30" y="1773" width="5" height="22" rx="2.5" fill="#475569"/><text x="44" y="1790" class="b dk" font-size="18">⚙️ Execution &amp; Messaging Primitives</text>
+
+<g transform="translate(30,1805)">
+<rect width="500" height="430" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H486A14 14 0 0 1 500 14V56H0Z" fill="#eef7f1"/>
+<rect width="500" height="430" rx="14" fill="none" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#2f855a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">4</text>
+<text x="62" y="35" class="b dk" font-size="19">📣 Pub/Sub</text>
+<rect x="316" y="16" width="164" height="24" rx="12" fill="#fff" stroke="#2f855a"/><text x="398" y="32.5" class="tag" fill="#2f855a">NO STORAGE · FAN-OUT</text>
+<text x="20" y="82" class="dk" font-size="13.5">Broadcasts messages to the subscribers connected right now,</text>
+<text x="20" y="100" class="dk" font-size="13.5">with no storage.</text>
+<g transform="translate(20,116)"><rect width="460" height="190" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="15" y="75" width="100" height="44" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="65" y="102" class="c b dk" font-size="12">📤 Publisher</text>
+<line x1="117" y1="97" x2="160" y2="97" stroke="#2f855a" stroke-width="2" marker-end="url(#a-gr)"/><text x="138" y="89" class="c m b gr" font-size="9.5">PUBLISH</text>
+<rect x="164" y="72" width="110" height="50" rx="25" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><text x="219" y="95" class="c b dk" font-size="12">📻 orders</text><text x="219" y="111" class="c g" font-size="10">channel</text>
+<rect x="330" y="22" width="115" height="36" rx="8" fill="#fff" stroke="#2f855a" stroke-width="1.5"/><text x="387" y="45" class="c b dk" font-size="11.5">🖥️ Sub A ✅</text>
+<rect x="330" y="78" width="115" height="36" rx="8" fill="#fff" stroke="#2f855a" stroke-width="1.5"/><text x="387" y="101" class="c b dk" font-size="11.5">📱 Sub B ✅</text>
+<rect x="330" y="134" width="115" height="36" rx="8" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.5" stroke-dasharray="4 3"/><text x="387" y="157" class="c b rd" font-size="11.5">💤 Sub C offline</text>
+<line x1="276" y1="88" x2="327" y2="42" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
+<line x1="276" y1="97" x2="327" y2="96" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
+<line x1="276" y1="106" x2="327" y2="150" stroke="#c0504d" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#a-rd)"/><text x="304" y="136" class="c b rd" font-size="13">✕</text>
+<text x="160" y="160" class="c b rd" font-size="10.5">❌ message missed</text><text x="160" y="176" class="c b rd" font-size="10.5">no replay history</text>
+</g>
+<text x="20" y="334" class="b gr" font-size="13">✅ Use for</text>
+<text x="128" y="334" class="t">Live UI updates and ephemeral fan-out.</text>
+<line x1="20" y1="345" x2="480" y2="345" stroke="#e8edf3"/>
+<text x="20" y="365" class="b or" font-size="13">⚠️ Watch-outs</text>
+<text x="128" y="365" class="t">Offline or slow subscribers miss messages;</text>
+<text x="128" y="382" class="t">there is no replay history (need replay or</text>
+<text x="128" y="399" class="t">acks? → use Streams).</text>
+</g>
+
+<g transform="translate(550,1805)">
+<rect width="500" height="430" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H486A14 14 0 0 1 500 14V56H0Z" fill="#fbeef4"/>
+<rect width="500" height="430" rx="14" fill="none" stroke="#b5487a" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#b5487a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">5</text>
+<text x="62" y="35" class="b dk" font-size="19">📜 Lua scripts</text>
+<rect x="316" y="16" width="164" height="24" rx="12" fill="#fff" stroke="#b5487a"/><text x="398" y="32.5" class="tag" fill="#b5487a">ATOMIC · SERVER-SIDE</text>
+<text x="20" y="82" class="dk" font-size="13.5">Runs custom logic atomically inside Redis: no other command</text>
+<text x="20" y="100" class="dk" font-size="13.5">interleaves, and the whole script costs one round trip.</text>
+<g transform="translate(20,116)"><rect width="460" height="190" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="15" y="70" width="90" height="44" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="60" y="97" class="c b dk" font-size="12.5">⚙️ App</text>
+<line x1="107" y1="92" x2="150" y2="92" stroke="#b5487a" stroke-width="2" marker-end="url(#a-pk)"/><text x="128" y="84" class="c m b pk" font-size="10">EVAL</text>
+<rect x="154" y="22" width="170" height="146" rx="8" fill="#fbeef4" stroke="#b5487a" stroke-width="2"/>
+<text x="239" y="41" class="c b dk" font-size="11">⚡ Redis · one command loop</text>
+<rect x="170" y="52" width="138" height="24" rx="5" fill="#fff" stroke="#b5487a"/><text x="239" y="68" class="c m dk" font-size="10.5">① GET tokens</text>
+<rect x="170" y="82" width="138" height="24" rx="5" fill="#fff" stroke="#b5487a"/><text x="239" y="98" class="c m dk" font-size="10.5">② check limit</text>
+<rect x="170" y="112" width="138" height="24" rx="5" fill="#fff" stroke="#b5487a"/><text x="239" y="128" class="c m dk" font-size="10.5">③ DECR or reject</text>
+<text x="239" y="157" class="c b pk" font-size="10.5">⚛️ runs as one atomic step</text>
+<text x="342" y="48" class="b g" font-size="10.5">other clients</text>
+<rect x="342" y="58" width="100" height="22" rx="5" fill="#fff" stroke="#94a3b8" stroke-dasharray="4 3"/><text x="392" y="73" class="c m g" font-size="10">⏸ GET x</text>
+<rect x="342" y="86" width="100" height="22" rx="5" fill="#fff" stroke="#94a3b8" stroke-dasharray="4 3"/><text x="392" y="101" class="c m g" font-size="10">⏸ SET y</text>
+<text x="342" y="130" class="b or" font-size="10.5">wait until the</text><text x="342" y="145" class="b or" font-size="10.5">script finishes</text>
+<text x="230" y="184" class="c b gr" font-size="10.5">🎯 locks · token-bucket rate limits · fewer round trips</text>
+</g>
+<text x="20" y="334" class="b gr" font-size="13">✅ Use for</text>
+<text x="128" y="334" class="t">Check-and-set locks, token-bucket rate limits,</text>
+<text x="128" y="351" class="t">and fewer network round trips.</text>
+<line x1="20" y1="362" x2="480" y2="362" stroke="#e8edf3"/>
+<text x="20" y="382" class="b or" font-size="13">⚠️ Watch-outs</text>
+<text x="128" y="382" class="t">Heavy or buggy scripts block the main command</text>
+<text x="128" y="399" class="t">loop for everyone, so keep them short.</text>
+</g>
+
+<g transform="translate(1070,1805)">
+<rect width="500" height="430" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H486A14 14 0 0 1 500 14V56H0Z" fill="#e9f6f6"/>
+<rect width="500" height="430" rx="14" fill="none" stroke="#1f8a8a" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#1f8a8a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">6</text>
+<text x="62" y="35" class="b dk" font-size="19">🚀 Pipelining</text>
+<rect x="331" y="16" width="149" height="24" rx="12" fill="#fff" stroke="#1f8a8a"/><text x="405.5" y="32.5" class="tag" fill="#1f8a8a">BATCH · FEWER RTTs</text>
+<text x="20" y="82" class="dk" font-size="13.5">Sends a batch of commands over one TCP connection without</text>
+<text x="20" y="100" class="dk" font-size="13.5">waiting for each reply one by one.</text>
+<g transform="translate(20,116)"><rect width="460" height="190" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<line x1="228" y1="12" x2="228" y2="178" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="114" y="22" class="c b rd" font-size="11">🐢 one by one: 3 × RTT</text>
+<line x1="40" y1="32" x2="40" y2="172" stroke="#94a3b8" stroke-width="2"/><line x1="185" y1="32" x2="185" y2="172" stroke="#94a3b8" stroke-width="2"/>
+<g stroke-width="1.6">
+<line x1="40" y1="38" x2="182" y2="56" stroke="#475569" marker-end="url(#a-sl)"/><line x1="185" y1="60" x2="43" y2="78" stroke="#2f855a" marker-end="url(#a-gr)"/>
+<line x1="40" y1="84" x2="182" y2="102" stroke="#475569" marker-end="url(#a-sl)"/><line x1="185" y1="106" x2="43" y2="124" stroke="#2f855a" marker-end="url(#a-gr)"/>
+<line x1="40" y1="130" x2="182" y2="148" stroke="#475569" marker-end="url(#a-sl)"/><line x1="185" y1="152" x2="43" y2="170" stroke="#2f855a" marker-end="url(#a-gr)"/>
+</g>
+<text x="40" y="186" class="c g" font-size="10">client</text><text x="185" y="186" class="c g" font-size="10">Redis</text>
+<text x="345" y="22" class="c b gr" font-size="11">🚀 pipelined: 1 × RTT</text>
+<line x1="262" y1="32" x2="262" y2="172" stroke="#94a3b8" stroke-width="2"/><line x1="428" y1="32" x2="428" y2="172" stroke="#94a3b8" stroke-width="2"/>
+<g stroke-width="1.6">
+<line x1="262" y1="38" x2="425" y2="56" stroke="#475569" marker-end="url(#a-sl)"/><line x1="262" y1="46" x2="425" y2="64" stroke="#475569" marker-end="url(#a-sl)"/><line x1="262" y1="54" x2="425" y2="72" stroke="#475569" marker-end="url(#a-sl)"/>
+<line x1="428" y1="78" x2="265" y2="96" stroke="#2f855a" marker-end="url(#a-gr)"/><line x1="428" y1="86" x2="265" y2="104" stroke="#2f855a" marker-end="url(#a-gr)"/><line x1="428" y1="94" x2="265" y2="112" stroke="#2f855a" marker-end="url(#a-gr)"/>
+</g>
+<text x="345" y="138" class="c b gr" font-size="11">⏱️ saves 2 × RTT</text>
+<text x="345" y="158" class="c b or" font-size="10.5">⚠️ huge batch → buffered</text>
+<text x="262" y="186" class="c g" font-size="10">client</text><text x="428" y="186" class="c g" font-size="10">Redis</text>
+</g>
+<text x="20" y="334" class="b gr" font-size="13">✅ Use for</text>
+<text x="128" y="334" class="t">Cuts round-trip overhead on high-latency</text>
+<text x="128" y="351" class="t">links (bulk loads, batch reads).</text>
+<line x1="20" y1="362" x2="480" y2="362" stroke="#e8edf3"/>
+<text x="20" y="382" class="b or" font-size="13">⚠️ Watch-outs</text>
+<text x="128" y="382" class="t">Huge batches add memory buffering pressure and</text>
+<text x="128" y="399" class="t">can delay later commands, so send in chunks.</text>
+</g>
+
+<!-- ============ QUICK PICK ============ -->
+<rect x="30" y="2285" width="1540" height="110" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="2271" width="147" height="30" rx="6" fill="#475569"/><text x="123" y="2292" class="c w">🧭 QUICK PICK</text>
+<rect x="50" y="2315" width="360" height="58" rx="10" fill="#f4f0fb"/><rect x="50" y="2315" width="6" height="58" rx="3" fill="#7c5cbf"/>
+<text x="70" y="2338" class="dk" font-size="14">🏆 Leaderboards, rate limiters</text><text x="70" y="2361" class="b" fill="#7c5cbf" font-size="14.5">→ Sorted sets</text>
+<rect x="430" y="2315" width="360" height="58" rx="10" fill="#f1f5f9"/><rect x="430" y="2315" width="6" height="58" rx="3" fill="#475569"/>
+<text x="450" y="2338" class="dk" font-size="14">👥 Unique visitors at scale</text><text x="450" y="2361" class="b" fill="#475569" font-size="14.5">→ HyperLogLog</text>
+<rect x="810" y="2315" width="360" height="58" rx="10" fill="#fdf4e8"/><rect x="810" y="2315" width="6" height="58" rx="3" fill="#b8741f"/>
+<text x="830" y="2338" class="dk" font-size="14">💾 Fast restarts + ~1 s loss window</text><text x="830" y="2361" class="b" fill="#b8741f" font-size="14.5">→ RDB + AOF everysec</text>
+<rect x="1190" y="2315" width="360" height="58" rx="10" fill="#eef3fc"/><rect x="1190" y="2315" width="6" height="58" rx="3" fill="#3b65c4"/>
+<text x="1210" y="2338" class="dk" font-size="14">📈 RAM or writes beyond one machine</text><text x="1210" y="2361" class="b" fill="#3b65c4" font-size="14.5">→ Redis Cluster</text>
+
+<text x="50" y="2433" class="g" font-size="13">✳️ Keys, IDs, offsets, scores and counts are illustrative.</text>
+<text x="800" y="2478" class="c g" font-size="17" font-style="italic">“Model the access pattern as a data structure, and let Redis do the work in RAM.”</text>
+</svg>

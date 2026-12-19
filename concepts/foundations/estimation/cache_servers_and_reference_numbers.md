@@ -31,7 +31,7 @@ $$\text{Cache Memory} \approx \text{Hot Dataset Size} \times (1 + \text{Overhead
 - **Watch-outs:** Pair cache sizing with an **eviction policy** (such as `LRU` or `LFU`), a **TTL**, and **cache-warming or stampede protection** so cold starts or hot keys do not overwhelm origin databases.
 
 <div align="center">
-  <img src="diagrams/cache_memory_80_20.svg" width="1000" />
+  <img src="diagrams/cache_memory_80_20.svg" width="1200" />
 </div>
 
 <br>
@@ -58,7 +58,7 @@ $$\text{Servers Needed} = \left\lceil \frac{\text{Peak Load}}{\text{Safe Capacit
 | **With `N+1` / AZ Buffer** | Add failover or AZ headroom (`+2` servers) | `12` servers (spread across Availability Zones) |
 
 <div align="center">
-  <img src="diagrams/number_of_servers.svg" width="1000" />
+  <img src="diagrams/number_of_servers.svg" width="1200" />
 </div>
 
 <br>
@@ -83,7 +83,7 @@ $$\text{Servers Needed} = \left\lceil \frac{\text{Peak Load}}{\text{Safe Capacit
 - **Bits vs. Bytes:** `1 Byte = 8 bits` → `100 MB/s` $\approx$ `800 Mbps` (`~0.8 Gbps`).
 
 <div align="center">
-  <img src="diagrams/powers_of_two_data_units.svg" width="1000" />
+  <img src="diagrams/powers_of_two_data_units.svg" width="1200" />
 </div>
 
 <br>
@@ -114,5 +114,5 @@ $$\text{Servers Needed} = \left\lceil \frac{\text{Peak Load}}{\text{Safe Capacit
 - **Serial hops compound:** Five sequential `50 ms` network calls add `~250 ms` → fan out independent calls in parallel and keep synchronous chains short.
 
 <div align="center">
-  <img src="diagrams/latency_numbers.svg" width="1000" />
+  <img src="diagrams/latency_numbers.svg" width="1200" />
 </div>

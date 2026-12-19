@@ -9,8 +9,10 @@
 </defs>
 <rect width="1600" height="1250" fill="#f8fafc"/>
 
-<text x="800" y="62" class="c b dk" font-size="38">⚖️ LOAD BALANCER</text>
-<text x="800" y="92" class="c g" font-size="17">A traffic director that sits in front of many servers and spreads requests across the healthy ones</text>
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">⚖️ 🚦 Load <tspan class="bl">Balancer</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">A traffic director that sits in front of many servers and spreads requests across the healthy ones</text>
 
 <g>
 <rect x="30" y="125" width="1540" height="445" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>

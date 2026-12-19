@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1480" width="1600" height="1480" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.h{font-weight:700;font-size:14px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.pu{fill:#7c5cbf}.or{fill:#b8741f}.tl{fill:#1f8a8a}.pk{fill:#b5487a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
+<defs>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="a-pu" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<marker id="a-tl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f8a8a"/></marker>
+<marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+<marker id="a-pk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5487a"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#3b65c4"/><stop offset=".5" stop-color="#b5487a"/><stop offset="1" stop-color="#475569"/></linearGradient>
+</defs>
+<rect width="1600" height="1480" fill="#f6f7fb"/>
+
+<!-- ============ HEADER ============ -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">📖 🔍 Read <tspan class="bl">Patterns</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">How application code coordinates cache lookups and database fallback on reads</text>
+
+<g transform="translate(0,-40)">
+<g transform="translate(30,160)">
+<rect width="755" height="600" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#eef3fc"/>
+<rect width="755" height="600" rx="14" fill="none" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#3b65c4"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">1</text>
+<text x="62" y="35" class="b dk" font-size="20">🧰 Cache-aside (lazy loading)</text>
+<rect x="621" y="16" width="114" height="24" rx="12" fill="#fff" stroke="#3b65c4"/><text x="678" y="32.5" class="tag" fill="#3b65c4">APP-MANAGED</text>
+<text x="20" y="82" class="dk" font-size="14">The application owns both the cache and the database.</text>
+<g transform="translate(20,96)"><rect width="715" height="270" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="16" width="120" height="34" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="110" y="38" class="c b dk" font-size="14">⚙️ App</text><line x1="110" y1="52" x2="110" y2="252" stroke="#94a3b8" stroke-dasharray="3 4"/>
+<rect x="300" y="16" width="120" height="34" rx="8" fill="#fbeef4" stroke="#b5487a" stroke-width="1.8"/><text x="360" y="38" class="c b dk" font-size="14">⚡ Cache</text><line x1="360" y1="52" x2="360" y2="252" stroke="#94a3b8" stroke-dasharray="3 4"/>
+<rect x="550" y="16" width="120" height="34" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/><text x="610" y="38" class="c b dk" font-size="14">🛢️ DB</text><line x1="610" y1="52" x2="610" y2="252" stroke="#94a3b8" stroke-dasharray="3 4"/>
+<line x1="112" y1="80" x2="357" y2="80" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/><text x="235" y="73" class="c b" fill="#3b65c4" font-size="12.5">① GET key</text>
+<line x1="358" y1="108" x2="113" y2="108" stroke="#c0504d" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a-rd)"/><text x="235" y="101" class="c b" fill="#c0504d" font-size="12.5">② MISS ✕</text>
+<line x1="112" y1="144" x2="607" y2="144" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/><text x="485" y="137" class="c b" fill="#3b65c4" font-size="12.5">③ SELECT … (read DB)</text>
+<line x1="608" y1="174" x2="113" y2="174" stroke="#475569" stroke-width="2" marker-end="url(#a-sl)"/><text x="485" y="167" class="c b" fill="#475569" font-size="12.5">④ row</text>
+<line x1="112" y1="208" x2="357" y2="208" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/><text x="235" y="201" class="c b" fill="#3b65c4" font-size="12.5">⑤ SET key + TTL</text>
+<rect x="40" y="226" width="140" height="24" rx="12" fill="#eef7f1" stroke="#2f855a" stroke-width="1.4"/><text x="110" y="242.5" class="c b gr" font-size="12">⑥ return data ✅</text>
+<text x="485" y="244" class="c gr" font-size="12">💡 on HIT: return right after ①</text>
+</g>
+<text x="20" y="392" class="b dk" font-size="13">⚙️ How it works</text>
+<text x="152" y="392" class="t">Read cache → on miss, read DB → populate cache → return data.</text>
+<line x1="20" y1="401" x2="735" y2="401" stroke="#e8edf3"/>
+<text x="20" y="419" class="b gr" font-size="13">✅ Pros</text>
+<text x="152" y="419" class="t">Simple to adopt, resilient to cache outages (DB fallback), caches only requested keys.</text>
+<line x1="20" y1="428" x2="735" y2="428" stroke="#e8edf3"/>
+<text x="20" y="446" class="b rd" font-size="13">❌ Cons</text>
+<text x="152" y="446" class="t">Cold-start misses, stale reads without invalidation, stampedes on hot keys.</text>
+<line x1="20" y1="455" x2="735" y2="455" stroke="#e8edf3"/>
+<text x="20" y="473" class="b bl" font-size="13">🎯 Best for</text>
+<text x="152" y="473" class="t">General-purpose read workloads where the app controls key shapes and TTLs.</text>
+<line x1="20" y1="482" x2="735" y2="482" stroke="#e8edf3"/>
+<text x="20" y="500" class="b or" font-size="13">⚠️ Watch-outs</text>
+<text x="152" y="500" class="t">Cache stampede (singleflight / request coalescing, locks, or probabilistic early</text>
+<text x="152" y="517" class="t">expiry), race conditions between concurrent writes and deletes.</text>
+<line x1="20" y1="526" x2="735" y2="526" stroke="#e8edf3"/>
+<text x="20" y="544" class="b pk" font-size="13">🔁 + Refresh-ahead</text>
+<text x="152" y="544" class="t">Pair on hot keys: reads near TTL expiry serve the current value and trigger an</text>
+<text x="152" y="561" class="t">async reload, without dropping the fallback path.</text>
+</g>
+<g transform="translate(815,160)">
+<rect width="755" height="600" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#e9f6f6"/>
+<rect width="755" height="600" rx="14" fill="none" stroke="#1f8a8a" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#1f8a8a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">2</text>
+<text x="62" y="35" class="b dk" font-size="20">🔌 Read-through</text>
+<rect x="605" y="16" width="130" height="24" rx="12" fill="#fff" stroke="#1f8a8a"/><text x="670" y="32.5" class="tag" fill="#1f8a8a">CACHE-MANAGED</text>
+<text x="20" y="82" class="dk" font-size="14">A cache client or proxy sits behind the application and hides database fetches.</text>
+<g transform="translate(20,96)"><rect width="715" height="270" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="16" width="120" height="34" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="110" y="38" class="c b dk" font-size="14">⚙️ App</text><line x1="110" y1="52" x2="110" y2="252" stroke="#94a3b8" stroke-dasharray="3 4"/>
+<rect x="265" y="16" width="190" height="34" rx="8" fill="#e9f6f6" stroke="#1f8a8a" stroke-width="1.8"/><text x="360" y="38" class="c b dk" font-size="14">⚡ Cache + 🔌 loader</text><line x1="360" y1="52" x2="360" y2="252" stroke="#94a3b8" stroke-dasharray="3 4"/>
+<rect x="550" y="16" width="120" height="34" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/><text x="610" y="38" class="c b dk" font-size="14">🛢️ DB</text><line x1="610" y1="52" x2="610" y2="252" stroke="#94a3b8" stroke-dasharray="3 4"/>
+<line x1="112" y1="82" x2="357" y2="82" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/><text x="235" y="75" class="c b" fill="#3b65c4" font-size="12.5">① get(key)</text>
+<line x1="362" y1="118" x2="607" y2="118" stroke="#1f8a8a" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a-tl)"/><text x="485" y="111" class="c b" fill="#1f8a8a" font-size="12.5">② on miss: loader reads DB</text>
+<line x1="608" y1="150" x2="363" y2="150" stroke="#475569" stroke-width="2" marker-end="url(#a-sl)"/><text x="485" y="143" class="c b" fill="#475569" font-size="12.5">③ row</text>
+<rect x="295" y="166" width="130" height="24" rx="12" fill="#e9f6f6" stroke="#1f8a8a" stroke-width="1.4"/><text x="360" y="182.5" class="c b tl" font-size="12">④ store entry</text>
+<line x1="358" y1="216" x2="113" y2="216" stroke="#2f855a" stroke-width="2" marker-end="url(#a-gr)"/><text x="235" y="209" class="c b" fill="#2f855a" font-size="12.5">⑤ value ✅</text>
+<text x="360" y="246" class="c g" font-size="12">🙈 the app never calls the DB on reads, only the cache</text>
+</g>
+<text x="20" y="392" class="b dk" font-size="13">⚙️ How it works</text>
+<text x="152" y="392" class="t">App reads cache → on miss, cache provider loads from DB → stores entry → returns data.</text>
+<line x1="20" y1="401" x2="735" y2="401" stroke="#e8edf3"/>
+<text x="20" y="419" class="b gr" font-size="13">✅ Pros</text>
+<text x="152" y="419" class="t">Cleaner application code and centralized loader logic.</text>
+<line x1="20" y1="428" x2="735" y2="428" stroke="#e8edf3"/>
+<text x="20" y="446" class="b rd" font-size="13">❌ Cons</text>
+<text x="152" y="446" class="t">Tighter coupling to the cache library; blind spots if another service writes</text>
+<text x="152" y="463" class="t">directly to the DB.</text>
+<line x1="20" y1="472" x2="735" y2="472" stroke="#e8edf3"/>
+<text x="20" y="490" class="b bl" font-size="13">🎯 Best for</text>
+<text x="152" y="490" class="t">Standardized entity lookups where teams want uniform loading semantics.</text>
+<line x1="20" y1="499" x2="735" y2="499" stroke="#e8edf3"/>
+<text x="20" y="517" class="b or" font-size="13">⚠️ Watch-outs</text>
+<text x="152" y="517" class="t">Loader failures turning misses into cascading timeouts, harder debugging of slow</text>
+<text x="152" y="534" class="t">DB queries.</text>
+<line x1="20" y1="543" x2="735" y2="543" stroke="#e8edf3"/>
+<text x="20" y="561" class="b pk" font-size="13">🔁 + Refresh-ahead</text>
+<text x="152" y="561" class="t">Commonly paired inside the cache provider, so hot entries refresh in the</text>
+<text x="152" y="578" class="t">background before the TTL expires.</text>
+</g>
+<g transform="translate(0,-60)">
+<rect x="30" y="860" width="1540" height="300" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="846" width="363" height="30" rx="6" fill="#c0504d"/><text x="231" y="867" class="c w">🐘 CACHE STAMPEDE — a hot key expires</text>
+<rect x="50" y="890" width="720" height="250" rx="12" fill="#fbefee" stroke="#c0504d" stroke-opacity=".5" stroke-width="1.2"/>
+<rect x="255" y="900" width="300" height="26" rx="13" fill="#fff" stroke="#b8741f" stroke-width="1.4"/><text x="405" y="918" class="c b or" font-size="12.5">🔑 hot:product:42 · ⏰ TTL just expired</text>
+<text x="180" y="956" class="c" font-size="18">👤</text><line x1="180" y1="962" x2="180" y2="978" stroke="#c0504d" stroke-width="1.8" marker-end="url(#a-rd)"/><line x1="180" y1="1010" x2="330" y2="1048" stroke="#c0504d" stroke-width="1.6" marker-end="url(#a-rd)"/>
+<text x="270" y="956" class="c" font-size="18">👤</text><line x1="270" y1="962" x2="270" y2="978" stroke="#c0504d" stroke-width="1.8" marker-end="url(#a-rd)"/><line x1="270" y1="1010" x2="360" y2="1048" stroke="#c0504d" stroke-width="1.6" marker-end="url(#a-rd)"/>
+<text x="360" y="956" class="c" font-size="18">👤</text><line x1="360" y1="962" x2="360" y2="978" stroke="#c0504d" stroke-width="1.8" marker-end="url(#a-rd)"/><line x1="360" y1="1010" x2="390" y2="1048" stroke="#c0504d" stroke-width="1.6" marker-end="url(#a-rd)"/>
+<text x="450" y="956" class="c" font-size="18">👤</text><line x1="450" y1="962" x2="450" y2="978" stroke="#c0504d" stroke-width="1.8" marker-end="url(#a-rd)"/><line x1="450" y1="1010" x2="420" y2="1048" stroke="#c0504d" stroke-width="1.6" marker-end="url(#a-rd)"/>
+<text x="540" y="956" class="c" font-size="18">👤</text><line x1="540" y1="962" x2="540" y2="978" stroke="#c0504d" stroke-width="1.8" marker-end="url(#a-rd)"/><line x1="540" y1="1010" x2="450" y2="1048" stroke="#c0504d" stroke-width="1.6" marker-end="url(#a-rd)"/>
+<text x="630" y="956" class="c" font-size="18">👤</text><line x1="630" y1="962" x2="630" y2="978" stroke="#c0504d" stroke-width="1.8" marker-end="url(#a-rd)"/><line x1="630" y1="1010" x2="480" y2="1048" stroke="#c0504d" stroke-width="1.6" marker-end="url(#a-rd)"/>
+<rect x="150" y="980" width="510" height="28" rx="7" fill="#fff" stroke="#c0504d" stroke-width="1.5"/><text x="405" y="999" class="c b rd" font-size="13">⚡ cache: MISS × 6</text>
+<rect x="300" y="1050" width="210" height="34" rx="8" fill="#fff" stroke="#475569" stroke-width="1.8"/><text x="405" y="1072" class="c b dk" font-size="13">🛢️ DB: 6 identical queries 🔥</text>
+<text x="410" y="1120" class="c b rd" font-size="13.5">❌ no coordination: every concurrent miss rebuilds the same key</text>
+<rect x="790" y="890" width="246" height="250" rx="12" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="913" y="916" class="c b" fill="#2f855a" font-size="14.5">🧵 Singleflight / coalescing</text>
+<text x="853" y="954" class="c" font-size="16">👤</text><text x="913" y="954" class="c" font-size="16">👤</text><text x="973" y="954" class="c" font-size="16">👤</text><line x1="853" y1="960" x2="900" y2="984" stroke="#2f855a" stroke-width="1.6" marker-end="url(#a-gr)"/><line x1="913" y1="960" x2="913" y2="982" stroke="#2f855a" stroke-width="1.6" marker-end="url(#a-gr)"/><line x1="973" y1="960" x2="926" y2="984" stroke="#2f855a" stroke-width="1.6" marker-end="url(#a-gr)"/><rect x="863" y="986" width="100" height="24" rx="12" fill="#fff" stroke="#2f855a" stroke-width="1.4"/><text x="913" y="1002" class="c b gr" font-size="11.5">1 loader</text><line x1="913" y1="1012" x2="913" y2="1032" stroke="#2f855a" stroke-width="1.6" marker-end="url(#a-gr)"/><text x="913" y="1052" class="c b dk" font-size="12">🛢️ DB × 1</text>
+<text x="806" y="1084" class="t">First miss loads the value;</text><text x="806" y="1101" class="t">concurrent misses wait and</text><text x="806" y="1118" class="t">share its result.</text>
+<rect x="1047" y="890" width="246" height="250" rx="12" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="1170" y="916" class="c b" fill="#3b65c4" font-size="14.5">🔒 Locks</text>
+<rect x="1067" y="944" width="206" height="30" rx="8" fill="#fff" stroke="#3b65c4" stroke-width="1.4"/><text x="1170" y="964" class="c b bl" font-size="12">🔒 holder → rebuilds from DB</text><rect x="1067" y="984" width="206" height="30" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="1.4"/><text x="1170" y="1004" class="c g" font-size="12">⏳ others → wait / retry</text><text x="1170" y="1044" class="c b dk" font-size="12">🛢️ DB × 1</text>
+<text x="1063" y="1084" class="t">Only the caller that wins the</text><text x="1063" y="1101" class="t">lock rebuilds the key; others</text><text x="1063" y="1118" class="t">wait, then re-read the cache.</text>
+<rect x="1304" y="890" width="246" height="250" rx="12" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"/><text x="1427" y="916" class="c b" fill="#7c5cbf" font-size="14.5">🎲 Probabilistic early expiry</text>
+<text x="1324" y="950" class="g" font-size="11">refresh chance over the TTL</text><rect x="1324" y="958" width="206" height="16" rx="4" fill="#e2e8f0"/><path d="M1324 974 L1450 972 Q1500 968 1530 958 L1530 974Z" fill="#7c5cbf" opacity=".75"/><line x1="1488" y1="952" x2="1488" y2="980" stroke="#2f855a" stroke-width="2"/><text x="1488" y="996" class="c b gr" font-size="11">↻ one early refresh</text><text x="1530" y="1014" class="e g" font-size="10.5">TTL end</text><text x="1324" y="1014" class="g" font-size="10.5">write</text><text x="1427" y="1046" class="c b dk" font-size="12">🛢️ DB × ~1</text>
+<text x="1320" y="1084" class="t">Each read may refresh a bit</text><text x="1320" y="1101" class="t">before TTL, with odds rising</text><text x="1320" y="1118" class="t">near expiry → no shared cliff.</text>
+</g>
+<rect x="30" y="1160" width="1540" height="230" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="1146" width="264" height="30" rx="6" fill="#475569"/><text x="182" y="1167" class="c w">⚖️ READ PATTERN TRADE-OFFS</text>
+<rect x="50" y="1190" width="1500" height="40" rx="8" fill="#475569"/>
+<text x="64" y="1215" class="w" font-size="14">Pattern</text>
+<text x="314" y="1215" class="w" font-size="14">Read latency</text>
+<text x="474" y="1215" class="w" font-size="14">Cold-start / miss impact</text>
+<text x="834" y="1215" class="w" font-size="14">Stale read risk</text>
+<text x="1194" y="1215" class="w" font-size="14">Primary complexity</text>
+<rect x="50" y="1230" width="1500" height="46" fill="#fff" stroke="#e2e8f0"/><rect x="60" y="1239" width="230" height="28" rx="14" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.4"/><text x="175" y="1258" class="c b" fill="#3b65c4" font-size="13.5">Cache-aside (lazy loading)</text>
+<text x="314" y="1258" class="t" font-size="13.5"><tspan class="b" fill="#1e293b">Fast on hit</tspan></text>
+<text x="474" y="1258" class="t" font-size="13.5"><tspan class="b" fill="#c0504d">High</tspan> (app queries DB + fills cache)</text>
+<text x="834" y="1258" class="t" font-size="13.5"><tspan class="b" fill="#b8741f">Moderate</tspan> (needs TTL or invalidation)</text>
+<text x="1194" y="1258" class="t" font-size="13.5">Stampedes, write/delete races</text>
+<rect x="50" y="1276" width="1500" height="46" fill="#f8fafc" stroke="#e2e8f0"/><rect x="60" y="1285" width="230" height="28" rx="14" fill="#e9f6f6" stroke="#1f8a8a" stroke-width="1.4"/><text x="175" y="1304" class="c b" fill="#1f8a8a" font-size="13.5">Read-through cache</text>
+<text x="314" y="1304" class="t" font-size="13.5"><tspan class="b" fill="#1e293b">Fast on hit</tspan></text>
+<text x="474" y="1304" class="t" font-size="13.5"><tspan class="b" fill="#c0504d">High</tspan> (provider loads DB + fills cache)</text>
+<text x="834" y="1304" class="t" font-size="13.5"><tspan class="b" fill="#b8741f">Moderate</tspan> (needs TTL or invalidation)</text>
+<text x="1194" y="1304" class="t" font-size="13.5">Provider coupling, loader timeouts</text>
+<rect x="50" y="1322" width="1500" height="46" fill="#fff" stroke="#e2e8f0"/><rect x="60" y="1331" width="230" height="28" rx="14" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.4" stroke-dasharray="5 3"/><text x="175" y="1350" class="c b" fill="#b8741f" font-size="13.5">🔁 Refresh-ahead (add-on)</text>
+<text x="314" y="1350" class="t" font-size="13.5"><tspan class="b" fill="#2f855a">Lowest p99</tspan></text>
+<text x="474" y="1350" class="t" font-size="13.5"><tspan class="b" fill="#2f855a">Low</tspan> on hot keys (async reload)</text>
+<text x="834" y="1350" class="t" font-size="13.5"><tspan class="b" fill="#c0504d">Higher</tspan> (serves old data during refresh)</text>
+<text x="1194" y="1350" class="t" font-size="13.5">Refresh storms, fallback handling</text>
+<text x="50" y="1430" class="g" font-size="13">✳️ Key names, query counts, the refresh-chance curve and step numbering are illustrative.</text>
+<text x="800" y="1480" class="c g" font-size="17" font-style="italic">“Choose who loads the miss: the app (cache-aside) or the cache (read-through).”</text>
+</g>
+</svg>

@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2542" width="1600" height="2542" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.h{font-weight:700;font-size:14px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.pu{fill:#7c5cbf}.or{fill:#b8741f}.tl{fill:#1f8a8a}.pk{fill:#b5487a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
+<defs>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="a-pu" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<marker id="a-tl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f8a8a"/></marker>
+<marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+<marker id="a-pk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5487a"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#3b65c4"/><stop offset=".5" stop-color="#b5487a"/><stop offset="1" stop-color="#475569"/></linearGradient>
+</defs>
+<rect width="1600" height="2542" fill="#f6f7fb"/>
+
+<!-- ============ HEADER ============ -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🗄️ ⚡ Cache <tspan class="pk">Layers</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">Caches sit at multiple points along a request path</text>
+
+<g transform="translate(0,-28)">
+<rect x="30" y="160" width="1540" height="250" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="146" width="264" height="30" rx="6" fill="#475569"/><text x="182" y="167" class="c w">🛣️ ALONG THE REQUEST PATH</text>
+<rect x="50" y="194" width="186" height="124" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><circle cx="66" cy="210" r="11" fill="#3b65c4"/><text x="66" y="214.5" class="c b" fill="#fff" font-size="12">1</text>
+<text x="143" y="232" class="c" font-size="24">🧭</text><text x="143" y="260" class="c b dk" font-size="15">Browser</text><text x="143" y="283" class="c m b" fill="#3b65c4" font-size="12.5">~0 ms</text><text x="143" y="305" class="c g" font-size="11.5">HTTP cache headers</text>
+<line x1="239" y1="256" x2="266" y2="256" stroke="#1e293b" stroke-width="2" marker-end="url(#a-dk)"/>
+<rect x="269" y="194" width="186" height="124" rx="10" fill="#e9f6f6" stroke="#1f8a8a" stroke-width="1.8"/><circle cx="285" cy="210" r="11" fill="#1f8a8a"/><text x="285" y="214.5" class="c b" fill="#fff" font-size="12">2</text>
+<text x="362" y="232" class="c" font-size="24">🌍</text><text x="362" y="260" class="c b dk" font-size="15">CDN</text><text x="362" y="283" class="c m b" fill="#1f8a8a" font-size="12.5">~5–30 ms</text><text x="362" y="305" class="c g" font-size="11.5">edge PoPs</text>
+<line x1="458" y1="256" x2="485" y2="256" stroke="#1e293b" stroke-width="2" marker-end="url(#a-dk)"/>
+<rect x="488" y="194" width="186" height="124" rx="10" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.8"/><circle cx="504" cy="210" r="11" fill="#7c5cbf"/><text x="504" y="214.5" class="c b" fill="#fff" font-size="12">3</text>
+<text x="581" y="232" class="c" font-size="24">🚪</text><text x="581" y="260" class="c b dk" font-size="15">Reverse proxy</text><text x="581" y="283" class="c m b" fill="#7c5cbf" font-size="12.5">~1–5 ms</text><text x="581" y="305" class="c g" font-size="11.5">Varnish · NGINX · Envoy</text>
+<line x1="677" y1="256" x2="704" y2="256" stroke="#1e293b" stroke-width="2" marker-end="url(#a-dk)"/>
+<rect x="707" y="194" width="186" height="124" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.8"/><circle cx="723" cy="210" r="11" fill="#b8741f"/><text x="723" y="214.5" class="c b" fill="#fff" font-size="12">4</text>
+<text x="800" y="232" class="c" font-size="24">⚙️</text><text x="800" y="260" class="c b dk" font-size="15">Application</text><text x="800" y="283" class="c m b" fill="#b8741f" font-size="12.5">sub-µs – 0.1 ms</text><text x="800" y="305" class="c g" font-size="11.5">Caffeine · Guava · map</text>
+<line x1="896" y1="256" x2="923" y2="256" stroke="#1e293b" stroke-width="2" marker-end="url(#a-dk)"/>
+<rect x="926" y="194" width="186" height="124" rx="10" fill="#fbeef4" stroke="#b5487a" stroke-width="1.8"/><circle cx="942" cy="210" r="11" fill="#b5487a"/><text x="942" y="214.5" class="c b" fill="#fff" font-size="12">5</text>
+<text x="1019" y="232" class="c" font-size="24">🧠</text><text x="1019" y="260" class="c b dk" font-size="15">Distributed</text><text x="1019" y="283" class="c m b" fill="#b5487a" font-size="12.5">~0.5–3 ms</text><text x="1019" y="305" class="c g" font-size="11.5">Redis · Memcached</text>
+<line x1="1115" y1="256" x2="1142" y2="256" stroke="#1e293b" stroke-width="2" marker-end="url(#a-dk)"/>
+<rect x="1145" y="194" width="186" height="124" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/><circle cx="1161" cy="210" r="11" fill="#475569"/><text x="1161" y="214.5" class="c b" fill="#fff" font-size="12">6</text>
+<text x="1238" y="232" class="c" font-size="24">🛢️</text><text x="1238" y="260" class="c b dk" font-size="15">DB buffer</text><text x="1238" y="283" class="c m b" fill="#475569" font-size="12.5">~0.1–1 ms</text><text x="1238" y="305" class="c g" font-size="11.5">shared buffers · InnoDB</text>
+<line x1="1334" y1="256" x2="1361" y2="256" stroke="#1e293b" stroke-width="2" marker-end="url(#a-dk)"/>
+<rect x="1364" y="194" width="186" height="124" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="1457" y="232" class="c" font-size="24">💽</text><text x="1457" y="260" class="c b dk" font-size="15">Disk</text><text x="1457" y="283" class="c m b" fill="#64748b" font-size="12.5">source of truth</text><text x="1457" y="305" class="c g" font-size="11.5">data files · WAL</text>
+<rect x="50" y="340" width="1500" height="10" rx="5" fill="url(#lg)"/>
+<text x="50" y="378" class="dk" font-size="14">👤 closer to the user → <tspan class="b">lower network latency</tspan></text>
+<text x="1550" y="378" class="dk e" font-size="14">closer to the database → <tspan class="b">fewer repeated reads, lower disk I/O</tspan> 🛢️</text>
+<g transform="translate(30,445)">
+<rect width="755" height="350" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#eef3fc"/>
+<rect width="755" height="350" rx="14" fill="none" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#3b65c4"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">1</text>
+<text x="62" y="35" class="b dk" font-size="20">🧭 Browser cache</text>
+<rect x="597" y="16" width="138" height="24" rx="12" fill="#fff" stroke="#3b65c4"/><text x="666" y="32.5" class="tag" fill="#3b65c4">CLIENT · ~0 ms</text>
+<text x="20" y="82" class="dk" font-size="14">Keeps static assets and cacheable API responses in the user’s browser, driven by HTTP headers.</text>
+<g transform="translate(20,96)"><rect width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="145" y="22" class="c b dk" font-size="12.5">🌐 check freshness, then revalidate</text>
+<text x="70" y="48" class="c b bl" font-size="12.5">🧭 Browser</text><text x="230" y="48" class="c b sl" font-size="12.5">🖥️ Server</text>
+<line x1="70" y1="56" x2="70" y2="188" stroke="#94a3b8" stroke-dasharray="3 3"/><line x1="230" y1="56" x2="230" y2="188" stroke="#94a3b8" stroke-dasharray="3 3"/>
+<rect x="14" y="64" width="112" height="22" rx="11" fill="#fff" stroke="#b8741f" stroke-width="1.4"/><text x="70" y="79" class="c b or" font-size="10.5">⏰ max-age expired</text>
+<text x="150" y="104" class="c m dk" font-size="10.5">GET + If-None-Match: "v7"</text>
+<line x1="72" y1="110" x2="227" y2="110" stroke="#3b65c4" stroke-width="1.8" marker-end="url(#a-bl)"/>
+<text x="150" y="136" class="c m b gr" font-size="11">304 Not Modified</text>
+<line x1="228" y1="142" x2="73" y2="142" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
+<rect x="10" y="158" width="120" height="22" rx="11" fill="#fff" stroke="#2f855a" stroke-width="1.4"/><text x="70" y="173" class="c b gr" font-size="10.5">♻️ reuse cached body</text>
+<text x="145" y="204" class="c g" font-size="11.5">✅ still fresh? no network call at all</text>
+<text x="145" y="224" class="c m g" font-size="10.5">Cache-Control · ETag · Last-Modified</text>
+</g>
+<text x="330" y="118" class="h dk" font-size="14">⚙️ How it works</text>
+<text x="330" y="138" class="t">Checks local freshness before making a network call.</text>
+<text x="330" y="155" class="t">Once expired, it sends a conditional request</text>
+<text x="330" y="172" class="t">(<tspan class="m">If-None-Match</tspan> / <tspan class="m">If-Modified-Since</tspan>) and</text>
+<text x="330" y="189" class="t">reuses the cached body if unchanged (<tspan class="m">304</tspan>).</text>
+<text x="330" y="216" class="h gr" font-size="14">✅ Best for</text>
+<text x="330" y="236" class="t">JS bundles, CSS, images, fonts, public immutable assets.</text>
+<text x="330" y="263" class="h rd" font-size="14">⚠️ Watch-outs</text>
+<text x="330" y="283" class="t">Stale releases after deploys, cache poisoning on</text>
+<text x="330" y="300" class="t">shared proxies, sensitive data leaks on shared devices.</text>
+</g>
+<g transform="translate(815,445)">
+<rect width="755" height="350" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#e9f6f6"/>
+<rect width="755" height="350" rx="14" fill="none" stroke="#1f8a8a" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#1f8a8a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">2</text>
+<text x="62" y="35" class="b dk" font-size="20">🌍 CDN (Content Delivery Network)</text>
+<rect x="589" y="16" width="146" height="24" rx="12" fill="#fff" stroke="#1f8a8a"/><text x="662" y="32.5" class="tag" fill="#1f8a8a">EDGE · ~5–30 ms</text>
+<text x="20" y="82" class="dk" font-size="14">Globally distributed edge servers cache static assets (sometimes dynamic responses) near users.</text>
+<g transform="translate(20,96)"><rect width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="145" y="22" class="c b dk" font-size="12.5">🌍 nearest PoP serves the hit</text>
+<text x="55" y="52" class="c" font-size="16">👤</text><text x="145" y="52" class="c" font-size="16">👤</text><text x="235" y="52" class="c" font-size="16">👤</text>
+<line x1="55" y1="56" x2="55" y2="74" stroke="#1f8a8a" stroke-width="1.8" marker-end="url(#a-tl)"/><line x1="145" y1="56" x2="145" y2="74" stroke="#1f8a8a" stroke-width="1.8" marker-end="url(#a-tl)"/><line x1="235" y1="56" x2="235" y2="74" stroke="#1f8a8a" stroke-width="1.8" marker-end="url(#a-tl)"/>
+<rect x="20" y="76" width="70" height="36" rx="7" fill="#e9f6f6" stroke="#1f8a8a" stroke-width="1.5"/><text x="55" y="91" class="c b dk" font-size="10.5">🏢 PoP US</text><text x="55" y="106" class="c b gr" font-size="10.5">HIT ✅</text>
+<rect x="110" y="76" width="70" height="36" rx="7" fill="#e9f6f6" stroke="#1f8a8a" stroke-width="1.5"/><text x="145" y="91" class="c b dk" font-size="10.5">🏢 PoP EU</text><text x="145" y="106" class="c b gr" font-size="10.5">HIT ✅</text>
+<rect x="200" y="76" width="70" height="36" rx="7" fill="#fbefee" stroke="#c0504d" stroke-width="1.5"/><text x="235" y="91" class="c b dk" font-size="10.5">🏢 PoP AP</text><text x="235" y="106" class="c b rd" font-size="10.5">MISS ✕</text>
+<line x1="55" y1="114" x2="100" y2="160" stroke="#94a3b8" stroke-dasharray="2 4"/><line x1="145" y1="114" x2="145" y2="158" stroke="#94a3b8" stroke-dasharray="2 4"/>
+<path d="M232 114 Q228 150 197 168" stroke="#c0504d" stroke-width="1.6" stroke-dasharray="5 4" fill="none" marker-end="url(#a-rd)"/>
+<text x="258" y="140" class="c rd" font-size="10">fetch +</text><text x="258" y="153" class="c rd" font-size="10">store (TTL)</text>
+<rect x="95" y="160" width="100" height="34" rx="7" fill="#fff" stroke="#475569" stroke-width="1.5"/><text x="145" y="182" class="c b dk" font-size="12">🏭 Origin</text>
+<text x="145" y="218" class="c g" font-size="11.5">📍 DNS or anycast → nearby PoP</text>
+</g>
+<text x="330" y="118" class="h dk" font-size="14">⚙️ How it works</text>
+<text x="330" y="138" class="t">DNS or anycast routes the user to a nearby point of</text>
+<text x="330" y="155" class="t">presence (PoP). A hit returns straight from the edge;</text>
+<text x="330" y="172" class="t">a miss fetches from the origin and optionally stores</text>
+<text x="330" y="189" class="t">it based on TTL and surrogate keys.</text>
+<text x="330" y="216" class="h gr" font-size="14">✅ Best for</text>
+<text x="330" y="236" class="t">Media, downloads, static frontends, regional spikes.</text>
+<text x="330" y="263" class="h rd" font-size="14">⚠️ Watch-outs</text>
+<text x="330" y="283" class="t">Purge propagation delays, origin stampedes on mass</text>
+<text x="330" y="300" class="t">invalidation, <tspan class="m">Vary</tspan> header fragmentation.</text>
+</g>
+<g transform="translate(30,820)">
+<rect width="755" height="350" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#f4f0fb"/>
+<rect width="755" height="350" rx="14" fill="none" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#7c5cbf"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">3</text>
+<text x="62" y="35" class="b dk" font-size="20">🚪 Reverse proxy cache</text>
+<rect x="573" y="16" width="162" height="24" rx="12" fill="#fff" stroke="#7c5cbf"/><text x="654" y="32.5" class="tag" fill="#7c5cbf">INGRESS · ~1–5 ms</text>
+<text x="20" y="82" class="dk" font-size="14">A cache sitting in front of application servers (for example Varnish, NGINX, or Envoy).</text>
+<g transform="translate(20,96)"><rect width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="145" y="22" class="c b dk" font-size="12.5">🚪 intercepts at the DC / VPC edge</text>
+<text x="28" y="78" class="c" font-size="15">👤</text><text x="28" y="114" class="c" font-size="15">👤</text><text x="28" y="150" class="c" font-size="15">👤</text>
+<line x1="42" y1="73" x2="98" y2="73" stroke="#7c5cbf" stroke-width="1.8" marker-end="url(#a-pu)"/><line x1="42" y1="109" x2="98" y2="109" stroke="#7c5cbf" stroke-width="1.8" marker-end="url(#a-pu)"/><line x1="42" y1="145" x2="98" y2="145" stroke="#7c5cbf" stroke-width="1.8" marker-end="url(#a-pu)"/>
+<rect x="100" y="52" width="80" height="116" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.8"/><text x="140" y="84" class="c" font-size="18">🛡️</text><text x="140" y="106" class="c b dk" font-size="12.5">Proxy</text><text x="140" y="121" class="c b dk" font-size="12.5">cache</text><text x="140" y="150" class="c b gr" font-size="10.5">HIT ✅</text>
+<rect x="220" y="60" width="62" height="26" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/><text x="251" y="77" class="c dk" font-size="11">⚙️ app</text>
+<rect x="220" y="97" width="62" height="26" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/><text x="251" y="114" class="c dk" font-size="11">⚙️ app</text>
+<rect x="220" y="134" width="62" height="26" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/><text x="251" y="151" class="c dk" font-size="11">⚙️ app</text>
+<text x="200" y="103" class="c g" font-size="10">miss</text><line x1="182" y1="110" x2="217" y2="110" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a-g)"/>
+<rect x="22" y="180" width="246" height="22" rx="11" fill="#fbefee" stroke="#c0504d" stroke-width="1.2"/><text x="145" y="195" class="c b rd" font-size="11">⚠️ auth bug: user A’s page → user B</text>
+<text x="145" y="222" class="c g" font-size="11.5">🍪 cookie noise → poor hit ratio</text>
+</g>
+<text x="330" y="118" class="h dk" font-size="14">⚙️ How it works</text>
+<text x="330" y="138" class="t">Intercepts incoming HTTP requests at the edge of the</text>
+<text x="330" y="155" class="t">data center or VPC, serves hits without touching app</text>
+<text x="330" y="172" class="t">workers, and forwards misses downstream.</text>
+<text x="330" y="199" class="h gr" font-size="14">✅ Best for</text>
+<text x="330" y="219" class="t">Read-heavy public endpoints, product catalog pages,</text>
+<text x="330" y="236" class="t">rate-limited APIs with short TTLs.</text>
+<text x="330" y="263" class="h rd" font-size="14">⚠️ Watch-outs</text>
+<text x="330" y="283" class="t">Auth-aware caching bugs (accidentally serving user A’s</text>
+<text x="330" y="300" class="t">response to user B), cookie noise ruining hit ratios.</text>
+</g>
+<g transform="translate(815,820)">
+<rect width="755" height="350" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#fdf4e8"/>
+<rect width="755" height="350" rx="14" fill="none" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#b8741f"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">4</text>
+<text x="62" y="35" class="b dk" font-size="20">⚙️ Application (in-process) cache</text>
+<rect x="525" y="16" width="210" height="24" rx="12" fill="#fff" stroke="#b8741f"/><text x="630" y="32.5" class="tag" fill="#b8741f">IN-PROCESS · &lt;0.1 ms</text>
+<text x="20" y="82" class="dk" font-size="14">Local memory inside each service instance (for example Caffeine, Guava, or an in-memory map).</text>
+<g transform="translate(20,96)"><rect width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="145" y="22" class="c b dk" font-size="12.5">⚡ local memory in each instance</text>
+<rect x="14" y="34" width="80" height="116" rx="8" fill="#fff" stroke="#b8741f" stroke-width="1.5"/><text x="54" y="52" class="c b dk" font-size="11.5">⚙️ pod</text><rect x="22" y="62" width="64" height="78" rx="6" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.2" stroke-dasharray="4 3"/><text x="54" y="78" class="c g" font-size="10.5">🧠 RAM</text><text x="54" y="100" class="c m dk" font-size="10.5">flag=on</text><text x="54" y="120" class="c m dk" font-size="10.5">cfg v12</text>
+<rect x="105" y="34" width="80" height="116" rx="8" fill="#fff" stroke="#b8741f" stroke-width="1.5"/><text x="145" y="52" class="c b dk" font-size="11.5">⚙️ pod</text><rect x="113" y="62" width="64" height="78" rx="6" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.2" stroke-dasharray="4 3"/><text x="145" y="78" class="c g" font-size="10.5">🧠 RAM</text><text x="145" y="100" class="c m dk" font-size="10.5">flag=on</text><text x="145" y="120" class="c m dk" font-size="10.5">cfg v12</text>
+<rect x="196" y="34" width="80" height="116" rx="8" fill="#fff" stroke="#b8741f" stroke-width="1.5"/><text x="236" y="52" class="c b dk" font-size="11.5">⚙️ pod</text><rect x="204" y="62" width="64" height="78" rx="6" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.2" stroke-dasharray="4 3"/><text x="236" y="78" class="c g" font-size="10.5">🧠 RAM</text><text x="236" y="100" class="c m rd b" font-size="10.5">flag=off</text><text x="236" y="120" class="c m rd b" font-size="10.5">cfg v11</text>
+<text x="145" y="172" class="c b rd" font-size="11.5">🔀 no cross-instance sharing → drift</text>
+<text x="145" y="196" class="c g" font-size="11">0 network hops · LRU / LFU / TinyLFU</text>
+<text x="145" y="218" class="c g" font-size="11">⏰ TTLs expire together → stampede</text>
+</g>
+<text x="330" y="118" class="h dk" font-size="14">⚙️ How it works</text>
+<text x="330" y="138" class="t">Reads happen in nanoseconds with zero network hops.</text>
+<text x="330" y="155" class="t">Entries expire via TTL, size eviction (LRU, LFU,</text>
+<text x="330" y="172" class="t">TinyLFU), or weak/soft references.</text>
+<text x="330" y="199" class="h gr" font-size="14">✅ Best for</text>
+<text x="330" y="219" class="t">Hot config values, feature flags, immutable reference</text>
+<text x="330" y="236" class="t">lookups, ultra-low-latency read paths.</text>
+<text x="330" y="263" class="h rd" font-size="14">⚠️ Watch-outs</text>
+<text x="330" y="283" class="t">Memory pressure and GC pauses, no cross-instance</text>
+<text x="330" y="300" class="t">sharing, stampedes across pods when TTLs expire</text>
+<text x="330" y="317" class="t">together.</text>
+</g>
+<g transform="translate(30,1195)">
+<rect width="755" height="350" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#fbeef4"/>
+<rect width="755" height="350" rx="14" fill="none" stroke="#b5487a" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#b5487a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">5</text>
+<text x="62" y="35" class="b dk" font-size="20">🧠 Distributed cache</text>
+<rect x="565" y="16" width="170" height="24" rx="12" fill="#fff" stroke="#b5487a"/><text x="650" y="32.5" class="tag" fill="#b5487a">SHARED · ~0.5–3 ms</text>
+<text x="20" y="82" class="dk" font-size="14">A shared, network-attached cache cluster used by many service instances (e.g., Redis or Memcached).</text>
+<g transform="translate(20,96)"><rect width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="145" y="22" class="c b dk" font-size="12.5">🧠 shared cluster (Redis / Memcached)</text>
+<rect x="25" y="34" width="70" height="26" rx="6" fill="#fff" stroke="#b5487a" stroke-width="1.5"/><text x="60" y="51" class="c dk" font-size="11">⚙️ svc A</text>
+<rect x="110" y="34" width="70" height="26" rx="6" fill="#fff" stroke="#b5487a" stroke-width="1.5"/><text x="145" y="51" class="c dk" font-size="11">⚙️ svc B</text>
+<rect x="195" y="34" width="70" height="26" rx="6" fill="#fff" stroke="#b5487a" stroke-width="1.5"/><text x="230" y="51" class="c dk" font-size="11">⚙️ svc C</text>
+<rect x="14" y="90" width="262" height="92" rx="8" fill="#fbeef4" stroke="#b5487a" stroke-width="1.2" stroke-dasharray="5 4"/><text x="24" y="104" class="g" font-size="10">cluster · hash(key) → slot → shard</text>
+<rect x="24" y="114" width="74" height="56" rx="7" fill="#fff" stroke="#b5487a" stroke-width="1.5"/><text x="61" y="134" class="c b dk" font-size="11">shard 1</text><text x="61" y="152" class="c m g" font-size="9.5">0–5460</text>
+<rect x="108" y="114" width="74" height="56" rx="7" fill="#fbefee" stroke="#c0504d" stroke-width="2"/><text x="145" y="134" class="c b dk" font-size="11">shard 2</text><text x="145" y="152" class="c b rd" font-size="10">🔥 hot key</text>
+<rect x="192" y="114" width="74" height="56" rx="7" fill="#fff" stroke="#b5487a" stroke-width="1.5"/><text x="229" y="134" class="c b dk" font-size="11">shard 3</text><text x="229" y="152" class="c m g" font-size="9">10923–16383</text>
+<line x1="60" y1="61" x2="61" y2="111" stroke="#b5487a" stroke-width="1.8" marker-end="url(#a-pk)"/><line x1="145" y1="61" x2="145" y2="111" stroke="#c0504d" stroke-width="1.8" marker-end="url(#a-rd)"/><line x1="230" y1="61" x2="153" y2="111" stroke="#c0504d" stroke-width="1.8" marker-end="url(#a-rd)"/>
+<text x="145" y="202" class="c g" font-size="11">🔑 consistent hashing / cluster slots</text>
+<text x="145" y="222" class="c g" font-size="11">🌐 +ms of network, higher shared hit rate</text>
+</g>
+<text x="330" y="118" class="h dk" font-size="14">⚙️ How it works</text>
+<text x="330" y="138" class="t">Keys map to shards via consistent hashing or cluster</text>
+<text x="330" y="155" class="t">slots. Services read and write over the network,</text>
+<text x="330" y="172" class="t">trading a few milliseconds of latency for a higher</text>
+<text x="330" y="189" class="t">shared hit rate.</text>
+<text x="330" y="216" class="h gr" font-size="14">✅ Best for</text>
+<text x="330" y="236" class="t">Session state, user profiles, rate-limit counters,</text>
+<text x="330" y="253" class="t">deduplicated query results.</text>
+<text x="330" y="280" class="h rd" font-size="14">⚠️ Watch-outs</text>
+<text x="330" y="300" class="t">Serialization overhead, hot keys overloading one shard,</text>
+<text x="330" y="317" class="t">network partitions, eviction storms.</text>
+</g>
+<g transform="translate(815,1195)">
+<rect width="755" height="350" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#f1f5f9"/>
+<rect width="755" height="350" rx="14" fill="none" stroke="#475569" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#475569"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">6</text>
+<text x="62" y="35" class="b dk" font-size="20">🛢️ Database buffer cache</text>
+<rect x="565" y="16" width="170" height="24" rx="12" fill="#fff" stroke="#475569"/><text x="650" y="32.5" class="tag" fill="#475569">ENGINE · ~0.1–1 ms</text>
+<text x="20" y="82" class="dk" font-size="14">Engine-managed memory (PostgreSQL shared buffers, InnoDB buffer pool) holding recent disk pages.</text>
+<g transform="translate(20,96)"><rect width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="145" y="22" class="c b dk" font-size="12.5">🛢️ engine-managed RAM page cache</text>
+<rect x="14" y="32" width="262" height="90" rx="8" fill="#fff" stroke="#475569" stroke-width="1.5"/><text x="24" y="49" class="b sl" font-size="11">🧠 buffer pool</text>
+<rect x="24" y="58" width="36" height="28" rx="4" fill="#eef7f1" stroke="#2f855a" stroke-width="1.4"/><text x="42" y="76" class="c b dk" font-size="9.5">idx</text>
+<rect x="66" y="58" width="36" height="28" rx="4" fill="#eef7f1" stroke="#2f855a" stroke-width="1.4"/><text x="84" y="76" class="c b dk" font-size="9.5">idx</text>
+<rect x="108" y="58" width="36" height="28" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4"/><text x="126" y="76" class="c b dk" font-size="9.5">tbl</text>
+<rect x="150" y="58" width="36" height="28" rx="4" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.4"/><text x="168" y="76" class="c b dk" font-size="9.5">tbl ✎</text>
+<rect x="192" y="58" width="36" height="28" rx="4" fill="#f8fafc" stroke="#c0504d" stroke-width="1.4"/><text x="210" y="76" class="c b dk" font-size="9.5">scan</text>
+<rect x="234" y="58" width="36" height="28" rx="4" fill="#f8fafc" stroke="#c0504d" stroke-width="1.4"/><text x="252" y="76" class="c b dk" font-size="9.5">scan</text>
+<text x="145" y="108" class="c g" font-size="10">green = hot index · ✎ = dirty · red = scan</text>
+<line x1="74" y1="124" x2="74" y2="158" stroke="#b8741f" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a-or)"/>
+<line x1="215" y1="160" x2="215" y2="126" stroke="#475569" stroke-width="1.8" marker-end="url(#a-sl)"/>
+<text x="145" y="140" class="c b or" font-size="10">⬇ checkpoint flush</text><text x="145" y="153" class="c b sl" font-size="10">⬆ page read</text>
+<rect x="24" y="162" width="100" height="32" rx="7" fill="#fff" stroke="#475569" stroke-width="1.5"/><text x="74" y="182" class="c b dk" font-size="11.5">📜 WAL</text>
+<rect x="160" y="162" width="110" height="32" rx="7" fill="#fff" stroke="#475569" stroke-width="1.5"/><text x="215" y="182" class="c b dk" font-size="11.5">💽 data files</text>
+<text x="145" y="218" class="c b rd" font-size="11">📚 big scans can evict hot index pages</text>
+</g>
+<text x="330" y="118" class="h dk" font-size="14">⚙️ How it works</text>
+<text x="330" y="138" class="t">Pages move from disk into RAM on read or write.</text>
+<text x="330" y="155" class="t">Dirty pages are flushed asynchronously to WAL and</text>
+<text x="330" y="172" class="t">data files via checkpoints.</text>
+<text x="330" y="199" class="h gr" font-size="14">✅ Best for</text>
+<text x="330" y="219" class="t">Index B-trees, working-set table pages, fewer disk IOPS.</text>
+<text x="330" y="246" class="h rd" font-size="14">⚠️ Watch-outs</text>
+<text x="330" y="266" class="t">Large scans evicting hot indexes, competing with the</text>
+<text x="330" y="283" class="t">OS page cache (double buffering), checkpoint I/O spikes.</text>
+</g>
+</g>
+
+<g transform="translate(0,-58)">
+<rect x="30" y="1615" width="1540" height="345" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="1601" width="201" height="30" rx="6" fill="#475569"/><text x="150" y="1622" class="c w">📊 LAYER COMPARISON</text>
+<rect x="50" y="1645" width="1500" height="40" rx="8" fill="#475569"/>
+<text x="64" y="1670.5" class="w" font-size="14">Layer</text>
+<text x="314" y="1670.5" class="w" font-size="14">Location</text>
+<text x="544" y="1670.5" class="w" font-size="14">Typical latency</text>
+<text x="844" y="1670.5" class="w" font-size="14">Scope</text>
+<text x="1094" y="1670.5" class="w" font-size="14">Main risk</text>
+<rect x="50" y="1685" width="1500" height="42" fill="#fff" stroke="#e2e8f0"/><rect x="60" y="1693" width="230" height="26" rx="13" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.4"/><text x="175" y="1710.5" class="c b" fill="#3b65c4" font-size="13.5">Browser</text>
+<text x="314" y="1711" class="t" font-size="13.5">Client device</text>
+<text x="544" y="1711" class="m dk" font-size="13">~0 ms</text>
+<text x="844" y="1711" class="t" font-size="13.5">Single user</text>
+<text x="1094" y="1711" class="t" font-size="13.5">Hard-to-invalidate stale assets</text>
+<rect x="50" y="1727" width="1500" height="42" fill="#f8fafc" stroke="#e2e8f0"/><rect x="60" y="1735" width="230" height="26" rx="13" fill="#e9f6f6" stroke="#1f8a8a" stroke-width="1.4"/><text x="175" y="1752.5" class="c b" fill="#1f8a8a" font-size="13.5">CDN</text>
+<text x="314" y="1753" class="t" font-size="13.5">Edge PoPs</text>
+<text x="544" y="1753" class="m dk" font-size="13">~5 to 30 ms</text>
+<text x="844" y="1753" class="t" font-size="13.5">Global / regional</text>
+<text x="1094" y="1753" class="t" font-size="13.5">Invalidation lag, origin bursts</text>
+<rect x="50" y="1769" width="1500" height="42" fill="#fff" stroke="#e2e8f0"/><rect x="60" y="1777" width="230" height="26" rx="13" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.4"/><text x="175" y="1794.5" class="c b" fill="#7c5cbf" font-size="13.5">Reverse proxy</text>
+<text x="314" y="1795" class="t" font-size="13.5">Ingress / VPC</text>
+<text x="544" y="1795" class="m dk" font-size="13">~1 to 5 ms</text>
+<text x="844" y="1795" class="t" font-size="13.5">Cluster / route</text>
+<text x="1094" y="1795" class="t" font-size="13.5">Auth or header cache leaks</text>
+<rect x="50" y="1811" width="1500" height="42" fill="#f8fafc" stroke="#e2e8f0"/><rect x="60" y="1819" width="230" height="26" rx="13" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.4"/><text x="175" y="1836.5" class="c b" fill="#b8741f" font-size="13.5">Application</text>
+<text x="314" y="1837" class="t" font-size="13.5">Service RAM</text>
+<text x="544" y="1837" class="m dk" font-size="13">Sub-microsecond to ~0.1 ms</text>
+<text x="844" y="1837" class="t" font-size="13.5">Single instance</text>
+<text x="1094" y="1837" class="t" font-size="13.5">Drift across instances, GC</text>
+<rect x="50" y="1853" width="1500" height="42" fill="#fff" stroke="#e2e8f0"/><rect x="60" y="1861" width="230" height="26" rx="13" fill="#fbeef4" stroke="#b5487a" stroke-width="1.4"/><text x="175" y="1878.5" class="c b" fill="#b5487a" font-size="13.5">Distributed</text>
+<text x="314" y="1879" class="t" font-size="13.5">Cache cluster</text>
+<text x="544" y="1879" class="m dk" font-size="13">~0.5 to 3 ms</text>
+<text x="844" y="1879" class="t" font-size="13.5">Multi-service</text>
+<text x="1094" y="1879" class="t" font-size="13.5">Hot keys, network failure</text>
+<rect x="50" y="1895" width="1500" height="42" fill="#f8fafc" stroke="#e2e8f0"/><rect x="60" y="1903" width="230" height="26" rx="13" fill="#f1f5f9" stroke="#475569" stroke-width="1.4"/><text x="175" y="1920.5" class="c b" fill="#475569" font-size="13.5">Database buffer</text>
+<text x="314" y="1921" class="t" font-size="13.5">DB engine RAM</text>
+<text x="544" y="1921" class="m dk" font-size="13">~0.1 to 1 ms (in-RAM)</text>
+<text x="844" y="1921" class="t" font-size="13.5">DB instance</text>
+<text x="1094" y="1921" class="t" font-size="13.5">Working-set eviction</text>
+<rect x="30" y="2000" width="1540" height="255" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="1986" width="228" height="30" rx="6" fill="#7c5cbf"/><text x="164" y="2007" class="c w">🎯 MULTI-TIER HIT RATE</text>
+<rect x="50" y="2032" width="640" height="200" rx="12" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"/>
+<text x="370" y="2064" class="c b dk" font-size="14">Rule of thumb across a multi-tier read path</text>
+<text x="370" y="2134" class="c f dk" font-size="30">Effective Hit Rate = 1 − <tspan font-size="40">∏</tspan><tspan font-size="14" dy="10">i=1..n</tspan><tspan dy="-10"> (1 − h</tspan><tspan font-size="17" dy="6">i</tspan><tspan dy="-6">)</tspan></text>
+<text x="370" y="2182" class="c f g" font-size="17">hᵢ = hit rate of layer i</text>
+<text x="370" y="2214" class="c g" font-size="12.5">each layer only sees the misses of the layer before it</text>
+<text x="740" y="2058" class="b dk" font-size="14">Example: 100 requests through 3 layers ✳️</text>
+<text x="740" y="2094" class="dk" font-size="13">incoming requests</text><rect x="990" y="2079" width="460" height="22" rx="5" fill="#94a3b8"/><text x="1460" y="2095" class="b" fill="#64748b" font-size="13">100</text>
+<text x="740" y="2130" class="dk" font-size="13">after CDN (h = 60%)</text><rect x="990" y="2115" width="184" height="22" rx="5" fill="#1f8a8a"/><text x="1184" y="2131" class="b tl" font-size="13">40 miss</text>
+<text x="740" y="2166" class="dk" font-size="13">after reverse proxy (h = 50%)</text><rect x="990" y="2151" width="92" height="22" rx="5" fill="#7c5cbf"/><text x="1092" y="2167" class="b pu" font-size="13">20 miss</text>
+<text x="740" y="2202" class="dk" font-size="13">after distributed cache (h = 70%)</text><rect x="990" y="2187" width="28" height="22" rx="5" fill="#c0504d"/><text x="1028" y="2203" class="b rd" font-size="13">6 reach the DB</text>
+<text x="740" y="2236" class="m gr" font-size="14">1 − (0.4 × 0.5 × 0.3) = 1 − 0.06 = <tspan class="b">94% effective hit rate</tspan></text>
+<rect x="30" y="2295" width="1540" height="180" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="2281" width="147" height="30" rx="6" fill="#475569"/><text x="123" y="2302" class="c w">🧭 QUICK PICK</text>
+<rect x="50" y="2325" width="487" height="58" rx="10" fill="#eef3fc"/><rect x="50" y="2325" width="6" height="58" rx="3" fill="#3b65c4"/>
+<text x="70" y="2348" class="dk" font-size="14">📦 JS, CSS, fonts, immutable assets</text><text x="70" y="2371" class="b" fill="#3b65c4" font-size="14.5">→ Browser cache</text>
+<rect x="557" y="2325" width="487" height="58" rx="10" fill="#e9f6f6"/><rect x="557" y="2325" width="6" height="58" rx="3" fill="#1f8a8a"/>
+<text x="577" y="2348" class="dk" font-size="14">🎬 Media, downloads, regional spikes</text><text x="577" y="2371" class="b" fill="#1f8a8a" font-size="14.5">→ CDN</text>
+<rect x="1064" y="2325" width="487" height="58" rx="10" fill="#f4f0fb"/><rect x="1064" y="2325" width="6" height="58" rx="3" fill="#7c5cbf"/>
+<text x="1084" y="2348" class="dk" font-size="14">📰 Read-heavy public pages, catalogs</text><text x="1084" y="2371" class="b" fill="#7c5cbf" font-size="14.5">→ Reverse proxy cache</text>
+<rect x="50" y="2397" width="487" height="58" rx="10" fill="#fdf4e8"/><rect x="50" y="2397" width="6" height="58" rx="3" fill="#b8741f"/>
+<text x="70" y="2420" class="dk" font-size="14">🚩 Hot config, feature flags, ultra-low latency</text><text x="70" y="2443" class="b" fill="#b8741f" font-size="14.5">→ Application cache</text>
+<rect x="557" y="2397" width="487" height="58" rx="10" fill="#fbeef4"/><rect x="557" y="2397" width="6" height="58" rx="3" fill="#b5487a"/>
+<text x="577" y="2420" class="dk" font-size="14">🔐 Sessions, profiles, rate-limit counters</text><text x="577" y="2443" class="b" fill="#b5487a" font-size="14.5">→ Distributed cache</text>
+<rect x="1064" y="2397" width="487" height="58" rx="10" fill="#f1f5f9"/><rect x="1064" y="2397" width="6" height="58" rx="3" fill="#475569"/>
+<text x="1084" y="2420" class="dk" font-size="14">🌳 Index B-trees, working-set pages</text><text x="1084" y="2443" class="b" fill="#475569" font-size="14.5">→ Database buffer cache</text>
+<text x="50" y="2512" class="g" font-size="13">✳️ Layer tags, PoP names, slot ranges, mini-diagram values and the 3-layer example are illustrative; the formula assumes layers miss independently.</text>
+<text x="800" y="2565" class="c g" font-size="17" font-style="italic">“Every layer is one more chance to hit, and one more place to go stale.”</text>
+</g>
+</svg>

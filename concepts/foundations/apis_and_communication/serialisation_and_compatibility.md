@@ -30,7 +30,7 @@ Covers:
 | **MessagePack** | Binary (JSON-like) | None (schemaless) | Drop-in compact binary alternative to JSON payloads |
 
 <div align="center">
-  <img src="diagrams/serialisation_formats.svg" width="1000" />
+  <img src="diagrams/serialisation_formats.svg" width="1200" />
 </div>
 
 <br>
@@ -56,5 +56,5 @@ Covers:
 - **Schema Registry and Governance:** In distributed event or ELT systems, a central schema registry checks compatibility (backward, forward, full, or transitive modes) before producers publish new schemas.
 
 <div align="center">
-  <img src="diagrams/compatibility_schema_evolution.svg" width="1000" />
+  <img src="diagrams/compatibility_schema_evolution.svg" width="1200" />
 </div>

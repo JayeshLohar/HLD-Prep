@@ -51,7 +51,7 @@ DNS (Domain Name System) translates human-readable domain names (such as `api.ex
   - **Key trade-offs:** Resolvers cache answers up to the TTL, clients may stick to one IP over keep-alive connections, and coarse health checks cannot react immediately to per-instance overload → pair with L4 or L7 load balancers behind the DNS IP.
 
 <div align="center">
-  <img src="diagrams/dns.svg" width="1000" />
+  <img src="diagrams/dns.svg" width="1200" />
 </div>
 
 <br>
@@ -70,5 +70,5 @@ DNS (Domain Name System) translates human-readable domain names (such as `api.ex
 6. **Response and Browser Rendering:** The server returns the HTTP status, headers, and payload → the browser decodes or decompresses the body, parses HTML, CSS, and JS, fetches sub-resources, and paints or renders the page.
 
 <div align="center">
-  <img src="diagrams/url_lifecycle.svg" width="1000" />
+  <img src="diagrams/url_lifecycle.svg" width="1200" />
 </div>

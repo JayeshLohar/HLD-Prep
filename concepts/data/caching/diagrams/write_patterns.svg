@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1777" width="1600" height="1777" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.h{font-weight:700;font-size:14px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.pu{fill:#7c5cbf}.or{fill:#b8741f}.tl{fill:#1f8a8a}.pk{fill:#b5487a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
+<defs>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="a-pu" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<marker id="a-tl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f8a8a"/></marker>
+<marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+<marker id="a-pk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5487a"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#3b65c4"/><stop offset=".5" stop-color="#b5487a"/><stop offset="1" stop-color="#475569"/></linearGradient>
+</defs>
+<rect width="1600" height="1777" fill="#f6f7fb"/>
+
+<!-- ============ HEADER ============ -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">✍️ 💾 Write <tspan class="or">Patterns</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">When and how updates reach the cache and the database, shaping consistency and durability</text>
+
+<g transform="translate(0,-40)">
+<g transform="translate(30,160)">
+<rect width="755" height="530" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#eef3fc"/>
+<rect width="755" height="530" rx="14" fill="none" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#3b65c4"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">1</text>
+<text x="62" y="35" class="b dk" font-size="20">🔁 Write-through</text>
+<rect x="573" y="16" width="162" height="24" rx="12" fill="#fff" stroke="#3b65c4"/><text x="654" y="32.5" class="tag" fill="#3b65c4">SYNC · CACHE + DB</text>
+<text x="20" y="82" class="dk" font-size="14">Writes update the cache synchronously; the cache writes the DB before returning success.</text>
+<g transform="translate(20,96)"><rect width="715" height="216" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<g transform="translate(57,0)">
+<rect x="20" y="40" width="100" height="50" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="70" y="70" class="c b dk" font-size="13">⚙️ App</text>
+<rect x="245" y="40" width="110" height="50" rx="8" fill="#fbeef4" stroke="#b5487a" stroke-width="1.8"/><text x="300" y="70" class="c b dk" font-size="13">⚡ Cache</text>
+<rect x="470" y="40" width="110" height="50" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/><text x="525" y="70" class="c b dk" font-size="13">🛢️ DB</text>
+<text x="300" y="22" class="c b dk" font-size="12.5">🔁 synchronous: the client waits for cache + DB</text>
+<line x1="122" y1="58" x2="242" y2="58" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/><text x="182" y="52" class="c b bl" font-size="11.5">① write</text>
+<line x1="357" y1="58" x2="467" y2="58" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/><text x="412" y="52" class="c b bl" font-size="11.5">② write + commit</text>
+<line x1="468" y1="76" x2="358" y2="76" stroke="#475569" stroke-width="2" marker-end="url(#a-sl)"/><text x="412" y="104" class="c b sl" font-size="11.5">③ ok</text>
+<line x1="243" y1="76" x2="123" y2="76" stroke="#2f855a" stroke-width="2" marker-end="url(#a-gr)"/><text x="182" y="104" class="c b gr" font-size="11.5">④ ack ✅</text>
+<text x="300" y="125" class="c b or" font-size="11">🔀 async DB variant: ack after the cache write, replicate to the DB later</text>
+<text x="20" y="146" class="b dk" font-size="12">⏱️ write latency</text>
+<rect x="130" y="132" width="60" height="20" rx="4" fill="#b5487a"/><text x="160" y="146" class="c b" fill="#fff" font-size="10.5">cache</text>
+<rect x="192" y="132" width="250" height="20" rx="4" fill="#475569"/><text x="317" y="146" class="c b" fill="#fff" font-size="10.5">DB commit</text>
+<text x="452" y="146" class="b gr" font-size="11.5">→ ack (higher latency)</text>
+<text x="20" y="180" class="b gr" font-size="12">🔥 cache stays warm and aligned with recent writes</text>
+<text x="20" y="202" class="b rd" font-size="11.5">⚠️ cache ✓ + DB ✕ (not atomic) → mismatch: pair with TTLs, version checks, CDC</text>
+</g>
+</g>
+<text x="20" y="338" class="b dk" font-size="13">⚙️ How it works</text>
+<text x="152" y="338" class="t">App writes through to cache + DB → commit → return.</text>
+<line x1="20" y1="347" x2="735" y2="347" stroke="#e8edf3"/>
+<text x="20" y="365" class="b gr" font-size="13">✅ Pros</text>
+<text x="152" y="365" class="t">Keeps the cache warm and aligned with recent writes.</text>
+<line x1="20" y1="374" x2="735" y2="374" stroke="#e8edf3"/>
+<text x="20" y="392" class="b rd" font-size="13">❌ Cons</text>
+<text x="152" y="392" class="t">Higher write latency and wasted memory on write-once data.</text>
+<line x1="20" y1="401" x2="735" y2="401" stroke="#e8edf3"/>
+<text x="20" y="419" class="b bl" font-size="13">🎯 Best for</text>
+<text x="152" y="419" class="t">Read-after-write consistency needs where write volume is moderate.</text>
+<line x1="20" y1="428" x2="735" y2="428" stroke="#e8edf3"/>
+<text x="20" y="446" class="b or" font-size="13">⚠️ Watch-outs</text>
+<text x="152" y="446" class="t">Partial failures if cache and DB updates are not atomic (pair with TTLs, version</text>
+<text x="152" y="463" class="t">checks, or CDC invalidation).</text>
+<line x1="20" y1="472" x2="735" y2="472" stroke="#e8edf3"/>
+<text x="20" y="490" class="b pk" font-size="13">🔀 + Async DB</text>
+<text x="152" y="490" class="t">Updates the cache synchronously, then replicates to the DB asynchronously: lower</text>
+<text x="152" y="507" class="t">write latency, at the cost of a durability window and rollback complexity.</text>
+</g>
+<g transform="translate(815,160)">
+<rect width="755" height="530" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#fdf4e8"/>
+<rect width="755" height="530" rx="14" fill="none" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#b8741f"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">2</text>
+<text x="62" y="35" class="b dk" font-size="20">⚡ Write-back (write-behind)</text>
+<rect x="589" y="16" width="146" height="24" rx="12" fill="#fff" stroke="#b8741f"/><text x="662" y="32.5" class="tag" fill="#b8741f">ASYNC · BATCHED</text>
+<text x="20" y="82" class="dk" font-size="14">Writes hit the cache immediately and flush to the database asynchronously in batches.</text>
+<g transform="translate(20,96)"><rect width="715" height="216" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<g transform="translate(57,0)">
+<rect x="20" y="50" width="90" height="42" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="65" y="76" class="c b dk" font-size="13">⚙️ App</text>
+<rect x="480" y="58" width="100" height="44" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/><text x="530" y="85" class="c b dk" font-size="13">🛢️ DB</text>
+<text x="300" y="22" class="c b dk" font-size="12.5">⚡ ack right after the cache write; the DB catches up later</text>
+<rect x="180" y="36" width="182" height="120" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.8"/>
+<text x="271" y="54" class="c b dk" font-size="12">⚡ Cache (dirty entries)</text>
+<text x="271" y="76" class="c m or" font-size="10.5">k1=5 ✎  k1=6 ✎  k1=7 ✎</text>
+<text x="271" y="94" class="c m or" font-size="10.5">k2=3 ✎</text>
+<text x="271" y="118" class="c b gr" font-size="10.5">coalesce → k1=7, k2=3</text>
+<text x="271" y="142" class="c b rd" font-size="10.5">💥 crash here = lost writes</text>
+<line x1="112" y1="62" x2="177" y2="62" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/><text x="145" y="56" class="c b bl" font-size="11">① write</text>
+<line x1="178" y1="82" x2="113" y2="82" stroke="#2f855a" stroke-width="2" marker-end="url(#a-gr)"/><text x="145" y="100" class="c b gr" font-size="11">② ack</text>
+<path d="M364 100 Q420 96 477 84" stroke="#b8741f" stroke-width="2" stroke-dasharray="6 4" fill="none" marker-end="url(#a-or)"/>
+<text x="420" y="78" class="c b or" font-size="11">🧵 flusher</text><text x="420" y="122" class="c b or" font-size="11">③ async batch</text>
+<text x="20" y="182" class="b dk" font-size="12">⏱️ write latency</text>
+<rect x="130" y="168" width="60" height="20" rx="4" fill="#b8741f"/><text x="160" y="182" class="c b" fill="#fff" font-size="10.5">cache</text>
+<text x="198" y="182" class="b gr" font-size="11.5">→ ack (lowest)</text>
+<rect x="300" y="168" width="200" height="20" rx="4" fill="none" stroke="#94a3b8" stroke-dasharray="4 3"/><text x="400" y="182" class="c g" font-size="10.5">DB flush happens later</text>
+<text x="20" y="206" class="b gr" font-size="12">📥 absorbs bursts · coalesces repeated updates to the same key</text>
+</g>
+</g>
+<text x="20" y="338" class="b dk" font-size="13">⚙️ How it works</text>
+<text x="152" y="338" class="t">App writes cache → ack → background worker flushes dirty entries to DB.</text>
+<line x1="20" y1="347" x2="735" y2="347" stroke="#e8edf3"/>
+<text x="20" y="365" class="b gr" font-size="13">✅ Pros</text>
+<text x="152" y="365" class="t">Very low write latency, absorbs traffic bursts, coalesces repeated updates to the</text>
+<text x="152" y="382" class="t">same key.</text>
+<line x1="20" y1="391" x2="735" y2="391" stroke="#e8edf3"/>
+<text x="20" y="409" class="b rd" font-size="13">💥 Failure modes</text>
+<text x="152" y="409" class="t">Data loss if the cache node crashes before flushing, replication lag causing stale</text>
+<text x="152" y="426" class="t">DB reads, queue backlog under sustained writes.</text>
+<line x1="20" y1="435" x2="735" y2="435" stroke="#e8edf3"/>
+<text x="20" y="453" class="b bl" font-size="13">🎯 Best for</text>
+<text x="152" y="453" class="t">High-churn counters, telemetry buffers, or mutable state where brief loss is OK.</text>
+<line x1="20" y1="462" x2="735" y2="462" stroke="#e8edf3"/>
+<text x="20" y="480" class="b or" font-size="13">⚠️ Watch-outs</text>
+<text x="152" y="480" class="t">Durability requirements, idempotent flush retries, backpressure when the DB lags.</text>
+</g>
+<g transform="translate(30,715)">
+<rect width="755" height="512" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#eef7f1"/>
+<rect width="755" height="512" rx="14" fill="none" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#2f855a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">3</text>
+<text x="62" y="35" class="b dk" font-size="20">↪️ Write-around</text>
+<rect x="549" y="16" width="186" height="24" rx="12" fill="#fff" stroke="#2f855a"/><text x="642" y="32.5" class="tag" fill="#2f855a">DB-FIRST · LAZY FILL</text>
+<text x="20" y="82" class="dk" font-size="14">Writes bypass the cache and go straight to the DB; the cache only fills on later reads.</text>
+<g transform="translate(20,96)"><rect width="715" height="216" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<g transform="translate(57,0)">
+<rect x="20" y="90" width="100" height="50" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="70" y="120" class="c b dk" font-size="13">⚙️ App</text>
+<rect x="300" y="150" width="130" height="50" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/><text x="365" y="180" class="c b dk" font-size="13">🛢️ DB</text>
+<text x="300" y="22" class="c b dk" font-size="12.5">↪️ writes skip the cache; reads fill it later</text>
+<rect x="300" y="32" width="130" height="50" rx="8" fill="#fbeef4" stroke="#b5487a" stroke-width="1.8"/><text x="365" y="52" class="c b dk" font-size="13">⚡ Cache</text><text x="365" y="72" class="c b rd" font-size="10.5">② next read: MISS</text>
+<line x1="122" y1="128" x2="297" y2="170" stroke="#2f855a" stroke-width="2.2" marker-end="url(#a-gr)"/><text x="200" y="176" class="c b gr" font-size="11.5">① write (bypass cache)</text>
+<line x1="122" y1="102" x2="297" y2="64" stroke="#c0504d" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a-rd)"/><text x="196" y="72" class="c b rd" font-size="11">🗑️ DEL key if cached</text>
+<line x1="380" y1="148" x2="380" y2="85" stroke="#2f855a" stroke-width="2" marker-end="url(#a-gr)"/><text x="390" y="112" class="b gr" font-size="11">③ fill on</text><text x="390" y="126" class="b gr" font-size="11">next read</text>
+<text x="458" y="46" class="b gr" font-size="11.5">🧹 cache holds only</text><text x="458" y="62" class="b gr" font-size="11.5">data that gets read</text>
+<text x="458" y="172" class="b or" font-size="11.5">🐢 1st read after a</text><text x="458" y="188" class="b or" font-size="11.5">write pays a miss</text>
+</g>
+</g>
+<text x="20" y="338" class="b dk" font-size="13">⚙️ How it works</text>
+<text x="152" y="338" class="t">App writes DB → later read misses cache → loads from DB into cache.</text>
+<line x1="20" y1="347" x2="735" y2="347" stroke="#e8edf3"/>
+<text x="20" y="365" class="b gr" font-size="13">✅ Pros</text>
+<text x="152" y="365" class="t">Avoids polluting cache memory with rarely read writes.</text>
+<line x1="20" y1="374" x2="735" y2="374" stroke="#e8edf3"/>
+<text x="20" y="392" class="b bl" font-size="13">🎯 Best for</text>
+<text x="152" y="392" class="t">Append-heavy logs, audit trails, large blobs, or cold historical records.</text>
+<line x1="20" y1="401" x2="735" y2="401" stroke="#e8edf3"/>
+<text x="20" y="419" class="b or" font-size="13">⚠️ Watch-outs</text>
+<text x="152" y="419" class="t">First reads after a write pay miss latency; if stale entries already exist in the</text>
+<text x="152" y="436" class="t">cache, you must still invalidate or delete them on write.</text>
+<line x1="20" y1="445" x2="735" y2="445" stroke="#e8edf3"/>
+<text x="20" y="463" class="b pk" font-size="13">🗑️ + Invalidation</text>
+<text x="152" y="463" class="t">Evicts any existing cache key on updates, so old entries cannot serve stale data</text>
+<text x="152" y="480" class="t">before the next read reloads.</text>
+</g>
+<g transform="translate(815,715)">
+<rect width="755" height="512" rx="14" fill="#fff"/>
+<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#f4f0fb"/>
+<rect width="755" height="512" rx="14" fill="none" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="34" cy="28" r="17" fill="#7c5cbf"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">4</text>
+<text x="62" y="35" class="b dk" font-size="20">🗑️ Write-invalidate (cache-aside writes)</text>
+<rect x="541" y="16" width="194" height="24" rx="12" fill="#fff" stroke="#7c5cbf"/><text x="638" y="32.5" class="tag" fill="#7c5cbf">DB-FIRST · DELETE KEY</text>
+<text x="20" y="82" class="dk" font-size="14">Writes go to the DB first; the app deletes the stale cache entry instead of updating it.</text>
+<g transform="translate(20,96)"><rect width="715" height="216" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<g transform="translate(57,0)">
+<rect x="20" y="90" width="100" height="50" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="70" y="120" class="c b dk" font-size="13">⚙️ App</text>
+<rect x="300" y="150" width="130" height="50" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/><text x="365" y="180" class="c b dk" font-size="13">🛢️ DB</text>
+<text x="300" y="22" class="c b dk" font-size="12.5">🗑️ update the DB, then delete (don’t update) the cache key</text>
+<rect x="300" y="32" width="130" height="50" rx="8" fill="#fbeef4" stroke="#b5487a" stroke-width="1.8"/><text x="365" y="52" class="c b dk" font-size="13">⚡ Cache</text><text x="365" y="72" class="c b rd" font-size="10.5">③ next read: MISS</text>
+<line x1="122" y1="128" x2="297" y2="170" stroke="#3b65c4" stroke-width="2.2" marker-end="url(#a-bl)"/><text x="200" y="176" class="c b bl" font-size="11.5">① write DB</text>
+<line x1="122" y1="102" x2="297" y2="64" stroke="#c0504d" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a-rd)"/><text x="196" y="72" class="c b rd" font-size="11">② DEL key</text>
+<line x1="380" y1="148" x2="380" y2="85" stroke="#2f855a" stroke-width="2" marker-end="url(#a-gr)"/><text x="390" y="112" class="b gr" font-size="11">④ reload</text><text x="390" y="126" class="b gr" font-size="11">fresh data</text>
+<text x="458" y="46" class="b gr" font-size="11.5">🧹 never writes values</text><text x="458" y="62" class="b gr" font-size="11.5">that may not be read</text>
+<text x="458" y="172" class="b or" font-size="11.5">🐢 one extra miss</text><text x="458" y="188" class="b or" font-size="11.5">after each write</text>
+<text x="20" y="194" class="b rd" font-size="11">⚠️ failed DEL → stale until TTL</text><text x="20" y="209" class="b rd" font-size="11">⚠️ concurrent writers → double-delete races</text>
+</g>
+</g>
+<text x="20" y="338" class="b dk" font-size="13">⚙️ How it works</text>
+<text x="152" y="338" class="t">App writes DB → delete cache key → next read misses and reloads fresh data.</text>
+<line x1="20" y1="347" x2="735" y2="347" stroke="#e8edf3"/>
+<text x="20" y="365" class="b gr" font-size="13">✅ Pros</text>
+<text x="152" y="365" class="t">Avoids writing values that may never be read again; prevents race-condition</text>
+<text x="152" y="382" class="t">overwrites from stale writers.</text>
+<line x1="20" y1="391" x2="735" y2="391" stroke="#e8edf3"/>
+<text x="20" y="409" class="b rd" font-size="13">❌ Cons</text>
+<text x="152" y="409" class="t">An extra miss after writes.</text>
+<line x1="20" y1="418" x2="735" y2="418" stroke="#e8edf3"/>
+<text x="20" y="436" class="b bl" font-size="13">🎯 Best for</text>
+<text x="152" y="436" class="t">Most cache-aside systems where reads are bursty or multi-field objects are</text>
+<text x="152" y="453" class="t">expensive to rebuild.</text>
+<line x1="20" y1="462" x2="735" y2="462" stroke="#e8edf3"/>
+<text x="20" y="480" class="b or" font-size="13">⚠️ Watch-outs</text>
+<text x="152" y="480" class="t">Double-delete timing races under concurrent writes, failed cache deletes leaving</text>
+<text x="152" y="497" class="t">stale entries until TTL expiry.</text>
+</g>
+</g>
+<g transform="translate(0,-60)">
+<rect x="30" y="1287" width="1540" height="260" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="1273" width="273" height="30" rx="6" fill="#475569"/><text x="186" y="1294" class="c w">⚖️ WRITE PATTERN TRADE-OFFS</text>
+<rect x="50" y="1317" width="1500" height="40" rx="8" fill="#475569"/>
+<text x="64" y="1342.5" class="w" font-size="14">Pattern</text>
+<text x="324" y="1342.5" class="w" font-size="14">Write latency</text>
+<text x="684" y="1342.5" class="w" font-size="14">Read-after-write freshness</text>
+<text x="954" y="1342.5" class="w" font-size="14">Data loss risk</text>
+<text x="1234" y="1342.5" class="w" font-size="14">Primary complexity</text>
+<rect x="50" y="1357" width="1500" height="42" fill="#fff" stroke="#e2e8f0"/><rect x="60" y="1365" width="240" height="26" rx="13" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.4"/><text x="180" y="1382.5" class="c b" fill="#3b65c4" font-size="13.5">Write-through</text>
+<text x="324" y="1383" class="t" font-size="13.5">Higher (sync two-way, lower with async DB)</text>
+<text x="684" y="1383" class="t" font-size="13.5">High (if coordinated)</text>
+<text x="954" y="1383" class="t" font-size="13.5">Low (moderate with async DB)</text>
+<text x="1234" y="1383" class="t" font-size="13.5">Partial write recovery, rollbacks</text>
+<rect x="50" y="1399" width="1500" height="42" fill="#f8fafc" stroke="#e2e8f0"/><rect x="60" y="1407" width="240" height="26" rx="13" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.4"/><text x="180" y="1424.5" class="c b" fill="#b8741f" font-size="13.5">Write-back</text>
+<text x="324" y="1425" class="t" font-size="13.5">Lowest (async)</text>
+<text x="684" y="1425" class="t" font-size="13.5">High on same cache</text>
+<text x="954" y="1425" class="t" font-size="13.5">Higher before flush</text>
+<text x="1234" y="1425" class="t" font-size="13.5">Crash recovery, backpressure</text>
+<rect x="50" y="1441" width="1500" height="42" fill="#fff" stroke="#e2e8f0"/><rect x="60" y="1449" width="240" height="26" rx="13" fill="#eef7f1" stroke="#2f855a" stroke-width="1.4"/><text x="180" y="1466.5" class="c b" fill="#2f855a" font-size="13.5">Write-around</text>
+<text x="324" y="1467" class="t" font-size="13.5">DB-bound</text>
+<text x="684" y="1467" class="t" font-size="13.5">Low unless invalidated</text>
+<text x="954" y="1467" class="t" font-size="13.5">Low (DB is source)</text>
+<text x="1234" y="1467" class="t" font-size="13.5">Stale key eviction</text>
+<rect x="50" y="1483" width="1500" height="42" fill="#f8fafc" stroke="#e2e8f0"/><rect x="60" y="1491" width="240" height="26" rx="13" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.4"/><text x="180" y="1508.5" class="c b" fill="#7c5cbf" font-size="13.5">Write-invalidate</text>
+<text x="324" y="1509" class="t" font-size="13.5">DB-bound + delete</text>
+<text x="684" y="1509" class="t" font-size="13.5">Reloads on next read</text>
+<text x="954" y="1509" class="t" font-size="13.5">Low (DB is source)</text>
+<text x="1234" y="1509" class="t" font-size="13.5">Delete races, failed evictions</text>
+<rect x="30" y="1587" width="1540" height="110" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="1573" width="147" height="30" rx="6" fill="#475569"/><text x="123" y="1594" class="c w">🧭 QUICK PICK</text>
+<rect x="50" y="1617" width="360" height="58" rx="10" fill="#eef3fc"/><rect x="50" y="1617" width="6" height="58" rx="3" fill="#3b65c4"/>
+<text x="70" y="1640" class="dk" font-size="14">🔄 Read-after-write, moderate writes</text><text x="70" y="1663" class="b" fill="#3b65c4" font-size="14.5">→ Write-through</text>
+<rect x="430" y="1617" width="360" height="58" rx="10" fill="#fdf4e8"/><rect x="430" y="1617" width="6" height="58" rx="3" fill="#b8741f"/>
+<text x="450" y="1640" class="dk" font-size="14">📈 Counters, telemetry, brief loss OK</text><text x="450" y="1663" class="b" fill="#b8741f" font-size="14.5">→ Write-back</text>
+<rect x="810" y="1617" width="360" height="58" rx="10" fill="#eef7f1"/><rect x="810" y="1617" width="6" height="58" rx="3" fill="#2f855a"/>
+<text x="830" y="1640" class="dk" font-size="14">📜 Logs, audit trails, cold blobs</text><text x="830" y="1663" class="b" fill="#2f855a" font-size="14.5">→ Write-around</text>
+<rect x="1190" y="1617" width="360" height="58" rx="10" fill="#f4f0fb"/><rect x="1190" y="1617" width="6" height="58" rx="3" fill="#7c5cbf"/>
+<text x="1210" y="1640" class="dk" font-size="14">🧩 Most cache-aside systems</text><text x="1210" y="1663" class="b" fill="#7c5cbf" font-size="14.5">→ Write-invalidate</text>
+<text x="50" y="1741" class="g" font-size="13">✳️ Key names, step numbering and latency bar lengths are illustrative.</text>
+<text x="800" y="1793" class="c g" font-size="17" font-style="italic">“Pick the write path by what you can least afford to lose: latency, freshness, or data.”</text>
+</g>
+</svg>

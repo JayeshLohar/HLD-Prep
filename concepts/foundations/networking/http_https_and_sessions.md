@@ -32,7 +32,7 @@ Covers:
 - **Content and auth:** `Content-Type`, `Accept`, `Authorization`, `Cookie` and `Set-Cookie`.
 
 <div align="center">
-  <img src="diagrams/http_basics.svg" width="1000" />
+  <img src="diagrams/http_basics.svg" width="1200" />
 </div>
 
 <br>
@@ -54,7 +54,7 @@ Covers:
 - **Rule of thumb:** `HTTP/2` reduces TCP connections and header overhead across browsers, CDNs, and API gateways or services, but shares one TCP stream. Lossy mobile or edge networks benefit from `HTTP/3` (`QUIC`), which also speeds up connection setup (`0-RTT` resumption on known origins).
 
 <div align="center">
-  <img src="diagrams/http_version.svg" width="1000" />
+  <img src="diagrams/http_version.svg" width="1200" />
 </div>
 
 <br>
@@ -81,7 +81,7 @@ Covers:
 - **Key trade-offs:** Offloads expensive crypto and handshake CPU from app servers and lets L7 proxies inspect headers and paths, but requires clear trust boundaries inside the network and careful handling of client IP and scheme headers (`X-Forwarded-Proto`, `X-Forwarded-For`).
 
 <div align="center">
-  <img src="diagrams/https_tls.svg" width="1000" />
+  <img src="diagrams/https_tls.svg" width="1200" />
 </div>
 
 <br>
@@ -116,5 +116,5 @@ Cookies are small key-value pieces of data stored by the browser and sent automa
 - **Response headers:** `Access-Control-Allow-Origin` (avoid `*` when `Access-Control-Allow-Credentials: true`), `Access-Control-Allow-Methods`, `Access-Control-Allow-Headers`, and `Access-Control-Max-Age` (caches preflight responses to cut extra round trips).
 
 <div align="center">
-  <img src="diagrams/cookies_sessions_cors.svg" width="1000" />
+  <img src="diagrams/cookies_sessions_cors.svg" width="1200" />
 </div>

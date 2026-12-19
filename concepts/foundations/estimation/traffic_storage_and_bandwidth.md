@@ -37,7 +37,7 @@ $$\text{Peak QPS} = \text{Average QPS} \times \text{Peak Multiplier}$$
 - **Watch-out:** State assumptions openly (`86,400 s/day` vs. `10^5 s/day` and peak factor `3x`) and round cleanly so arithmetic stays fast and error-free.
 
 <div align="center">
-  <img src="diagrams/dau_mau_qps.svg" width="1000" />
+  <img src="diagrams/dau_mau_qps.svg" width="1200" />
 </div>
 
 <br>
@@ -69,7 +69,7 @@ $$\text{Storage / Year} = \text{Raw Storage / Day} \times 365 \times \text{Repli
 | **5-Year Raw + `RF=3`** | `Replicated / Year * 5` | `~10.95 TB` (before index and compaction overhead) |
 
 <div align="center">
-  <img src="diagrams/storage_estimation.svg" width="1000" />
+  <img src="diagrams/storage_estimation.svg" width="1200" />
 </div>
 
 <br>
@@ -105,5 +105,5 @@ $$\text{Bandwidth (bps)} = \text{Throughput (Bytes/s)} \times 8$$
 - **Watch-outs:** Separate **origin bandwidth** (cache misses and dynamic APIs) from **CDN or edge bandwidth**, and verify peak egress against NIC, NAT gateway, or load balancer limits.
 
 <div align="center">
-  <img src="diagrams/bandwidth_ingress_egress.svg" width="1000" />
+  <img src="diagrams/bandwidth_ingress_egress.svg" width="1200" />
 </div>

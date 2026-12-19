@@ -30,7 +30,7 @@ Covers:
 - **Rule of thumb:** Separate *being reachable* (availability) from *not losing data* (durability) and *surviving failures without dropping user requests* (fault tolerance).
 
 <div align="center">
-  <img src="diagrams/availability_reliability_durability.svg" width="1000" />
+  <img src="diagrams/availability_reliability_durability.svg" width="1200" />
 </div>
 
 <br>
@@ -71,7 +71,7 @@ $$A_{\text{parallel}} = 1 - (1 - A_1)(1 - A_2)\dots(1 - A_n)$$
   - **Watch-outs:** Watch for **correlated failures** (shared power, same AZ, bad deploy, or shared DB) → breaks the independence assumption.
 
 <div align="center">
-  <img src="diagrams/nines_of_availability.svg" width="1000" />
+  <img src="diagrams/nines_of_availability.svg" width="1200" />
 </div>
 
 <br>
@@ -101,7 +101,7 @@ $$\text{Error Budget} = 1 - \text{SLO}$$
   - Nearly or fully exhausted budget → freeze risky launches and prioritize reliability fixes, observability, and toil reduction.
 
 <div align="center">
-  <img src="diagrams/sla_slo_sli_error_budgets.svg" width="1000" />
+  <img src="diagrams/sla_slo_sli_error_budgets.svg" width="1200" />
 </div>
 
 <br>
@@ -131,5 +131,5 @@ Redundancy duplicates critical components or paths so a backup can take over whe
 - **Watch-out:** Redundancy alone does not guarantee high availability → you also need **automated health checks, fast failover, isolation from shared or correlated faults, and load testing** to verify failover does not overload surviving nodes.
 
 <div align="center">
-  <img src="diagrams/spof_redundancy.svg" width="1000" />
+  <img src="diagrams/spof_redundancy.svg" width="1200" />
 </div>

@@ -67,7 +67,7 @@ Short-lived, cryptographically signed URLs or cookies used to gate access to pro
 - **Watch-outs:** Clock drift can break valid links, long expirations leak access, and users can still forward URLs unless tied to cookies or IP/device checks.
 
 <div align="center">
-  <img src="diagrams/cdn.svg" width="1000" />
+  <img src="diagrams/cdn.svg" width="1200" />
 </div>
 
 <br>
@@ -83,5 +83,5 @@ Running small pieces of app logic, routing, auth checks, A/B tests, header or pa
 - **Watch-outs:** Tight CPU, memory, and timeout caps can trip up heavy code, trips back to central databases wipe out speed gains, and debugging across many locations is harder.
 
 <div align="center">
-  <img src="diagrams/edge_computing.svg" width="1000" />
+  <img src="diagrams/edge_computing.svg" width="1200" />
 </div>

@@ -37,7 +37,7 @@ The practical protocol suite behind the modern internet → maps onto the 7-laye
 - **Rule of thumb:** Separate **L4** from **L7** clearly → L4 routes TCP or UDP connections and packets fast without inspecting payloads, while L7 terminates or parses HTTP or gRPC to route by URL path, headers, cookies, or JWT claims.
 
 <div align="center">
-  <img src="diagrams/osi_tcpip.svg" width="1000" />
+  <img src="diagrams/osi_tcpip.svg" width="1200" />
 </div>
 
 <br>
@@ -70,7 +70,7 @@ Maps one or more IP addresses to another → commonly translates private source 
 - **Key trade-offs:** Saves public IPv4 addresses and hides internal topology, but adds stateful translation state, potential port or connection limits on NAT gateways, and friction for direct inbound connections.
 
 <div align="center">
-  <img src="diagrams/ip_addressing.svg" width="1000" />
+  <img src="diagrams/ip_addressing.svg" width="1200" />
 </div>
 
 <br>
@@ -92,7 +92,7 @@ An isolated virtual network in a cloud provider where you define your own IP add
 - **Security and traffic control:** Security groups (stateful instance or ENI-level rules) and network ACLs (stateless subnet-level rules) isolate tiers (public ingress → private app tier → isolated data tier).
 
 <div align="center">
-  <img src="diagrams/public_private_vpc.svg" width="1000" />
+  <img src="diagrams/public_private_vpc.svg" width="1200" />
 </div>
 
 <br>
@@ -113,5 +113,5 @@ An isolated virtual network in a cloud provider where you define your own IP add
 - **Rule of thumb:** Use **Anycast** when clients should automatically hit the nearest edge or POP for lower latency and automatic failover via routing, and **Unicast** for standard client-server traffic.
 
 <div align="center">
-  <img src="diagrams/cast_types.svg" width="1000" />
+  <img src="diagrams/cast_types.svg" width="1200" />
 </div>

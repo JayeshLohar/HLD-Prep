@@ -1,0 +1,382 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2260" width="1600" height="2260" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.h{font-weight:700;font-size:14px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.pu{fill:#7c5cbf}.or{fill:#b8741f}.tl{fill:#1f8a8a}.pk{fill:#b5487a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
+<defs>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="a-pu" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<marker id="a-tl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f8a8a"/></marker>
+<marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+<marker id="a-pk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5487a"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#3b65c4"/><stop offset=".5" stop-color="#b5487a"/><stop offset="1" stop-color="#475569"/></linearGradient>
+</defs>
+<rect width="1600" height="2260" fill="#f6f7fb"/>
+
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🛠️ 🧠 Redis Ops, Internals &amp; <tspan class="bl">Design Recipes</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">The day-to-day guardrails that keep Redis healthy in production</text>
+<text x="30" y="124" class="sl" font-size="14">💾 stay inside RAM limits  ·  🐢 avoid sudden latency spikes  ·  🔒 handle locks safely  ·  🛡️ lock down access  ·  🍳 reuse proven patterns</text>
+
+<!-- ============ MEMORY & EVICTION ============ -->
+<rect x="30" y="170" width="1540" height="330" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="156" width="340" height="30" rx="6" fill="#475569"/><text x="220" y="177" class="c w">💾 MEMORY MANAGEMENT &amp; EVICTION</text>
+
+<!-- A1 eviction scopes -->
+<g transform="translate(50,195)">
+<rect width="490" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#eef3fc"/>
+<rect width="490" height="290" rx="10" fill="none" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🧮 Eviction scopes</text>
+<rect x="321" y="9" width="153" height="22" rx="11" fill="#fff" stroke="#3b65c4"/><text x="397.5" y="24.5" class="tag" fill="#3b65c4">MAXMEMORY-POLICY</text>
+<rect x="16" y="50" width="458" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="245" y="69" class="c b dk" font-size="12">At <tspan class="m">maxmemory</tspan>: scope = which keys · policy = how to pick</text>
+<rect x="28" y="80" width="118" height="26" rx="13" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.4"/><text x="87" y="97.5" class="c m b rd" font-size="11.5">noeviction</text>
+<line x1="150" y1="93" x2="182" y2="93" stroke="#c0504d" stroke-width="1.8" marker-end="url(#a-rd)"/><text x="190" y="97.5" class="b rd" font-size="11.5">❌ write fails (OOM error); reads still work</text>
+<rect x="28" y="118" width="118" height="26" rx="13" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.4"/><text x="87" y="135.5" class="c m b or" font-size="11.5">volatile-*</text>
+<line x1="150" y1="131" x2="182" y2="131" stroke="#b8741f" stroke-width="1.8" marker-end="url(#a-or)"/><text x="190" y="135.5" class="b or" font-size="11.5">🗑️ evict only keys with a TTL ⏱ · no-TTL kept 🔒</text>
+<rect x="28" y="156" width="118" height="26" rx="13" fill="#eef7f1" stroke="#2f855a" stroke-width="1.4"/><text x="87" y="173.5" class="c m b gr" font-size="11.5">allkeys-*</text>
+<line x1="150" y1="169" x2="182" y2="169" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/><text x="190" y="173.5" class="b gr" font-size="11.5">🗑️ evict any key → best for pure cache data</text>
+<text x="245" y="198" class="c m g" font-size="10.5">policy suffixes: -lru · -lfu · -random · volatile-ttl</text>
+<text x="16" y="228" class="t" font-size="12.5">At the cap Redis decides which keys may go (scope) and how</text>
+<text x="16" y="248" class="t" font-size="12.5">to choose them (policy): noeviction rejects writes, volatile-*</text>
+<text x="16" y="268" class="t" font-size="12.5">drops only TTL keys, allkeys-* drops any key.</text>
+</g>
+
+<!-- A2 approximated LRU/LFU -->
+<g transform="translate(555,195)">
+<rect width="490" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#e9f6f6"/>
+<rect width="490" height="290" rx="10" fill="none" stroke="#1f8a8a" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🎲 Approximated LRU / LFU</text>
+<rect x="304" y="9" width="170" height="22" rx="11" fill="#fff" stroke="#1f8a8a"/><text x="389" y="24.5" class="tag" fill="#1f8a8a">SAMPLED, NOT EXACT</text>
+<rect x="16" y="50" width="458" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<g fill="#cbd5e1">
+<circle cx="34" cy="74" r="4"/><circle cx="70" cy="74" r="4"/><circle cx="88" cy="74" r="4"/><circle cx="106" cy="74" r="4"/><circle cx="124" cy="74" r="4"/><circle cx="142" cy="74" r="4"/><circle cx="160" cy="74" r="4"/>
+<circle cx="34" cy="92" r="4"/><circle cx="52" cy="92" r="4"/><circle cx="70" cy="92" r="4"/><circle cx="88" cy="92" r="4"/><circle cx="124" cy="92" r="4"/><circle cx="142" cy="92" r="4"/><circle cx="160" cy="92" r="4"/>
+<circle cx="34" cy="110" r="4"/><circle cx="52" cy="110" r="4"/><circle cx="70" cy="110" r="4"/><circle cx="88" cy="110" r="4"/><circle cx="106" cy="110" r="4"/><circle cx="124" cy="110" r="4"/><circle cx="160" cy="110" r="4"/>
+<circle cx="34" cy="128" r="4"/><circle cx="52" cy="128" r="4"/><circle cx="88" cy="128" r="4"/><circle cx="106" cy="128" r="4"/><circle cx="124" cy="128" r="4"/><circle cx="142" cy="128" r="4"/><circle cx="160" cy="128" r="4"/>
+<circle cx="34" cy="146" r="4"/><circle cx="52" cy="146" r="4"/><circle cx="70" cy="146" r="4"/><circle cx="88" cy="146" r="4"/><circle cx="106" cy="146" r="4"/><circle cx="142" cy="146" r="4"/><circle cx="160" cy="146" r="4"/>
+</g>
+<g stroke="#1f8a8a" stroke-width="2" fill="#e9f6f6"><circle cx="52" cy="74" r="6.5"/><circle cx="106" cy="92" r="6.5"/><circle cx="70" cy="128" r="6.5"/><circle cx="124" cy="146" r="6.5"/></g>
+<circle cx="142" cy="110" r="6.5" fill="#fdf0f0" stroke="#c0504d" stroke-width="2"/>
+<text x="97" y="174" class="c g" font-size="10.5">keyspace · 5 random samples</text>
+<line x1="174" y1="110" x2="204" y2="110" stroke="#1f8a8a" stroke-width="1.8" marker-end="url(#a-tl)"/>
+<text x="212" y="72" class="b tl" font-size="11.5">sample (<tspan class="m">maxmemory-samples 5</tspan>)</text>
+<text x="212" y="92" class="m dk" font-size="11">k12  idle 3 s</text>
+<text x="212" y="109" class="m dk" font-size="11">k37  idle 41 s</text>
+<text x="212" y="126" class="m b rd" font-size="11">k50  idle 900 s ← evict 🗑️</text>
+<text x="212" y="143" class="m dk" font-size="11">k19  idle 7 s</text>
+<text x="212" y="160" class="m dk" font-size="11">k63  idle 120 s</text>
+<text x="212" y="190" class="g" font-size="10.5">LFU: hit counter decays every <tspan class="m">lfu-decay-time</tspan> min</text>
+<text x="16" y="228" class="t" font-size="12.5">Samples a few keys (<tspan class="m">maxmemory-samples</tspan>) instead of one</text>
+<text x="16" y="248" class="t" font-size="12.5">giant exact linked list → saves RAM, stays close to exact.</text>
+<text x="16" y="268" class="t" font-size="12.5">LFU also fades old hits over time (<tspan class="m">lfu-decay-time</tspan>).</text>
+</g>
+
+<!-- A3 fragmentation & lazy frees -->
+<g transform="translate(1060,195)">
+<rect width="490" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#fdf4e8"/>
+<rect width="490" height="290" rx="10" fill="none" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🧹 Fragmentation &amp; lazy frees</text>
+<rect x="313" y="9" width="161" height="22" rx="11" fill="#fff" stroke="#b8741f"/><text x="393.5" y="24.5" class="tag" fill="#b8741f">JEMALLOC · UNLINK</text>
+<rect x="16" y="50" width="458" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="70" class="b or" font-size="11.5">🧩 fragmentation (jemalloc)</text>
+<g stroke="#b8741f" stroke-width="1.2">
+<rect x="28" y="78" width="40" height="20" fill="#b8741f"/><rect x="68" y="78" width="20" height="20" fill="#fff"/><rect x="88" y="78" width="30" height="20" fill="#b8741f"/><rect x="118" y="78" width="25" height="20" fill="#fff"/><rect x="143" y="78" width="50" height="20" fill="#b8741f"/><rect x="193" y="78" width="15" height="20" fill="#fff"/><rect x="208" y="78" width="35" height="20" fill="#b8741f"/><rect x="243" y="78" width="30" height="20" fill="#fff"/>
+</g>
+<text x="286" y="86" class="m dk" font-size="10.5">RSS 10 GB · used 6 GB</text>
+<text x="286" y="101" class="m or b" font-size="10.5">frag ratio ≈ 1.6</text>
+<text x="28" y="121" class="b sl" font-size="11">🍴 fork() + heavy writes → copy-on-write pages push RAM up</text>
+<rect x="28" y="134" width="110" height="22" rx="5" fill="#fdf0f0" stroke="#c0504d"/><text x="83" y="149" class="c m b rd" font-size="11">DEL big:set</text>
+<line x1="142" y1="145" x2="170" y2="145" stroke="#c0504d" stroke-width="1.8" marker-end="url(#a-rd)"/><text x="176" y="149" class="b rd" font-size="11">🧱 main loop blocks while 5M items free</text>
+<rect x="28" y="166" width="110" height="22" rx="5" fill="#eef7f1" stroke="#2f855a"/><text x="83" y="181" class="c m b gr" font-size="11">UNLINK big:set</text>
+<line x1="142" y1="177" x2="170" y2="177" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/><text x="176" y="181" class="b gr" font-size="11">✅ returns now; background thread frees</text>
+<text x="16" y="228" class="t" font-size="12.5">Uses jemalloc; <tspan class="m">fork()</tspan> snapshots can temporarily use extra</text>
+<text x="16" y="248" class="t" font-size="12.5">RAM (copy-on-write). <tspan class="m">UNLINK</tspan> frees huge keys in the</text>
+<text x="16" y="268" class="t" font-size="12.5">background instead of freezing traffic.</text>
+</g>
+
+<!-- ============ THREADING & TRAPS ============ -->
+<rect x="30" y="540" width="1540" height="330" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="526" width="350" height="30" rx="6" fill="#475569"/><text x="225" y="547" class="c w">🧵 THREADING &amp; OPERATIONAL TRAPS</text>
+
+<!-- B1 main loop -->
+<g transform="translate(50,565)">
+<rect width="742" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H732A10 10 0 0 1 742 10V40H0Z" fill="#f4f0fb"/>
+<rect width="742" height="290" rx="10" fill="none" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">⚙️ Main loop vs background work</text>
+<rect x="506" y="9" width="220" height="22" rx="11" fill="#fff" stroke="#7c5cbf"/><text x="616" y="24.5" class="tag" fill="#7c5cbf">SINGLE-THREADED COMMANDS</text>
+<rect x="16" y="50" width="710" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="30" y="64" width="84" height="24" rx="5" fill="#eef3fc" stroke="#3b65c4"/><text x="72" y="80" class="c b dk" font-size="11">👤 client 1</text>
+<rect x="30" y="96" width="84" height="24" rx="5" fill="#eef3fc" stroke="#3b65c4"/><text x="72" y="112" class="c b dk" font-size="11">👤 client 2</text>
+<rect x="30" y="128" width="84" height="24" rx="5" fill="#eef3fc" stroke="#3b65c4"/><text x="72" y="144" class="c b dk" font-size="11">👤 client 3</text>
+<g stroke="#3b65c4" stroke-width="1.6"><line x1="116" y1="76" x2="136" y2="96" marker-end="url(#a-bl)"/><line x1="116" y1="108" x2="136" y2="108" marker-end="url(#a-bl)"/><line x1="116" y1="140" x2="136" y2="120" marker-end="url(#a-bl)"/></g>
+<rect x="140" y="62" width="128" height="94" rx="8" fill="#fff" stroke="#3b65c4" stroke-width="1.6" stroke-dasharray="5 3"/>
+<text x="204" y="86" class="c b bl" font-size="12">🔌 io-threads</text><text x="204" y="104" class="c g" font-size="10.5">(optional)</text><text x="204" y="124" class="c dk" font-size="10.5">read / parse requests</text><text x="204" y="140" class="c dk" font-size="10.5">write replies</text>
+<line x1="270" y1="109" x2="300" y2="109" stroke="#7c5cbf" stroke-width="2" marker-end="url(#a-pu)"/>
+<rect x="304" y="58" width="200" height="102" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="2"/>
+<text x="404" y="80" class="c b pu" font-size="13">⚙️ main thread</text>
+<rect x="320" y="90" width="50" height="22" rx="4" fill="#fff" stroke="#7c5cbf"/><text x="345" y="105" class="c m dk" font-size="10.5">GET</text>
+<rect x="377" y="90" width="54" height="22" rx="4" fill="#fff" stroke="#7c5cbf"/><text x="404" y="105" class="c m dk" font-size="10.5">INCR</text>
+<rect x="438" y="90" width="52" height="22" rx="4" fill="#fff" stroke="#7c5cbf"/><text x="464" y="105" class="c m dk" font-size="10.5">HSET</text>
+<text x="404" y="134" class="c dk" font-size="11">one command at a time</text><text x="404" y="150" class="c b gr" font-size="11">⚛️ atomic, no locks</text>
+<line x1="506" y1="109" x2="536" y2="109" stroke="#475569" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#a-sl)"/><text x="521" y="100" class="c g" font-size="10">hand off</text>
+<rect x="540" y="62" width="174" height="94" rx="8" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<text x="627" y="82" class="c b sl" font-size="12">🧵 background threads</text>
+<text x="556" y="104" class="dk" font-size="11">💾 AOF <tspan class="m">fsync</tspan></text>
+<text x="556" y="122" class="dk" font-size="11">🗑️ lazy free (<tspan class="m">UNLINK</tspan>)</text>
+<text x="556" y="140" class="dk" font-size="11">📁 closing files</text>
+<text x="371" y="190" class="c b rd" font-size="12">⚠️ one slow command → every client queued behind it waits</text>
+<text x="16" y="228" class="t" font-size="12.5">Commands still execute one at a time on the main loop → atomic, with zero lock contention.</text>
+<text x="16" y="248" class="t" font-size="12.5">Helper threads handle disk <tspan class="m">fsync</tspan>, background frees and, optionally, socket I/O (<tspan class="m">io-threads</tspan>).</text>
+<text x="16" y="268" class="t" font-size="12.5">io-threads speed up network I/O only; command execution stays single-threaded.</text>
+</g>
+
+<!-- B2 p99 killers -->
+<g transform="translate(808,565)">
+<rect width="742" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H732A10 10 0 0 1 742 10V40H0Z" fill="#fdf0f0"/>
+<rect width="742" height="290" rx="10" fill="none" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🐢 p99 killers</text>
+<rect x="606" y="9" width="120" height="22" rx="11" fill="#fff" stroke="#c0504d"/><text x="666" y="24.5" class="tag" fill="#c0504d">TAIL LATENCY</text>
+<rect x="16" y="50" width="710" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="40" y="72" class="b rd" font-size="12">❌ p99 killer</text><text x="382" y="72" class="b gr" font-size="12">✅ safer choice</text>
+<rect x="28" y="82" width="320" height="22" rx="4" fill="#fdf0f0"/><text x="40" y="97" class="m rd" font-size="11.5">KEYS *</text>
+<line x1="350" y1="93" x2="366" y2="93" stroke="#475569" stroke-width="1.6" marker-end="url(#a-sl)"/>
+<rect x="370" y="82" width="344" height="22" rx="4" fill="#eef7f1"/><text x="382" y="97" class="m gr" font-size="11.5">SCAN 0 MATCH user:* COUNT 100</text>
+<rect x="28" y="108" width="320" height="22" rx="4" fill="#fdf0f0"/><text x="40" y="123" class="m rd" font-size="11.5">SMEMBERS huge:set</text>
+<line x1="350" y1="119" x2="366" y2="119" stroke="#475569" stroke-width="1.6" marker-end="url(#a-sl)"/>
+<rect x="370" y="108" width="344" height="22" rx="4" fill="#eef7f1"/><text x="382" y="123" class="m gr" font-size="11.5">SSCAN huge:set 0 COUNT 200</text>
+<rect x="28" y="134" width="320" height="22" rx="4" fill="#fdf0f0"/><text x="40" y="149" class="m rd" font-size="11.5">HGETALL huge:hash</text>
+<line x1="350" y1="145" x2="366" y2="145" stroke="#475569" stroke-width="1.6" marker-end="url(#a-sl)"/>
+<rect x="370" y="134" width="344" height="22" rx="4" fill="#eef7f1"/><text x="382" y="149" class="m gr" font-size="11.5">HMGET needed fields · HSCAN</text>
+<rect x="28" y="160" width="320" height="22" rx="4" fill="#fdf0f0"/><text x="40" y="175" class="m rd" font-size="11.5">slow / long Lua script</text>
+<line x1="350" y1="171" x2="366" y2="171" stroke="#475569" stroke-width="1.6" marker-end="url(#a-sl)"/>
+<rect x="370" y="160" width="344" height="22" rx="4" fill="#eef7f1"/><text x="382" y="175" class="m gr" font-size="11.5">short scripts · SLOWLOG GET 10</text>
+<text x="371" y="198" class="c g" font-size="11">📉 one O(N) call on a huge key = everyone’s tail latency</text>
+<text x="16" y="228" class="t" font-size="12.5">O(N) commands on huge keys block the single loop and blow up p99 for every client.</text>
+<text x="16" y="248" class="t" font-size="12.5">Use <tspan class="m">SCAN</tspan>, paged slices and <tspan class="m">SLOWLOG</tspan> to catch them early.</text>
+<text x="16" y="268" class="b or" font-size="12">⚠️ Also hunt big keys: one multi-GB hash makes every full read (and DEL) slow.</text>
+</g>
+
+<!-- ============ TRANSACTIONS, LOCKS, FAILURE ============ -->
+<rect x="30" y="910" width="1540" height="330" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="896" width="370" height="30" rx="6" fill="#475569"/><text x="235" y="917" class="c w">🔐 TRANSACTIONS, LOCKS &amp; FAILURE</text>
+
+<!-- C1 transactions -->
+<g transform="translate(50,935)">
+<rect width="490" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#eef3fc"/>
+<rect width="490" height="290" rx="10" fill="none" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🔄 MULTI / EXEC / WATCH</text>
+<rect x="304" y="9" width="170" height="22" rx="11" fill="#fff" stroke="#3b65c4"/><text x="389" y="24.5" class="tag" fill="#3b65c4">OPTIMISTIC LOCKING</text>
+<rect x="16" y="50" width="458" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="70" class="b bl" font-size="11.5">Client A</text>
+<line x1="34" y1="78" x2="34" y2="164" stroke="#3b65c4" stroke-width="2"/>
+<text x="44" y="90" class="m dk" font-size="11">WATCH balance</text>
+<text x="44" y="108" class="m dk" font-size="11">GET balance → 100</text>
+<text x="44" y="126" class="m dk" font-size="11">MULTI</text>
+<text x="44" y="144" class="m dk" font-size="11">DECRBY balance 30  QUEUED</text>
+<text x="44" y="162" class="m b rd" font-size="11">EXEC → (nil) ❌ aborted</text>
+<rect x="296" y="88" width="164" height="42" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.6"/><text x="378" y="105" class="c b or" font-size="11.5">Client B</text><text x="378" y="122" class="c m dk" font-size="11">SET balance 90</text>
+<line x1="294" y1="112" x2="196" y2="114" stroke="#b8741f" stroke-width="1.8" marker-end="url(#a-or)"/>
+<text x="378" y="148" class="c b or" font-size="10.5">✎ watched key changed</text>
+<text x="245" y="190" class="c b gr" font-size="11.5">🔁 retry: re-read, re-check, EXEC again → succeeds</text>
+<text x="16" y="228" class="t" font-size="12.5"><tspan class="m">WATCH</tspan> aborts <tspan class="m">EXEC</tspan> if a watched key changed → retry.</text>
+<text x="16" y="248" class="t" font-size="12.5">Queued commands run in order with nothing interleaved, but</text>
+<text x="16" y="268" class="b rd" font-size="12">❌ unlike SQL, earlier commands are not rolled back mid-batch.</text>
+</g>
+
+<!-- C2 locks -->
+<g transform="translate(555,935)">
+<rect width="490" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#eef7f1"/>
+<rect width="490" height="290" rx="10" fill="none" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🔒 Distributed locks</text>
+<rect x="329" y="9" width="145" height="22" rx="11" fill="#fff" stroke="#2f855a"/><text x="401.5" y="24.5" class="tag" fill="#2f855a">SET NX PX + LUA</text>
+<rect x="16" y="50" width="458" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="28" y="70" class="m b gr" font-size="10.5">① A: SET lock:7 uuidA NX PX 30000 → OK 🔒</text>
+<text x="28" y="88" class="m sl" font-size="10.5">② B: SET lock:7 uuidB NX PX 30000 → nil ⏳</text>
+<text x="28" y="106" class="m b or" font-size="10.5">③ A stalls &gt; 30 s → TTL expires → B gets lock</text>
+<text x="28" y="124" class="m dk" font-size="10.5">④ A releases with an owner check (Lua):</text>
+<rect x="40" y="131" width="420" height="40" rx="6" fill="#fff" stroke="#2f855a"/>
+<text x="50" y="147" class="m dk" font-size="10.5">if redis.call('GET', KEYS[1]) == ARGV[1] then</text>
+<text x="50" y="163" class="m dk" font-size="10.5">  return redis.call('DEL', KEYS[1]) end</text>
+<text x="28" y="192" class="m b gr" font-size="10.5">→ uuidA ≠ uuidB → no-op ✅ B keeps its lock</text>
+<text x="16" y="228" class="t" font-size="12.5"><tspan class="m">NX</tspan> = only if absent; <tspan class="m">PX</tspan> = auto-expiry, so a crashed holder</text>
+<text x="16" y="248" class="t" font-size="12.5">can’t hold it forever. Release with an owner-checked Lua script</text>
+<text x="16" y="268" class="t" font-size="12.5">so a slow worker can’t delete someone else’s lock.</text>
+</g>
+
+<!-- C3 durability -->
+<g transform="translate(1060,935)">
+<rect width="490" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#fdf4e8"/>
+<rect width="490" height="290" rx="10" fill="none" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">⚠️ Durability vs split-brain</text>
+<rect x="296" y="9" width="178" height="22" rx="11" fill="#fff" stroke="#b8741f"/><text x="385" y="24.5" class="tag" fill="#b8741f">WAIT · MIN-REPLICAS</text>
+<rect x="16" y="50" width="458" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="28" y="70" width="80" height="40" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6"/><text x="68" y="95" class="c b dk" font-size="12">⚙️ Client</text>
+<rect x="160" y="70" width="110" height="40" rx="8" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.6"/><text x="215" y="95" class="c b dk" font-size="12">👑 Primary</text>
+<rect x="340" y="70" width="120" height="40" rx="8" fill="#fff" stroke="#b8741f" stroke-width="1.6"/><text x="400" y="95" class="c b dk" font-size="12">📖 Replica</text>
+<line x1="110" y1="80" x2="157" y2="80" stroke="#3b65c4" stroke-width="1.8" marker-end="url(#a-bl)"/><text x="134" y="66" class="c b bl" font-size="10">① write</text>
+<line x1="158" y1="100" x2="112" y2="100" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/><text x="134" y="124" class="c b gr" font-size="10">② OK ✅</text>
+<line x1="272" y1="90" x2="337" y2="90" stroke="#b8741f" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#a-or)"/><text x="305" y="82" class="c b or" font-size="10">③ async</text>
+<text x="215" y="126" class="c b rd" font-size="10.5">💥 dies before ③</text>
+<text x="400" y="126" class="c b rd" font-size="10.5">⭐ promoted · write lost</text>
+<text x="28" y="154" class="bl" font-size="11"><tspan class="m b">WAIT 1 100</tspan> → wait until 1 replica acks (≤ 100 ms)</text>
+<text x="28" y="174" class="pu" font-size="11"><tspan class="m b">min-replicas-to-write 1</tspan> → isolated primary refuses writes</text>
+<text x="28" y="195" class="b or" font-size="11">⚖️ safer writes ⇄ more latency / less availability</text>
+<text x="16" y="228" class="t" font-size="12.5">Replication is usually async, so a failover can drop very recent writes.</text>
+<text x="16" y="248" class="t" font-size="12.5"><tspan class="m">WAIT</tspan> and <tspan class="m">min-replicas-to-write</tspan> trade speed and availability</text>
+<text x="16" y="268" class="t" font-size="12.5">for stronger safety (still not strict consistency).</text>
+</g>
+
+<!-- ============ SECURITY & REDIS 8+ ============ -->
+<rect x="30" y="1280" width="1540" height="330" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="1266" width="390" height="30" rx="6" fill="#475569"/><text x="245" y="1287" class="c w">🛡️ SECURITY &amp; MODERN CAPABILITIES</text>
+
+<!-- D1 security -->
+<g transform="translate(50,1305)">
+<rect width="742" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H732A10 10 0 0 1 742 10V40H0Z" fill="#f1f5f9"/>
+<rect width="742" height="290" rx="10" fill="none" stroke="#475569" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🔐 Security</text>
+<rect x="573" y="9" width="153" height="22" rx="11" fill="#fff" stroke="#475569"/><text x="649.5" y="24.5" class="tag" fill="#475569">DEFENCE IN DEPTH</text>
+<rect x="16" y="50" width="710" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="28" y="60" width="150" height="26" rx="13" fill="#fff" stroke="#475569" stroke-width="1.4"/><text x="103" y="77.5" class="c b sl" font-size="12">🔐 ACLs</text>
+<text x="190" y="77.5" class="b dk" font-size="11.5">per-user command + key rules</text><text x="470" y="77.5" class="m g" font-size="10">ACL SETUSER rpt on &gt;pw ~report:* +get</text>
+<rect x="28" y="94" width="150" height="26" rx="13" fill="#fff" stroke="#475569" stroke-width="1.4"/><text x="103" y="111.5" class="c b sl" font-size="12">🔒 TLS</text>
+<text x="190" y="111.5" class="b dk" font-size="11.5">encrypt client + replication traffic</text><text x="470" y="111.5" class="m g" font-size="10">tls-port 6380 · tls-replication yes</text>
+<rect x="28" y="128" width="150" height="26" rx="13" fill="#fff" stroke="#475569" stroke-width="1.4"/><text x="103" y="145.5" class="c b sl" font-size="12">🛡️ protected mode</text>
+<text x="190" y="145.5" class="b dk" font-size="11.5">block open, password-less access</text><text x="470" y="145.5" class="m g" font-size="10">protected-mode yes · bind 10.0.0.5</text>
+<rect x="28" y="162" width="150" height="26" rx="13" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.4"/><text x="103" y="179.5" class="c b rd" font-size="12">🚫 risky commands</text>
+<text x="190" y="179.5" class="b dk" font-size="11.5">disable / rename (or ACL -@dangerous)</text><text x="470" y="179.5" class="m g" font-size="10">rename-command FLUSHALL ""</text>
+<text x="16" y="228" class="t" font-size="12.5">ACLs give each user its own command and key rules; TLS encrypts traffic in transit;</text>
+<text x="16" y="248" class="t" font-size="12.5">protected mode blocks open, password-less instances; disable or rename risky commands.</text>
+<text x="16" y="268" class="b or" font-size="12">⚠️ Never expose Redis to the internet; FLUSHALL, CONFIG, KEYS and DEBUG are the usual risky ones.</text>
+</g>
+
+<!-- D2 Redis 8+ -->
+<g transform="translate(808,1305)">
+<rect width="742" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H732A10 10 0 0 1 742 10V40H0Z" fill="#fbeef4"/>
+<rect width="742" height="290" rx="10" fill="none" stroke="#b5487a" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">✨ Modern built-in types (Redis 8+)</text>
+<rect x="556" y="9" width="170" height="22" rx="11" fill="#fff" stroke="#b5487a"/><text x="641" y="24.5" class="tag" fill="#b5487a">REDIS 8+ BUILT-INS</text>
+<rect x="16" y="50" width="710" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="28" y="58" width="170" height="24" rx="12" fill="#fff" stroke="#b5487a" stroke-width="1.4"/><text x="113" y="74.5" class="c b pk" font-size="12">🧾 JSON</text>
+<text x="212" y="74.5" class="dk" font-size="11.5">update nested fields directly</text><text x="480" y="74.5" class="m g" font-size="10">JSON.SET cart:7 $.qty 3</text>
+<rect x="28" y="86" width="170" height="24" rx="12" fill="#fff" stroke="#b5487a" stroke-width="1.4"/><text x="113" y="102.5" class="c b pk" font-size="12">📈 Time Series</text>
+<text x="212" y="102.5" class="dk" font-size="11.5">append + downsample metrics</text><text x="480" y="102.5" class="m g" font-size="10">TS.ADD temp:room1 * 21.5</text>
+<rect x="28" y="114" width="170" height="24" rx="12" fill="#fff" stroke="#b5487a" stroke-width="1.4"/><text x="113" y="130.5" class="c b pk" font-size="12">🌸 Probabilistic</text>
+<text x="212" y="130.5" class="dk" font-size="11.5">Bloom · Count-Min · Top-K · t-digest</text><text x="480" y="130.5" class="m g" font-size="10">BF.EXISTS seen:urls u123</text>
+<rect x="28" y="142" width="170" height="24" rx="12" fill="#fff" stroke="#b5487a" stroke-width="1.4"/><text x="113" y="158.5" class="c b pk" font-size="12">🔎 Query Engine</text>
+<text x="212" y="158.5" class="dk" font-size="11.5">indexes · full-text · aggregations</text><text x="480" y="158.5" class="m g" font-size="10">FT.SEARCH idx:products "@brand:acme"</text>
+<rect x="28" y="170" width="170" height="24" rx="12" fill="#fff" stroke="#b5487a" stroke-width="1.4"/><text x="113" y="186.5" class="c b pk" font-size="12">🧭 Vector sets</text>
+<text x="212" y="186.5" class="dk" font-size="11.5">similarity lookups for AI / RAG</text><text x="480" y="186.5" class="m g" font-size="10">VSIM docs ELE doc:42 COUNT 5</text>
+<text x="16" y="228" class="t" font-size="12.5">These used to be separate modules (RedisJSON, RediSearch, RedisBloom, …);</text>
+<text x="16" y="248" class="t" font-size="12.5">Redis 8 ships them in the core distribution, and adds Vector sets for embeddings.</text>
+<text x="16" y="268" class="b or" font-size="12">⚠️ Check your managed service’s version and enabled features before relying on them.</text>
+</g>
+
+<!-- ============ RECIPES ============ -->
+<rect x="30" y="1650" width="1540" height="330" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="1636" width="300" height="30" rx="6" fill="#475569"/><text x="200" y="1657" class="c w">🍳 CLASSIC DESIGN RECIPES</text>
+
+<!-- E1 rate limiting -->
+<g transform="translate(50,1675)">
+<rect width="490" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#f4f0fb"/>
+<rect width="490" height="290" rx="10" fill="none" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🚦 Rate limiting</text>
+<rect x="313" y="9" width="161" height="22" rx="11" fill="#fff" stroke="#7c5cbf"/><text x="393.5" y="24.5" class="tag" fill="#7c5cbf">INCR · ZSET · LUA</text>
+<rect x="16" y="50" width="458" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="26" y="58" width="438" height="42" rx="6" fill="#fff" stroke="#3b65c4"/><rect x="26" y="58" width="5" height="42" rx="2" fill="#3b65c4"/>
+<text x="40" y="75" class="b bl" font-size="11.5">🪟 Fixed window</text><text x="456" y="75" class="e b or" font-size="10.5">⚠️ 2× burst at window edges</text>
+<text x="40" y="92" class="m dk" font-size="10">INCR rl:u42:12:05 · EXPIRE rl:u42:12:05 60</text>
+<rect x="26" y="106" width="438" height="42" rx="6" fill="#fff" stroke="#7c5cbf"/><rect x="26" y="106" width="5" height="42" rx="2" fill="#7c5cbf"/>
+<text x="40" y="123" class="b pu" font-size="11.5">🎞️ Sliding window</text><text x="456" y="123" class="e b gr" font-size="10.5">✅ exact · 💾 one entry per request</text>
+<text x="40" y="140" class="m dk" font-size="10">ZADD rl:u42 now now · ZREMRANGEBYSCORE … · ZCARD</text>
+<rect x="26" y="154" width="438" height="42" rx="6" fill="#fff" stroke="#2f855a"/><rect x="26" y="154" width="5" height="42" rx="2" fill="#2f855a"/>
+<text x="40" y="171" class="b gr" font-size="11.5">🪣 Token bucket</text><text x="456" y="171" class="e b gr" font-size="10.5">✅ smooth bursts, atomic</text>
+<text x="40" y="188" class="m dk" font-size="10">EVAL: refill by elapsed time, take 1 token or reject</text>
+<text x="16" y="228" class="t" font-size="12.5">Fixed window is cheapest but lets bursts through at edges;</text>
+<text x="16" y="248" class="t" font-size="12.5">a sliding window (ZSET of timestamps) is exact but costs memory;</text>
+<text x="16" y="268" class="t" font-size="12.5">a token bucket in Lua smooths bursts atomically.</text>
+</g>
+
+<!-- E2 idempotency -->
+<g transform="translate(555,1675)">
+<rect width="490" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#e9f6f6"/>
+<rect width="490" height="290" rx="10" fill="none" stroke="#1f8a8a" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🪪 Idempotency / deduplication</text>
+<rect x="379" y="9" width="95" height="22" rx="11" fill="#fff" stroke="#1f8a8a"/><text x="426.5" y="24.5" class="tag" fill="#1f8a8a">SET NX EX</text>
+<rect x="16" y="50" width="458" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="28" y="64" width="124" height="26" rx="6" fill="#eef3fc" stroke="#3b65c4"/><text x="90" y="81" class="c b dk" font-size="11">📨 POST /pay #1</text>
+<rect x="28" y="100" width="124" height="26" rx="6" fill="#fff" stroke="#94a3b8"/><text x="90" y="117" class="c b g" font-size="11">🔁 retry #2</text>
+<rect x="28" y="136" width="124" height="26" rx="6" fill="#fff" stroke="#94a3b8"/><text x="90" y="153" class="c b g" font-size="11">🔁 retry #3</text>
+<line x1="154" y1="77" x2="176" y2="90" stroke="#1f8a8a" stroke-width="1.8" marker-end="url(#a-tl)"/>
+<line x1="154" y1="113" x2="176" y2="113" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#a-g)"/>
+<line x1="154" y1="149" x2="176" y2="136" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#a-g)"/>
+<rect x="180" y="64" width="112" height="98" rx="8" fill="#e9f6f6" stroke="#1f8a8a" stroke-width="1.8"/>
+<text x="236" y="86" class="c b dk" font-size="12">⚡ Redis</text>
+<text x="236" y="108" class="c m tl b" font-size="10">SET idem:abc 1</text>
+<text x="236" y="124" class="c m tl b" font-size="10">NX EX 86400</text>
+<text x="236" y="148" class="c g" font-size="10">key = request ID</text>
+<line x1="294" y1="84" x2="304" y2="84" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
+<text x="310" y="88" class="b gr" font-size="11">#1 OK → charge once ✅</text>
+<line x1="294" y1="128" x2="304" y2="128" stroke="#b8741f" stroke-width="1.8" marker-end="url(#a-or)"/>
+<text x="310" y="124" class="b or" font-size="11">#2, #3 nil → duplicate</text>
+<text x="310" y="140" class="or" font-size="10.5">↩ return the stored result</text>
+<text x="245" y="190" class="c b tl" font-size="11.5">💳 the customer is charged exactly once</text>
+<text x="16" y="228" class="t" font-size="12.5">Store a short-TTL key per request ID with <tspan class="m">SET NX</tspan>: the first</text>
+<text x="16" y="248" class="t" font-size="12.5">request wins; retries see the key → no double-charge / double-process.</text>
+<text x="16" y="268" class="b or" font-size="12">⚠️ Keep the TTL longer than the client’s retry window.</text>
+</g>
+
+<!-- E3 cache-aside + singleflight + jitter -->
+<g transform="translate(1060,1675)">
+<rect width="490" height="290" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H480A10 10 0 0 1 490 10V40H0Z" fill="#eef7f1"/>
+<rect width="490" height="290" rx="10" fill="none" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🛡️ Cache-aside + singleflight</text>
+<rect x="296" y="9" width="178" height="22" rx="11" fill="#fff" stroke="#2f855a"/><text x="385" y="24.5" class="tag" fill="#2f855a">STAMPEDE PROTECTION</text>
+<rect x="16" y="50" width="458" height="155" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="28" y="62" width="86" height="24" rx="5" fill="#eef3fc" stroke="#3b65c4"/><text x="71" y="78" class="c b dk" font-size="11">👤 req A</text>
+<rect x="28" y="94" width="86" height="24" rx="5" fill="#eef3fc" stroke="#3b65c4"/><text x="71" y="110" class="c b dk" font-size="11">👤 req B</text>
+<rect x="28" y="126" width="86" height="24" rx="5" fill="#eef3fc" stroke="#3b65c4"/><text x="71" y="142" class="c b dk" font-size="11">👤 req C</text>
+<g stroke="#3b65c4" stroke-width="1.6"><line x1="116" y1="74" x2="136" y2="94" marker-end="url(#a-bl)"/><line x1="116" y1="106" x2="136" y2="106" marker-end="url(#a-bl)"/><line x1="116" y1="138" x2="136" y2="118" marker-end="url(#a-bl)"/></g>
+<rect x="140" y="62" width="92" height="88" rx="8" fill="#fff" stroke="#2f855a" stroke-width="1.6"/><text x="186" y="94" class="c b dk" font-size="12">🗄️ cache</text><text x="186" y="116" class="c b rd" font-size="11">❌ miss ×3</text>
+<line x1="234" y1="106" x2="252" y2="106" stroke="#7c5cbf" stroke-width="1.8" marker-end="url(#a-pu)"/>
+<rect x="256" y="62" width="96" height="88" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.8"/><text x="304" y="88" class="c b pu" font-size="12">🔒 single-</text><text x="304" y="104" class="c b pu" font-size="12">flight</text><text x="304" y="128" class="c dk" font-size="10.5">1 loader only</text>
+<line x1="354" y1="106" x2="372" y2="106" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
+<rect x="376" y="80" width="86" height="52" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-width="1.8"/><text x="419" y="102" class="c b dk" font-size="12">🗃️ DB</text><text x="419" y="120" class="c b gr" font-size="10.5">1 query</text>
+<text x="28" y="172" class="b or" font-size="11">⏳ B, C wait for A’s result (or serve stale)</text>
+<text x="28" y="194" class="m b gr" font-size="10.5">SET k v EX 300+rand(0..60)  ⏱ jittered TTL</text>
+<text x="16" y="228" class="t" font-size="12.5">Go-to read flow: on a miss only one caller (singleflight) loads</text>
+<text x="16" y="248" class="t" font-size="12.5">the DB, others wait or serve stale; jittered TTLs prevent the</text>
+<text x="16" y="268" class="t" font-size="12.5">synchronized expirations that cause stampedes.</text>
+</g>
+
+<!-- ============ QUICK PICK ============ -->
+<rect x="30" y="2030" width="1540" height="110" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="2016" width="147" height="30" rx="6" fill="#475569"/><text x="123" y="2037" class="c w">🧭 QUICK PICK</text>
+<rect x="50" y="2060" width="360" height="58" rx="10" fill="#eef7f1"/><rect x="50" y="2060" width="6" height="58" rx="3" fill="#2f855a"/>
+<text x="70" y="2083" class="dk" font-size="14">🧠 Pure cache hitting the memory cap</text><text x="70" y="2106" class="b" fill="#2f855a" font-size="14.5">→ allkeys-lfu (or allkeys-lru)</text>
+<rect x="430" y="2060" width="360" height="58" rx="10" fill="#fdf0f0"/><rect x="430" y="2060" width="6" height="58" rx="3" fill="#c0504d"/>
+<text x="450" y="2083" class="dk" font-size="14">🐢 p99 spikes, everything else fine</text><text x="450" y="2106" class="b" fill="#c0504d" font-size="14.5">→ SLOWLOG, then SCAN not KEYS</text>
+<rect x="810" y="2060" width="360" height="58" rx="10" fill="#eef3fc"/><rect x="810" y="2060" width="6" height="58" rx="3" fill="#3b65c4"/>
+<text x="830" y="2083" class="dk" font-size="14">🔒 Only one worker at a time</text><text x="830" y="2106" class="b" fill="#3b65c4" font-size="14.5">→ SET NX PX + owner-checked Lua</text>
+<rect x="1190" y="2060" width="360" height="58" rx="10" fill="#f4f0fb"/><rect x="1190" y="2060" width="6" height="58" rx="3" fill="#7c5cbf"/>
+<text x="1210" y="2083" class="dk" font-size="14">🚦 Precise per-user API limits</text><text x="1210" y="2106" class="b" fill="#7c5cbf" font-size="14.5">→ Sliding-window ZSET / token bucket</text>
+
+<text x="50" y="2178" class="g" font-size="13">✳️ Key names, TTLs, sizes, ratios and latencies are illustrative.</text>
+<text x="800" y="2222" class="c g" font-size="17" font-style="italic">“Redis stays fast until one command, one huge key or one missing TTL makes it slow.”</text>
+</svg>

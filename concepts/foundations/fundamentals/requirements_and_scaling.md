@@ -33,7 +33,7 @@ Covers:
 - **Rule of thumb:** Tie NFRs to specific endpoints. Read paths often accept eventual consistency for low latency, while financial or inventory mutations usually require stronger consistency and idempotency.
 
 <div align="center">
-  <img src="diagrams/funtional_vs_non_functional_requirements.svg" width="1000" />
+  <img src="diagrams/funtional_vs_non_functional_requirements.svg" width="1200" />
 </div>
 
 <br>
@@ -67,7 +67,7 @@ Covers:
 - **Asynchronous decoupling:** Use queues or logs (such as Kafka or SQS) to absorb traffic bursts and decouple slow downstream consumers.
 
 <div align="center">
-  <img src="diagrams/vertical_vs_horizontal_scaling.svg" width="1000" />
+  <img src="diagrams/vertical_vs_horizontal_scaling.svg" width="1200" />
 </div>
 
 <br>
@@ -98,7 +98,7 @@ $$L = \lambda \times W$$
   - Oversized payloads saturating network I/O or serialization CPU.
 
 <div align="center">
-  <img src="diagrams/latency_throughput_bandwidth.svg" width="1000" />
+  <img src="diagrams/latency_throughput_bandwidth.svg" width="1200" />
 </div>
 
 <br>
@@ -121,5 +121,5 @@ $$L = \lambda \times W$$
   2. Design the topology for **scalability** (stateless tiers, partitioned data, async pipelines) → growth does not force a rewrite.
 
 <div align="center">
-  <img src="diagrams/performance_vs_scalability.svg" width="1000" />
+  <img src="diagrams/performance_vs_scalability.svg" width="1200" />
 </div>

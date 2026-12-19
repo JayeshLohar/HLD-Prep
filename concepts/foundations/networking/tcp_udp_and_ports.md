@@ -47,7 +47,7 @@ TCP is a **connection-oriented and reliable byte stream** protocol. It establish
 - **Watch-outs:** TCP-layer retries can add tens to hundreds of milliseconds of tail latency → pair with application-level timeouts, circuit breakers, and **idempotency** on higher-level retries.
 
 <div align="center">
-  <img src="diagrams/tcp.svg" width="1000" />
+  <img src="diagrams/tcp.svg" width="1200" />
 </div>
 
 <br>
@@ -70,7 +70,7 @@ UDP is a **connectionless and unreliable datagram protocol**. It sends discrete 
 - **Low-overhead request/response or edge transport:** **DNS** (typically small queries over `UDP`), service discovery or health probes, and **QUIC / HTTP/3** (runs over `UDP` to avoid TCP head-of-line blocking and speed up connection setup).
 
 <div align="center">
-  <img src="diagrams/udp.svg" width="1000" />
+  <img src="diagrams/udp.svg" width="1200" />
 </div>
 
 <br>
@@ -101,5 +101,5 @@ $$\text{Socket 5-Tuple} = (\text{Protocol},\ \text{Source IP},\ \text{Source Por
 - **File descriptor and connection limits:** Each open socket uses OS file descriptors and kernel memory → tune `ulimit` or kernel limits and cap pool sizes to protect downstream services.
 
 <div align="center">
-  <img src="diagrams/ports_sockets.svg" width="1000" />
+  <img src="diagrams/ports_sockets.svg" width="1200" />
 </div>

@@ -33,7 +33,7 @@ Sits in front of backend or origin servers, acting on behalf of the servers.
 | **Primary Focus** | Egress control, privacy, client caching | Ingress routing, security, load or cache offload |
 
 <div align="center">
-  <img src="diagrams/forward_vs_reverse_proxy.svg" width="1000" />
+  <img src="diagrams/forward_vs_reverse_proxy.svg" width="1200" />
 </div>
 
 <br>
@@ -99,5 +99,5 @@ Handles shared runtime basics like TLS termination, request/response logging, tr
 - **Watch-outs:** Upstream timeouts shorter than gateway retries can trigger retry storms.
 
 <div align="center">
-  <img src="diagrams/api_gateway_responsibilities.svg" width="1000" />
+  <img src="diagrams/api_gateway_responsibilities.svg" width="1200" />
 </div>

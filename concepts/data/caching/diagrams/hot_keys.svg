@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 718" width="1600" height="718" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace;font-size:12px}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.or{fill:#b8741f}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.lb{font-size:11.5px;font-weight:700;letter-spacing:.6px}</style>
+<defs>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+</defs>
+<rect width="1600" height="718" fill="#f6f7fb"/>
+
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔥 🛢️ <tspan class="bl">Hot Keys</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">Cache Failure Modes 4/4: a few keys get most of the traffic and saturate one shard while the rest sit idle</text>
+
+<!-- ============ 4. HOT KEYS ============ -->
+<g transform="translate(0,140)">
+<rect x="30" y="0" width="1540" height="458" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="-14" width="150" height="30" rx="6" fill="#3b65c4"/><text x="125" y="7" class="c w">🔥 HOT KEYS</text>
+<text x="50" y="46" class="dk" font-size="14.5">A tiny subset of keys receives a disproportionate share of reads or writes, saturating one shard, NIC, or replica while the rest of the cluster sits idle.</text>
+<text x="50" y="74" class="lb bl">🔗 HOW IT HAPPENS</text>
+<rect x="50" y="84" width="330" height="48" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6"/><text x="215" y="104" class="c b dk">🔥 Viral item / flash sale</text><text x="215" y="122" class="c g" font-size="11">or global config key</text>
+<rect x="440" y="84" width="330" height="48" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6"/><text x="605" y="104" class="c b dk">🔑 Consistent hashing</text><text x="605" y="122" class="c g" font-size="11">pins it to one shard</text>
+<rect x="830" y="84" width="330" height="48" rx="8" fill="#c0504d"/><text x="995" y="104" class="c b" fill="#fff">🖥️ One shard maxes out</text><text x="995" y="122" class="c" fill="#fff" font-size="11">CPU / bandwidth saturated</text>
+<rect x="1220" y="84" width="330" height="48" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 3"/><text x="1385" y="104" class="c b sl">😴 Rest of cluster sits idle</text><text x="1385" y="122" class="c g" font-size="11">uneven load</text>
+<line x1="382" y1="108" x2="436" y2="108" stroke="#3b65c4" stroke-width="1.8" marker-end="url(#a-bl)"/>
+<line x1="772" y1="108" x2="826" y2="108" stroke="#3b65c4" stroke-width="1.8" marker-end="url(#a-bl)"/>
+<line x1="1162" y1="108" x2="1216" y2="108" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#a-g)"/>
+<text x="50" y="162" class="lb gr">🛠️ FIXES</text>
+
+<!-- Fix: replicas -->
+<g transform="translate(50,174)">
+<rect width="480" height="264" rx="12" fill="#fff" stroke="#2f855a" stroke-opacity=".45" stroke-width="1.5"/>
+<path d="M0 12A12 12 0 0 1 12 0H468A12 12 0 0 1 480 12V34H0Z" fill="#eef7f1"/>
+<text x="16" y="23" class="b dk" font-size="15">🪞 Replication / read replicas</text>
+<g transform="translate(18,46)"><rect width="444" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="8" y="33" width="130" height="30" rx="7" fill="#fbefee" stroke="#c0504d" stroke-width="1.6"/><text x="73" y="53" class="c b rd" font-size="12">🔥 hot key reads</text>
+<line x1="140" y1="44" x2="196" y2="18" stroke="#3b65c4" stroke-width="1.8" marker-end="url(#a-bl)"/>
+<line x1="140" y1="48" x2="196" y2="47" stroke="#3b65c4" stroke-width="1.8" marker-end="url(#a-bl)"/>
+<line x1="140" y1="52" x2="196" y2="77" stroke="#3b65c4" stroke-width="1.8" marker-end="url(#a-bl)"/>
+<rect x="200" y="4" width="130" height="26" rx="7" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6"/><text x="265" y="21" class="c b bl" font-size="12">🪞 replica 1</text>
+<rect x="200" y="34" width="130" height="26" rx="7" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6"/><text x="265" y="51" class="c b bl" font-size="12">🪞 replica 2</text>
+<rect x="200" y="64" width="130" height="26" rx="7" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6"/><text x="265" y="81" class="c b bl" font-size="12">🪞 replica 3</text>
+<text x="390" y="44" class="c b gr" font-size="11.5">≈ even load</text>
+<text x="390" y="60" class="c g" font-size="10.5">across copies</text>
+</g>
+<text x="20" y="166" class="t">Fan out hot reads across multiple replicas or secondary</text>
+<text x="20" y="183" class="t">cache copies so no single shard carries all traffic.</text>
+</g>
+
+<!-- Fix: local cache -->
+<g transform="translate(560,174)">
+<rect width="480" height="264" rx="12" fill="#fff" stroke="#2f855a" stroke-opacity=".45" stroke-width="1.5"/>
+<path d="M0 12A12 12 0 0 1 12 0H468A12 12 0 0 1 480 12V34H0Z" fill="#eef7f1"/>
+<text x="16" y="23" class="b dk" font-size="15">🧠 Local (in-process) caching</text>
+<g transform="translate(18,46)"><rect width="444" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="8" y="8" width="184" height="34" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="100" y="30" class="c b gr" font-size="12">📦 pod A · 🧠 local hit</text>
+<rect x="8" y="54" width="184" height="34" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="100" y="76" class="c b gr" font-size="12">📦 pod B · 🧠 local hit</text>
+<line x1="194" y1="25" x2="280" y2="42" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#a-g)"/>
+<line x1="194" y1="71" x2="280" y2="54" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#a-g)"/>
+<text x="238" y="52" class="c g" font-size="10.5">rare misses</text>
+<rect x="284" y="30" width="152" height="36" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="360" y="53" class="c b dk" font-size="12.5">⚡ network cache</text>
+</g>
+<text x="20" y="166" class="t">Keep ultra-hot keys in pod memory with short TTLs to absorb</text>
+<text x="20" y="183" class="t">repeated reads before they reach the network tier.</text>
+<text x="20" y="208" class="lb rd">⚠️ WATCH-OUTS</text>
+<text x="20" y="226" class="t">Drift across pods and GC pressure.</text>
+</g>
+
+<!-- Fix: salting -->
+<g transform="translate(1070,174)">
+<rect width="480" height="264" rx="12" fill="#fff" stroke="#2f855a" stroke-opacity=".45" stroke-width="1.5"/>
+<path d="M0 12A12 12 0 0 1 12 0H468A12 12 0 0 1 480 12V34H0Z" fill="#eef7f1"/>
+<text x="16" y="23" class="b dk" font-size="15">🧂 Key splitting (salting)</text>
+<g transform="translate(18,46)"><rect width="444" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="8" y="33" width="120" height="30" rx="7" fill="#fbefee" stroke="#c0504d" stroke-width="1.6"/><text x="68" y="53" class="c b rd" font-size="12">🔥 hot key</text>
+<text x="68" y="84" class="c g" font-size="10.5">🎲 random slot</text>
+<line x1="130" y1="44" x2="186" y2="18" stroke="#b8741f" stroke-width="1.8" marker-end="url(#a-or)"/>
+<line x1="130" y1="48" x2="186" y2="47" stroke="#b8741f" stroke-width="1.8" marker-end="url(#a-or)"/>
+<line x1="130" y1="52" x2="186" y2="77" stroke="#b8741f" stroke-width="1.8" marker-end="url(#a-or)"/>
+<rect x="190" y="4" width="120" height="26" rx="7" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.6"/><text x="250" y="21" class="c m b or">key:0</text>
+<rect x="190" y="34" width="120" height="26" rx="7" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.6"/><text x="250" y="51" class="c m b or">key:1</text>
+<rect x="190" y="64" width="120" height="26" rx="7" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.6"/><text x="250" y="81" class="c m b or">key:N-1</text>
+<text x="322" y="21" class="g" font-size="11">→ shard A</text>
+<text x="322" y="51" class="g" font-size="11">→ shard B</text>
+<text x="322" y="81" class="g" font-size="11">→ shard C</text>
+</g>
+<text x="20" y="166" class="t">Spread a hot key across N suffixed slots (<tspan class="m">key:0</tspan> .. <tspan class="m">key:N-1</tspan>)</text>
+<text x="20" y="183" class="t">and read/write a random shard.</text>
+<text x="20" y="208" class="lb rd">⚠️ WATCH-OUTS</text>
+<text x="20" y="226" class="t">Harder invalidation (must clear all N slots) and extra read</text>
+<text x="20" y="243" class="t">fan-out if aggregating.</text>
+</g>
+</g>
+
+<text x="50" y="638" class="g">✳️ Replica, pod and slot counts, shard labels and the short sub-captions under the “how it happens” steps are illustrative.</text>
+<text x="800" y="684" class="c g" font-size="17" font-style="italic">“Spread the heat.”</text>
+</svg>

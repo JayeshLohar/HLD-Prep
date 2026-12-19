@@ -179,7 +179,7 @@ Both are fast in-memory stores, but they start from different philosophies: **Me
 
 ### Extra Real-World Angles
 
-- **Network dwarfs raw CPU:** For typical sub-KB web workloads, network round trips usually dominate over the small throughput gap between the two—cutting extra client round trips (via hashes, Lua, or pipelines) often matters more than raw engine speed.
+- **Network dwarfs raw CPU:** For typical sub-KB web workloads, network round trips usually dominate over the small throughput gap between the two-cutting extra client round trips (via hashes, Lua, or pipelines) often matters more than raw engine speed.
 - **Cold-start blast radius:** Losing cache on every deploy hurts less with small read-through caches, but for heavy analytical or session workloads, Redis persistence/warm standbys or staged cache warming soften the hit.
 
 <div align="center">

@@ -19,7 +19,7 @@ The caller sends a request and **waits (blocks or awaits completion)** for the d
 
 ### Asynchronous Communication
 
-The caller dispatches a message, event, or job—typically through a broker, queue, or background worker—and **moves on without waiting** for end-to-end execution to finish (such as SQS, SNS, Kafka, or background jobs).
+The caller dispatches a message, event, or job-typically through a broker, queue, or background worker-and **moves on without waiting** for end-to-end execution to finish (such as SQS, SNS, Kafka, or background jobs).
 
 - **Pros:** Decouples producers and consumers in time and scale, absorbs traffic bursts and spikes, and improves resilience when downstream consumers lag.
 - **Cons:** Eventual consistency and harder end-to-end tracing or debugging.

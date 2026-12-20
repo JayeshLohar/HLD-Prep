@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 3150" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2858" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.tl{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
 <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
@@ -11,7 +11,7 @@
 <g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
 <g id="ec"><rect width="40" height="34" rx="5" fill="#fff" stroke="#2b8a87" stroke-width="2"/><g fill="#2b8a87" fill-opacity=".55"><rect x="6" y="7" width="28" height="5" rx="1"/><rect x="6" y="15" width="28" height="5" rx="1"/><rect x="6" y="23" width="28" height="5" rx="1"/></g></g>
 </defs>
-<rect width="1600" height="3150" fill="#f6f7f9"/>
+<rect width="1600" height="2858" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#2b8a87"/>
@@ -158,47 +158,7 @@
 <g font-size="13"><text x="846" y="1408" class="b gr" font-size="14">✅ Best for</text><text x="846" y="1430">Protecting origins from traffic or cache</text><text x="846" y="1450">stampedes and improving overall hit rates.</text>
 <text x="1216" y="1408" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="1216" y="1430">Adds one extra hop on cache misses.</text></g>
 
-<!-- ========== CACHE-CONTROL ========== -->
-<rect x="30" y="1550" width="1540" height="540" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1536" width="270" height="30" rx="6" fill="#3b65c4"/><text x="180" y="1557" class="c w">🧾 CACHE-CONTROL HEADERS</text>
-<text x="50" y="1596">HTTP directives that tell <tspan class="b">browsers, shared proxies, and CDNs</tspan> how to cache, expire, and revalidate responses:</text>
-<g fill="#eef3fc"><rect x="50" y="1614" width="480" height="72" rx="10"/><rect x="50" y="1696" width="480" height="72" rx="10"/><rect x="50" y="1778" width="480" height="72" rx="10"/><rect x="50" y="1860" width="480" height="72" rx="10"/></g>
-<g fill="#e8f5f4"><rect x="580" y="1614" width="480" height="72" rx="10"/><rect x="580" y="1696" width="480" height="72" rx="10"/><rect x="580" y="1778" width="480" height="72" rx="10"/><rect x="580" y="1860" width="480" height="72" rx="10"/></g>
-<g fill="#fff" stroke="#cbd5e1" stroke-width="1.5"><circle cx="555" cy="1650" r="15"/><circle cx="555" cy="1732" r="15"/><circle cx="555" cy="1814" r="15"/><circle cx="555" cy="1896" r="15"/></g>
-<g class="c b g" font-size="11.5"><text x="555" y="1654">vs</text><text x="555" y="1736">vs</text><text x="555" y="1818">vs</text><text x="555" y="1900">vs</text></g>
-<g class="b" font-size="13.5"><text x="66" y="1638">🌐 <tspan class="m bl">public</tspan></text><text x="596" y="1638">🔒 <tspan class="m tl">private</tspan></text>
-<text x="66" y="1720">⏱️ <tspan class="m bl">max-age=&lt;sec&gt;</tspan></text><text x="596" y="1720">🌐 <tspan class="m tl">s-maxage=&lt;sec&gt;</tspan></text>
-<text x="66" y="1802">🔄 <tspan class="m bl">no-cache</tspan></text><text x="596" y="1802">🚫 <tspan class="m tl">no-store</tspan></text>
-<text x="66" y="1884">⚡ <tspan class="m bl">stale-while-revalidate=&lt;sec&gt;</tspan></text><text x="596" y="1884">🛟 <tspan class="m tl">stale-if-error=&lt;sec&gt;</tspan></text></g>
-<g font-size="13"><text x="66" y="1660">Lets shared caches (CDNs or proxies) store the response.</text><text x="596" y="1660">Restricts caching to the user's browser.</text>
-<text x="66" y="1742">Sets the freshness lifetime.</text><text x="596" y="1742">Overrides freshness specifically for shared caches like CDNs.</text>
-<text x="66" y="1824">Requires revalidation (<tspan class="m">ETag</tspan> or <tspan class="m">Last-Modified</tspan>)</text><text x="66" y="1842">before reuse.</text><text x="596" y="1824">Forbids storing sensitive data in any cache.</text>
-<text x="66" y="1906">Serves slightly stale content immediately while</text><text x="66" y="1924">refreshing in the background.</text><text x="596" y="1906">Serves stale content when the origin fails.</text></g>
-<text x="1090" y="1612" class="b dk" font-size="13">🗄️ Who may store the response?</text>
-<rect x="1090" y="1622" width="460" height="28" rx="6" fill="#f1f5f9"/>
-<g class="b dk" font-size="12.5"><text x="1100" y="1641">Directive</text><text x="1340" y="1641" class="c">🧑 Browser</text><text x="1475" y="1641" class="c">🌐 CDN / proxy</text></g>
-<path d="M1090 1682H1550M1090 1708H1550M1090 1734H1550" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="m" font-size="12.5"><text x="1100" y="1672">public</text><text x="1100" y="1698">private</text><text x="1100" y="1724">no-cache</text><text x="1100" y="1750">no-store</text></g>
-<g class="c" font-size="12"><text x="1340" y="1672">✅</text><text x="1475" y="1672">✅</text><text x="1340" y="1698">✅</text><text x="1475" y="1698">❌</text><text x="1340" y="1724" class="bl">🔄 revalidate</text><text x="1475" y="1724" class="bl">🔄 revalidate</text><text x="1340" y="1750">❌</text><text x="1475" y="1750">❌</text></g>
-<text x="1090" y="1794" class="b dk" font-size="13">⏱️ Freshness timeline <tspan class="g" font-weight="400">(illustrative)</tspan></text>
-<g class="b" font-size="12"><text x="1090" y="1824">Browser</text><text x="1090" y="1854">CDN</text></g>
-<rect x="1170" y="1810" width="34" height="18" fill="#2f855a"/>
-<text x="1212" y="1824" font-size="11.5"><tspan class="m">max-age=60</tspan> → then revalidate</text>
-<rect x="1170" y="1840" width="168" height="18" fill="#2f855a"/><rect x="1338" y="1840" width="34" height="18" fill="#b8741f"/><rect x="1372" y="1840" width="168" height="18" fill="#94a3b8"/>
-<g class="c b" fill="#fff"><text x="1254" y="1853" font-size="11">fresh · s-maxage=300</text><text x="1355" y="1853" font-size="9.5">SWR</text><text x="1456" y="1853" font-size="11">stale-if-error=300</text></g>
-<g class="g" font-size="10.5"><text x="1170" y="1874">0s</text><text x="1338" y="1874" class="c">300s</text><text x="1374" y="1874" class="c">360s</text><text x="1540" y="1874" class="e">660s</text></g>
-<rect x="1090" y="1889" width="10" height="10" fill="#2f855a"/><rect x="1270" y="1889" width="10" height="10" fill="#b8741f"/><rect x="1090" y="1907" width="10" height="10" fill="#94a3b8"/>
-<g font-size="11"><text x="1106" y="1898">fresh: served from cache</text><text x="1286" y="1898">SWR: serve stale, refresh in background</text><text x="1106" y="1916">stale-if-error: serve stale only while the origin is failing</text></g>
-<rect x="50" y="1952" width="600" height="120" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
-<rect x="670" y="1952" width="440" height="120" rx="10" fill="#e8f5f4"/><rect x="1130" y="1952" width="420" height="120" rx="10" fill="#fbefee"/>
-<text x="66" y="1974" class="b" font-size="12.5">📨 Example response headers <tspan class="g" font-weight="400">(illustrative)</tspan></text>
-<g class="m dk" font-size="12.5"><text x="66" y="1998">Cache-Control: public, max-age=60, s-maxage=300,</text><text x="66" y="2016">  stale-while-revalidate=60, stale-if-error=300</text><text x="66" y="2034">Vary: Accept-Encoding</text><text x="66" y="2052">ETag: "v42"</text></g>
-<text x="686" y="1974" class="b tl" font-size="14">🧭 Rule of thumb</text>
-<g font-size="13"><text x="686" y="1998">Explicitly set <tspan class="m b">s-maxage</tspan> and <tspan class="m b">Vary</tspan> (such as</text><text x="686" y="2018"><tspan class="m b">Vary: Accept-Encoding</tspan>) for shared caching.</text></g>
-<text x="1146" y="1974" class="b rd" font-size="14">⚠️ Watch-outs</text>
-<text x="1146" y="1998" font-size="13">Never mark user-specific data <tspan class="m b">public</tspan>.</text>
-<g class="g" font-size="12"><text x="1146" y="2024">❌ <tspan class="m">public</tspan> on <tspan class="m">/api/me</tspan> → a shared cache could</text><text x="1146" y="2042">serve user A's profile to user B (illustrative)</text></g>
-
+<g transform="translate(0,-590)">
 <!-- ========== INVALIDATION ========== -->
 <rect x="30" y="2140" width="760" height="520" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="2126" width="280" height="30" rx="6" fill="#c0504d"/><text x="185" y="2147" class="c w">🧹 INVALIDATION (PURGING)</text>
@@ -255,17 +215,64 @@
 <g font-size="13"><text x="846" y="2552" class="b gr" font-size="14">✅ Best for</text><text x="846" y="2574">Serving private media, downloads, or gated</text><text x="846" y="2592">streams directly from the CDN without proxying</text><text x="846" y="2610">every byte through app servers.</text>
 <text x="1261" y="2552" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="1261" y="2574">Account for ⏰ clock skew, ⏳ TTL</text><text x="1261" y="2592">length, and 🔗 link sharing.</text></g>
 <g class="g" font-size="11.5"><text x="1261" y="2616">a shared link keeps working</text><text x="1261" y="2632">until it expires</text></g>
+</g>
+
+<!-- ========== CACHE-CONTROL ========== -->
+<rect x="30" y="2120" width="760" height="628" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="2106" width="270" height="30" rx="6" fill="#3b65c4"/><text x="180" y="2127" class="c w">🧾 CACHE-CONTROL HEADERS</text>
+<g font-size="15"><text x="50" y="2166">HTTP directives that tell <tspan class="b">browsers, shared proxies, and CDNs</tspan> how to</text><text x="50" y="2186">cache, expire, and revalidate responses:</text></g>
+<g fill="#eef3fc"><rect x="50" y="2202" width="340" height="52" rx="10"/><rect x="50" y="2262" width="340" height="52" rx="10"/><rect x="50" y="2322" width="340" height="52" rx="10"/><rect x="50" y="2382" width="340" height="52" rx="10"/></g>
+<g fill="#e8f5f4"><rect x="430" y="2202" width="340" height="52" rx="10"/><rect x="430" y="2262" width="340" height="52" rx="10"/><rect x="430" y="2322" width="340" height="52" rx="10"/><rect x="430" y="2382" width="340" height="52" rx="10"/></g>
+<g fill="#fff" stroke="#cbd5e1" stroke-width="1.5"><circle cx="410" cy="2228" r="14"/><circle cx="410" cy="2288" r="14"/><circle cx="410" cy="2348" r="14"/><circle cx="410" cy="2408" r="14"/></g>
+<g class="c b g" font-size="11"><text x="410" y="2232">vs</text><text x="410" y="2292">vs</text><text x="410" y="2352">vs</text><text x="410" y="2412">vs</text></g>
+<g class="b" font-size="13.5"><text x="64" y="2223">🌐 <tspan class="m bl">public</tspan></text><text x="444" y="2223">🔒 <tspan class="m tl">private</tspan></text>
+<text x="64" y="2283">⏱️ <tspan class="m bl">max-age=&lt;sec&gt;</tspan></text><text x="444" y="2283">🌐 <tspan class="m tl">s-maxage=&lt;sec&gt;</tspan></text>
+<text x="64" y="2343">🔄 <tspan class="m bl">no-cache</tspan></text><text x="444" y="2343">🚫 <tspan class="m tl">no-store</tspan></text>
+<text x="64" y="2403">⚡ <tspan class="m bl">stale-while-revalidate=&lt;sec&gt;</tspan></text><text x="444" y="2403">🛟 <tspan class="m tl">stale-if-error=&lt;sec&gt;</tspan></text></g>
+<g font-size="12"><text x="64" y="2242">Shared caches (CDNs, proxies) may store it.</text><text x="444" y="2242">Only the user's browser may store it.</text>
+<text x="64" y="2302">Freshness lifetime (browser + shared).</text><text x="444" y="2302">Overrides max-age for shared caches / CDNs.</text>
+<text x="64" y="2362">Revalidate (<tspan class="m">ETag</tspan> / <tspan class="m">Last-Modified</tspan>) before reuse.</text><text x="444" y="2362">Never stored in any cache (sensitive data).</text>
+<text x="64" y="2422">Serve stale now, refresh in the background.</text><text x="444" y="2422">Serve stale while the origin is failing.</text></g>
+<text x="50" y="2460" class="b dk" font-size="13">🗄️ Who may store the response?</text>
+<rect x="50" y="2470" width="350" height="26" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="12"><text x="60" y="2488">Directive</text><text x="245" y="2488" class="c">🧑 Browser</text><text x="345" y="2488" class="c">🌐 CDN / proxy</text></g>
+<path d="M50 2524H400M50 2550H400M50 2576H400" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="m" font-size="12"><text x="60" y="2516">public</text><text x="60" y="2542">private</text><text x="60" y="2568">no-cache</text><text x="60" y="2594">no-store</text></g>
+<g class="c" font-size="11.5"><text x="245" y="2516">✅</text><text x="345" y="2516">✅</text><text x="245" y="2542">✅</text><text x="345" y="2542">❌</text><text x="245" y="2568" class="bl">🔄 revalidate</text><text x="345" y="2568" class="bl">🔄 revalidate</text><text x="245" y="2594">❌</text><text x="345" y="2594">❌</text></g>
+<text x="420" y="2460" class="b dk" font-size="13">⏱️ Freshness timeline <tspan class="g" font-weight="400">(illustrative)</tspan></text>
+<g class="b" font-size="11.5"><text x="420" y="2490">Browser</text><text x="420" y="2520">CDN</text></g>
+<rect x="480" y="2477" width="26" height="18" fill="#2f855a"/>
+<text x="512" y="2490" font-size="11"><tspan class="m">max-age=60</tspan> → then revalidate</text>
+<rect x="480" y="2507" width="132" height="18" fill="#2f855a"/><rect x="612" y="2507" width="26" height="18" fill="#b8741f"/><rect x="638" y="2507" width="132" height="18" fill="#94a3b8"/>
+<g class="c b" fill="#fff"><text x="546" y="2520" font-size="10.5">s-maxage=300</text><text x="625" y="2519" font-size="8.5">SWR</text><text x="704" y="2520" font-size="10.5">stale-if-error=300</text></g>
+<g class="g" font-size="10"><text x="480" y="2539">0s</text><text x="610" y="2539" class="c">300s</text><text x="640" y="2539" class="c">360s</text><text x="770" y="2539" class="e">660s</text></g>
+<rect x="420" y="2551" width="10" height="10" fill="#2f855a"/><rect x="420" y="2567" width="10" height="10" fill="#b8741f"/><rect x="420" y="2583" width="10" height="10" fill="#94a3b8"/>
+<g font-size="11"><text x="436" y="2560">fresh: served from cache</text><text x="436" y="2576">SWR: serve stale, refresh in background</text><text x="436" y="2592">stale-if-error: stale only while the origin is failing</text></g>
+<rect x="50" y="2616" width="400" height="112" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="66" y="2638" class="b" font-size="12.5">📨 Example response headers <tspan class="g" font-weight="400">(illustrative)</tspan></text>
+<g class="m dk" font-size="11.5"><text x="66" y="2660">Cache-Control: public, max-age=60, s-maxage=300,</text><text x="66" y="2677">  stale-while-revalidate=60, stale-if-error=300</text><text x="66" y="2694">Vary: Accept-Encoding</text><text x="66" y="2711">ETag: "v42"</text></g>
+<rect x="465" y="2616" width="305" height="54" rx="10" fill="#e8f5f4"/><rect x="465" y="2674" width="305" height="54" rx="10" fill="#fbefee"/>
+<text x="479" y="2636" class="b tl" font-size="13.5">🧭 Rule of thumb</text>
+<text x="479" y="2657" font-size="12">Set <tspan class="m b">s-maxage</tspan> + <tspan class="m b">Vary</tspan> for shared caching.</text>
+<text x="479" y="2694" class="b rd" font-size="13.5">⚠️ Never mark user data <tspan class="m">public</tspan></text>
+<text x="479" y="2715" class="g" font-size="11.5">❌ <tspan class="m">/api/me</tspan> cached → user A's profile shown to B</text>
 
 <!-- ========== AT A GLANCE ========== -->
-<rect x="30" y="2710" width="1540" height="330" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="2696" width="200" height="30" rx="6" fill="#475569"/><text x="145" y="2717" class="c w">⚖️ AT A GLANCE</text>
-<rect x="50" y="2750" width="1500" height="38" rx="6" fill="#f1f5f9"/>
-<g class="b dk" font-size="14"><text x="70" y="2774">Mechanism</text><text x="330" y="2774">⚙️ How it works</text><text x="800" y="2774" class="gr">✅ Best for</text><text x="1190" y="2774" class="rd">⚠️ Watch-out</text></g>
-<path d="M50 2829H1550M50 2863H1550M50 2897H1550M50 2931H1550M50 2965H1550M50 2999H1550" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="b" font-size="13.5"><text x="70" y="2812" class="bl">⬇️ Pull CDN</text><text x="70" y="2846" class="pu">⬆️ Push CDN</text><text x="70" y="2880" class="tl">📍 Edge PoPs</text><text x="70" y="2914" class="or">🛡️ Origin shield</text><text x="70" y="2948" class="bl">🧾 Cache-Control</text><text x="70" y="2982" class="rd">🧹 Invalidation</text><text x="70" y="3016" class="gr">🔏 Signed URLs / cookies</text></g>
-<g font-size="13"><text x="330" y="2812">fetch on miss, store at edge, serve repeats from cache</text><text x="330" y="2846">publisher uploads files to CDN storage ahead of time</text><text x="330" y="2880">Anycast DNS → nearby PoP; TLS ends close to the client</text><text x="330" y="2914">misses &amp; revalidations funnel through shield PoPs</text><text x="330" y="2948">public/private, max-age/s-maxage, no-cache/no-store, SWR/SIE</text><text x="330" y="2982">purge by exact URL, prefix / wildcard, or cache tags</text><text x="330" y="3016">backend signs an expiring token, edge verifies it</text>
-<text x="800" y="2812">most web and API workloads</text><text x="800" y="2846">large media, predictable spikes and releases</text><text x="800" y="2880">lower round-trip times, less origin load</text><text x="800" y="2914">stampede protection, higher hit rates</text><text x="800" y="2948">set s-maxage + Vary for shared caching</text><text x="800" y="2982">mutable content</text><text x="800" y="3016">private media, downloads, gated streams</text>
-<text x="1190" y="2812">first-time misses still hit the origin</text><text x="1190" y="2846">upload pipelines, storage, sync state</text><text x="1190" y="2880">fragmented cache keys</text><text x="1190" y="2914">one extra hop on cache misses</text><text x="1190" y="2948">never mark user-specific data public</text><text x="1190" y="2982">version static files; propagation, origin load</text><text x="1190" y="3016">clock skew, TTL length, link sharing</text></g>
+<rect x="810" y="2120" width="760" height="628" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="825" y="2106" width="200" height="30" rx="6" fill="#475569"/><text x="925" y="2127" class="c w">⚖️ AT A GLANCE</text>
+<g fill="#f8fafc"><rect x="830" y="2156" width="720" height="76" rx="8"/><rect x="830" y="2238" width="720" height="76" rx="8"/><rect x="830" y="2320" width="720" height="76" rx="8"/><rect x="830" y="2402" width="720" height="76" rx="8"/><rect x="830" y="2484" width="720" height="76" rx="8"/><rect x="830" y="2566" width="720" height="76" rx="8"/><rect x="830" y="2648" width="720" height="76" rx="8"/></g>
+<rect x="830" y="2156" width="5" height="76" rx="2" fill="#3b65c4"/><rect x="830" y="2238" width="5" height="76" rx="2" fill="#7c5cbf"/><rect x="830" y="2320" width="5" height="76" rx="2" fill="#2b8a87"/><rect x="830" y="2402" width="5" height="76" rx="2" fill="#b8741f"/><rect x="830" y="2484" width="5" height="76" rx="2" fill="#3b65c4"/><rect x="830" y="2566" width="5" height="76" rx="2" fill="#c0504d"/><rect x="830" y="2648" width="5" height="76" rx="2" fill="#2f855a"/>
+<path d="M1030 2166V2222M1030 2248V2304M1030 2330V2386M1030 2412V2468M1030 2494V2550M1030 2576V2632M1030 2658V2714" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="b" font-size="13.5"><text x="848" y="2199" class="bl">⬇️ Pull CDN</text><text x="848" y="2281" class="pu">⬆️ Push CDN</text><text x="848" y="2363" class="tl">📍 Edge PoPs</text><text x="848" y="2445" class="or">🛡️ Origin shield</text><text x="848" y="2527" class="bl">🧾 Cache-Control</text><text x="848" y="2609" class="rd">🧹 Invalidation</text><text x="848" y="2691" class="gr">🔏 Signed URLs/cookies</text></g>
+<g font-size="12.5">
+<text x="1046" y="2180">⚙️ fetch on miss, store at edge, serve repeats from cache</text><text x="1046" y="2200"><tspan class="gr">✅</tspan> most web and API workloads</text><text x="1046" y="2220"><tspan class="rd">⚠️</tspan> first-time misses still hit the origin</text>
+<text x="1046" y="2262">⚙️ publisher uploads files to CDN storage ahead of time</text><text x="1046" y="2282"><tspan class="gr">✅</tspan> large media, predictable spikes and releases</text><text x="1046" y="2302"><tspan class="rd">⚠️</tspan> upload pipelines, storage, sync state</text>
+<text x="1046" y="2344">⚙️ Anycast DNS → nearby PoP; TLS ends close to the client</text><text x="1046" y="2364"><tspan class="gr">✅</tspan> lower round-trip times, less origin load</text><text x="1046" y="2384"><tspan class="rd">⚠️</tspan> fragmented cache keys</text>
+<text x="1046" y="2426">⚙️ misses &amp; revalidations funnel through shield PoPs</text><text x="1046" y="2446"><tspan class="gr">✅</tspan> stampede protection, higher hit rates</text><text x="1046" y="2466"><tspan class="rd">⚠️</tspan> one extra hop on cache misses</text>
+<text x="1046" y="2508">⚙️ public/private, max-age/s-maxage, no-cache/no-store, SWR/SIE</text><text x="1046" y="2528"><tspan class="gr">✅</tspan> set s-maxage + Vary for shared caching</text><text x="1046" y="2548"><tspan class="rd">⚠️</tspan> never mark user-specific data public</text>
+<text x="1046" y="2590">⚙️ purge by exact URL, prefix / wildcard, or cache tags</text><text x="1046" y="2610"><tspan class="gr">✅</tspan> mutable content</text><text x="1046" y="2630"><tspan class="rd">⚠️</tspan> version static files; propagation, origin load</text>
+<text x="1046" y="2672">⚙️ backend signs an expiring token, edge verifies it</text><text x="1046" y="2692"><tspan class="gr">✅</tspan> private media, downloads, gated streams</text><text x="1046" y="2712"><tspan class="rd">⚠️</tspan> clock skew, TTL length, link sharing</text>
+</g>
 
-<text x="800" y="3100" class="c dk" font-size="18" font-weight="600">“Cache close to users, shield the origin, state exactly who may cache what, and version or sign what you can't simply purge.”</text>
+<text x="800" y="2808" class="c dk" font-size="18" font-weight="600">“Cache close to users, shield the origin, state exactly who may cache what, and version or sign what you can't simply purge.”</text>
 </svg>

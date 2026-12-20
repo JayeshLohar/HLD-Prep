@@ -12,7 +12,7 @@
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#c2508a"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">GraphQL — Ask for exactly what you need</text>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">GraphQL - Ask for exactly what you need</text>
 <text x="30" y="94" class="g" font-size="15.5">Query language and runtime (typically over HTTP): clients declare the exact shape of data they need against a strongly typed schema.</text>
 
 <!-- ========== ROW 1 ========== -->
@@ -112,9 +112,9 @@
 <rect x="922" y="690" width="62" height="28" rx="14" fill="#fbeff5" stroke="#c2508a" stroke-opacity=".4"/><text x="953" y="709" class="c b pk" font-size="13.5">id 9</text>
 <rect x="994" y="690" width="70" height="28" rx="14" fill="#fbeff5" stroke="#c2508a" stroke-opacity=".4"/><text x="1029" y="709" class="c b pk" font-size="13.5">id 12</text>
 <rect x="1074" y="690" width="46" height="28" rx="14" fill="#fbeff5" stroke="#c2508a" stroke-opacity=".4"/><text x="1097" y="709" class="c b pk" font-size="13.5">…</text>
-<path d="M881 718 L1045 744 M953 718 L1045 744 M1029 718 L1045 744 M1097 718 L1045 744" fill="none" stroke="#c2508a" stroke-opacity=".7"/>
-<line x1="1045" y1="744" x2="1045" y2="756" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="830" y="760" width="430" height="28" rx="5" fill="#e3f2e8"/><text x="840" y="779" class="m" font-size="13">SELECT * FROM customers WHERE id IN (7, 9, 12, …)</text>
+<path d="M881 718V730M953 718V730M1029 718V730M1097 718V730M881 730H1097" fill="none" stroke="#c2508a" stroke-opacity=".7" stroke-width="1.5"/>
+<path d="M989 730V768" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="830" y="772" width="430" height="28" rx="5" fill="#e3f2e8"/><text x="840" y="791" class="m" font-size="13">SELECT * FROM customers WHERE id IN (7, 9, 12, …)</text>
 <text x="1420" y="704" class="c b gr" font-size="44">2</text>
 <text x="1420" y="732" class="c g">round-trips</text>
 <text x="1420" y="758" class="c" font-size="14">regardless of N</text>

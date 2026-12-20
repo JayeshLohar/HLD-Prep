@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1220" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
-<rect width="1600" height="1220" fill="#f6f7f9"/>
+<rect width="1600" height="980" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#2f855a"/>
@@ -56,69 +56,69 @@
 
 <!-- ========== ROW 2 ========== -->
 <!-- How they fit -->
-<rect x="30" y="530" width="760" height="360" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="30" y="530" width="620" height="360" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
 <rect x="45" y="516" width="250" height="30" rx="6" fill="#475569"/><text x="170" y="537" class="c w">HOW THEY FIT TOGETHER</text>
 <text x="50" y="576" class="g" font-size="14">Availability SLI over a 28-day window (illustrative)</text>
-<rect x="50" y="640" width="360" height="56" rx="0" fill="#fbefee"/>
-<rect x="410" y="640" width="180" height="56" fill="#fdf4e8"/>
-<rect x="590" y="640" width="180" height="56" fill="#eef7f1"/>
-<rect x="50" y="640" width="720" height="56" rx="6" fill="none" stroke="#cbd5e1"/>
-<text x="230" y="664" class="c b rd" font-size="14">💸 SLA breached</text><text x="230" y="684" class="c rd" font-size="13">→ credits / refunds</text>
-<text x="500" y="664" class="c b or" font-size="14">⚠️ Buffer</text><text x="500" y="684" class="c or" font-size="13">fix it now</text>
-<text x="680" y="664" class="c b gr" font-size="14">✅ SLO met</text><text x="680" y="684" class="c gr" font-size="13">all good</text>
-<line x1="410" y1="626" x2="410" y2="710" stroke="#7c5cbf" stroke-width="2.5"/>
-<line x1="590" y1="626" x2="590" y2="710" stroke="#2f855a" stroke-width="2.5"/>
-<text x="410" y="618" class="c b pu" font-size="14">SLA 99.9%</text>
-<text x="590" y="618" class="c b gr" font-size="14">SLO 99.95%</text>
-<path d="M662 712 l-8 14 h16 z" fill="#3b65c4"/>
-<text x="662" y="746" class="c b bl" font-size="14">📏 SLI now: 99.97%</text>
-<text x="50" y="728" class="g m" font-size="12.5">99.8%</text><text x="770" y="728" class="e g m" font-size="12.5">100%</text>
-<rect x="50" y="770" width="230" height="36" rx="8" fill="#eef3fc"/><text x="165" y="793" class="c b bl" font-size="14">📏 SLI = what we measure</text>
-<rect x="295" y="770" width="230" height="36" rx="8" fill="#eef7f1"/><text x="410" y="793" class="c b gr" font-size="14">🎯 SLO = what we aim for</text>
-<rect x="540" y="770" width="230" height="36" rx="8" fill="#f4f0fb"/><text x="655" y="793" class="c b pu" font-size="14">📜 SLA = what we promise</text>
-<text x="410" y="852" class="c" font-size="14.5"><tspan class="b">SLO is stricter than the SLA</tspan> → the gap is your early-warning buffer.</text>
+<rect x="50" y="640" width="290" height="56" rx="0" fill="#fbefee"/>
+<rect x="340" y="640" width="145" height="56" fill="#fdf4e8"/>
+<rect x="485" y="640" width="145" height="56" fill="#eef7f1"/>
+<rect x="50" y="640" width="580" height="56" rx="6" fill="none" stroke="#cbd5e1"/>
+<text x="195" y="664" class="c b rd" font-size="14">💸 SLA breached</text><text x="195" y="684" class="c rd" font-size="13">→ credits / refunds</text>
+<text x="412" y="664" class="c b or" font-size="14">⚠️ Buffer</text><text x="412" y="684" class="c or" font-size="13">fix it now</text>
+<text x="557" y="664" class="c b gr" font-size="14">✅ SLO met</text><text x="557" y="684" class="c gr" font-size="13">all good</text>
+<line x1="340" y1="626" x2="340" y2="710" stroke="#7c5cbf" stroke-width="2.5"/>
+<line x1="485" y1="626" x2="485" y2="710" stroke="#2f855a" stroke-width="2.5"/>
+<text x="340" y="618" class="c b pu" font-size="14">SLA 99.9%</text>
+<text x="485" y="618" class="c b gr" font-size="14">SLO 99.95%</text>
+<path d="M543 712 l-8 14 h16 z" fill="#3b65c4"/>
+<text x="543" y="746" class="c b bl" font-size="14">📏 SLI now: 99.97%</text>
+<text x="50" y="728" class="g m" font-size="12.5">99.8%</text><text x="630" y="728" class="e g m" font-size="12.5">100%</text>
+<rect x="50" y="770" width="186" height="36" rx="8" fill="#eef3fc"/><text x="143" y="793" class="c b bl" font-size="13">📏 SLI = what we measure</text>
+<rect x="247" y="770" width="186" height="36" rx="8" fill="#eef7f1"/><text x="340" y="793" class="c b gr" font-size="13">🎯 SLO = what we aim for</text>
+<rect x="444" y="770" width="186" height="36" rx="8" fill="#f4f0fb"/><text x="537" y="793" class="c b pu" font-size="13">📜 SLA = what we promise</text>
+<text x="340" y="852" class="c" font-size="14.5"><tspan class="b">SLO is stricter than the SLA</tspan> → the gap is your early-warning buffer.</text>
 
 <!-- Error budget -->
-<rect x="810" y="530" width="760" height="360" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="516" width="216" height="30" rx="6" fill="#b8741f"/><text x="933" y="537" class="c w">💰 ERROR BUDGET</text>
-<text x="830" y="576">The allowed amount of <tspan class="b or">unreliability</tspan> permitted by the SLO.</text>
-<rect x="830" y="594" width="320" height="50" rx="10" fill="#fdf4e8"/>
-<text x="990" y="626" class="c b or" font-size="20">Budget = 1 − SLO</text>
-<text x="830" y="676" font-size="14">SLO 99.9% over 30 days</text>
-<text x="830" y="696" class="g" font-size="13.5">(43,200 min)</text>
-<text x="830" y="730" class="b or" font-size="15">→ 0.1% = 43.2 min</text>
-<text x="830" y="752" class="g" font-size="13.5">of allowed downtime /</text>
-<text x="830" y="770" class="g" font-size="13.5">bad requests</text>
+<rect x="670" y="530" width="560" height="360" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="685" y="516" width="216" height="30" rx="6" fill="#b8741f"/><text x="793" y="537" class="c w">💰 ERROR BUDGET</text>
+<text x="690" y="576">The allowed amount of <tspan class="b or">unreliability</tspan> permitted by the SLO.</text>
+<rect x="690" y="594" width="200" height="50" rx="10" fill="#fdf4e8"/>
+<text x="790" y="626" class="c b or" font-size="20">Budget = 1 − SLO</text>
+<text x="690" y="676" font-size="14">SLO 99.9% over 30 days</text>
+<text x="690" y="696" class="g" font-size="13.5">(43,200 min)</text>
+<text x="690" y="730" class="b or" font-size="15">→ 0.1% = 43.2 min</text>
+<text x="690" y="752" class="g" font-size="13.5">of allowed downtime /</text>
+<text x="690" y="770" class="g" font-size="13.5">bad requests</text>
 <!-- chart -->
-<rect x="1170" y="594" width="380" height="250" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="1186" y="616" class="g" font-size="12.5">Budget remaining over 30 days (illustrative)</text>
-<line x1="1220" y1="810" x2="1530" y2="810" stroke="#94a3b8" stroke-width="1.5"/>
-<line x1="1220" y1="810" x2="1220" y2="636" stroke="#94a3b8" stroke-width="1.5"/>
-<text x="1212" y="650" class="e m g" font-size="11.5">43.2</text><text x="1212" y="814" class="e m g" font-size="11.5">0</text>
-<line x1="1220" y1="766" x2="1530" y2="766" stroke="#3b65c4" stroke-dasharray="5 4"/>
-<text x="1526" y="760" class="e b bl" font-size="12">🧊 freeze line (~25% left)</text>
-<path d="M1222 646 L1300 660 L1302 700 L1400 714 L1402 752 L1528 776" fill="none" stroke="#b8741f" stroke-width="2.5"/>
-<circle cx="1301" cy="680" r="5" fill="#c0504d"/><circle cx="1401" cy="733" r="5" fill="#c0504d"/>
-<text x="1310" y="690" class="rd" font-size="12">💥 incident</text><text x="1410" y="742" class="rd" font-size="12">💥 incident</text>
-<text x="1220" y="830" class="m g" font-size="11.5">day 0</text><text x="1530" y="830" class="e m g" font-size="11.5">day 30</text>
-<text x="1190" y="872" class="c g" font-size="14">Incidents burn the budget; below the line → freeze</text>
+<rect x="910" y="594" width="300" height="250" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="926" y="616" class="g" font-size="12.5">Budget remaining over 30 days (illustrative)</text>
+<line x1="950" y1="810" x2="1190" y2="810" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="950" y1="810" x2="950" y2="636" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="942" y="650" class="e m g" font-size="11.5">43.2</text><text x="942" y="814" class="e m g" font-size="11.5">0</text>
+<line x1="950" y1="766" x2="1190" y2="766" stroke="#3b65c4" stroke-dasharray="5 4"/>
+<text x="1186" y="760" class="e b bl" font-size="12">🧊 freeze line (~25% left)</text>
+<path d="M951.5 646 L1012 660 L1013.5 700 L1089 714 L1091 752 L1188 776" fill="none" stroke="#b8741f" stroke-width="2.5"/>
+<circle cx="1013" cy="680" r="5" fill="#c0504d"/><circle cx="1090" cy="733" r="5" fill="#c0504d"/>
+<text x="1020" y="690" class="rd" font-size="12">💥 incident</text><text x="1097" y="742" class="rd" font-size="12">💥 incident</text>
+<text x="950" y="830" class="m g" font-size="11.5">day 0</text><text x="1190" y="830" class="e m g" font-size="11.5">day 30</text>
+<text x="950" y="872" class="c g" font-size="14">Incidents burn the budget; below the line → freeze</text>
 
-<!-- ========== ROW 3 ========== -->
-<rect x="30" y="940" width="1540" height="190" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="926" width="210" height="30" rx="6" fill="#475569"/><text x="150" y="947" class="c w">HOW TEAMS USE IT</text>
-<rect x="50" y="972" width="740" height="138" rx="10" fill="#eef7f1"/>
-<text x="70" y="1004" class="b gr" font-size="16.5">✅ Budget healthy</text>
-<text x="70" y="1036" font-size="15">🚀 Ship features faster</text>
-<text x="70" y="1062" font-size="15">🧪 Run more experiments</text>
-<rect x="560" y="992" width="210" height="14" rx="7" fill="#fff"/><rect x="560" y="992" width="178" height="14" rx="7" fill="#2f855a"/>
-<text x="665" y="1032" class="c b gr" font-size="20">~85% left</text>
-<rect x="810" y="972" width="740" height="138" rx="10" fill="#fbefee"/>
-<text x="830" y="1004" class="b rd" font-size="16.5">🧊 Nearly / fully exhausted</text>
-<text x="830" y="1036" font-size="15">⛔ Freeze risky launches</text>
-<text x="830" y="1062" font-size="15">🔧 Prioritise reliability fixes,</text>
-<text x="858" y="1084" font-size="15">observability &amp; toil reduction</text>
-<rect x="1320" y="992" width="210" height="14" rx="7" fill="#fff"/><rect x="1320" y="992" width="12" height="14" rx="6" fill="#c0504d"/>
-<text x="1425" y="1032" class="c b rd" font-size="20">~5% left</text>
+<!-- How teams use it -->
+<rect x="1250" y="530" width="320" height="360" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="1265" y="516" width="210" height="30" rx="6" fill="#475569"/><text x="1370" y="537" class="c w">HOW TEAMS USE IT</text>
+<rect x="1270" y="566" width="280" height="130" rx="10" fill="#eef7f1"/>
+<text x="1286" y="594" class="b gr" font-size="16.5">✅ Budget healthy</text>
+<text x="1286" y="622" font-size="15">🚀 Ship features faster</text>
+<text x="1286" y="646" font-size="15">🧪 Run more experiments</text>
+<rect x="1286" y="664" width="140" height="14" rx="7" fill="#fff"/><rect x="1286" y="664" width="119" height="14" rx="7" fill="#2f855a"/>
+<text x="1440" y="678" class="b gr" font-size="20">~85% left</text>
+<rect x="1270" y="708" width="280" height="162" rx="10" fill="#fbefee"/>
+<text x="1286" y="736" class="b rd" font-size="16.5">🧊 Nearly / fully exhausted</text>
+<text x="1286" y="764" font-size="15">⛔ Freeze risky launches</text>
+<text x="1286" y="788" font-size="15">🔧 Prioritise reliability fixes,</text>
+<text x="1314" y="810" font-size="15">observability &amp; toil reduction</text>
+<rect x="1286" y="832" width="140" height="14" rx="7" fill="#fff"/><rect x="1286" y="832" width="10" height="14" rx="5" fill="#c0504d"/>
+<text x="1440" y="846" class="b rd" font-size="20">~5% left</text>
 
-<text x="800" y="1180" class="c dk" font-size="18" font-weight="600">“Measure with SLIs. Aim with SLOs. Promise with SLAs. Spend the budget wisely.”</text>
+<text x="800" y="940" class="c dk" font-size="18" font-weight="600">“Measure with SLIs. Aim with SLOs. Promise with SLAs. Spend the budget wisely.”</text>
 </svg>

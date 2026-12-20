@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1350" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
 <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
 <marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
 </defs>
-<rect width="1600" height="1350" fill="#f6f7f9"/>
+<rect width="1600" height="1200" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#b8741f"/>
@@ -86,22 +86,25 @@
 <text x="1248" y="726" font-size="13.5"><tspan class="b">Design for 10x</tspan>, not just for 1x.</text>
 
 <!-- ========== ROW 3 ========== -->
-<rect x="30" y="820" width="760" height="230" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<!-- Fast ≠ scalable -->
+<rect x="30" y="820" width="480" height="300" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="806" width="190" height="30" rx="6" fill="#c0504d"/><text x="140" y="827" class="c w">FAST ≠ SCALABLE</text>
-<rect x="50" y="866" width="280" height="70" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".4"/>
-<text x="66" y="894" class="b bl" font-size="14">⚡ Single-node in-memory engine</text>
-<text x="66" y="918" class="g" font-size="13">Sub-ms latency at low traffic</text>
-<line x1="336" y1="901" x2="432" y2="901" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
-<text x="384" y="888" class="c g" font-size="12">dataset &amp; write</text>
-<text x="384" y="920" class="c g" font-size="12">concurrency grow</text>
-<rect x="440" y="866" width="330" height="70" rx="10" fill="#fbefee" stroke="#c0504d" stroke-opacity=".4"/>
-<text x="456" y="894" class="b rd" font-size="14">💥 Collapses past one machine's limits</text>
-<text x="456" y="918" class="g" font-size="13">(dataset size or write concurrency)</text>
-<rect x="50" y="986" width="720" height="44" rx="10" fill="#fbefee"/>
-<text x="410" y="1014" class="c b rd" font-size="16">💥 Fast today, stuck tomorrow.</text>
+<rect x="50" y="856" width="440" height="58" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".4"/>
+<text x="66" y="880" class="b bl" font-size="14">⚡ Single-node in-memory engine</text>
+<text x="66" y="902" class="g" font-size="13">Sub-ms latency at low traffic</text>
+<line x1="270" y1="920" x2="270" y2="958" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
+<text x="284" y="936" class="g" font-size="12">dataset &amp; write</text>
+<text x="284" y="952" class="g" font-size="12">concurrency grow</text>
+<rect x="50" y="964" width="440" height="58" rx="10" fill="#fbefee" stroke="#c0504d" stroke-opacity=".4"/>
+<text x="66" y="988" class="b rd" font-size="14">💥 Collapses past one machine's limits</text>
+<text x="66" y="1010" class="g" font-size="13">(dataset size or write concurrency)</text>
+<rect x="50" y="1042" width="440" height="44" rx="10" fill="#fbefee"/>
+<text x="270" y="1070" class="c b rd" font-size="16">💥 Fast today, stuck tomorrow.</text>
 
-<rect x="810" y="820" width="760" height="230" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="806" width="190" height="30" rx="6" fill="#2f855a"/><text x="920" y="827" class="c w">SCALABLE ≠ FAST</text>
+<!-- Scalable ≠ fast -->
+<rect x="530" y="820" width="540" height="300" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="545" y="806" width="190" height="30" rx="6" fill="#2f855a"/><text x="640" y="827" class="c w">SCALABLE ≠ FAST</text>
+<g transform="translate(-280,0)">
 <rect x="830" y="880" width="60" height="40" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".35"/><text x="860" y="907" class="c" font-size="19">👤</text>
 <line x1="892" y1="900" x2="918" y2="900" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
 <rect x="922" y="880" width="80" height="40" rx="8" fill="#475569"/><text x="962" y="905" class="c b" fill="#fff" font-size="13">router</text>
@@ -109,37 +112,38 @@
 <rect x="1050" y="853" width="96" height="26" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5"/><text x="1098" y="871" class="c gr" font-size="12.5">shard 1</text>
 <rect x="1050" y="887" width="96" height="26" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5"/><text x="1098" y="905" class="c gr" font-size="12.5">shard 2</text>
 <rect x="1050" y="921" width="96" height="26" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5"/><text x="1098" y="939" class="c gr" font-size="12.5">shard 3</text>
-<text x="1176" y="892" class="b or" font-size="13.5">+ network hops</text>
-<text x="1176" y="916" class="b or" font-size="13.5">+ distributed consensus</text>
-<text x="830" y="970" class="b gr" font-size="14">✅ Capacity grows horizontally</text>
-<text x="1110" y="970" class="or" font-size="14">⏱️ but single-request latency rises</text>
-<text x="1110" y="988" class="g" font-size="12.5">(network overhead, scatter-gather queries)</text>
-<rect x="830" y="1000" width="720" height="36" rx="10" fill="#eef7f1"/>
-<text x="1190" y="1024" class="c b gr" font-size="15">Grows big, each request a bit slower.</text>
-
-<!-- ========== ROW 4 ========== -->
-<rect x="30" y="1100" width="1540" height="170" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="1086" width="220" height="30" rx="6" fill="#475569"/><text x="155" y="1107" class="c w">HLD RULE OF THUMB</text>
-<rect x="50" y="1136" width="680" height="110" rx="10" fill="#fdf4e8"/>
-<circle cx="78" cy="1166" r="14" fill="#b8741f"/><text x="78" y="1171" class="c b" fill="#fff" font-size="14">1</text>
-<text x="102" y="1171" class="b or" font-size="16">Optimise single-node PERFORMANCE</text>
-<g font-size="13.5" class="c">
-<rect x="70" y="1194" width="84" height="32" rx="16" fill="#fff"/><text x="112" y="1215">Indexing</text>
-<rect x="164" y="1194" width="86" height="32" rx="16" fill="#fff"/><text x="207" y="1215">Batching</text>
-<rect x="260" y="1194" width="160" height="32" rx="16" fill="#fff"/><text x="340" y="1215">Connection pooling</text>
-<rect x="430" y="1194" width="190" height="32" rx="16" fill="#fff"/><text x="525" y="1215">Avoid unnecessary hops</text>
 </g>
-<text x="785" y="1180" class="c b g" font-size="13">then</text>
-<line x1="744" y1="1191" x2="826" y2="1191" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
-<rect x="840" y="1136" width="710" height="110" rx="10" fill="#eef3fc"/>
-<circle cx="868" cy="1166" r="14" fill="#3b65c4"/><text x="868" y="1171" class="c b" fill="#fff" font-size="14">2</text>
-<text x="892" y="1171" class="b bl" font-size="16">Design topology for SCALABILITY</text>
-<text x="1534" y="1171" class="e g" font-size="13">so growth doesn't force a rewrite</text>
+<text x="880" y="892" class="b or" font-size="13.5">+ network hops</text>
+<text x="880" y="916" class="b or" font-size="13.5">+ distributed consensus</text>
+<text x="550" y="984" class="b gr" font-size="14">✅ Capacity grows horizontally</text>
+<text x="550" y="1010" class="or" font-size="14">⏱️ but single-request latency rises</text>
+<text x="550" y="1028" class="g" font-size="12.5">(network overhead, scatter-gather queries)</text>
+<rect x="550" y="1046" width="500" height="40" rx="10" fill="#eef7f1"/>
+<text x="800" y="1072" class="c b gr" font-size="15">Grows big, each request a bit slower.</text>
+
+<!-- HLD rule of thumb -->
+<rect x="1090" y="820" width="480" height="300" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="1105" y="806" width="220" height="30" rx="6" fill="#475569"/><text x="1215" y="827" class="c w">HLD RULE OF THUMB</text>
+<rect x="1110" y="848" width="440" height="124" rx="10" fill="#fdf4e8"/>
+<circle cx="1138" cy="876" r="14" fill="#b8741f"/><text x="1138" y="881" class="c b" fill="#fff" font-size="14">1</text>
+<text x="1162" y="881" class="b or" font-size="16">Optimise single-node PERFORMANCE</text>
 <g font-size="13.5" class="c">
-<rect x="860" y="1194" width="130" height="32" rx="16" fill="#fff"/><text x="925" y="1215">Stateless tiers</text>
-<rect x="1000" y="1194" width="150" height="32" rx="16" fill="#fff"/><text x="1075" y="1215">Partitioned data</text>
-<rect x="1160" y="1194" width="140" height="32" rx="16" fill="#fff"/><text x="1230" y="1215">Async pipelines</text>
+<rect x="1130" y="892" width="84" height="32" rx="16" fill="#fff"/><text x="1172" y="913">Indexing</text>
+<rect x="1224" y="892" width="86" height="32" rx="16" fill="#fff"/><text x="1267" y="913">Batching</text>
+<rect x="1320" y="892" width="160" height="32" rx="16" fill="#fff"/><text x="1400" y="913">Connection pooling</text>
+<rect x="1130" y="930" width="190" height="32" rx="16" fill="#fff"/><text x="1225" y="951">Avoid unnecessary hops</text>
+</g>
+<text x="1318" y="990" class="e b g" font-size="13">then</text>
+<line x1="1330" y1="975" x2="1330" y2="995" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="1110" y="998" width="440" height="102" rx="10" fill="#eef3fc"/>
+<circle cx="1138" cy="1024" r="14" fill="#3b65c4"/><text x="1138" y="1029" class="c b" fill="#fff" font-size="14">2</text>
+<text x="1162" y="1029" class="b bl" font-size="16">Design topology for SCALABILITY</text>
+<text x="1162" y="1050" class="g" font-size="13">so growth doesn't force a rewrite</text>
+<g font-size="13.5" class="c">
+<rect x="1130" y="1062" width="118" height="32" rx="16" fill="#fff"/><text x="1189" y="1083">Stateless tiers</text>
+<rect x="1258" y="1062" width="128" height="32" rx="16" fill="#fff"/><text x="1322" y="1083">Partitioned data</text>
+<rect x="1396" y="1062" width="124" height="32" rx="16" fill="#fff"/><text x="1458" y="1083">Async pipelines</text>
 </g>
 
-<text x="800" y="1320" class="c dk" font-size="18" font-weight="600">“Performance = fast now. Scalability = still fast at 10x.”</text>
+<text x="800" y="1170" class="c dk" font-size="18" font-weight="600">“Performance = fast now. Scalability = still fast at 10x.”</text>
 </svg>

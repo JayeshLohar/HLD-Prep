@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1220" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1136" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.pk{fill:#c2508a}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}.sans{font-family:Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:400}</style>
 <defs>
 <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
@@ -8,7 +8,7 @@
 <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2508a"/></marker>
 <marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
 </defs>
-<rect width="1600" height="1220" fill="#f6f7f9"/>
+<rect width="1600" height="1136" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#2b8a87"/>
@@ -56,11 +56,12 @@
 <rect x="1070" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="1085" y="126" width="200" height="30" rx="6" fill="#7c5cbf"/><text x="1185" y="147" class="c w">CODEGEN → STUBS</text>
 <text x="1090" y="186"><tspan class="b pu">protoc</tspan> compiles .proto into typed client/server stubs.</text>
-<rect x="1090" y="216" width="100" height="48" rx="8" fill="#eaf6f5" stroke="#2b8a87" stroke-opacity=".4"/><text x="1140" y="245" class="c m b te" font-size="14">.proto</text>
-<line x1="1192" y1="240" x2="1226" y2="240" stroke="#2b8a87" stroke-width="2" marker-end="url(#at)"/>
-<rect x="1230" y="216" width="104" height="48" rx="8" fill="#475569"/><text x="1282" y="245" class="c b" fill="#fff">protoc</text>
-<path d="M1334 240 C1354 240 1354 226 1374 226" fill="none" stroke="#7c5cbf" stroke-width="1.8" marker-end="url(#au)"/>
-<path d="M1334 240 C1354 240 1354 278 1374 278" fill="none" stroke="#7c5cbf" stroke-width="1.8" marker-end="url(#au)"/>
+<rect x="1090" y="228" width="88" height="48" rx="8" fill="#eaf6f5" stroke="#2b8a87" stroke-opacity=".4"/><text x="1134" y="257" class="c m b te" font-size="14">.proto</text>
+<path d="M1180 252H1214" stroke="#2b8a87" stroke-width="2" marker-end="url(#at)"/>
+<rect x="1218" y="228" width="92" height="48" rx="8" fill="#475569"/><text x="1264" y="257" class="c b" fill="#fff">protoc</text>
+<path d="M1310 252H1340" fill="none" stroke="#7c5cbf" stroke-width="1.8"/>
+<path d="M1340 252V226H1374" fill="none" stroke="#7c5cbf" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#au)"/>
+<path d="M1340 252V278H1374" fill="none" stroke="#7c5cbf" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#au)"/>
 <rect x="1380" y="204" width="170" height="44" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".4"/>
 <text x="1465" y="223" class="c b pu" font-size="14">Client stub</text><text x="1465" y="240" class="c g" font-size="12">Go · Java · TS · Swift</text>
 <rect x="1380" y="256" width="170" height="44" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".4"/>
@@ -71,6 +72,7 @@
 <text x="1104" y="391" class="m" font-size="13.5">def GetUser(self, req, ctx): return User(…)</text>
 <text x="1320" y="450" class="c g" font-size="14">Strongly typed across languages; drift caught at compile time</text>
 
+<g transform="translate(0,-20)">
 <!-- ========== ROW 2 ========== -->
 <!-- HTTP/2 transport -->
 <rect x="30" y="530" width="760" height="360" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
@@ -140,25 +142,26 @@
 <text x="846" y="839" font-size="14"><tspan class="b gr">✓</tspan> Add optional fields with <tspan class="b">new numbers</tspan> → old readers skip unknown tags</text>
 <text x="846" y="861" font-size="14"><tspan class="b rd">✗</tspan> Never reuse or change an existing field number or type</text>
 
+</g>
 <!-- ========== ROW 3 ========== -->
-<rect x="30" y="940" width="1540" height="190" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="926" width="170" height="30" rx="6" fill="#475569"/><text x="130" y="947" class="c w">WHEN TO USE</text>
-<text x="50" y="986" class="b gr" font-size="16">✓ Great for</text>
-<text x="50" y="1014" font-size="14.5">• Low-latency internal microservice calls</text>
-<text x="50" y="1038" font-size="14.5">• Streaming: server, client or bidirectional</text>
-<text x="50" y="1062" font-size="14.5">• Polyglot teams sharing one typed contract</text>
-<text x="50" y="1086" font-size="14.5">• Mobile / IoT where payload size matters</text>
-<text x="560" y="986" class="b or" font-size="16">⚠ Watch out</text>
-<text x="560" y="1014" font-size="14.5">• Browsers need gRPC-Web + a proxy</text>
-<text x="560" y="1038" font-size="14.5">• Binary payloads aren't human-readable</text>
-<text x="560" y="1062" font-size="14.5">• No HTTP caching like REST GET</text>
-<text x="560" y="1086" font-size="14.5">• HTTP/2 needed end-to-end (LBs, proxies)</text>
-<rect x="1070" y="962" width="480" height="148" rx="10" fill="#f1f5f9"/>
-<text x="1086" y="984" class="g" font-size="13">Try it</text>
-<text x="1086" y="1010" class="m" font-size="14">$ grpcurl -d '{"id": 42}' \</text>
-<text x="1086" y="1032" class="m" font-size="14">    api.example.com:443 \</text>
-<text x="1086" y="1054" class="m" font-size="14">    user.UserService/GetUser</text>
-<text x="1086" y="1088" class="m b gr" font-size="14">{ "id": "42", "name": "Ada" }</text>
+<rect x="30" y="900" width="1540" height="146" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="886" width="170" height="30" rx="6" fill="#475569"/><text x="130" y="907" class="c w">WHEN TO USE</text>
+<text x="50" y="940" class="b gr" font-size="15">✓ Great for</text>
+<text x="50" y="964" font-size="14">• Low-latency internal microservice calls</text>
+<text x="50" y="986" font-size="14">• Streaming: server, client or bidirectional</text>
+<text x="50" y="1008" font-size="14">• Polyglot teams sharing one typed contract</text>
+<text x="50" y="1030" font-size="14">• Mobile / IoT where payload size matters</text>
+<text x="560" y="940" class="b or" font-size="15">⚠ Watch out</text>
+<text x="560" y="964" font-size="14">• Browsers need gRPC-Web + a proxy</text>
+<text x="560" y="986" font-size="14">• Binary payloads aren't human-readable</text>
+<text x="560" y="1008" font-size="14">• No HTTP caching like REST GET</text>
+<text x="560" y="1030" font-size="14">• HTTP/2 needed end-to-end (LBs, proxies)</text>
+<rect x="1070" y="918" width="480" height="114" rx="10" fill="#f1f5f9"/>
+<text x="1086" y="938" class="g" font-size="13">Try it</text>
+<text x="1086" y="960" class="m" font-size="14">$ grpcurl -d '{"id": 42}' \</text>
+<text x="1086" y="980" class="m" font-size="14">    api.example.com:443 \</text>
+<text x="1086" y="1000" class="m" font-size="14">    user.UserService/GetUser</text>
+<text x="1086" y="1022" class="m b gr" font-size="14">{ "id": "42", "name": "Ada" }</text>
 
-<text x="800" y="1180" class="c dk" font-size="18" font-weight="600">“Define the contract once; call remote methods like local ones — fast, typed, streaming.”</text>
+<text x="800" y="1096" class="c dk" font-size="18" font-weight="600">“Define the contract once; call remote methods like local ones — fast, typed, streaming.”</text>
 </svg>

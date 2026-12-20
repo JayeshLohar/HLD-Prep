@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1500" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1240" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
 <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
 <marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
 <marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b8a87"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
 <g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
 </defs>
-<rect width="1600" height="1500" fill="#f6f7f9"/>
+<rect width="1600" height="1240" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#2b8a87"/>
@@ -14,27 +15,45 @@
 <text x="30" y="94" class="g" font-size="15.5">Negotiated via HTTP headers · gzip, br, zstd · and when to skip it</text>
 
 <!-- ========== HOW IT WORKS ========== -->
-<rect x="30" y="140" width="1540" height="330" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="30" y="140" width="760" height="360" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="126" width="210" height="30" rx="6" fill="#2b8a87"/><text x="150" y="147" class="c w">🤝 HOW IT WORKS</text>
-<rect x="60" y="200" width="150" height="120" rx="12" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<text x="135" y="256" class="c b" font-size="16">💻 Client</text><text x="135" y="280" class="c g" font-size="12.5">decompresses</text>
-<use href="#sb" transform="translate(1400,206)"/><text x="1430" y="300" class="c b">Server</text><text x="1430" y="320" class="c g" font-size="12.5">compresses</text>
-<path d="M214 228H1390" stroke="#64748b" stroke-width="2" marker-end="url(#ad)"/>
-<path d="M1390 292H214" stroke="#2b8a87" stroke-width="2.5" marker-end="url(#at)"/>
-<rect x="460" y="198" width="680" height="30" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
-<text x="800" y="218" class="c m" font-size="14">GET /orders · <tspan class="b te">Accept-Encoding: gzip, br, zstd</tspan></text>
-<rect x="500" y="262" width="600" height="30" rx="6" fill="#eaf6f5" stroke="#2b8a87" stroke-opacity=".5"/>
-<text x="800" y="282" class="c m" font-size="14">200 OK · <tspan class="b te">Content-Encoding: br</tspan></text>
-<g class="c g" font-size="12.5"><text x="800" y="246">1️⃣ client lists what it can decode</text><text x="800" y="312">2️⃣ server picks one and compresses eligible bodies</text></g>
-<text x="60" y="360" class="b dk" font-size="14">📏 Bytes on the wire</text>
-<text x="230" y="382" class="e" font-size="13">original JSON</text><rect x="240" y="368" width="600" height="20" rx="4" fill="#cbd5e1"/>
-<text x="230" y="412" class="e te b" font-size="13">compressed</text><rect x="240" y="398" width="150" height="20" rx="4" fill="#2b8a87"/>
-<text x="400" y="413" class="g" font-size="12.5">far fewer bytes for text / JSON (illustrative)</text>
-<path d="M880 346V440" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
-<text x="910" y="364" class="b dk" font-size="14">⬆️ Requests can be compressed too</text>
-<text x="910" y="390" font-size="14">Upload large <tspan class="b">JSON / NDJSON / CSV</tspan> with <tspan class="m te b">Content-Encoding: gzip</tspan></text>
-<text x="910" y="414" font-size="14">⚠️ only if the server supports it</text>
+<rect x="50" y="180" width="130" height="120" rx="12" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="115" y="236" class="c b" font-size="16">💻 Client</text><text x="115" y="260" class="c g" font-size="12.5">decompresses</text>
+<use href="#sb" transform="translate(696,186)"/><text x="726" y="278" class="c b">Server</text><text x="726" y="298" class="c g" font-size="12.5">compresses</text>
+<path d="M184 218H686" stroke="#64748b" stroke-width="2" marker-end="url(#ad)"/>
+<path d="M686 284H184" stroke="#2b8a87" stroke-width="2.5" marker-end="url(#at)"/>
+<rect x="213" y="188" width="440" height="30" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="433" y="208" class="c m" font-size="14">GET /orders · <tspan class="b te">Accept-Encoding: gzip, br, zstd</tspan></text>
+<rect x="263" y="254" width="340" height="30" rx="6" fill="#eaf6f5" stroke="#2b8a87" stroke-opacity=".5"/>
+<text x="433" y="274" class="c m" font-size="14">200 OK · <tspan class="b te">Content-Encoding: br</tspan></text>
+<g class="c g" font-size="12.5"><text x="433" y="238">1️⃣ client lists what it can decode</text><text x="433" y="304">2️⃣ server picks one and compresses eligible bodies</text></g>
+<path d="M50 330H770" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="60" y="364" class="b dk" font-size="14">📏 Bytes on the wire</text>
+<text x="150" y="394" class="e" font-size="13">original JSON</text><rect x="160" y="380" width="220" height="20" rx="4" fill="#cbd5e1"/>
+<text x="150" y="424" class="e te b" font-size="13">compressed</text><rect x="160" y="410" width="55" height="20" rx="4" fill="#2b8a87"/>
+<text x="60" y="458" class="g" font-size="12.5">far fewer bytes for text / JSON (illustrative)</text>
+<path d="M410 346V470" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="430" y="364" class="b dk" font-size="14">⬆️ Requests can be compressed too</text>
+<text x="430" y="392" font-size="14">Upload large <tspan class="b">JSON / NDJSON / CSV</tspan> with</text>
+<text x="430" y="416" font-size="14"><tspan class="m te b">Content-Encoding: gzip</tspan></text>
+<text x="430" y="444" font-size="14">⚠️ only if the server supports it</text>
 
+<!-- ========== SHOULD I COMPRESS? ========== -->
+<rect x="810" y="140" width="760" height="360" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="260" height="30" rx="6" fill="#2f855a"/><text x="955" y="147" class="c w">🧭 SHOULD I COMPRESS?</text>
+<g fill="#f8fafc" stroke="#94a3b8" stroke-opacity=".7" stroke-width="1.5"><rect x="830" y="172" width="320" height="36" rx="10"/><rect x="830" y="238" width="320" height="36" rx="10"/><rect x="830" y="304" width="320" height="36" rx="10"/><rect x="830" y="370" width="320" height="36" rx="10"/></g>
+<g class="c b" font-size="14"><text x="990" y="195">Body ≥ ~1 KB?</text><text x="990" y="261">Not already compressed?</text><text x="990" y="327">No secret + attacker input?</text><text x="990" y="393">Client sent Accept-Encoding?</text></g>
+<g stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"><path d="M990 208V234"/><path d="M990 274V300"/><path d="M990 340V366"/><path d="M990 406V436"/></g>
+<g class="b gr" font-size="12"><text x="1000" y="227">yes</text><text x="1000" y="293">yes</text><text x="1000" y="359">yes</text><text x="1000" y="427">yes</text></g>
+<rect x="830" y="440" width="320" height="40" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="990" y="465" class="c"><tspan class="b gr">✅ Compress</tspan><tspan class="m" font-size="13" dx="12">br / zstd / gzip</tspan></text>
+<g stroke="#c0504d" stroke-width="1.5" stroke-dasharray="5 4" fill="none"><path d="M1150 190H1200M1150 256H1200M1150 322H1200M1150 388H1200M1200 190V388"/></g>
+<path d="M1200 289H1236" stroke="#c0504d" stroke-width="1.5" marker-end="url(#ar)"/>
+<g class="c b rd" font-size="12"><text x="1175" y="184">no</text><text x="1175" y="250">no</text><text x="1175" y="316">no</text><text x="1175" y="382">no</text></g>
+<rect x="1240" y="262" width="310" height="54" rx="8" fill="#fbefee"/>
+<text x="1395" y="284" class="c b rd" font-size="14">❌ Send as-is</text><text x="1395" y="304" class="c b rd" font-size="13">(no Content-Encoding)</text>
+
+<g transform="translate(0,10)">
 <!-- ========== ENCODINGS ========== -->
 <rect x="30" y="520" width="1540" height="290" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="506" width="250" height="30" rx="6" fill="#3b65c4"/><text x="170" y="527" class="c w">🧰 COMMON ENCODINGS</text>
@@ -50,7 +69,9 @@
 <g fill="#2b8a87"><rect x="1174" y="668" width="180" height="14" rx="7"/><rect x="1174" y="702" width="250" height="14" rx="7"/><rect x="1174" y="736" width="300" height="14" rx="7"/></g>
 <g class="g" font-size="12"><text x="470" y="680">everywhere</text><text x="350" y="714">balanced</text><text x="410" y="748">balanced</text><text x="917" y="680">broad</text><text x="977" y="714">higher</text><text x="797" y="748">slower at high levels</text><text x="1364" y="680">growing</text><text x="1434" y="714">strong</text><text x="1484" y="748">fast</text></g>
 <text x="800" y="782" class="c g" font-size="12.5">qualitative comparison, not a benchmark</text>
+</g>
 
+<g transform="translate(0,-10)">
 <!-- ========== TRADE-OFFS ========== -->
 <rect x="30" y="860" width="1540" height="300" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="846" width="290" height="30" rx="6" fill="#b8741f"/><text x="190" y="867" class="c w">⚖️ PRACTICAL TRADE-OFFS</text>
@@ -75,20 +96,7 @@
 <text x="1307" y="1064" class="c b rd" font-size="14">🔓 CRIME / BREACH side channels</text>
 <text x="1307" y="1088" class="c" font-size="13">Don't compress secrets mixed with</text>
 <text x="1307" y="1108" class="c" font-size="13">attacker-controlled input on TLS responses</text>
+</g>
 
-<!-- ========== SHOULD I COMPRESS? ========== -->
-<rect x="30" y="1210" width="1540" height="200" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1196" width="260" height="30" rx="6" fill="#2f855a"/><text x="175" y="1217" class="c w">🧭 SHOULD I COMPRESS?</text>
-<g fill="#f8fafc" stroke="#94a3b8" stroke-opacity=".7" stroke-width="1.5"><rect x="50" y="1250" width="250" height="56" rx="10"/><rect x="350" y="1250" width="250" height="56" rx="10"/><rect x="650" y="1250" width="250" height="56" rx="10"/><rect x="950" y="1250" width="250" height="56" rx="10"/></g>
-<g class="c b" font-size="14"><text x="175" y="1283">Body ≥ ~1 KB?</text><text x="475" y="1283">Not already compressed?</text><text x="775" y="1283">No secret + attacker input?</text><text x="1075" y="1283">Client sent Accept-Encoding?</text></g>
-<g stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"><path d="M302 1278H346"/><path d="M602 1278H646"/><path d="M902 1278H946"/><path d="M1202 1278H1246"/></g>
-<g class="c b gr" font-size="12"><text x="324" y="1270">yes</text><text x="624" y="1270">yes</text><text x="924" y="1270">yes</text><text x="1224" y="1270">yes</text></g>
-<rect x="1250" y="1246" width="300" height="64" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
-<text x="1400" y="1274" class="c b gr">✅ Compress</text><text x="1400" y="1296" class="c m" font-size="13">br / zstd / gzip</text>
-<g stroke="#c0504d" stroke-width="1.5" stroke-dasharray="5 4"><path d="M175 1308V1350M475 1308V1350M775 1308V1350M1075 1308V1350M175 1350H1075"/></g>
-<text x="175" y="1338" class="b rd" font-size="12" dx="8">no</text><text x="475" y="1338" class="b rd" font-size="12" dx="8">no</text><text x="775" y="1338" class="b rd" font-size="12" dx="8">no</text><text x="1075" y="1338" class="b rd" font-size="12" dx="8">no</text>
-<rect x="500" y="1360" width="550" height="34" rx="8" fill="#fbefee"/><text x="775" y="1382" class="c b rd" font-size="14">❌ Send as-is (no Content-Encoding)</text>
-<path d="M775 1350V1358" stroke="#c0504d" stroke-width="1.5"/>
-
-<text x="800" y="1460" class="c dk" font-size="18" font-weight="600">“Negotiate with Accept-Encoding, compress big text bodies, skip tiny or already-compressed ones.”</text>
+<text x="800" y="1200" class="c dk" font-size="18" font-weight="600">“Negotiate with Accept-Encoding, compress big text bodies, skip tiny or already-compressed ones.”</text>
 </svg>

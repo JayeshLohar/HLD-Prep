@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2020" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1870" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
 <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
 <marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
 <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
 </defs>
-<rect width="1600" height="2020" fill="#f6f7f9"/>
+<rect width="1600" height="1870" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
@@ -13,58 +13,61 @@
 <text x="30" y="94" class="g" font-size="15.5">Naming · Versioning · Pagination · Filtering · Sorting</text>
 
 <!-- ========== NAMING ========== -->
-<rect x="30" y="140" width="1540" height="280" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="30" y="140" width="1540" height="254" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="126" width="160" height="30" rx="6" fill="#3b65c4"/><text x="125" y="147" class="c w">🏷️ NAMING</text>
-<g fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"><rect x="50" y="170" width="486" height="230" rx="10"/><rect x="557" y="170" width="486" height="230" rx="10"/><rect x="1064" y="170" width="486" height="230" rx="10"/></g>
+<g fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"><rect x="50" y="170" width="486" height="204" rx="10"/><rect x="557" y="170" width="486" height="204" rx="10"/><rect x="1064" y="170" width="486" height="204" rx="10"/></g>
 <text x="70" y="198" class="b bl">📚 Plural nouns for collections</text>
-<text x="70" y="230" class="m gr" font-size="14">✅ /orders</text>
-<text x="70" y="256" class="m gr" font-size="14">✅ /users/{user_id}/invoices</text>
-<text x="70" y="288" class="m rd" font-size="14">❌ /getOrders   ❌ /createUser</text>
-<text x="70" y="312" class="g" font-size="13.5">Avoid verb-heavy paths: let the HTTP method carry the action.</text>
-<text x="70" y="350">🎬 Non-CRUD action? Use a sub-resource:</text>
-<text x="70" y="378" class="m bl" font-size="13.5">/orders/{id}/cancel · /payments/{id}/capture</text>
+<text x="70" y="226" class="m gr" font-size="14">✅ /orders</text>
+<text x="70" y="250" class="m gr" font-size="14">✅ /users/{user_id}/invoices</text>
+<text x="70" y="276" class="m rd" font-size="14">❌ /getOrders   ❌ /createUser</text>
+<text x="70" y="298" class="g" font-size="13.5">Avoid verb-heavy paths: let the HTTP method carry the action.</text>
+<text x="70" y="330">🎬 Non-CRUD action? Use a sub-resource:</text>
+<text x="70" y="356" class="m bl" font-size="13.5">/orders/{id}/cancel · /payments/{id}/capture</text>
 
 <text x="577" y="198" class="b bl">🛠️ HTTP methods = actions</text>
-<g fill-opacity=".9"><rect x="577" y="214" width="76" height="26" rx="5" fill="#3b65c4"/><rect x="577" y="248" width="76" height="26" rx="5" fill="#2f855a"/><rect x="577" y="282" width="76" height="26" rx="5" fill="#b8741f"/><rect x="577" y="316" width="76" height="26" rx="5" fill="#7c5cbf"/><rect x="577" y="350" width="76" height="26" rx="5" fill="#c0504d"/></g>
-<g class="c b m" font-size="13" fill="#fff"><text x="615" y="232">GET</text><text x="615" y="266">POST</text><text x="615" y="300">PUT</text><text x="615" y="334">PATCH</text><text x="615" y="368">DELETE</text></g>
-<g class="m" font-size="14"><text x="668" y="232">/orders/{id}</text><text x="668" y="266">/orders</text><text x="668" y="300">/orders/{id}</text><text x="668" y="334">/orders/{id}</text><text x="668" y="368">/orders/{id}</text></g>
-<g class="e g" font-size="13.5"><text x="1023" y="232">read</text><text x="1023" y="266">create</text><text x="1023" y="300">replace</text><text x="1023" y="334">partial update</text><text x="1023" y="368">remove</text></g>
+<g fill-opacity=".9"><rect x="577" y="212" width="76" height="26" rx="5" fill="#3b65c4"/><rect x="577" y="242" width="76" height="26" rx="5" fill="#2f855a"/><rect x="577" y="272" width="76" height="26" rx="5" fill="#b8741f"/><rect x="577" y="302" width="76" height="26" rx="5" fill="#7c5cbf"/><rect x="577" y="332" width="76" height="26" rx="5" fill="#c0504d"/></g>
+<g class="c b m" font-size="13" fill="#fff"><text x="615" y="230">GET</text><text x="615" y="260">POST</text><text x="615" y="290">PUT</text><text x="615" y="320">PATCH</text><text x="615" y="350">DELETE</text></g>
+<g class="m" font-size="14"><text x="668" y="230">/orders/{id}</text><text x="668" y="260">/orders</text><text x="668" y="290">/orders/{id}</text><text x="668" y="320">/orders/{id}</text><text x="668" y="350">/orders/{id}</text></g>
+<g class="e g" font-size="13.5"><text x="1023" y="230">read</text><text x="1023" y="260">create</text><text x="1023" y="290">replace</text><text x="1023" y="320">partial update</text><text x="1023" y="350">remove</text></g>
 
 <text x="1084" y="198" class="b bl">🔤 Consistent casing &amp; fields</text>
-<text x="1084" y="228">Pick one casing and keep it everywhere:</text>
-<text x="1084" y="256" class="m gr" font-size="14">✅ payment-methods  or  payment_methods</text>
-<text x="1084" y="284" class="rd" font-size="14">❌ camelCase / PascalCase mismatches across layers</text>
-<text x="1084" y="316" font-size="14">Same field names in requests, responses &amp; errors:</text>
-<rect x="1084" y="328" width="446" height="56" rx="8" fill="#eef3fc"/>
-<text x="1307" y="352" class="c m bl" font-size="14">"created_at": "2026-01-15T09:30:00Z"</text>
-<text x="1307" y="374" class="c g" font-size="12.5">ISO-8601 UTC format, everywhere</text>
+<text x="1084" y="224">Pick one casing and keep it everywhere:</text>
+<text x="1084" y="250" class="m gr" font-size="14">✅ payment-methods  or  payment_methods</text>
+<text x="1084" y="276" class="rd" font-size="14">❌ camelCase / PascalCase mismatches across layers</text>
+<text x="1084" y="304" font-size="14">Same field names in requests, responses &amp; errors:</text>
+<rect x="1084" y="314" width="446" height="52" rx="8" fill="#eef3fc"/>
+<text x="1307" y="336" class="c m bl" font-size="14">"created_at": "2026-01-15T09:30:00Z"</text>
+<text x="1307" y="358" class="c g" font-size="12.5">ISO-8601 UTC format, everywhere</text>
+<g transform="translate(0,-46)">
 
 <!-- ========== VERSIONING ========== -->
-<rect x="30" y="470" width="1540" height="370" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="30" y="470" width="1540" height="344" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="456" width="200" height="30" rx="6" fill="#7c5cbf"/><text x="145" y="477" class="c w">🔀 VERSIONING</text>
-<g fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"><rect x="50" y="496" width="486" height="216" rx="10"/><rect x="557" y="496" width="486" height="216" rx="10"/><rect x="1064" y="496" width="486" height="216" rx="10"/></g>
+<g fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"><rect x="50" y="496" width="486" height="204" rx="10"/><rect x="557" y="496" width="486" height="204" rx="10"/><rect x="1064" y="496" width="486" height="204" rx="10"/></g>
 <g class="b pu"><text x="70" y="524">🛣️ URI path</text><text x="577" y="524">📨 Header</text><text x="1084" y="524">❓ Query parameter</text></g>
-<g fill="#f4f0fb"><rect x="70" y="538" width="446" height="58" rx="8"/><rect x="577" y="538" width="446" height="58" rx="8"/><rect x="1084" y="538" width="446" height="58" rx="8"/></g>
-<g class="c m pu" font-size="13.5"><text x="293" y="572">/v1/orders</text><text x="800" y="561">Accept: application/vnd.company.v1+json</text><text x="800" y="584">X-API-Version: 1</text><text x="1307" y="572">/orders?api-version=1</text></g>
-<g font-size="14"><text x="70" y="624">✅ Clear, explicit, easy to route &amp; cache</text><text x="70" y="648">✅ Easy to inspect in logs</text><text x="70" y="672">⚠️ URI churn across versions if overused</text>
-<text x="577" y="624">✅ Keeps URIs clean</text><text x="577" y="648">✅ Supports content negotiation</text><text x="577" y="672">⚠️ Less visible in browser / curl URLs</text><text x="577" y="696">⚠️ Needs careful cache <tspan class="m">Vary</tspan> header handling</text>
-<text x="1084" y="624">✅ Easy to default or test ad hoc</text><text x="1084" y="648">⚠️ Clutters URLs, complicates caching / proxies</text><text x="1084" y="672">⚠️ Can get dropped or misconfigured</text><text x="1104" y="694">in client wrappers</text></g>
-<text x="50" y="740" class="b dk">📅 Prefer additive, backward-compatible changes within a version; reserve breaking versions for genuine contract incompatibilities.</text>
-<text x="50" y="767" class="b gr">v1</text>
-<rect x="90" y="752" width="910" height="22" rx="5" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
-<text x="110" y="768" font-size="13">additive, backward-compatible changes ship inside v1</text>
-<g fill="#2f855a"><circle cx="620" cy="763" r="4"/><circle cx="760" cy="763" r="4"/><circle cx="900" cy="763" r="4"/></g>
-<rect x="1000" y="752" width="300" height="22" rx="5" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="1150" y="768" class="c b or" font-size="13">📢 published deprecation timeline</text>
-<text x="1310" y="768" class="g" font-size="13">→ sunset</text>
-<text x="50" y="807" class="b pu">v2</text>
-<rect x="820" y="792" width="730" height="22" rx="5" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".6" stroke-width="1.5"/>
-<text x="840" y="808" font-size="13">breaking change → new version (genuine contract incompatibility)</text>
+<g fill="#f4f0fb"><rect x="70" y="538" width="446" height="52" rx="8"/><rect x="577" y="538" width="446" height="52" rx="8"/><rect x="1084" y="538" width="446" height="52" rx="8"/></g>
+<g class="c m pu" font-size="13.5"><text x="293" y="568">/v1/orders</text><text x="800" y="558">Accept: application/vnd.company.v1+json</text><text x="800" y="580">X-API-Version: 1</text><text x="1307" y="568">/orders?api-version=1</text></g>
+<g font-size="14"><text x="70" y="614">✅ Clear, explicit, easy to route &amp; cache</text><text x="70" y="636">✅ Easy to inspect in logs</text><text x="70" y="658">⚠️ URI churn across versions if overused</text>
+<text x="577" y="614">✅ Keeps URIs clean</text><text x="577" y="636">✅ Supports content negotiation</text><text x="577" y="658">⚠️ Less visible in browser / curl URLs</text><text x="577" y="680">⚠️ Needs careful cache <tspan class="m">Vary</tspan> header handling</text>
+<text x="1084" y="614">✅ Easy to default or test ad hoc</text><text x="1084" y="636">⚠️ Clutters URLs, complicates caching / proxies</text><text x="1084" y="658">⚠️ Can get dropped or misconfigured</text><text x="1104" y="678">in client wrappers</text></g>
+<text x="50" y="726" class="b dk">📅 Prefer additive, backward-compatible changes within a version; reserve breaking versions for genuine contract incompatibilities.</text>
+<text x="50" y="755" class="b gr">v1</text>
+<rect x="90" y="740" width="910" height="22" rx="5" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="110" y="756" font-size="13">additive, backward-compatible changes ship inside v1</text>
+<g fill="#2f855a"><circle cx="620" cy="751" r="4"/><circle cx="760" cy="751" r="4"/><circle cx="900" cy="751" r="4"/></g>
+<rect x="1000" y="740" width="300" height="22" rx="5" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1150" y="756" class="c b or" font-size="13">📢 published deprecation timeline</text>
+<text x="1310" y="756" class="g" font-size="13">→ sunset</text>
+<text x="50" y="785" class="b pu">v2</text>
+<rect x="820" y="770" width="730" height="22" rx="5" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="840" y="786" font-size="13">breaking change → new version (genuine contract incompatibility)</text>
+</g>
+<g transform="translate(0,-92)">
 
 <!-- ========== PAGINATION ========== -->
-<rect x="30" y="890" width="1540" height="330" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="30" y="890" width="1540" height="322" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="876" width="200" height="30" rx="6" fill="#2f855a"/><text x="145" y="897" class="c w">📄 PAGINATION</text>
-<g fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"><rect x="50" y="916" width="486" height="284" rx="10"/><rect x="557" y="916" width="486" height="284" rx="10"/><rect x="1064" y="916" width="486" height="284" rx="10"/></g>
+<g fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"><rect x="50" y="916" width="486" height="276" rx="10"/><rect x="557" y="916" width="486" height="276" rx="10"/><rect x="1064" y="916" width="486" height="276" rx="10"/></g>
 <g class="b gr"><text x="70" y="944">🔢 Offset</text><text x="577" y="944">👉 Cursor</text><text x="1084" y="944">🗝️ Keyset / Seek</text></g>
 <g fill="#eef7f1"><rect x="70" y="958" width="446" height="54" rx="8"/><rect x="577" y="958" width="446" height="54" rx="8"/><rect x="1084" y="958" width="446" height="54" rx="8"/></g>
 <g class="m" font-size="13.5"><text x="86" y="980">?limit=20&amp;offset=40</text><text x="86" y="1002">?page=3&amp;size=20 <tspan class="g">(alternative)</tspan></text>
@@ -79,13 +82,16 @@
 <text x="864" y="1078" class="e b rd" font-size="12.5">↑ cursor (id 100)</text><text x="946" y="1078" class="c b gr" font-size="12.5">next 20</text>
 <rect x="1084" y="1026" width="446" height="56" rx="8" fill="#f1f5f9"/>
 <g class="m" font-size="13.5"><text x="1100" y="1049">WHERE (created_at, id) &lt; (:ts, :id)</text><text x="1100" y="1071">ORDER BY created_at DESC, id DESC LIMIT 20</text></g>
-<g font-size="14"><text x="70" y="1110">✅ Simple</text><text x="70" y="1136">✅ Arbitrary page jumps (page 5)</text><text x="70" y="1162">❌ Degrades on large tables (OFFSET scans rows)</text><text x="70" y="1188">❌ Drift: skips / dupes on concurrent inserts, deletes</text>
-<text x="577" y="1110">🔐 Opaque pointer: sort fields + tie-breaker</text><text x="577" y="1136">✅ Avoids offset drift</text><text x="577" y="1162">✅ Scales well with indexes</text><text x="577" y="1188">⚠️ Arbitrary page jumps typically omitted</text>
-<text x="1084" y="1110">🎯 A cursor strategy using indexed comparisons</text><text x="1084" y="1136">✅ Fast, consistent scans over large ordered data</text><text x="1084" y="1162">⚠️ Requires a deterministic, unique sort order</text></g>
+<g font-size="14"><text x="70" y="1106">✅ Simple</text><text x="70" y="1130">✅ Arbitrary page jumps (page 5)</text><text x="70" y="1154">❌ Degrades on large tables (OFFSET scans rows)</text><text x="70" y="1178">❌ Drift: skips / dupes on concurrent inserts, deletes</text>
+<text x="577" y="1106">🔐 Opaque pointer: sort fields + tie-breaker</text><text x="577" y="1130">✅ Avoids offset drift</text><text x="577" y="1154">✅ Scales well with indexes</text><text x="577" y="1178">⚠️ Arbitrary page jumps typically omitted</text>
+<text x="1084" y="1106">🎯 A cursor strategy using indexed comparisons</text><text x="1084" y="1130">✅ Fast, consistent scans over large ordered data</text><text x="1084" y="1154">⚠️ Requires a deterministic, unique sort order</text></g>
+</g>
+<g transform="translate(0,-120)">
 
 <!-- ========== SEE THE DIFFERENCE ========== -->
-<rect x="30" y="1270" width="1540" height="300" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="30" y="1270" width="1540" height="290" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
 <rect x="45" y="1256" width="280" height="30" rx="6" fill="#475569"/><text x="185" y="1277" class="c w">👀 SEE THE DIFFERENCE</text>
+<g transform="translate(0,-10)">
 <text x="50" y="1316" class="b or">⚠️ Offset drift: one new row shifts every page</text>
 <g class="c b" font-size="13.5"><text x="160" y="1346" class="bl">Page 1 · offset=0, limit=3</text><text x="640" y="1346" class="rd">Page 2 · offset=3, limit=3</text></g>
 <g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".5"><rect x="70" y="1358" width="180" height="32" rx="6"/><rect x="70" y="1396" width="180" height="32" rx="6"/><rect x="70" y="1434" width="180" height="32" rx="6"/></g>
@@ -109,6 +115,9 @@
 <text x="862" y="1350" class="e g" font-size="12.5">cost</text>
 <g class="g" font-size="12.5"><text x="870" y="1520">page 1</text><text x="1530" y="1520" class="e">deep pages →</text></g>
 <text x="1530" y="1548" class="e g" font-size="12.5">illustrative</text>
+</g>
+</g>
+<g transform="translate(0,-150)">
 
 <!-- ========== FILTERING ========== -->
 <rect x="30" y="1620" width="760" height="300" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
@@ -146,4 +155,5 @@
 <g class="c g" font-size="13"><text x="1005" y="1906">ties may reorder → items jitter across pages</text><text x="1375" y="1906">stable order on every page</text></g>
 
 <text x="800" y="1980" class="c dk" font-size="18" font-weight="600">“Nouns for resources, HTTP for verbs, additive versions, cursors at scale, and always a tie-breaker.”</text>
+</g>
 </svg>

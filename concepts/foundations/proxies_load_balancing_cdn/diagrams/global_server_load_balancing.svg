@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1726" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1440" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
 <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
@@ -9,7 +9,7 @@
 <g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
 <g id="dbg"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#2f855a" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#2f855a" stroke-opacity=".5" stroke-width="1.5"/></g>
 </defs>
-<rect width="1600" height="1726" fill="#f6f7f9"/>
+<rect width="1600" height="1440" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#2b8a87"/>
@@ -87,41 +87,52 @@
 <text x="830" y="948" class="b or" font-size="13">→ DR failover works, but cutover speed is bounded by DNS caching</text>
 
 <!-- ========== BEST FOR ========== -->
-<rect x="30" y="1030" width="760" height="280" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="30" y="1030" width="500" height="300" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="1016" width="170" height="30" rx="6" fill="#2f855a"/><text x="130" y="1037" class="c w">✅ BEST FOR</text>
-<g fill="#eef7f1"><rect x="50" y="1066" width="230" height="100" rx="10"/><rect x="295" y="1066" width="230" height="100" rx="10"/><rect x="540" y="1066" width="230" height="100" rx="10"/></g>
-<g class="c b" font-size="14"><text x="165" y="1094">🌐 Global user bases</text><text x="410" y="1094">⚡ Multi-region</text><text x="410" y="1114">active-active</text><text x="655" y="1094">🛟 Disaster recovery</text><text x="655" y="1114">failover</text></g>
-<g class="c g" font-size="12"><text x="165" y="1144">users steered to a nearby site</text><text x="410" y="1144">every region serves live traffic</text><text x="655" y="1144">lose a region, keep serving</text></g>
-<text x="50" y="1200" class="b dk" font-size="13">Site weights <tspan class="g" font-weight="400">(illustrative)</tspan></text>
-<g class="b" font-size="12.5"><text x="50" y="1233">⚡ active-active</text><text x="50" y="1271">🛟 DR failover</text></g>
-<rect x="200" y="1218" width="285" height="22" fill="#2f855a"/><rect x="485" y="1218" width="285" height="22" fill="#2b8a87"/>
-<rect x="200" y="1256" width="570" height="22" fill="#3b65c4"/>
-<g class="c b" font-size="12" fill="#fff"><text x="342" y="1233">eu-west · 50%</text><text x="627" y="1233">us-east · 50%</text><text x="485" y="1271">primary site · 100% · standby takes over on failover</text></g>
+<g fill="#eef7f1"><rect x="50" y="1066" width="146" height="114" rx="10"/><rect x="207" y="1066" width="146" height="114" rx="10"/><rect x="364" y="1066" width="146" height="114" rx="10"/></g>
+<g class="c b" font-size="13.5"><text x="123" y="1094">🌐 Global</text><text x="123" y="1112">user bases</text><text x="280" y="1094">⚡ Multi-region</text><text x="280" y="1112">active-active</text><text x="437" y="1094">🛟 Disaster</text><text x="437" y="1112">recovery failover</text></g>
+<g class="c g" font-size="11.5"><text x="123" y="1144">users steered to</text><text x="123" y="1160">a nearby site</text><text x="280" y="1144">every region serves</text><text x="280" y="1160">live traffic</text><text x="437" y="1144">lose a region,</text><text x="437" y="1160">keep serving</text></g>
+<text x="50" y="1218" class="b dk" font-size="13">Site weights <tspan class="g" font-weight="400">(illustrative)</tspan></text>
+<g class="b" font-size="12.5"><text x="50" y="1251">⚡ active-active</text><text x="50" y="1291">🛟 DR failover</text></g>
+<rect x="170" y="1236" width="170" height="22" fill="#2f855a"/><rect x="340" y="1236" width="170" height="22" fill="#2b8a87"/>
+<rect x="170" y="1276" width="340" height="22" fill="#3b65c4"/>
+<g class="c b" font-size="12" fill="#fff"><text x="255" y="1251">eu-west · 50%</text><text x="425" y="1251">us-east · 50%</text><text x="340" y="1291">primary · 100% · standby takes over</text></g>
 
 <!-- ========== WATCH-OUTS ========== -->
-<rect x="810" y="1030" width="760" height="280" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="1016" width="200" height="30" rx="6" fill="#c0504d"/><text x="925" y="1037" class="c w">⚠️ WATCH-OUTS</text>
-<text x="830" y="1076" class="b rd" font-size="14">⏳ DNS caching (TTL)</text>
-<text x="830" y="1098" font-size="13.5">Client or resolver DNS caching (TTL) can slow cutover during outages (see 🔁 above).</text>
-<text x="830" y="1136" class="b rd" font-size="14">🔄 Cross-region data</text>
-<g font-size="13.5"><text x="830" y="1158">Sending traffic to multiple regions complicates cross-region data replication</text><text x="830" y="1178">and consistency for stateful services.</text></g>
-<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="830" y="1196" width="250" height="92" rx="10"/><rect x="1300" y="1196" width="250" height="92" rx="10"/></g>
-<g class="b" font-size="12.5"><text x="845" y="1216">🌍 eu-west</text><text x="1315" y="1216">🌎 us-east</text></g>
-<use href="#dbg" transform="translate(850,1224) scale(.8)"/><use href="#dbg" transform="translate(1320,1224) scale(.8)"/>
-<text x="910" y="1250" font-size="12">✍️ write <tspan class="m">x = 2</tspan></text><text x="910" y="1270" class="g" font-size="11">new value</text>
-<text x="1380" y="1250" class="rd" font-size="12">👀 read <tspan class="m">x = 1</tspan></text><text x="1380" y="1270" class="rd" font-size="11">⚠️ stale</text>
-<path d="M1082 1252H1296" stroke="#b8741f" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ao)"/>
-<text x="1189" y="1242" class="c or" font-size="12">🔁 replication</text><text x="1189" y="1270" class="c g" font-size="11">⏱️ lag (illustrative)</text>
+<rect x="550" y="1030" width="500" height="300" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="565" y="1016" width="200" height="30" rx="6" fill="#c0504d"/><text x="665" y="1037" class="c w">⚠️ WATCH-OUTS</text>
+<text x="570" y="1076" class="b rd" font-size="14">⏳ DNS caching (TTL)</text>
+<g font-size="13.5"><text x="570" y="1098">Client or resolver DNS caching (TTL) can slow cutover</text><text x="570" y="1116">during outages (see 🔁 above).</text></g>
+<text x="570" y="1150" class="b rd" font-size="14">🔄 Cross-region data</text>
+<g font-size="13.5"><text x="570" y="1172">Sending traffic to multiple regions complicates cross-region</text><text x="570" y="1190">data replication and consistency for stateful services.</text></g>
+<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="570" y="1212" width="176" height="92" rx="10"/><rect x="854" y="1212" width="176" height="92" rx="10"/></g>
+<g class="b" font-size="12.5"><text x="585" y="1232">🌍 eu-west</text><text x="869" y="1232">🌎 us-east</text></g>
+<use href="#dbg" transform="translate(586,1240) scale(.8)"/><use href="#dbg" transform="translate(870,1240) scale(.8)"/>
+<text x="644" y="1266" font-size="12">✍️ write <tspan class="m">x = 2</tspan></text><text x="644" y="1286" class="g" font-size="11">new value</text>
+<text x="928" y="1266" class="rd" font-size="12">👀 read <tspan class="m">x = 1</tspan></text><text x="928" y="1286" class="rd" font-size="11">⚠️ stale</text>
+<path d="M748 1268H850" stroke="#b8741f" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ao)"/>
+<text x="799" y="1258" class="c or" font-size="12">🔁 replication</text><text x="799" y="1286" class="c g" font-size="10.5">⏱️ lag (illustrative)</text>
 
 <!-- ========== AT A GLANCE ========== -->
-<rect x="30" y="1360" width="1540" height="266" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="1346" width="200" height="30" rx="6" fill="#475569"/><text x="145" y="1367" class="c w">⚖️ AT A GLANCE</text>
-<rect x="50" y="1400" width="1500" height="38" rx="6" fill="#f1f5f9"/>
-<g class="b dk" font-size="14"><text x="70" y="1424">Aspect</text><text x="330" y="1424" class="bl">🧭 GSLB</text><text x="950" y="1424" class="or">⚖️ Local load balancer</text></g>
-<path d="M50 1472H1550M50 1506H1550M50 1540H1550M50 1574H1550" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="b" font-size="14"><text x="70" y="1462">Scope</text><text x="70" y="1496">Decides</text><text x="70" y="1530">Mechanism</text><text x="70" y="1564">Routing factors</text><text x="70" y="1598">Main risk</text></g>
-<g font-size="14"><text x="330" y="1462">multiple data centers, cloud regions or providers</text><text x="330" y="1496">which site a client uses</text><text x="330" y="1530">authoritative DNS steering + regional probes, sometimes Anycast</text><text x="330" y="1564">location / latency, site health, capacity weights, data residency</text><text x="330" y="1598">DNS TTL slows cutover; cross-region data consistency</text>
-<text x="950" y="1462">one zone or cluster</text><text x="950" y="1496">which server inside that site</text><text x="950" y="1530">proxy / LB in the request path</text><text x="950" y="1564">server health, load, balancing algorithm</text><text x="950" y="1598">a whole-site outage takes it down with the site</text></g>
+<rect x="1070" y="1030" width="500" height="300" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="1085" y="1016" width="200" height="30" rx="6" fill="#475569"/><text x="1185" y="1037" class="c w">⚖️ AT A GLANCE</text>
+<rect x="1090" y="1050" width="460" height="30" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="13"><text x="1098" y="1070">Aspect</text><text x="1204" y="1070" class="bl">🧭 GSLB</text><text x="1384" y="1070" class="or">⚖️ Local LB</text></g>
+<path d="M1090 1122H1550M1090 1160H1550M1090 1212H1550M1090 1264H1550" stroke="#e2e8f0" stroke-width="1.2"/>
+<path d="M1196 1084V1316M1376 1084V1316" stroke="#f1f5f9" stroke-width="1.2"/>
+<g class="b" font-size="11.5"><text x="1098" y="1108">Scope</text><text x="1098" y="1146">Decides</text><text x="1098" y="1191">Mechanism</text><text x="1098" y="1243">Routing factors</text><text x="1098" y="1295">Main risk</text></g>
+<g font-size="11.5">
+<text x="1204" y="1100">multiple data centers,</text><text x="1204" y="1115">cloud regions or providers</text>
+<text x="1204" y="1146">which site a client uses</text>
+<text x="1204" y="1176">authoritative DNS steering</text><text x="1204" y="1191">+ regional probes,</text><text x="1204" y="1206">sometimes Anycast</text>
+<text x="1204" y="1228">location / latency, site</text><text x="1204" y="1243">health, capacity weights,</text><text x="1204" y="1258">data residency</text>
+<text x="1204" y="1280">DNS TTL slows cutover;</text><text x="1204" y="1295">cross-region data</text><text x="1204" y="1310">consistency</text>
+<text x="1384" y="1108">one zone or cluster</text>
+<text x="1384" y="1138">which server inside</text><text x="1384" y="1153">that site</text>
+<text x="1384" y="1183">proxy / LB in the</text><text x="1384" y="1198">request path</text>
+<text x="1384" y="1235">server health, load,</text><text x="1384" y="1250">balancing algorithm</text>
+<text x="1384" y="1280">a whole-site outage</text><text x="1384" y="1295">takes it down with</text><text x="1384" y="1310">the site</text>
+</g>
 
-<text x="800" y="1686" class="c dk" font-size="18" font-weight="600">“GSLB picks the right site before the first packet: steer by location, health, capacity and residency, but plan for DNS caches and cross-region data lag.”</text>
+<text x="800" y="1390" class="c dk" font-size="18" font-weight="600">“GSLB picks the right site before the first packet: steer by location, health, capacity and residency, but plan for DNS caches and cross-region data lag.”</text>
 </svg>

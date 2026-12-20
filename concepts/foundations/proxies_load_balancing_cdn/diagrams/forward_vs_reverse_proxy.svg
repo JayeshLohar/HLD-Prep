@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1740" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1478" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style><defs><marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker><marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker><g id="sb"><rect width="60" height="70" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/><rect x="10" y="12" width="40" height="10" rx="3" fill="#fff" stroke="#3b65c4" stroke-opacity=".4"/><rect x="10" y="30" width="40" height="10" rx="3" fill="#fff" stroke="#3b65c4" stroke-opacity=".4"/><rect x="10" y="48" width="40" height="10" rx="3" fill="#fff" stroke="#3b65c4" stroke-opacity=".4"/><circle cx="43" cy="17" r="2.5" fill="#2f855a"/><circle cx="43" cy="35" r="2.5" fill="#2f855a"/><circle cx="43" cy="53" r="2.5" fill="#2f855a"/></g><g id="dbg"><path d="M0 10v50c0 5.5 13.4 10 30 10s30-4.5 30-10V10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/><path d="M0 27c0 5.5 13.4 10 30 10s30-4.5 30-10" fill="none" stroke="#2f855a" stroke-opacity=".4" stroke-width="1.2"/></g></defs>
-<rect width="1600" height="1740" fill="#f6f7f9"/>
+<rect width="1600" height="1478" fill="#f6f7f9"/>
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
 <text x="48" y="60" class="dk" font-size="30" font-weight="700">Forward Proxy vs. Reverse Proxy</text>
 <text x="30" y="94" class="g" font-size="15.5">Same middlebox idea, opposite sides: a forward proxy acts for clients going out; a reverse proxy acts for servers taking traffic in.</text>
@@ -88,45 +88,48 @@
 </g>
 
 <g>
-<rect x="30" y="940" width="1540" height="300" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="30" y="940" width="760" height="438" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
 <rect x="50" y="926" width="480" height="30" rx="6" fill="#475569"/><text x="290" y="947" class="c w">🔄 SAME BOX, OPPOSITE SIDES · ONE REQUEST PATH</text>
-<text x="50" y="984" class="dk">A single request can pass through both: the forward proxy speaks for the client, the reverse proxy speaks for the servers <tspan class="g">(illustrative path)</tspan>.</text>
-<text x="300" y="1012" class="c or b" font-size="14">👤 Client's side · forward proxy represents the client</text>
-<path d="M60 1032v-10h480v10" stroke="#b8741f" stroke-width="1.5" fill="none"/>
-<text x="1225" y="1012" class="c pu b" font-size="14">🏢 Server's side · reverse proxy represents the servers</text>
-<path d="M900 1032v-10h650v10" stroke="#7c5cbf" stroke-width="1.5" fill="none"/>
-<rect x="60" y="1045" width="170" height="70" rx="10" fill="#fff" stroke="#cbd5e1"/><text x="145" y="1075" class="c b dk">💻 Laptop</text><text x="145" y="1097" class="c m g" font-size="12.5">10.0.0.23</text>
-<rect x="330" y="1045" width="210" height="70" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".7" stroke-width="1.5"/><text x="435" y="1075" class="c b dk">🧭 Forward proxy</text><text x="435" y="1097" class="c m g" font-size="12.5">egress 203.0.113.7</text>
-<ellipse cx="720" cy="1080" rx="95" ry="36" fill="#f1f5f9" stroke="#94a3b8"/><text x="720" y="1085" class="c b dk">🌍 Internet</text>
-<rect x="900" y="1045" width="210" height="70" rx="10" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".7" stroke-width="1.5"/><text x="1005" y="1075" class="c b dk">🔁 Reverse proxy</text><text x="1005" y="1097" class="c m g" font-size="12.5">api.shop.com</text>
-<use href="#sb" x="1210" y="1045"/><text x="1282" y="1075" class="m dk" font-size="13.5">app-2</text><text x="1282" y="1095" class="m g" font-size="12.5">10.0.1.12</text>
-<use href="#dbg" x="1450" y="1045"/><text x="1480" y="1136" class="c g" font-size="13">orders DB</text>
-<path d="M232 1080H326" stroke="#b8741f" stroke-width="1.6" fill="none" marker-end="url(#ao)"/>
-<path d="M542 1080H621" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#ad)"/><path d="M817 1080H896" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#ad)"/><path d="M1372 1080H1446" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#ad)"/>
-<path d="M1112 1080H1206" stroke="#7c5cbf" stroke-width="1.6" fill="none" marker-end="url(#au)"/>
-<text x="435" y="1142" class="c g" font-size="13.5">🙈 hides the client IP</text>
-<text x="720" y="1142" class="c g" font-size="13.5">sees proxy ↔ proxy only</text>
-<text x="1005" y="1142" class="c g" font-size="13.5">🙈 hides backend IPs and count</text>
-<text x="1282" y="1142" class="g" font-size="13.5">sees <tspan class="m" font-size="12.5">XFF: 203.0.113.7</tspan></text>
-<text x="50" y="1200" class="g" font-size="14">💡 Both often sit on one path, e.g. a corporate laptop behind Squid or Zscaler calling a site fronted by NGINX or Cloudflare.</text>
+<text x="50" y="984" class="dk" font-size="14.5">A single request can pass through both: the forward proxy speaks for the client,</text>
+<text x="50" y="1004" class="dk" font-size="14.5">the reverse proxy speaks for the servers <tspan class="g">(illustrative path)</tspan>.</text>
+<rect x="50" y="1018" width="520" height="122" rx="12" fill="#fdf4e8" fill-opacity=".5" stroke="#b8741f" stroke-opacity=".5" stroke-dasharray="6 5"/>
+<text x="66" y="1038" class="or b" font-size="13">👤 Client's side · forward proxy represents the client</text>
+<rect x="70" y="1052" width="150" height="60" rx="10" fill="#fff" stroke="#cbd5e1"/><text x="145" y="1077" class="c b dk">💻 Laptop</text><text x="145" y="1099" class="c m g" font-size="12.5">10.0.0.23</text>
+<rect x="300" y="1052" width="200" height="60" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".7" stroke-width="1.5"/><text x="400" y="1077" class="c b dk">🧭 Forward proxy</text><text x="400" y="1099" class="c m g" font-size="12.5">egress 203.0.113.7</text>
+<text x="400" y="1131" class="c g" font-size="13">🙈 hides the client IP</text>
+<path d="M222 1082H296" stroke="#b8741f" stroke-width="1.6" fill="none" marker-end="url(#ao)"/>
+<ellipse cx="670" cy="1150" rx="88" ry="34" fill="#f1f5f9" stroke="#94a3b8"/><text x="670" y="1146" class="c b dk">🌍 Internet</text><text x="670" y="1166" class="c g" font-size="11.5">sees proxy ↔ proxy only</text>
+<path d="M502 1082H670V1112" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#ad)"/>
+<rect x="50" y="1162" width="520" height="150" rx="12" fill="#f4f0fb" fill-opacity=".5" stroke="#7c5cbf" stroke-opacity=".5" stroke-dasharray="6 5"/>
+<text x="66" y="1182" class="pu b" font-size="13">🏢 Server's side · reverse proxy represents the servers</text>
+<rect x="330" y="1201" width="210" height="60" rx="10" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".7" stroke-width="1.5"/><text x="435" y="1226" class="c b dk">🔁 Reverse proxy</text><text x="435" y="1248" class="c m g" font-size="12.5">api.shop.com</text>
+<use href="#sb" x="200" y="1196"/><use href="#dbg" x="70" y="1196"/>
+<path d="M670 1186V1231H544" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#ad)"/>
+<path d="M328 1231H264" stroke="#7c5cbf" stroke-width="1.6" fill="none" marker-end="url(#au)"/>
+<path d="M198 1231H134" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#ad)"/>
+<text x="435" y="1286" class="c g" font-size="13">🙈 hides backend IPs and count</text>
+<text x="230" y="1286" class="c m dk" font-size="12">app-2 · 10.0.1.12</text><text x="230" y="1302" class="c g" font-size="11.5">sees <tspan class="m">XFF: 203.0.113.7</tspan></text>
+<text x="100" y="1286" class="c g" font-size="12.5">orders DB</text>
+<text x="50" y="1340" class="g" font-size="13.5">💡 Both often sit on one path, e.g. a corporate laptop behind Squid or Zscaler</text>
+<text x="50" y="1360" class="g" font-size="13.5">calling a site fronted by NGINX or Cloudflare.</text>
 </g>
 
 <g>
-<rect x="30" y="1290" width="1540" height="350" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="50" y="1276" width="400" height="30" rx="6" fill="#475569"/><text x="250" y="1297" class="c w">📋 FORWARD VS. REVERSE · COMPARISON</text>
-<rect x="50" y="1325" width="1500" height="40" rx="6" fill="#f1f5f9"/>
-<text x="70" y="1351" class="b dk">Dimension</text><text x="390" y="1351" class="b or">🧭 Forward proxy</text><text x="970" y="1351" class="b pu">🔁 Reverse proxy</text>
-<text x="70" y="1395" class="b dk">Represents</text><text x="390" y="1395">Clients (outbound to servers)</text><text x="970" y="1395">Servers or backends (inbound from clients)</text>
-<line x1="50" y1="1411" x2="1550" y2="1411" stroke="#e2e8f0"/>
-<text x="70" y="1441" class="b dk">Client awareness</text><text x="390" y="1441">Often explicitly configured or aware</text><text x="970" y="1441">Typically transparent to the client</text>
-<line x1="50" y1="1457" x2="1550" y2="1457" stroke="#e2e8f0"/>
-<text x="70" y="1487" class="b dk">Primary focus</text><text x="390" y="1487">Egress control, privacy, client caching</text><text x="970" y="1487">Ingress routing, security, load or cache offload</text>
-<line x1="50" y1="1503" x2="1550" y2="1503" stroke="#e2e8f0"/>
-<text x="70" y="1533" class="b dk">Who runs it ✳️</text><text x="390" y="1533">Client-side IT or network team</text><text x="970" y="1533">Service owner or platform team</text>
-<line x1="50" y1="1549" x2="1550" y2="1549" stroke="#e2e8f0"/>
-<text x="70" y="1579" class="b dk">Typical tools ✳️</text><text x="390" y="1579">Squid, Zscaler, corporate web gateways</text><text x="970" y="1579">NGINX, HAProxy, Envoy, Cloudflare</text>
-<text x="70" y="1620" class="g" font-size="13">✳️ Rows added beyond the notes.</text>
+<rect x="810" y="940" width="760" height="438" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="830" y="926" width="400" height="30" rx="6" fill="#475569"/><text x="1030" y="947" class="c w">📋 FORWARD VS. REVERSE · COMPARISON</text>
+<rect x="830" y="972" width="720" height="38" rx="6" fill="#f1f5f9"/>
+<text x="846" y="997" class="b dk" font-size="14">Dimension</text><text x="1000" y="997" class="b or" font-size="14">🧭 Forward proxy</text><text x="1280" y="997" class="b pu" font-size="14">🔁 Reverse proxy</text>
+<path d="M830 1072H1550M830 1132H1550M830 1192H1550M830 1252H1550" stroke="#e2e8f0"/>
+<g class="b dk" font-size="13.5"><text x="846" y="1047">Represents</text><text x="846" y="1107">Client awareness</text><text x="846" y="1167">Primary focus</text><text x="846" y="1227">Who runs it ✳️</text><text x="846" y="1287">Typical tools ✳️</text></g>
+<g font-size="13.5">
+<text x="1000" y="1047">Clients (outbound to servers)</text><text x="1280" y="1039">Servers or backends</text><text x="1280" y="1057">(inbound from clients)</text>
+<text x="1000" y="1107">Often explicitly configured or aware</text><text x="1280" y="1107">Typically transparent to the client</text>
+<text x="1000" y="1159">Egress control, privacy,</text><text x="1000" y="1177">client caching</text><text x="1280" y="1159">Ingress routing, security,</text><text x="1280" y="1177">load or cache offload</text>
+<text x="1000" y="1227">Client-side IT or network team</text><text x="1280" y="1227">Service owner or platform team</text>
+<text x="1000" y="1279">Squid, Zscaler,</text><text x="1000" y="1297">corporate web gateways</text><text x="1280" y="1287">NGINX, HAProxy, Envoy, Cloudflare</text>
+</g>
+<text x="846" y="1344" class="g" font-size="13">✳️ Rows added beyond the notes.</text>
 </g>
 
-<text x="800" y="1700" class="c g" font-size="17" font-style="italic">“Forward proxy: the client's agent going out. Reverse proxy: the servers' front door coming in.”</text>
+<text x="800" y="1438" class="c g" font-size="17" font-style="italic">“Forward proxy: the client's agent going out. Reverse proxy: the servers' front door coming in.”</text>
 </svg>

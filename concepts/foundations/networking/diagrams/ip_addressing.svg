@@ -1,21 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1780" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1571" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
 <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
 <pattern id="pb" x="160" y="778" width="40" height="32" patternUnits="userSpaceOnUse"><rect width="40" height="32" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.2"/></pattern>
 <pattern id="pg" x="160" y="778" width="40" height="32" patternUnits="userSpaceOnUse"><rect width="40" height="32" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.2"/></pattern>
 </defs>
-<rect width="1600" height="1780" fill="#f6f7f9"/>
+<rect width="1600" height="1571" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
 <text x="48" y="60" class="dk" font-size="30" font-weight="700">📮 🏠 <tspan class="bl">IP Addressing</tspan> &amp; <tspan class="or">NAT</tspan></text>
 <text x="30" y="94" class="g" font-size="15.5">IPv4 vs IPv6 · Subnets · CIDR · NAT</text>
 
-<!-- Definition -->
-<rect x="30" y="140" width="1540" height="64" rx="14" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<text x="800" y="178" class="c dk">📍 <tspan class="b pu">IP address</tspan> = a logical network-layer (L3) identifier used to route packets from source to destination across IP networks.</text>
+<!-- Definition (beside header) -->
+<rect x="560" y="28" width="1010" height="76" rx="14" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="1065" y="60" class="c dk">📍 <tspan class="b pu">IP address</tspan> = a logical network-layer (L3) identifier used to route packets</text>
+<text x="1065" y="84" class="c dk">from source to destination across IP networks.</text>
 
+<g transform="translate(0,-114)">
 <!-- ========== IPv4 ========== -->
 <rect x="30" y="254" width="760" height="320" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="240" width="150" height="30" rx="6" fill="#3b65c4"/><text x="120" y="261" class="c w">4️⃣ IPv4</text>
@@ -45,9 +47,11 @@
 <text x="830" y="502" class="b gr">✅ Simplifies end-to-end reachability</text>
 <text x="830" y="530" class="b or">⚠️ Mixed environments still need</text>
 <text x="856" y="552" class="or">dual-stack / NAT64 considerations</text>
+</g>
 
+<g transform="translate(0,-114)">
 <!-- ========== SUBNETS & CIDR ========== -->
-<rect x="30" y="624" width="1540" height="481" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="30" y="624" width="1540" height="441" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="610" width="250" height="30" rx="6" fill="#2f855a"/><text x="170" y="631" class="c w">✂️ SUBNETS &amp; CIDR</text>
 <text x="50" y="672"><tspan class="b gr">Subnet</tspan> = divides a network into smaller logical blocks for isolation, routing &amp; security boundaries.</text>
 <text x="50" y="696"><tspan class="b gr">CIDR</tspan> (Classless Inter-Domain Routing): <tspan class="m b">ip/prefix</tspan> → prefix = network bits · host bits = 32 − prefix (IPv4)</text>
@@ -75,43 +79,52 @@
 <!-- quick sizes -->
 <text x="50" y="1040" class="b dk">Quick sizes:</text>
 <g class="c m gr" font-size="13.5">
-<rect x="160" y="1021" width="110" height="28" rx="14" fill="#eef7f1"/><text x="215" y="1040">/32 = 1</text>
-<rect x="282" y="1021" width="120" height="28" rx="14" fill="#eef7f1"/><text x="342" y="1040">/28 = 16</text>
-<rect x="414" y="1021" width="130" height="28" rx="14" fill="#eef7f1"/><text x="479" y="1040">/24 = 256</text>
-<rect x="556" y="1021" width="140" height="28" rx="14" fill="#eef7f1"/><text x="626" y="1040">/20 = 4,096</text>
-<rect x="708" y="1021" width="150" height="28" rx="14" fill="#eef7f1"/><text x="783" y="1040">/16 = 65,536</text>
-<rect x="870" y="1021" width="140" height="28" rx="14" fill="#eef7f1"/><text x="940" y="1040">/8 ≈ 16.7M</text>
+<rect x="155" y="1021" width="110" height="28" rx="14" fill="#eef7f1"/><text x="210" y="1040">/32 = 1</text>
+<rect x="273" y="1021" width="120" height="28" rx="14" fill="#eef7f1"/><text x="333" y="1040">/28 = 16</text>
+<rect x="401" y="1021" width="130" height="28" rx="14" fill="#eef7f1"/><text x="466" y="1040">/24 = 256</text>
+<rect x="539" y="1021" width="140" height="28" rx="14" fill="#eef7f1"/><text x="609" y="1040">/20 = 4,096</text>
+<rect x="687" y="1021" width="150" height="28" rx="14" fill="#eef7f1"/><text x="762" y="1040">/16 = 65,536</text>
+<rect x="845" y="1021" width="140" height="28" rx="14" fill="#eef7f1"/><text x="915" y="1040">/8 ≈ 16.7M</text>
 </g>
-<text x="1030" y="1040" class="b or" font-size="14">smaller prefix = bigger</text>
-<text x="800" y="1080" class="c b or">Each −1 on the prefix doubles the block size.</text>
+<text x="1000" y="1040" class="b or" font-size="14">smaller prefix = bigger</text>
+<text x="1550" y="1040" class="e b or">Each −1 on the prefix doubles the block size.</text>
+</g>
 
+<g transform="translate(0,-154)">
 <!-- ========== NAT ========== -->
-<rect x="30" y="1155" width="1540" height="510" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="30" y="1155" width="1540" height="455" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="1141" width="440" height="30" rx="6" fill="#b8741f"/><text x="265" y="1162" class="c w">🔁 NAT (NETWORK ADDRESS TRANSLATION)</text>
 <text x="50" y="1203">Maps one or more IP addresses to another: commonly <tspan class="b">private source IPs → one shared public IP</tspan></text>
 <text x="50" y="1225">for outbound internet access, or port-forwarding via <tspan class="b">NAPT / PAT</tspan>.</text>
 <!-- private net -->
-<rect x="50" y="1245" width="400" height="180" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="50" y="1245" width="360" height="180" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="70" y="1271" class="b bl">🏠 Private network</text>
-<g fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.2"><rect x="75" y="1285" width="350" height="40" rx="7"/><rect x="75" y="1337" width="350" height="40" rx="7"/></g>
-<text x="92" y="1311">💻 app-1  <tspan class="m b">10.0.1.5</tspan></text>
-<text x="92" y="1363">💻 app-2  <tspan class="m b">10.0.1.6</tspan></text>
-<text x="250" y="1409" class="c g" font-size="13">private IPs: not routable on the internet</text>
-<path d="M427 1305L554 1328M427 1357L554 1342" stroke="#b8741f" stroke-width="2.5" marker-end="url(#ao)"/>
+<g fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.2"><rect x="70" y="1285" width="320" height="40" rx="7"/><rect x="70" y="1337" width="320" height="40" rx="7"/></g>
+<text x="87" y="1311">💻 app-1  <tspan class="m b">10.0.1.5</tspan></text>
+<text x="87" y="1363">💻 app-2  <tspan class="m b">10.0.1.6</tspan></text>
+<text x="230" y="1409" class="c g" font-size="13">private IPs: not routable on the internet</text>
+<path d="M392 1305L494 1328M392 1357L494 1342" stroke="#b8741f" stroke-width="2.5" marker-end="url(#ao)"/>
 <!-- NAT gw -->
-<rect x="560" y="1275" width="240" height="120" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6" stroke-width="2"/>
-<text x="680" y="1312" class="c b or" font-size="16">🔁 NAT gateway</text>
-<text x="680" y="1336" class="c g" font-size="13">one shared public IP</text>
-<text x="680" y="1364" class="c b m" font-size="15">203.0.113.7</text>
-<path d="M802 1335H944" stroke="#b8741f" stroke-width="2.5" marker-end="url(#ao)"/>
+<rect x="500" y="1275" width="220" height="120" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6" stroke-width="2"/>
+<text x="610" y="1312" class="c b or" font-size="16">🔁 NAT gateway</text>
+<text x="610" y="1336" class="c g" font-size="13">one shared public IP</text>
+<text x="610" y="1364" class="c b m" font-size="15">203.0.113.7</text>
+<path d="M722 1335H824" stroke="#b8741f" stroke-width="2.5" marker-end="url(#ao)"/>
 <!-- internet -->
-<rect x="950" y="1285" width="240" height="100" rx="10" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<text x="1070" y="1318" class="c b dk" font-size="16">🌐 Internet</text>
-<text x="1070" y="1342" class="c g" font-size="13">server</text>
-<text x="1070" y="1364" class="c m" font-size="14">198.51.100.20</text>
-<text x="1220" y="1318" font-size="14">It only ever sees</text>
-<text x="1220" y="1340" class="b m" font-size="14">203.0.113.7</text>
-<text x="1220" y="1362" class="g" font-size="13">(topology hidden)</text>
+<rect x="830" y="1285" width="200" height="100" rx="10" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="930" y="1318" class="c b dk" font-size="16">🌐 Internet</text>
+<text x="930" y="1342" class="c g" font-size="13">server</text>
+<text x="930" y="1364" class="c m" font-size="14">198.51.100.20</text>
+<text x="1050" y="1318" font-size="14">It only ever sees</text>
+<text x="1050" y="1340" class="b m" font-size="14">203.0.113.7</text>
+<text x="1050" y="1362" class="g" font-size="13">(topology hidden)</text>
+<!-- reply / unsolicited (beside diagram) -->
+<rect x="1190" y="1255" width="360" height="140" rx="10" fill="#f8fafc"/>
+<text x="1210" y="1281" class="b gr">↩️ Reply to :40002</text>
+<text x="1210" y="1303" font-size="14">→ table lookup → <tspan class="m">10.0.1.6:51000</tspan> ✅</text>
+<text x="1210" y="1337" class="b rd">🚫 Unsolicited inbound</text>
+<text x="1210" y="1359" font-size="14">no table entry → dropped</text>
+<text x="1210" y="1379" class="g" font-size="13">(unless port-forwarding is set up)</text>
 <text x="1550" y="1418" class="e g" font-size="12.5">illustrative IPs / ports (documentation ranges)</text>
 <!-- table -->
 <text x="50" y="1462" class="b dk">📋 NAT translation table (NAPT / PAT)</text>
@@ -120,14 +133,11 @@
 <path d="M50 1544H950M50 1582H950" stroke="#e2e8f0" stroke-width="1.2"/>
 <g class="m" font-size="14.5"><text x="70" y="1530">10.0.1.5:51000</text><text x="360" y="1530" class="or b">→</text><text x="450" y="1530">203.0.113.7:<tspan class="b or">40001</tspan></text>
 <text x="70" y="1568">10.0.1.6:51000</text><text x="360" y="1568" class="or b">→</text><text x="450" y="1568">203.0.113.7:<tspan class="b or">40002</tspan></text></g>
-<rect x="990" y="1450" width="560" height="140" rx="10" fill="#f8fafc"/>
-<text x="1010" y="1476" class="b gr">↩️ Reply to :40002</text>
-<text x="1010" y="1498" font-size="14">→ table lookup → <tspan class="m">10.0.1.6:51000</tspan> ✅</text>
-<text x="1010" y="1532" class="b rd">🚫 Unsolicited inbound</text>
-<text x="1010" y="1554" font-size="14">no table entry → dropped</text>
-<text x="1010" y="1574" class="g" font-size="13">(unless port-forwarding is set up)</text>
-<text x="50" y="1618" class="b gr">✅ Preserves public IPv4 addresses, hides internal topology</text>
-<text x="50" y="1644" class="b rd">⚠️ Stateful translation state · port / connection limits on NAT gateways · complicates direct inbound</text>
+<!-- verdict (beside table) -->
+<text x="990" y="1492" class="b gr">✅ Preserves public IPv4 addresses, hides internal topology</text>
+<text x="990" y="1532" class="b rd">⚠️ Stateful translation state · port / connection limits</text>
+<text x="1016" y="1556" class="b rd">on NAT gateways · complicates direct inbound</text>
+</g>
 
-<text x="800" y="1725" class="c dk" font-size="18" font-weight="600">“CIDR sizes the block, subnets split it, NAT shares the scarce public IPs.”</text>
+<text x="800" y="1516" class="c dk" font-size="18" font-weight="600">“CIDR sizes the block, subnets split it, NAT shares the scarce public IPs.”</text>
 </svg>

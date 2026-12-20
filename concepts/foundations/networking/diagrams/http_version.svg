@@ -1,71 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1490" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1143" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
-<rect width="1600" height="1490" fill="#f6f7f9"/>
+<rect width="1600" height="1143" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
 <text x="48" y="60" class="dk" font-size="30" font-weight="700">🚚 🚀 HTTP/1.0 <tspan class="g" font-size="22" font-weight="600">vs</tspan> 1.1 <tspan class="g" font-size="22" font-weight="600">vs</tspan> HTTP/2 <tspan class="g" font-size="22" font-weight="600">vs</tspan> HTTP/3</text>
 <text x="30" y="94" class="g" font-size="15.5">Each version attacks the previous one's head-of-line bottleneck.</text>
 
-<!-- ========== SEE THE DIFFERENCE ========== -->
-<rect x="30" y="140" width="1540" height="430" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="460" height="30" rx="6" fill="#c0504d"/><text x="275" y="147" class="c w">SEE THE DIFFERENCE: LOADING FILES A, B, C</text>
-<text x="50" y="186" class="g" font-size="13.5">What blocks what? (timing shapes are illustrative)</text>
-<path d="M320 200V510M960 200V510" stroke="#e2e8f0" stroke-width="1.2"/>
-<!-- lane labels -->
-<text x="50" y="226" class="b dk" font-size="16">HTTP/1.0</text><text x="50" y="246" class="g" font-size="13">new TCP conn per request</text>
-<text x="50" y="306" class="b dk" font-size="16">HTTP/1.1</text><text x="50" y="326" class="g" font-size="13">keep-alive (+ pipelining)</text>
-<text x="50" y="386" class="b dk" font-size="16">HTTP/2</text><text x="50" y="406" class="g" font-size="13">1 TCP conn, multiplexed</text>
-<text x="50" y="470" class="b dk" font-size="16">HTTP/3</text><text x="50" y="490" class="g" font-size="13">QUIC streams over UDP</text>
-<!-- handshakes -->
-<g fill="#cbd5e1"><rect x="340" y="210" width="60" height="36" rx="5"/><rect x="542" y="210" width="60" height="36" rx="5"/><rect x="743" y="210" width="60" height="36" rx="5"/><rect x="340" y="290" width="60" height="36" rx="5"/><rect x="340" y="370" width="60" height="36" rx="5"/><rect x="340" y="450" width="60" height="50" rx="5"/></g>
-<g class="c" font-size="15"><text x="370" y="234">🤝</text><text x="572" y="234">🤝</text><text x="773" y="234">🤝</text><text x="370" y="314">🤝</text><text x="370" y="394">🤝</text><text x="370" y="481">🤝</text></g>
-<!-- lane 1 -->
-<rect x="404" y="210" width="128" height="36" rx="5" fill="#3b65c4"/><rect x="606" y="210" width="128" height="36" rx="5" fill="#2f855a"/><rect x="807" y="210" width="128" height="36" rx="5" fill="#7c5cbf"/>
-<g class="c b" fill="#fff" font-size="14"><text x="468" y="233">A</text><text x="670" y="233">B</text><text x="871" y="233">C</text></g>
-<text x="980" y="233" class="rd" font-size="14">3 connections · 3 handshakes · strictly one at a time</text>
-<!-- lane 2 -->
-<rect x="404" y="290" width="240" height="36" rx="5" fill="#3b65c4"/><rect x="647" y="290" width="128" height="36" rx="5" fill="#2f855a"/><rect x="778" y="290" width="128" height="36" rx="5" fill="#7c5cbf"/>
-<g class="c b" fill="#fff" font-size="14"><text x="524" y="313">A (slow)</text><text x="711" y="313">B</text><text x="842" y="313">C</text></g>
-<text x="980" y="304" class="gr" font-size="14">✅ 1 handshake, connection reused</text>
-<text x="980" y="324" class="rd" font-size="14">❌ FIFO responses: slow A blocks B and C (HoL)</text>
-<!-- lane 3 -->
-<g>
-<rect x="404" y="370" width="29" height="36" fill="#3b65c4"/><rect x="436" y="370" width="29" height="36" fill="#2f855a"/><rect x="468" y="370" width="29" height="36" fill="#7c5cbf"/><rect x="500" y="370" width="29" height="36" fill="#3b65c4"/>
-<rect x="532" y="370" width="90" height="36" fill="#fbefee" stroke="#c0504d" stroke-dasharray="4 3"/>
-<rect x="625" y="370" width="29" height="36" fill="#2f855a"/><rect x="657" y="370" width="29" height="36" fill="#7c5cbf"/><rect x="689" y="370" width="29" height="36" fill="#3b65c4"/><rect x="721" y="370" width="29" height="36" fill="#2f855a"/><rect x="753" y="370" width="29" height="36" fill="#7c5cbf"/>
-</g>
-<text x="577" y="393" class="c b rd" font-size="13">❌ wait</text>
-<text x="980" y="384" class="gr" font-size="14">✅ A, B, C interleaved as frames on one connection</text>
-<text x="980" y="404" class="rd" font-size="14">❌ one lost TCP packet stalls ALL streams</text>
-<!-- lane 4 -->
-<rect x="404" y="450" width="96" height="14" fill="#3b65c4"/><rect x="503" y="450" width="64" height="14" fill="#fbefee" stroke="#c0504d" stroke-dasharray="3 2"/><rect x="570" y="450" width="96" height="14" fill="#3b65c4"/>
-<rect x="404" y="468" width="224" height="14" fill="#2f855a"/>
-<rect x="404" y="486" width="224" height="14" fill="#7c5cbf"/>
-<text x="680" y="462" class="b rd" font-size="13">❌ only A waits</text>
-<text x="980" y="471" class="gr" font-size="14">✅ loss on one stream does not block the others</text>
-<text x="980" y="491" class="gr" font-size="14">✅ handshake = transport + TLS in 1 RTT</text>
-<!-- legend -->
-<rect x="50" y="522" width="1500" height="32" rx="8" fill="#f8fafc"/>
-<g font-size="13.5"><text x="66" y="543" class="g">Legend:</text>
-<rect x="130" y="531" width="14" height="14" rx="2" fill="#3b65c4"/><text x="150" y="543">A</text>
-<rect x="178" y="531" width="14" height="14" rx="2" fill="#2f855a"/><text x="198" y="543">B</text>
-<rect x="226" y="531" width="14" height="14" rx="2" fill="#7c5cbf"/><text x="246" y="543">C</text>
-<text x="284" y="543">🤝 handshake</text>
-<rect x="400" y="531" width="22" height="14" fill="#fbefee" stroke="#c0504d" stroke-dasharray="3 2"/><text x="430" y="543">❌ lost packet → waiting for retransmit</text></g>
 
-<!-- ========== TABLE ========== -->
-<rect x="30" y="620" width="1540" height="425" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="606" width="240" height="30" rx="6" fill="#3b65c4"/><text x="165" y="627" class="c w">FEATURE BY FEATURE</text>
-<rect x="50" y="640" width="1500" height="40" rx="6" fill="#eef3fc"/>
-<text x="70" y="665" class="b dk" font-size="14">Feature</text>
+<!-- ========== TABLE (with Loading A, B, C rows merged in) ========== -->
+<rect x="30" y="140" width="1540" height="660" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="240" height="30" rx="6" fill="#3b65c4"/><text x="165" y="147" class="c w">FEATURE BY FEATURE</text>
+<rect x="50" y="160" width="1500" height="40" rx="6" fill="#eef3fc"/>
+<text x="70" y="185" class="b dk" font-size="14">Feature</text>
 <g class="c b" fill="#fff" font-size="13.5">
-<rect x="347" y="647" width="130" height="26" rx="7" fill="#475569"/><text x="412" y="665">HTTP/1.0</text>
-<rect x="672" y="647" width="130" height="26" rx="7" fill="#3b65c4"/><text x="737" y="665">HTTP/1.1</text>
-<rect x="997" y="647" width="130" height="26" rx="7" fill="#7c5cbf"/><text x="1062" y="665">HTTP/2</text>
-<rect x="1322" y="647" width="130" height="26" rx="7" fill="#b8741f"/><text x="1387" y="665">HTTP/3</text>
+<rect x="347" y="167" width="130" height="26" rx="7" fill="#475569"/><text x="412" y="185">HTTP/1.0</text>
+<rect x="672" y="167" width="130" height="26" rx="7" fill="#3b65c4"/><text x="737" y="185">HTTP/1.1</text>
+<rect x="997" y="167" width="130" height="26" rx="7" fill="#7c5cbf"/><text x="1062" y="185">HTTP/2</text>
+<rect x="1322" y="167" width="130" height="26" rx="7" fill="#b8741f"/><text x="1387" y="185">HTTP/3</text>
 </g>
-<g stroke="#e2e8f0" stroke-width="1.2"><path d="M50 744H1550M50 808H1550M50 892H1550M50 956H1550M250 680V1020M575 680V1020M900 680V1020M1225 680V1020"/></g>
+<g stroke="#e2e8f0" stroke-width="1.2"><path d="M50 300H1550M50 400H1550M50 464H1550M50 528H1550M50 612H1550M50 676H1550M250 200V740M575 200V740M900 200V740M1225 200V740"/></g>
+
+<!-- row: loading files A, B, C -->
+<text x="70" y="236" class="b dk" font-size="14">Loading files A, B, C</text>
+<text x="70" y="256" class="g" font-size="13">(timing shapes are</text><text x="70" y="274" class="g" font-size="13">illustrative)</text>
+<g class="g" font-size="13"><text x="270" y="224">new TCP conn per request</text><text x="595" y="224">keep-alive (+ pipelining)</text><text x="920" y="224">1 TCP conn, multiplexed</text><text x="1245" y="224">QUIC streams over UDP</text></g>
+<!-- handshakes -->
+<g fill="#cbd5e1"><rect x="270" y="236" width="30" height="36" rx="5"/><rect x="367" y="236" width="30" height="36" rx="5"/><rect x="464" y="236" width="30" height="36" rx="5"/><rect x="595" y="236" width="34" height="36" rx="5"/><rect x="920" y="236" width="34" height="36" rx="5"/><rect x="1245" y="236" width="34" height="50" rx="5"/></g>
+<g class="c" font-size="15"><text x="285" y="260">🤝</text><text x="382" y="260">🤝</text><text x="479" y="260">🤝</text><text x="612" y="260">🤝</text><text x="937" y="260">🤝</text><text x="1262" y="267">🤝</text></g>
+<!-- HTTP/1.0 -->
+<rect x="303" y="236" width="58" height="36" rx="5" fill="#3b65c4"/><rect x="400" y="236" width="58" height="36" rx="5" fill="#2f855a"/><rect x="497" y="236" width="58" height="36" rx="5" fill="#7c5cbf"/>
+<g class="c b" fill="#fff" font-size="14"><text x="332" y="259">A</text><text x="429" y="259">B</text><text x="526" y="259">C</text></g>
+<!-- HTTP/1.1 -->
+<rect x="632" y="236" width="120" height="36" rx="5" fill="#3b65c4"/><rect x="755" y="236" width="60" height="36" rx="5" fill="#2f855a"/><rect x="818" y="236" width="60" height="36" rx="5" fill="#7c5cbf"/>
+<g class="c b" fill="#fff" font-size="14"><text x="692" y="259">A (slow)</text><text x="785" y="259">B</text><text x="848" y="259">C</text></g>
+<!-- HTTP/2 -->
+<g>
+<rect x="957" y="236" width="18" height="36" fill="#3b65c4"/><rect x="978" y="236" width="18" height="36" fill="#2f855a"/><rect x="999" y="236" width="18" height="36" fill="#7c5cbf"/><rect x="1020" y="236" width="18" height="36" fill="#3b65c4"/>
+<rect x="1041" y="236" width="60" height="36" fill="#fbefee" stroke="#c0504d" stroke-dasharray="4 3"/>
+<rect x="1104" y="236" width="18" height="36" fill="#2f855a"/><rect x="1125" y="236" width="18" height="36" fill="#7c5cbf"/><rect x="1146" y="236" width="18" height="36" fill="#3b65c4"/><rect x="1167" y="236" width="18" height="36" fill="#2f855a"/><rect x="1188" y="236" width="18" height="36" fill="#7c5cbf"/>
+</g>
+<text x="1071" y="259" class="c b rd" font-size="13">❌ wait</text>
+<!-- HTTP/3 -->
+<rect x="1282" y="236" width="52" height="14" fill="#3b65c4"/><rect x="1337" y="236" width="36" height="14" fill="#fbefee" stroke="#c0504d" stroke-dasharray="3 2"/><rect x="1376" y="236" width="52" height="14" fill="#3b65c4"/>
+<rect x="1282" y="254" width="146" height="14" fill="#2f855a"/>
+<rect x="1282" y="272" width="146" height="14" fill="#7c5cbf"/>
+<text x="1436" y="248" class="b rd" font-size="13">❌ only A waits</text>
+
+<!-- row: what blocks what? -->
+<g font-size="14">
+<text x="70" y="324" class="b dk">What blocks what?</text>
+<text x="270" y="324" class="rd">3 connections · 3 handshakes ·</text><text x="270" y="344" class="rd">strictly one at a time</text>
+<text x="595" y="324" class="gr">✅ 1 handshake, connection reused</text>
+<text x="595" y="344" class="rd">❌ FIFO responses: slow A blocks</text><text x="595" y="364" class="rd">B and C (HoL)</text>
+<text x="920" y="324" class="gr">✅ A, B, C interleaved as frames</text><text x="920" y="344" class="gr">on one connection</text>
+<text x="920" y="364" class="rd">❌ one lost TCP packet stalls</text><text x="920" y="384" class="rd">ALL streams</text>
+<text x="1245" y="324" class="gr">✅ loss on one stream does not</text><text x="1245" y="344" class="gr">block the others</text>
+<text x="1245" y="364" class="gr">✅ handshake = transport + TLS</text><text x="1245" y="384" class="gr">in 1 RTT</text>
+</g>
+
+<!-- original feature rows -->
+<g transform="translate(0,-280)">
 <g font-size="14">
 <!-- transport -->
 <text x="70" y="706" class="b dk">Transport protocol</text>
@@ -98,23 +93,40 @@
 <text x="920" y="982">Defined in spec, but widely deprecated /</text><text x="920" y="1002">disabled in browsers (cache/waste issues)</text>
 <text x="1245" y="982">Dropped / deprecated in favor of</text><text x="1245" y="1002">preload hints / app push</text>
 </g>
-
-<!-- ========== TAKEAWAY ========== -->
-<rect x="30" y="1095" width="1540" height="180" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1081" width="190" height="30" rx="6" fill="#2f855a"/><text x="140" y="1102" class="c w">HLD TAKEAWAY</text>
-<text x="50" y="1143">🌐 <tspan class="b">HTTP/2</tspan> reduces TCP connections and header overhead between browsers, CDNs, and API gateways / services,</text>
-<text x="50" y="1167">but shares one TCP stream → lossy mobile / edge networks benefit from <tspan class="b or">HTTP/3 (QUIC)</tspan>,</text>
-<text x="50" y="1191">which also cuts connection setup (<tspan class="b">0-RTT</tspan> resumption on known origins).</text>
-<g class="c" font-size="14">
-<rect x="50" y="1215" width="480" height="36" rx="18" fill="#fdf4e8"/><text x="290" y="1238" class="or">📱 mobile / lossy networks → <tspan class="b">HTTP/3</tspan></text>
-<rect x="560" y="1215" width="480" height="36" rx="18" fill="#f4f0fb"/><text x="800" y="1238" class="pu">🌐 browser ⇄ CDN → <tspan class="b">HTTP/2 or HTTP/3</tspan></text>
-<rect x="1070" y="1215" width="480" height="36" rx="18" fill="#eef3fc"/><text x="1310" y="1238" class="bl">🔧 service ⇄ service → <tspan class="b">HTTP/2 (gRPC)</tspan></text>
 </g>
 
-<!-- ========== NOTE ========== -->
-<rect x="30" y="1305" width="1540" height="72" rx="12" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".45" stroke-width="1.5"/>
-<text x="50" y="1335" font-size="14.5">📝 <tspan class="b or">Note on push:</tspan> the HTTP/3 spec (RFC 9114) still defines server push, but browsers never shipped it for HTTP/3 and</text>
-<text x="50" y="1359" font-size="14.5">removed it from HTTP/2 → in practice, use <tspan class="m b">103 Early Hints</tspan> + <tspan class="m b">&lt;link rel=preload&gt;</tspan> instead.</text>
+<!-- legend -->
+<g transform="translate(0,234)">
+<rect x="50" y="522" width="1500" height="32" rx="8" fill="#f8fafc"/>
+<g font-size="13.5"><text x="66" y="543" class="g">Legend:</text>
+<rect x="130" y="531" width="14" height="14" rx="2" fill="#3b65c4"/><text x="150" y="543">A</text>
+<rect x="178" y="531" width="14" height="14" rx="2" fill="#2f855a"/><text x="198" y="543">B</text>
+<rect x="226" y="531" width="14" height="14" rx="2" fill="#7c5cbf"/><text x="246" y="543">C</text>
+<text x="284" y="543">🤝 handshake</text>
+<rect x="400" y="531" width="22" height="14" fill="#fbefee" stroke="#c0504d" stroke-dasharray="3 2"/><text x="430" y="543">❌ lost packet → waiting for retransmit</text></g>
+</g>
 
-<text x="800" y="1437" class="c dk" font-size="18" font-weight="600">“HoL blocking moved: per connection → per TCP stream → per QUIC stream.”</text>
+<g transform="translate(0,-199)">
+<!-- ========== TAKEAWAY + NOTE (side by side) ========== -->
+<rect x="30" y="1049" width="1000" height="180" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1035" width="190" height="30" rx="6" fill="#2f855a"/><text x="140" y="1056" class="c w">HLD TAKEAWAY</text>
+<text x="50" y="1097">🌐 <tspan class="b">HTTP/2</tspan> reduces TCP connections and header overhead between browsers, CDNs, and API gateways / services,</text>
+<text x="50" y="1121">but shares one TCP stream → lossy mobile / edge networks benefit from <tspan class="b or">HTTP/3 (QUIC)</tspan>,</text>
+<text x="50" y="1145">which also cuts connection setup (<tspan class="b">0-RTT</tspan> resumption on known origins).</text>
+<g class="c" font-size="14">
+<rect x="50" y="1169" width="300" height="36" rx="18" fill="#fdf4e8"/><text x="200" y="1192" class="or">📱 mobile / lossy networks → <tspan class="b">HTTP/3</tspan></text>
+<rect x="380" y="1169" width="300" height="36" rx="18" fill="#f4f0fb"/><text x="530" y="1192" class="pu">🌐 browser ⇄ CDN → <tspan class="b">HTTP/2 or HTTP/3</tspan></text>
+<rect x="710" y="1169" width="300" height="36" rx="18" fill="#eef3fc"/><text x="860" y="1192" class="bl">🔧 service ⇄ service → <tspan class="b">HTTP/2 (gRPC)</tspan></text>
+</g>
+
+<rect x="1050" y="1049" width="520" height="180" rx="12" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".45" stroke-width="1.5"/>
+<g font-size="14.5">
+<text x="1070" y="1104">📝 <tspan class="b or">Note on push:</tspan> the HTTP/3 spec (RFC 9114) still defines</text>
+<text x="1070" y="1130">server push, but browsers never shipped it for HTTP/3</text>
+<text x="1070" y="1156">and removed it from HTTP/2 → in practice, use</text>
+<text x="1070" y="1182"><tspan class="m b">103 Early Hints</tspan> + <tspan class="m b">&lt;link rel=preload&gt;</tspan> instead.</text>
+</g>
+</g>
+
+<text x="800" y="1090" class="c dk" font-size="18" font-weight="600">“HoL blocking moved: per connection → per TCP stream → per QUIC stream.”</text>
 </svg>

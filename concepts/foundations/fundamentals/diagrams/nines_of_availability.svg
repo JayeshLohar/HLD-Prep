@@ -89,7 +89,7 @@
 
 <!-- ========== ROW 3 ========== -->
 <rect x="30" y="940" width="1540" height="220" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="926" width="330" height="30" rx="6" fill="#475569"/><text x="210" y="947" class="c w">ADDING COMPONENTS: THE DIFFERENCE</text>
+<rect x="45" y="926" width="380" height="30" rx="6" fill="#475569"/><text x="235" y="947" class="c w"> ADDING COMPONENTS: THE DIFFERENCE </text>
 <text x="50" y="986" class="b rd" font-size="15.5">🔗 Series: more hops (each 99.9%)</text>
 <g font-size="13.5">
 <text x="50" y="1018" class="b dk">1 hop</text><rect x="140" y="1005" width="40" height="18" rx="4" fill="#c0504d" fill-opacity=".45"/><text x="190" y="1018" class="g">99.9% · 8.8 h/yr</text>

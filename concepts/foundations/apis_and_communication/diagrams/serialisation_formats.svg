@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1390" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
 <marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
 <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
 </defs>
-<rect width="1600" height="1390" fill="#f6f7f9"/>
+<rect width="1600" height="1020" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
@@ -12,33 +12,45 @@
 <text x="30" y="94" class="g" font-size="15.5">JSON, XML, Protobuf, Avro, Thrift, MessagePack: text vs binary, and how each one finds its fields</text>
 
 <!-- ========== SAME RECORD ========== -->
-<rect x="30" y="140" width="1540" height="440" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="30" y="140" width="905" height="440" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="126" width="350" height="30" rx="6" fill="#3b65c4"/><text x="220" y="147" class="c w">👀 ONE RECORD, SIX ENCODINGS</text>
 <text x="50" y="186">The same record on the wire: <tspan class="m b" font-size="14">{ id: 42, name: "Ada", active: true }</tspan></text>
-<rect x="50" y="200" width="1500" height="32" rx="6" fill="#f1f5f9"/>
-<g class="b dk" font-size="13.5"><text x="66" y="221">Format</text><text x="250" y="221">On the wire</text><text x="1130" y="221">Bytes (this record)</text></g>
-<path d="M50 286H1550M50 340H1550M50 394H1550M50 448H1550M50 502H1550" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="50" y="200" width="865" height="32" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="13.5"><text x="66" y="221">Format</text><text x="210" y="221">On the wire</text><text x="750" y="221">Bytes (this record)</text></g>
+<path d="M50 286H915M50 340H915M50 394H915M50 448H915M50 502H915" stroke="#e2e8f0" stroke-width="1.2"/>
 <g class="b" font-size="14.5"><text x="66" y="262" class="pu">🏷️ XML</text><text x="66" y="316" class="bl">📝 JSON</text><text x="66" y="370" class="te">📦 MessagePack</text><text x="66" y="424" class="or">🧩 Protobuf</text><text x="66" y="478" class="rd">🔧 Thrift</text><text x="66" y="532" class="gr">🗂️ Avro</text></g>
-<g class="m" font-size="13"><text x="250" y="258">&lt;user&gt;&lt;id&gt;42&lt;/id&gt;&lt;name&gt;Ada&lt;/name&gt;&lt;active&gt;true&lt;/active&gt;&lt;/user&gt;</text>
-<text x="250" y="312">{"id":42,"name":"Ada","active":true}</text>
-<text x="250" y="366">83 A2 <tspan class="te b">69 64</tspan> 2A A4 <tspan class="te b">6E 61 6D 65</tspan> A3 41 64 61 A6 <tspan class="te b">61 63 74 69 76 65</tspan> C3</text>
-<text x="250" y="420"><tspan class="or b">08</tspan> 2A  │  <tspan class="or b">12</tspan> 03 41 64 61  │  <tspan class="or b">18</tspan> 01</text>
-<text x="250" y="474"><tspan class="rd b">15</tspan> 54  │  <tspan class="rd b">18</tspan> 03 41 64 61  │  <tspan class="rd b">11</tspan>  │  00</text>
-<text x="250" y="528">54  │  06 41 64 61  │  01</text></g>
-<g class="g" font-size="12.5"><text x="250" y="277">text markup · every tag name written twice</text>
-<text x="250" y="331">text · field names repeated in every record</text>
-<text x="250" y="385">binary JSON model · field names ("id", "name", "active") still on the wire</text>
-<text x="250" y="439">tag 1 = 42 · tag 2, len 3, "Ada" · tag 3 = true · no names on the wire</text>
-<text x="250" y="493">TCompactProtocol · field-id + type headers · 00 = stop</text>
-<text x="250" y="547">values only, in schema order · the reader needs the writer schema</text></g>
-<rect x="1130" y="246" width="336" height="18" rx="4" fill="#7c5cbf" fill-opacity=".7"/>
-<rect x="1130" y="300" width="198" height="18" rx="4" fill="#3b65c4" fill-opacity=".7"/>
-<rect x="1130" y="354" width="121" height="18" rx="4" fill="#2b8a87" fill-opacity=".7"/>
-<rect x="1130" y="408" width="50" height="18" rx="4" fill="#b8741f" fill-opacity=".7"/>
-<rect x="1130" y="462" width="50" height="18" rx="4" fill="#c0504d" fill-opacity=".7"/>
-<rect x="1130" y="516" width="33" height="18" rx="4" fill="#2f855a" fill-opacity=".7"/>
-<g class="b" font-size="13.5"><text x="1474" y="260">61</text><text x="1336" y="314">36</text><text x="1259" y="368">22</text><text x="1188" y="422">9</text><text x="1188" y="476">9</text><text x="1171" y="530">6</text></g>
-<text x="1550" y="570" class="e g" font-size="12">bytes computed for this tiny example; real ratios vary with data</text>
+<g class="m" font-size="13"><text x="210" y="258">&lt;user&gt;&lt;id&gt;42&lt;/id&gt;&lt;name&gt;Ada&lt;/name&gt;&lt;active&gt;true&lt;/active&gt;&lt;/user&gt;</text>
+<text x="210" y="312">{"id":42,"name":"Ada","active":true}</text>
+<text x="210" y="366">83 A2 <tspan class="te b">69 64</tspan> 2A A4 <tspan class="te b">6E 61 6D 65</tspan> A3 41 64 61 A6 <tspan class="te b">61 63 74 69 76 65</tspan> C3</text>
+<text x="210" y="420"><tspan class="or b">08</tspan> 2A  │  <tspan class="or b">12</tspan> 03 41 64 61  │  <tspan class="or b">18</tspan> 01</text>
+<text x="210" y="474"><tspan class="rd b">15</tspan> 54  │  <tspan class="rd b">18</tspan> 03 41 64 61  │  <tspan class="rd b">11</tspan>  │  00</text>
+<text x="210" y="528">54  │  06 41 64 61  │  01</text></g>
+<g class="g" font-size="12.5"><text x="210" y="277">text markup · every tag name written twice</text>
+<text x="210" y="331">text · field names repeated in every record</text>
+<text x="210" y="385">binary JSON model · field names ("id", "name", "active") still on the wire</text>
+<text x="210" y="439">tag 1 = 42 · tag 2, len 3, "Ada" · tag 3 = true · no names on the wire</text>
+<text x="210" y="493">TCompactProtocol · field-id + type headers · 00 = stop</text>
+<text x="210" y="547">values only, in schema order · the reader needs the writer schema</text></g>
+<rect x="750" y="246" width="134" height="18" rx="4" fill="#7c5cbf" fill-opacity=".7"/>
+<rect x="750" y="300" width="79" height="18" rx="4" fill="#3b65c4" fill-opacity=".7"/>
+<rect x="750" y="354" width="48" height="18" rx="4" fill="#2b8a87" fill-opacity=".7"/>
+<rect x="750" y="408" width="20" height="18" rx="4" fill="#b8741f" fill-opacity=".7"/>
+<rect x="750" y="462" width="20" height="18" rx="4" fill="#c0504d" fill-opacity=".7"/>
+<rect x="750" y="516" width="13" height="18" rx="4" fill="#2f855a" fill-opacity=".7"/>
+<g class="b" font-size="13.5"><text x="892" y="260">61</text><text x="837" y="314">36</text><text x="806" y="368">22</text><text x="778" y="422">9</text><text x="778" y="476">9</text><text x="771" y="530">6</text></g>
+<text x="915" y="570" class="e g" font-size="12">bytes computed for this tiny example; real ratios vary with data</text>
+
+<!-- ========== TABLE ========== -->
+<rect x="965" y="140" width="605" height="440" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="980" y="126" width="220" height="30" rx="6" fill="#475569"/><text x="1090" y="147" class="c w">⚖️ AT A GLANCE</text>
+<rect x="985" y="168" width="565" height="48" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="14"><text x="1001" y="189">Format</text><text x="1130" y="189">Wire style</text><text x="1330" y="189">Schema / IDL</text></g>
+<text x="1130" y="207" class="g" font-size="12.5">Key strength &amp; typical use</text>
+<path d="M985 276H1550M985 336H1550M985 396H1550M985 456H1550M985 516H1550" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="b" font-size="14"><text x="1001" y="240" class="bl">📝 JSON</text><text x="1001" y="300" class="pu">🏷️ XML</text><text x="1001" y="360" class="or">🧩 Protobuf</text><text x="1001" y="420" class="gr">🗂️ Avro</text><text x="1001" y="480" class="rd">🔧 Thrift</text><text x="1001" y="540" class="te">📦 MessagePack</text></g>
+<g font-size="14"><text x="1130" y="240">Text</text><text x="1130" y="300">Text (markup)</text><text x="1130" y="360">Binary (tagged fields)</text><text x="1130" y="420">Binary (schema-resolved)</text><text x="1130" y="480">Binary / Compact</text><text x="1130" y="540">Binary (JSON-like)</text>
+<text x="1330" y="240">Optional (JSON Schema)</text><text x="1330" y="300">Optional (XSD / DTD)</text><text x="1330" y="360">Required (<tspan class="m" font-size="13">.proto</tspan>)</text><text x="1330" y="420">Required (Avro JSON schema)</text><text x="1330" y="480">Required (<tspan class="m" font-size="13">.thrift</tspan>)</text><text x="1330" y="540">None (schemaless)</text></g>
+<g class="g" font-size="13"><text x="1130" y="262">Universal readability, web / public APIs, simple debugging</text><text x="1130" y="322">Strict document / enterprise contracts (SOAP, legacy B2B)</text><text x="1130" y="382">Low-latency RPC (gRPC), compact payloads, strong typing</text><text x="1130" y="442">Compact records + schema evolution in data / lake pipelines</text><text x="1130" y="502">Multi-language RPC &amp; serialization with selectable protocols</text><text x="1130" y="562">Drop-in compact binary alternative to JSON payloads</text></g>
 
 <!-- ========== BY NAME ========== -->
 <rect x="30" y="630" width="486" height="290" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
@@ -77,16 +89,5 @@
 <g font-size="14"><text x="1104" y="852">✅ Smallest records, built for evolution</text><text x="1104" y="876">⚠️ Must ship / look up the writer schema</text></g>
 <text x="1104" y="904" class="g" font-size="12.5">binary or JSON encoding · data lakes &amp; event pipelines</text>
 
-<!-- ========== TABLE ========== -->
-<rect x="30" y="970" width="1540" height="320" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="956" width="220" height="30" rx="6" fill="#475569"/><text x="155" y="977" class="c w">⚖️ AT A GLANCE</text>
-<rect x="50" y="994" width="1500" height="40" rx="6" fill="#f1f5f9"/>
-<g class="b dk" font-size="14"><text x="70" y="1019">Format</text><text x="270" y="1019">Wire style</text><text x="560" y="1019">Schema / IDL</text><text x="880" y="1019">Key strength &amp; typical use</text></g>
-<path d="M50 1078H1550M50 1118H1550M50 1158H1550M50 1198H1550M50 1238H1550" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="b" font-size="14"><text x="70" y="1062" class="bl">📝 JSON</text><text x="70" y="1102" class="pu">🏷️ XML</text><text x="70" y="1142" class="or">🧩 Protobuf</text><text x="70" y="1182" class="gr">🗂️ Avro</text><text x="70" y="1222" class="rd">🔧 Thrift</text><text x="70" y="1262" class="te">📦 MessagePack</text></g>
-<g font-size="14"><text x="270" y="1062">Text</text><text x="270" y="1102">Text (markup)</text><text x="270" y="1142">Binary (tagged fields)</text><text x="270" y="1182">Binary (schema-resolved)</text><text x="270" y="1222">Binary / Compact</text><text x="270" y="1262">Binary (JSON-like)</text>
-<text x="560" y="1062">Optional (JSON Schema)</text><text x="560" y="1102">Optional (XSD / DTD)</text><text x="560" y="1142">Required (<tspan class="m" font-size="13">.proto</tspan>)</text><text x="560" y="1182">Required (Avro JSON schema)</text><text x="560" y="1222">Required (<tspan class="m" font-size="13">.thrift</tspan>)</text><text x="560" y="1262">None (schemaless)</text>
-<text x="880" y="1062">Universal readability, web / public APIs, simple debugging</text><text x="880" y="1102">Strict document / enterprise contracts (SOAP, legacy B2B)</text><text x="880" y="1142">Low-latency RPC (gRPC), compact payloads, strong typing</text><text x="880" y="1182">Compact records + schema evolution in data / lake pipelines</text><text x="880" y="1222">Multi-language RPC &amp; serialization with selectable protocols</text><text x="880" y="1262">Drop-in compact binary alternative to JSON payloads</text></g>
-
-<text x="800" y="1350" class="c dk" font-size="18" font-weight="600">“Text for humans and the open web; binary with a schema when size, speed, and evolution matter.”</text>
+<text x="800" y="980" class="c dk" font-size="18" font-weight="600">“Text for humans and the open web; binary with a schema when size, speed, and evolution matter.”</text>
 </svg>

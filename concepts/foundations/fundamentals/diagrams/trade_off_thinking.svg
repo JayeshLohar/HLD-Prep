@@ -1,29 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1840" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1480" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
 <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
 <g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
 </defs>
-<rect width="1600" height="1840" fill="#f6f7f9"/>
+<rect width="1600" height="1480" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#7c5cbf"/>
 <text x="48" y="60" class="dk" font-size="30" font-weight="700">⚖️ 🤔 Trade-off Thinking</text>
 <text x="30" y="94" class="g" font-size="15.5">Gain · Give up · Under what condition. Every design choice buys something and costs something; strong answers say both.</text>
 
-<!-- ========== ROW 1: Formula ========== -->
-<rect x="30" y="140" width="1540" height="150" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="126" width="150" height="30" rx="6" fill="#475569"/><text x="120" y="147" class="c w">THE FORMULA</text>
-<text x="50" y="188" class="b dk" font-size="14.5">Strong HLD answers explicitly state:</text>
-<rect x="50" y="204" width="470" height="66" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".4"/>
-<text x="285" y="231" class="c b gr" font-size="16">✅ What you GAIN</text><text x="285" y="255" class="c g" font-size="14">the benefit you buy</text>
-<text x="542" y="245" class="c g" font-size="24">+</text>
-<rect x="565" y="204" width="470" height="66" rx="10" fill="#fbefee" stroke="#c0504d" stroke-opacity=".4"/>
-<text x="800" y="231" class="c b rd" font-size="16">❌ What you GIVE UP</text><text x="800" y="255" class="c g" font-size="14">the price you pay</text>
-<text x="1057" y="245" class="c g" font-size="24">+</text>
-<rect x="1080" y="204" width="470" height="66" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".4"/>
-<text x="1315" y="231" class="c b or" font-size="16">⚡ Under what CONDITION</text><text x="1315" y="255" class="c g" font-size="14">the failure or load where it matters</text>
-
+<g transform="translate(0,-200)">
 <!-- ========== ROW 2: CAP / PACELC ========== -->
 <rect x="30" y="340" width="1540" height="360" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="326" width="520" height="30" rx="6" fill="#3b65c4"/><text x="305" y="347" class="c w">⚖️ CONSISTENCY vs AVAILABILITY (CAP / PACELC)</text>
@@ -119,44 +107,64 @@
 <rect x="960" y="1136" width="74" height="28" rx="6" fill="#3b65c4" fill-opacity=".7"/><text x="997" y="1155" class="c b m" fill="#fff" font-size="13">$</text>
 <text x="1196" y="1155" font-size="12"><tspan class="g">e.g.</tspan> reports, archives → cheap storage, batch / async</text>
 <text x="1190" y="1188" class="c b te" font-size="13.5">Spend where the SLA hurts; save where it doesn't.</text>
-
-<!-- ========== ROW 4: Table ========== -->
-<rect x="30" y="1270" width="1540" height="280" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="1256" width="190" height="30" rx="6" fill="#475569"/><text x="140" y="1277" class="c w">TRADE-OFF TABLE</text>
-<rect x="50" y="1302" width="1500" height="36" rx="6" fill="#f1f5f9"/>
-<g class="b" font-size="14"><text x="66" y="1326" class="dk">Pair (A vs B)</text><text x="330" y="1326" class="gr">✅ Favor A → gives</text><text x="630" y="1326" class="rd">❌ A: cost / risk</text><text x="930" y="1326" class="gr">✅ Favor B → gives</text><text x="1240" y="1326" class="rd">❌ B: cost / risk</text></g>
-<g stroke="#e2e8f0"><line x1="50" y1="1402" x2="1550" y2="1402"/><line x1="50" y1="1466" x2="1550" y2="1466"/></g>
-<g font-size="13.5">
-<text x="66" y="1364" class="b bl">A: Consistency</text><text x="66" y="1384" class="b pu">B: Availability</text>
-<text x="330" y="1364">Predictable,</text><text x="330" y="1384">non-conflicting state</text>
-<text x="630" y="1364">Unavailable / errors</text><text x="630" y="1384">during partitions</text>
-<text x="930" y="1364">High uptime &amp;</text><text x="930" y="1384">responsiveness</text>
-<text x="1240" y="1364">Stale reads, write</text><text x="1240" y="1384">conflicts, merge logic</text>
-
-<text x="66" y="1428" class="b bl">A: Consistency</text><text x="66" y="1448" class="b pu">B: Low latency</text>
-<text x="330" y="1428">Fresh / coordinated</text><text x="330" y="1448">reads &amp; writes</text>
-<text x="630" y="1428">Extra round trips,</text><text x="630" y="1448">lock / quorum wait</text>
-<text x="930" y="1428">Fast responses,</text><text x="930" y="1448">higher read scale</text>
-<text x="1240" y="1428">Eventual staleness,</text><text x="1240" y="1448">race-condition care</text>
-
-<text x="66" y="1492" class="b bl">A: Performance</text><text x="66" y="1512" class="b pu">B: Low cost</text>
-<text x="330" y="1492">Fast p99, high</text><text x="330" y="1512">headroom, low lag</text>
-<text x="630" y="1492">Higher compute, memory</text><text x="630" y="1512">&amp; network bill</text>
-<text x="930" y="1492">Lower infra spend</text><text x="930" y="1512">&amp; unit cost</text>
-<text x="1240" y="1492">Slower tail latency,</text><text x="1240" y="1512">tighter capacity limits</text>
 </g>
 
-<!-- ========== ROW 5: Say it like this ========== -->
-<rect x="30" y="1600" width="1540" height="160" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1586" width="230" height="30" rx="6" fill="#7c5cbf"/><text x="160" y="1607" class="c w">🎤 SAY IT LIKE THIS</text>
-<rect x="50" y="1628" width="1500" height="56" rx="10" fill="#f4f0fb"/>
-<text x="800" y="1662" class="c dk" font-size="16.5" font-style="italic">“I'd choose X because it gives <tspan class="b gr">___ (gain)</tspan>; the cost is <tspan class="b rd">___ (give up)</tspan>; it bites when <tspan class="b or">___ (failure / load)</tspan>.”</text>
-<text x="66" y="1726" class="b dk" font-size="14.5">e.g. Seat booking → CP</text>
+<!-- ========== ROW 3: Formula · Table · Say it ========== -->
+<!-- Formula -->
+<rect x="30" y="1070" width="310" height="320" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="1056" width="150" height="30" rx="6" fill="#475569"/><text x="120" y="1077" class="c w">THE FORMULA</text>
+<text x="50" y="1112" class="b dk" font-size="14.5">Strong HLD answers explicitly state:</text>
+<rect x="50" y="1126" width="270" height="60" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".4"/>
+<text x="185" y="1151" class="c b gr" font-size="16">✅ What you GAIN</text><text x="185" y="1173" class="c g" font-size="14">the benefit you buy</text>
+<text x="185" y="1209" class="c g" font-size="24">+</text>
+<rect x="50" y="1216" width="270" height="60" rx="10" fill="#fbefee" stroke="#c0504d" stroke-opacity=".4"/>
+<text x="185" y="1241" class="c b rd" font-size="16">❌ What you GIVE UP</text><text x="185" y="1263" class="c g" font-size="14">the price you pay</text>
+<text x="185" y="1299" class="c g" font-size="24">+</text>
+<rect x="50" y="1306" width="270" height="60" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".4"/>
+<text x="185" y="1331" class="c b or" font-size="16">⚡ Under what CONDITION</text><text x="185" y="1353" class="c g" font-size="14">the failure or load where it matters</text>
+
+<!-- Table -->
+<rect x="360" y="1070" width="840" height="320" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="375" y="1056" width="190" height="30" rx="6" fill="#475569"/><text x="470" y="1077" class="c w">TRADE-OFF TABLE</text>
+<rect x="380" y="1102" width="800" height="36" rx="6" fill="#f1f5f9"/>
+<g class="b" font-size="14"><text x="396" y="1126" class="dk">Pair (A vs B)</text><text x="521" y="1126" class="gr">✅ Favor A → gives</text><text x="681" y="1126" class="rd">❌ A: cost / risk</text><text x="851" y="1126" class="gr">✅ Favor B → gives</text><text x="996" y="1126" class="rd">❌ B: cost / risk</text></g>
+<g stroke="#e2e8f0"><line x1="380" y1="1214" x2="1180" y2="1214"/><line x1="380" y1="1294" x2="1180" y2="1294"/></g>
 <g font-size="13.5">
-<rect x="250" y="1706" width="220" height="30" rx="15" fill="#eef7f1"/><text x="360" y="1726" class="c gr">✅ no double-booking</text>
-<rect x="480" y="1706" width="310" height="30" rx="15" fill="#fbefee"/><text x="635" y="1726" class="c rd">❌ cost: errors during a partition</text>
-<rect x="800" y="1706" width="330" height="30" rx="15" fill="#fdf4e8"/><text x="965" y="1726" class="c or">⚡ bites when a network link drops</text>
+<text x="396" y="1168" class="b bl">A: Consistency</text><text x="396" y="1188" class="b pu">B: Availability</text>
+<text x="521" y="1168">Predictable,</text><text x="521" y="1188">non-conflicting state</text>
+<text x="681" y="1168">Unavailable / errors</text><text x="681" y="1188">during partitions</text>
+<text x="851" y="1168">High uptime &amp;</text><text x="851" y="1188">responsiveness</text>
+<text x="996" y="1168">Stale reads, write</text><text x="996" y="1188">conflicts, merge logic</text>
+
+<text x="396" y="1248" class="b bl">A: Consistency</text><text x="396" y="1268" class="b pu">B: Low latency</text>
+<text x="521" y="1248">Fresh / coordinated</text><text x="521" y="1268">reads &amp; writes</text>
+<text x="681" y="1248">Extra round trips,</text><text x="681" y="1268">lock / quorum wait</text>
+<text x="851" y="1248">Fast responses,</text><text x="851" y="1268">higher read scale</text>
+<text x="996" y="1248">Eventual staleness,</text><text x="996" y="1268">race-condition care</text>
+
+<text x="396" y="1328" class="b bl">A: Performance</text><text x="396" y="1348" class="b pu">B: Low cost</text>
+<text x="521" y="1328">Fast p99, high</text><text x="521" y="1348">headroom, low lag</text>
+<text x="681" y="1328">Higher compute, memory</text><text x="681" y="1348">&amp; network bill</text>
+<text x="851" y="1328">Lower infra spend</text><text x="851" y="1348">&amp; unit cost</text>
+<text x="996" y="1328">Slower tail latency,</text><text x="996" y="1348">tighter capacity limits</text>
 </g>
 
-<text x="800" y="1810" class="c dk" font-size="18" font-weight="600">“No free lunch: name the gain, the price, and when it bites.”</text>
+<!-- Say it like this -->
+<rect x="1220" y="1070" width="350" height="320" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1235" y="1056" width="230" height="30" rx="6" fill="#7c5cbf"/><text x="1350" y="1077" class="c w">🎤 SAY IT LIKE THIS</text>
+<rect x="1240" y="1098" width="310" height="124" rx="10" fill="#f4f0fb"/>
+<g class="c dk" font-size="16.5" font-style="italic">
+<text x="1395" y="1128">“I'd choose X because it gives</text>
+<text x="1395" y="1152"><tspan class="b gr">___ (gain)</tspan>; the cost is</text>
+<text x="1395" y="1176"><tspan class="b rd">___ (give up)</tspan>; it bites when</text>
+<text x="1395" y="1200"><tspan class="b or">___ (failure / load)</tspan>.”</text>
+</g>
+<text x="1240" y="1250" class="b dk" font-size="14.5">e.g. Seat booking → CP</text>
+<g font-size="13.5">
+<rect x="1240" y="1262" width="310" height="30" rx="15" fill="#eef7f1"/><text x="1395" y="1282" class="c gr">✅ no double-booking</text>
+<rect x="1240" y="1300" width="310" height="30" rx="15" fill="#fbefee"/><text x="1395" y="1320" class="c rd">❌ cost: errors during a partition</text>
+<rect x="1240" y="1338" width="310" height="30" rx="15" fill="#fdf4e8"/><text x="1395" y="1358" class="c or">⚡ bites when a network link drops</text>
+</g>
+
+<text x="800" y="1440" class="c dk" font-size="18" font-weight="600">“No free lunch: name the gain, the price, and when it bites.”</text>
 </svg>

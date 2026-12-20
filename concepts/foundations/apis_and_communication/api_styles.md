@@ -62,7 +62,7 @@ Protobuf is an Interface Definition Language (IDL) and binary serialization form
 - **Schema evolution:** Adding optional fields with new field numbers preserves backward and forward compatibility as long as existing field numbers and types stay unchanged.
 
 <div align="center">
-  <img src="diagrams/grpc.svg" width=1000 />
+  <img src="diagrams/rpc_grpc_protobuf.svg" width=1000 />
 </div>
 
 <br>

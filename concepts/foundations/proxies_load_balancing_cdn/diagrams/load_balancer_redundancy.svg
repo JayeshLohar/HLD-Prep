@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1616" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1544" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
 <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
@@ -7,7 +7,7 @@
 <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
 <g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
 </defs>
-<rect width="1600" height="1616" fill="#f6f7f9"/>
+<rect width="1600" height="1544" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#2f855a"/>
@@ -71,10 +71,12 @@
 <text x="1206" y="580" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="1206" y="606">Higher distributed routing, state, and</text><text x="1206" y="628">observability complexity</text></g>
 
 <!-- ========== FLOATING IP ========== -->
-<rect x="30" y="738" width="1540" height="462" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="30" y="738" width="760" height="706" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="724" width="240" height="30" rx="6" fill="#7c5cbf"/><text x="165" y="745" class="c w">📍 FLOATING IP (VIP)</text>
-<text x="50" y="784">A <tspan class="b pu">Virtual IP address</tspan> that <tspan class="b">stays constant for clients</tspan> while shifting across underlying load balancer nodes as needed.</text>
-<text x="50" y="830" class="b dk" font-size="14">🔄 Same address, different node</text>
+<text x="50" y="784">A <tspan class="b pu">Virtual IP address</tspan> that <tspan class="b">stays constant for clients</tspan> while shifting across</text>
+<text x="50" y="806">underlying load balancer nodes as needed.</text>
+<text x="50" y="840" class="b dk" font-size="14">🔄 Same address, different node</text>
+<g transform="translate(0,10)">
 <rect x="60" y="880" width="120" height="40" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
 <text x="120" y="905" class="c b" font-size="13">👥 Clients</text><text x="120" y="938" class="c g" font-size="11">target never changes</text>
 <path d="M182 900H226" stroke="#7c5cbf" stroke-width="2" marker-end="url(#ap)"/>
@@ -88,7 +90,9 @@
 <path d="M412 907L516 935" stroke="#7c5cbf" stroke-width="2.5" marker-end="url(#ap)"/>
 <g font-size="12"><text x="690" y="868" class="g">1️⃣ before</text><text x="690" y="943" class="b pu">2️⃣ after</text></g>
 <text x="50" y="994" font-size="13">Clients keep one address; only the node holding the VIP changes <tspan class="g">(IP illustrative)</tspan>.</text>
-<path d="M800 810V1030" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+</g>
+<path d="M50 1024H770" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+<g transform="translate(-780,224)">
 <text x="830" y="830" class="b dk" font-size="14">🧭 How the VIP moves</text>
 <text x="830" y="860" class="b" font-size="13.5">🔁 VRRP <tspan class="g" font-size="12" font-weight="400">(Virtual Router Redundancy Protocol)</tspan></text>
 <g fill="#f3effa" stroke="#7c5cbf" stroke-width="1.5"><rect x="830" y="872" width="140" height="32" rx="6"/><rect x="1060" y="872" width="140" height="32" rx="6"/></g>
@@ -107,21 +111,42 @@
 <g class="c g" font-size="11"><text x="1040" y="960">BGP routes</text><text x="1100" y="1024">router</text><text x="1155" y="979">ECMP</text></g>
 <rect x="1190" y="966" width="360" height="42" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/>
 <g class="c" font-size="12"><text x="1370" y="983">traffic split across healthy nodes</text><text x="1370" y="1000">failed node's route withdrawn → convergence</text></g>
-<text x="50" y="1062" font-size="13.5">⚙️ <tspan class="b">How it works:</tspan> uses protocols like <tspan class="b">VRRP</tspan> (Virtual Router Redundancy Protocol) or <tspan class="b">BGP / ECMP</tspan> → traffic reaches a healthy node without clients changing target addresses.</text>
-<rect x="50" y="1084" width="735" height="96" rx="10" fill="#eef7f1"/><rect x="815" y="1084" width="735" height="96" rx="10" fill="#fbefee"/>
-<g font-size="13.5"><text x="66" y="1108" class="b gr" font-size="14">✅ Best for</text><text x="66" y="1134">Giving clients a single stable entry IP across node failovers.</text>
-<text x="831" y="1108" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="831" y="1134">Test failover timing, ARP or BGP convergence, and split-brain edge cases carefully.</text><text x="831" y="1158" class="g" font-size="12.5">🧠🧠 split-brain = both nodes claim the VIP at the same time</text></g>
+</g>
+<g font-size="13.5"><text x="50" y="1280">⚙️ <tspan class="b">How it works:</tspan> uses protocols like <tspan class="b">VRRP</tspan> (Virtual Router Redundancy Protocol) or <tspan class="b">BGP / ECMP</tspan></text>
+<text x="50" y="1302">→ traffic reaches a healthy node without clients changing target addresses.</text></g>
+<rect x="50" y="1318" width="345" height="106" rx="10" fill="#eef7f1"/><rect x="410" y="1318" width="360" height="106" rx="10" fill="#fbefee"/>
+<g font-size="13.5"><text x="66" y="1342" class="b gr" font-size="14">✅ Best for</text><text x="66" y="1366">Giving clients a single stable entry</text><text x="66" y="1388">IP across node failovers</text>
+<text x="426" y="1342" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="426" y="1366">Test failover timing, ARP / BGP</text><text x="426" y="1388">convergence and split-brain edge cases</text><text x="426" y="1410" class="g" font-size="12">🧠🧠 split-brain = both nodes claim the VIP at once</text></g>
 
 <!-- ========== AT A GLANCE ========== -->
-<rect x="30" y="1250" width="1540" height="266" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="1236" width="200" height="30" rx="6" fill="#475569"/><text x="145" y="1257" class="c w">⚖️ AT A GLANCE</text>
-<rect x="50" y="1290" width="1500" height="38" rx="6" fill="#f1f5f9"/>
-<g class="b dk" font-size="14"><text x="70" y="1314">Aspect</text><text x="330" y="1314" class="bl">⏸️ Active-Passive</text><text x="740" y="1314" class="gr">⚡ Active-Active</text><text x="1150" y="1314" class="pu">📍 Floating IP (VIP)</text></g>
-<path d="M50 1362H1550M50 1396H1550M50 1430H1550M50 1464H1550" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="b" font-size="14"><text x="70" y="1352">Live nodes</text><text x="70" y="1386">Failure detection</text><text x="70" y="1420">Traffic spread</text><text x="70" y="1454">Best for</text><text x="70" y="1488">Watch-outs</text></g>
-<g font-size="13.5"><text x="330" y="1352">one primary; standby sits idle</text><text x="330" y="1386">heartbeat / VRRP spots primary failure</text><text x="330" y="1420">none: one node at a time</text><text x="330" y="1454">simpler state &amp; failover behavior</text><text x="330" y="1488">idle standby; cutover may drop connections</text>
-<text x="740" y="1352">all nodes serve at once</text><text x="740" y="1386">unhealthy nodes removed from active set</text><text x="740" y="1420">Anycast, ECMP, DNS, shared VIPs</text><text x="740" y="1454">utilization, throughput, bursts</text><text x="740" y="1488">routing, state &amp; observability complexity</text>
-<text x="1150" y="1352">VIP sits on the live node(s)</text><text x="1150" y="1386">VRRP or BGP / ECMP moves traffic</text><text x="1150" y="1420">one stable entry IP for clients</text><text x="1150" y="1454">stable IP across failovers</text><text x="1150" y="1488">failover timing, ARP / BGP convergence, split-brain</text></g>
+<rect x="810" y="738" width="760" height="706" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="825" y="724" width="200" height="30" rx="6" fill="#475569"/><text x="925" y="745" class="c w">⚖️ AT A GLANCE</text>
+<rect x="830" y="776" width="720" height="36" rx="6" fill="#f1f5f9"/>
+<g class="b" font-size="13.5"><text x="842" y="799" class="bl">⏸️ Active-Passive</text><text x="1082" y="799" class="gr">⚡ Active-Active</text><text x="1322" y="799" class="pu">📍 Floating IP (VIP)</text></g>
+<path d="M830 914H1550M830 1016H1550M830 1118H1550M830 1220H1550M830 1322H1550" stroke="#e2e8f0" stroke-width="1.2"/>
+<g fill="#f8fafc"><rect x="830" y="822" width="720" height="24" rx="4"/><rect x="830" y="924" width="720" height="24" rx="4"/><rect x="830" y="1026" width="720" height="24" rx="4"/><rect x="830" y="1128" width="720" height="24" rx="4"/><rect x="830" y="1230" width="720" height="24" rx="4"/><rect x="830" y="1332" width="720" height="24" rx="4"/></g>
+<path d="M1070 852V906M1310 852V906M1070 954V1008M1310 954V1008M1070 1056V1110M1310 1056V1110M1070 1158V1212M1310 1158V1212M1070 1260V1314M1310 1260V1314M1070 1362V1416M1310 1362V1416" stroke="#f1f5f9" stroke-width="1.2"/>
+<g class="b dk" font-size="13"><text x="842" y="839">🟢 Live nodes</text><text x="842" y="941">💓 Failure detection</text><text x="842" y="1043">🔀 Traffic spread</text><text x="842" y="1145">📊 Capacity use</text><text x="842" y="1247">✅ Best for</text><text x="842" y="1349">⚠️ Watch-outs</text></g>
+<g font-size="12.5">
+<text x="842" y="870">one primary serves traffic;</text><text x="842" y="890">standby sits idle, watching</text>
+<text x="1082" y="870">all nodes serve at once</text><text x="1082" y="890">across the cluster or pool</text>
+<text x="1322" y="870">VIP sits on the live node(s);</text><text x="1322" y="890">clients see one address</text>
+<text x="842" y="972">heartbeat / VRRP spots failure,</text><text x="842" y="992">then promotes the standby</text>
+<text x="1082" y="972">unhealthy nodes removed</text><text x="1082" y="992">from the active set</text>
+<text x="1322" y="972">VRRP or BGP / ECMP moves</text><text x="1322" y="992">traffic to a healthy node</text>
+<text x="842" y="1084">none: one node at a time</text>
+<text x="1082" y="1074">Anycast, ECMP, DNS,</text><text x="1082" y="1094">shared VIPs</text>
+<text x="1322" y="1074">one stable entry IP; ECMP</text><text x="1322" y="1094">can split it across nodes</text>
+<text x="842" y="1176">standby capacity idle</text><text x="842" y="1196">during normal traffic</text>
+<text x="1082" y="1176">every node carries load</text><text x="1082" y="1196">(33% each → 50% if one drops)</text>
+<text x="1322" y="1176">VRRP: one holder at a time;</text><text x="1322" y="1196">BGP / ECMP: many nodes</text>
+<text x="842" y="1278">simpler state &amp;</text><text x="842" y="1298">failover behavior</text>
+<text x="1082" y="1278">utilization, throughput,</text><text x="1082" y="1298">burst handling</text>
+<text x="1322" y="1278">a stable IP across</text><text x="1322" y="1298">node failovers</text>
+<text x="842" y="1380">idle standby; cutover may</text><text x="842" y="1400">drop or reset connections</text>
+<text x="1082" y="1380">routing, state &amp;</text><text x="1082" y="1400">observability complexity</text>
+<text x="1322" y="1380">failover timing, ARP / BGP</text><text x="1322" y="1400">convergence, split-brain</text>
+</g>
 
-<text x="800" y="1576" class="c dk" font-size="18" font-weight="600">“Redundancy is more than a second box: decide who serves live traffic, how failure is detected, and how clients keep one stable address.”</text>
+<text x="800" y="1504" class="c dk" font-size="18" font-weight="600">“Redundancy is more than a second box: decide who serves live traffic, how failure is detected, and how clients keep one stable address.”</text>
 </svg>

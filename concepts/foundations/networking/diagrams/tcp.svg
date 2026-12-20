@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1960" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1500" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
 <style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
 <defs>
 <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
@@ -7,68 +7,69 @@
 <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
 <g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
 </defs>
-<rect width="1600" height="1960" fill="#f6f7f9"/>
+<rect width="1600" height="1500" fill="#f6f7f9"/>
 
 <!-- Header -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
 <text x="48" y="60" class="dk" font-size="30" font-weight="700">🤝 📦 <tspan class="bl">TCP</tspan></text>
 <text x="30" y="94" class="g" font-size="15.5">Reliable, ordered byte stream · handshake · teardown · flow &amp; congestion control</text>
 
-<!-- ========== WHAT IT IS ========== -->
-<rect x="30" y="140" width="1540" height="100" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="380" height="30" rx="6" fill="#3b65c4"/><text x="235" y="147" class="c w">📦 CONNECTION-ORIENTED &amp; RELIABLE</text>
-<text x="50" y="180">Establishes a <tspan class="b bl">stateful connection</tspan>, guarantees <tspan class="b bl">ordered, lossless</tspan> delivery via <tspan class="b">sequence numbers + ACKs</tspan>.</text>
-<text x="50" y="214">It's a byte stream, so message framing is handled at the application layer:</text>
-<g class="c m bl" font-size="13">
-<g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".55"><rect x="640" y="196" width="70" height="26" rx="13"/><rect x="718" y="196" width="70" height="26" rx="13"/><rect x="796" y="196" width="112" height="26" rx="13"/><rect x="916" y="196" width="74" height="26" rx="13"/><rect x="998" y="196" width="74" height="26" rx="13"/></g>
-<text x="675" y="214">HTTP</text><text x="753" y="214">gRPC</text><text x="852" y="214">PostgreSQL</text><text x="953" y="214">Redis</text><text x="1035" y="214">Kafka</text>
-</g>
-
+<g transform="translate(0,-150)">
 <!-- ========== HANDSHAKE / TEARDOWN ========== -->
-<rect x="30" y="290" width="1540" height="534" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="30" y="290" width="1540" height="390" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
 <rect x="45" y="276" width="400" height="30" rx="6" fill="#475569"/><text x="245" y="297" class="c w">🤝 OPEN (3-WAY) vs 👋 CLOSE (4-WAY)</text>
-<path d="M800 316V804" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M800 316V660" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
 <!-- actors -->
-<g stroke-width="1.5" stroke-opacity=".6"><rect x="95" y="322" width="150" height="44" rx="8" fill="#eef3fc" stroke="#3b65c4"/><rect x="585" y="322" width="150" height="44" rx="8" fill="#eef3fc" stroke="#3b65c4"/>
-<rect x="845" y="322" width="150" height="44" rx="8" fill="#fdf4e8" stroke="#b8741f"/><rect x="1305" y="322" width="150" height="44" rx="8" fill="#fdf4e8" stroke="#b8741f"/></g>
-<use href="#sb" transform="translate(601,328) scale(.45)"/><use href="#sb" transform="translate(1321,328) scale(.45)"/>
-<g class="c b"><text x="170" y="350" class="bl">💻 Client</text><text x="676" y="350" class="bl">Server</text><text x="920" y="350" class="or">💻 Initiator</text><text x="1396" y="350" class="or">Peer</text></g>
-<g stroke="#cbd5e1" stroke-width="2"><path d="M170 366V580M660 366V580M920 366V680M1380 366V680"/></g>
+<g stroke-width="1.5" stroke-opacity=".6"><rect x="50" y="322" width="150" height="44" rx="8" fill="#eef3fc" stroke="#3b65c4"/><rect x="310" y="322" width="150" height="44" rx="8" fill="#eef3fc" stroke="#3b65c4"/>
+<rect x="845" y="322" width="150" height="44" rx="8" fill="#fdf4e8" stroke="#b8741f"/><rect x="1105" y="322" width="150" height="44" rx="8" fill="#fdf4e8" stroke="#b8741f"/></g>
+<use href="#sb" transform="translate(326,328) scale(.45)"/><use href="#sb" transform="translate(1121,328) scale(.45)"/>
+<g class="c b"><text x="125" y="350" class="bl">💻 Client</text><text x="401" y="350" class="bl">Server</text><text x="920" y="350" class="or">💻 Initiator</text><text x="1196" y="350" class="or">Peer</text></g>
+<g stroke="#cbd5e1" stroke-width="2"><path d="M125 366V580M385 366V580M920 366V660M1180 366V660"/></g>
 <!-- 3-way -->
-<path d="M170 392L656 432" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/>
-<text x="415" y="400" class="c b m bl" font-size="13.5">1️⃣ SYN  seq=x</text>
-<path d="M660 456L174 496" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
-<text x="415" y="464" class="c b m gr" font-size="13.5">2️⃣ SYN-ACK  seq=y, ack=x+1</text>
-<path d="M170 520L656 560" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/>
-<text x="415" y="528" class="c b m bl" font-size="13.5">3️⃣ ACK  ack=y+1 (+ data)</text>
-<path d="M158 392H150V496H158" fill="none" stroke="#c0504d" stroke-width="2"/>
-<text x="144" y="449" class="e b rd" font-size="13">1 RTT</text>
-<text x="415" y="602" class="c b gr">✅ ESTABLISHED: data can piggyback on step 3️⃣</text>
-<rect x="50" y="616" width="730" height="188" rx="10" fill="#fdf4e8"/>
-<text x="70" y="644" class="b or">⚠️ HLD / scale implication</text>
-<text x="70" y="670">High short-lived connection churn adds handshake latency</text>
-<text x="70" y="692">(<tspan class="b">+1 RTT before the first data byte</tspan>) and can pressure the</text>
-<text x="70" y="714">server <tspan class="m">SYN</tspan> backlog or ephemeral ports.</text>
-<text x="70" y="750" class="b gr">✅ Use keep-alive + connection pooling</text>
-<text x="96" y="774" class="g" font-size="13.5">open once, reuse for many requests</text>
+<path d="M125 392L381 432" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="255" y="397" class="c b m bl" font-size="13.5">1️⃣ SYN  seq=x</text>
+<path d="M385 456L129 496" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="255" y="457" class="c b m gr" font-size="13.5">2️⃣ SYN-ACK  seq=y, ack=x+1</text>
+<path d="M125 520L381 560" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="255" y="521" class="c b m bl" font-size="13.5">3️⃣ ACK  ack=y+1 (+ data)</text>
+<path d="M113 392H105V496H113" fill="none" stroke="#c0504d" stroke-width="2"/>
+<text x="99" y="449" class="e b rd" font-size="13">1 RTT</text>
+<text x="255" y="610" class="c b gr">✅ ESTABLISHED: data can piggyback on step 3️⃣</text>
+<rect x="480" y="322" width="300" height="244" rx="10" fill="#fdf4e8"/>
+<text x="498" y="350" class="b or">⚠️ HLD / scale implication</text>
+<text x="498" y="376">High short-lived connection churn</text>
+<text x="498" y="398">adds handshake latency (<tspan class="b">+1 RTT</tspan></text>
+<text x="498" y="420"><tspan class="b">before the first data byte</tspan>) and can</text>
+<text x="498" y="442">pressure the server <tspan class="m">SYN</tspan> backlog or</text>
+<text x="498" y="464">ephemeral ports.</text>
+<text x="498" y="500" class="b gr">✅ Use keep-alive +</text>
+<text x="524" y="522" class="b gr">connection pooling</text>
+<text x="524" y="546" class="g" font-size="13.5">open once, reuse for many requests</text>
 <!-- 4-way -->
-<path d="M920 392L1376 430" stroke="#b8741f" stroke-width="2.5" marker-end="url(#ao)"/>
-<text x="1150" y="399" class="c b m or" font-size="13.5">1️⃣ FIN (I'm done sending)</text>
-<path d="M1380 452L924 490" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
-<text x="1150" y="459" class="c b m gr" font-size="13.5">2️⃣ ACK</text>
-<text x="1150" y="518" class="c g" font-size="13">peer may still send data here</text>
-<path d="M1380 540L924 578" stroke="#b8741f" stroke-width="2.5" marker-end="url(#ao)"/>
-<text x="1150" y="547" class="c b m or" font-size="13.5">3️⃣ FIN (peer done too)</text>
-<path d="M920 604L1376 642" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
-<text x="1150" y="611" class="c b m gr" font-size="13.5">4️⃣ ACK</text>
-<g class="m g" font-size="12"><text x="910" y="410" class="e">FIN_WAIT_1</text><text x="910" y="500" class="e">FIN_WAIT_2</text><text x="910" y="628" class="e b rd">TIME_WAIT</text>
-<text x="1390" y="472">CLOSE_WAIT</text><text x="1390" y="556">LAST_ACK</text><text x="1390" y="660">CLOSED</text></g>
-<rect x="820" y="692" width="730" height="112" rx="10" fill="#fbefee"/>
-<text x="840" y="716" class="b rd">⏳ TIME_WAIT ≈ 2 × MSL</text>
-<text x="840" y="738" class="g" font-size="13.5">so stray packets from the old connection can't collide with a new one</text>
-<text x="840" y="764"><tspan class="b rd">⚠️</tspan> Churn of short client/proxy connections piles up TIME_WAIT sockets</text>
-<text x="840" y="790" class="b gr">✅ Prefer persistent connections / pools between services</text>
+<path d="M920 392L1176 430" stroke="#b8741f" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="1050" y="394" class="c b m or" font-size="13.5">1️⃣ FIN (I'm done sending)</text>
+<path d="M1180 452L924 490" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="1050" y="459" class="c b m gr" font-size="13.5">2️⃣ ACK</text>
+<text x="1050" y="508" class="c g" font-size="13">peer may still send data here</text>
+<path d="M1180 520L924 558" stroke="#b8741f" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="1050" y="522" class="c b m or" font-size="13.5">3️⃣ FIN (peer done too)</text>
+<path d="M920 584L1176 622" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="1050" y="591" class="c b m gr" font-size="13.5">4️⃣ ACK</text>
+<g class="m g" font-size="12"><text x="910" y="410" class="e">FIN_WAIT_1</text><text x="910" y="500" class="e">FIN_WAIT_2</text><text x="910" y="608" class="e b rd">TIME_WAIT</text>
+<text x="1190" y="472">CLOSE_WAIT</text><text x="1190" y="536">LAST_ACK</text><text x="1190" y="640">CLOSED</text></g>
+<rect x="1280" y="322" width="270" height="254" rx="10" fill="#fbefee"/>
+<text x="1296" y="348" class="b rd">⏳ TIME_WAIT ≈ 2 × MSL</text>
+<text x="1296" y="372" class="g" font-size="13.5">so stray packets from the old</text>
+<text x="1296" y="390" class="g" font-size="13.5">connection can't collide with</text>
+<text x="1296" y="408" class="g" font-size="13.5">a new one</text>
+<text x="1296" y="438"><tspan class="b rd">⚠️</tspan> Churn of short client/proxy</text>
+<text x="1296" y="460">connections piles up TIME_WAIT</text>
+<text x="1296" y="482">sockets</text>
+<text x="1296" y="512" class="b gr">✅ Prefer persistent</text>
+<text x="1296" y="534" class="b gr">connections / pools between</text>
+<text x="1296" y="556" class="b gr">services</text>
 
+<g transform="translate(0,-144)">
 <!-- ========== FLOW vs CONGESTION ========== -->
 <rect x="30" y="874" width="1540" height="352" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="45" y="860" width="440" height="30" rx="6" fill="#7c5cbf"/><text x="265" y="881" class="c w">SEE THE DIFFERENCE: FLOW vs CONGESTION</text>
@@ -99,43 +100,63 @@
 <text x="830" y="1170"><tspan class="b rd">⚠️</tspan> Loss on lossy / congested links shrinks cwnd → throughput drops &amp; latency spikes</text>
 <text x="830" y="1192" class="b">even when server CPU is idle.</text>
 <text x="1550" y="1192" class="e g" font-size="12.5">shape illustrative</text>
+</g>
+</g>
 
-<!-- ========== RETRANSMISSION ========== -->
-<rect x="30" y="1276" width="1540" height="240" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1262" width="230" height="30" rx="6" fill="#c0504d"/><text x="160" y="1283" class="c w">🔁 RETRANSMISSION</text>
-<path d="M800 1302V1440" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
-<text x="50" y="1318" class="b rd" font-size="16">⏰ Retransmission Timeout (RTO)</text>
-<text x="50" y="1342">No ACK before the timer fires → resend; repeated loss → exponential backoff</text>
-<g stroke-opacity=".6" stroke-width="1.5"><g fill="#fbefee" stroke="#c0504d"><rect x="50" y="1360" width="67" height="28" rx="4"/><rect x="126" y="1360" width="135" height="28" rx="4"/><rect x="270" y="1360" width="270" height="28" rx="4"/></g>
-<rect x="549" y="1360" width="105" height="28" rx="4" fill="#eef7f1" stroke="#2f855a"/></g>
-<g class="c" font-size="13"><text x="83" y="1379" class="rd">RTO</text><text x="193" y="1379" class="rd">2 × RTO</text><text x="405" y="1379" class="rd">4 × RTO</text><text x="601" y="1379" class="b gr">✅ ACK</text></g>
-<text x="50" y="1412" class="g" font-size="13">each repeat waits twice as long (illustrative)</text>
-<text x="830" y="1318" class="b or" font-size="16">⚡ Fast Retransmit (3 duplicate ACKs, before the timer)</text>
-<text x="830" y="1357" class="g" font-size="13">sent:</text>
-<g stroke-opacity=".6" stroke-width="1.5"><g fill="#eef3fc" stroke="#3b65c4"><rect x="880" y="1338" width="44" height="28" rx="4"/><rect x="932" y="1338" width="44" height="28" rx="4"/><rect x="1036" y="1338" width="44" height="28" rx="4"/><rect x="1088" y="1338" width="44" height="28" rx="4"/><rect x="1140" y="1338" width="44" height="28" rx="4"/></g>
-<rect x="984" y="1338" width="44" height="28" rx="4" fill="#fbefee" stroke="#c0504d" stroke-dasharray="3 2"/></g>
-<g class="c m" font-size="13"><text x="902" y="1357">1</text><text x="954" y="1357">2</text><text x="1006" y="1357" class="rd b">3❌</text><text x="1058" y="1357">4</text><text x="1110" y="1357">5</text><text x="1162" y="1357">6</text></g>
-<text x="1196" y="1357" class="rd" font-size="13">segment 3 lost</text>
-<text x="830" y="1401" class="g" font-size="13">acks:</text>
-<g stroke-opacity=".6" stroke-width="1.5"><rect x="880" y="1382" width="72" height="28" rx="4" fill="#eef7f1" stroke="#2f855a"/>
-<g fill="#fdf4e8" stroke="#b8741f"><rect x="960" y="1382" width="72" height="28" rx="4"/><rect x="1040" y="1382" width="72" height="28" rx="4"/><rect x="1120" y="1382" width="72" height="28" rx="4"/></g></g>
-<g class="c m" font-size="13"><text x="916" y="1401">ACK 3</text><text x="996" y="1401">ACK 3</text><text x="1076" y="1401">ACK 3</text><text x="1156" y="1401">ACK 3</text></g>
-<path d="M1196 1396H1240" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
-<rect x="1246" y="1382" width="150" height="28" rx="14" fill="#2f855a"/><text x="1321" y="1401" class="c b" fill="#fff" font-size="14">🔁 resend 3</text>
-<g class="c g" font-size="12"><text x="916" y="1426">after 2</text><text x="996" y="1426">dup 1</text><text x="1076" y="1426">dup 2</text><text x="1156" y="1426">dup 3</text></g>
-<text x="50" y="1470" class="b rd">⚠️ Retries at the TCP layer can add tens to hundreds of ms of tail latency</text>
-<text x="50" y="1496" class="b gr">✅ Combine with app-level timeouts, circuit breakers, and idempotency on higher-level retries</text>
+<g transform="translate(0,-144)">
+<!-- ========== WHAT IT IS (bottom row, left) ========== -->
+<rect x="30" y="1126" width="340" height="410" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="1112" width="320" height="30" rx="6" fill="#3b65c4"/><text x="205" y="1133" class="c w" style="font-size:14px">📦 CONNECTION-ORIENTED &amp; RELIABLE</text>
+<text x="50" y="1168">Establishes a <tspan class="b bl">stateful connection</tspan>,</text>
+<text x="50" y="1190">guarantees <tspan class="b bl">ordered, lossless</tspan> delivery</text>
+<text x="50" y="1212">via <tspan class="b">sequence numbers + ACKs</tspan>.</text>
+<text x="50" y="1246">It's a byte stream, so message framing</text>
+<text x="50" y="1268">is handled at the application layer:</text>
+<g class="c m bl" font-size="13">
+<g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".55"><rect x="50" y="1284" width="70" height="26" rx="13"/><rect x="128" y="1284" width="70" height="26" rx="13"/><rect x="206" y="1284" width="112" height="26" rx="13"/><rect x="50" y="1318" width="74" height="26" rx="13"/><rect x="132" y="1318" width="74" height="26" rx="13"/></g>
+<text x="85" y="1302">HTTP</text><text x="163" y="1302">gRPC</text><text x="262" y="1302">PostgreSQL</text><text x="87" y="1336">Redis</text><text x="169" y="1336">Kafka</text>
+</g>
 
-<!-- ========== CHEAT SHEET ========== -->
-<rect x="30" y="1566" width="1540" height="286" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1552" width="200" height="30" rx="6" fill="#3b65c4"/><text x="145" y="1573" class="c w">TCP CHEAT SHEET</text>
-<rect x="50" y="1592" width="1500" height="40" rx="6" fill="#eef3fc"/>
-<g class="b dk"><text x="70" y="1618">Mechanism</text><text x="330" y="1618">What it does</text><text x="650" y="1618">Key signal</text><text x="1060" y="1618">HLD move</text></g>
-<path d="M50 1672H1550M50 1712H1550M50 1752H1550M50 1792H1550M310 1592V1832M630 1592V1832M1040 1592V1832" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="b"><text x="70" y="1658" class="bl">3-way handshake</text><text x="70" y="1698" class="or">4-way termination</text><text x="70" y="1738" class="bl">Flow control</text><text x="70" y="1778" class="pu">Congestion control</text><text x="70" y="1818" class="rd">Retransmission</text></g>
-<g><text x="330" y="1658">sets up the connection</text><text x="330" y="1698">closes each direction</text><text x="330" y="1738">protects the receiver</text><text x="330" y="1778">protects the network</text><text x="330" y="1818">recovers lost segments</text></g>
-<g class="m" font-size="14"><text x="650" y="1658">SYN → SYN-ACK → ACK</text><text x="650" y="1698">FIN / ACK ×2, TIME_WAIT</text><text x="650" y="1738">rwnd (0 = pause)</text><text x="650" y="1778">cwnd, min(cwnd, rwnd)</text><text x="650" y="1818">RTO, 3 dup ACKs</text></g>
-<g><text x="1060" y="1658">keep-alive + connection pools</text><text x="1060" y="1698">persistent connections</text><text x="1060" y="1738">watch slow consumers</text><text x="1060" y="1778">watch packet loss, not just CPU</text><text x="1060" y="1818">timeouts, breakers, idempotency</text></g>
+<!-- ========== RETRANSMISSION (bottom row, middle) ========== -->
+<rect x="390" y="1126" width="540" height="410" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="405" y="1112" width="230" height="30" rx="6" fill="#c0504d"/><text x="520" y="1133" class="c w">🔁 RETRANSMISSION</text>
+<text x="410" y="1168" class="b rd" font-size="16">⏰ Retransmission Timeout (RTO)</text>
+<text x="410" y="1192">No ACK before the timer fires → resend;</text>
+<text x="410" y="1214">repeated loss → exponential backoff</text>
+<g stroke-opacity=".6" stroke-width="1.5"><g fill="#fbefee" stroke="#c0504d"><rect x="410" y="1228" width="54" height="28" rx="4"/><rect x="472" y="1228" width="108" height="28" rx="4"/><rect x="588" y="1228" width="216" height="28" rx="4"/></g>
+<rect x="812" y="1228" width="84" height="28" rx="4" fill="#eef7f1" stroke="#2f855a"/></g>
+<g class="c" font-size="13"><text x="437" y="1247" class="rd">RTO</text><text x="526" y="1247" class="rd">2 × RTO</text><text x="696" y="1247" class="rd">4 × RTO</text><text x="854" y="1247" class="b gr">✅ ACK</text></g>
+<text x="410" y="1276" class="g" font-size="13">each repeat waits twice as long (illustrative)</text>
+<path d="M410 1290H910" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="410" y="1314" class="b or" font-size="16">⚡ Fast Retransmit (3 duplicate ACKs, before the timer)</text>
+<text x="410" y="1347" class="g" font-size="13">sent:</text>
+<g stroke-opacity=".6" stroke-width="1.5"><g fill="#eef3fc" stroke="#3b65c4"><rect x="456" y="1328" width="42" height="28" rx="4"/><rect x="506" y="1328" width="42" height="28" rx="4"/><rect x="606" y="1328" width="42" height="28" rx="4"/><rect x="656" y="1328" width="42" height="28" rx="4"/><rect x="706" y="1328" width="42" height="28" rx="4"/></g>
+<rect x="556" y="1328" width="42" height="28" rx="4" fill="#fbefee" stroke="#c0504d" stroke-dasharray="3 2"/></g>
+<g class="c m" font-size="13"><text x="477" y="1347">1</text><text x="527" y="1347">2</text><text x="577" y="1347" class="rd b">3❌</text><text x="627" y="1347">4</text><text x="677" y="1347">5</text><text x="727" y="1347">6</text></g>
+<text x="760" y="1347" class="rd" font-size="13">segment 3 lost</text>
+<text x="410" y="1387" class="g" font-size="13">acks:</text>
+<g stroke-opacity=".6" stroke-width="1.5"><rect x="456" y="1368" width="64" height="28" rx="4" fill="#eef7f1" stroke="#2f855a"/>
+<g fill="#fdf4e8" stroke="#b8741f"><rect x="526" y="1368" width="64" height="28" rx="4"/><rect x="596" y="1368" width="64" height="28" rx="4"/><rect x="666" y="1368" width="64" height="28" rx="4"/></g></g>
+<g class="c m" font-size="13"><text x="488" y="1387">ACK 3</text><text x="558" y="1387">ACK 3</text><text x="628" y="1387">ACK 3</text><text x="698" y="1387">ACK 3</text></g>
+<path d="M736 1382H776" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
+<rect x="782" y="1368" width="128" height="28" rx="14" fill="#2f855a"/><text x="846" y="1387" class="c b" fill="#fff" font-size="14">🔁 resend 3</text>
+<g class="c g" font-size="12"><text x="488" y="1412">after 2</text><text x="558" y="1412">dup 1</text><text x="628" y="1412">dup 2</text><text x="698" y="1412">dup 3</text></g>
+<text x="410" y="1444" class="b rd">⚠️ Retries at the TCP layer can add tens to hundreds</text>
+<text x="436" y="1466" class="b rd">of ms of tail latency</text>
+<text x="410" y="1494" class="b gr">✅ Combine with app-level timeouts, circuit breakers,</text>
+<text x="436" y="1516" class="b gr">and idempotency on higher-level retries</text>
 
-<text x="800" y="1916" class="c dk" font-size="18" font-weight="600">“TCP buys reliability with round trips: reuse connections, budget for the tail.”</text>
+<!-- ========== CHEAT SHEET (bottom row, right) ========== -->
+<rect x="950" y="1126" width="620" height="410" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="965" y="1112" width="200" height="30" rx="6" fill="#3b65c4"/><text x="1065" y="1133" class="c w">TCP CHEAT SHEET</text>
+<rect x="970" y="1146" width="580" height="40" rx="6" fill="#eef3fc"/>
+<g class="b dk"><text x="984" y="1172">Mechanism</text><text x="1116" y="1172">What it does</text><text x="1236" y="1172">Key signal</text><text x="1396" y="1172">HLD move</text></g>
+<path d="M970 1252H1550M970 1318H1550M970 1384H1550M970 1450H1550M1100 1146V1516M1220 1146V1516M1380 1146V1516" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="b"><text x="984" y="1214" class="bl">3-way</text><text x="984" y="1234" class="bl">handshake</text><text x="984" y="1280" class="or">4-way</text><text x="984" y="1300" class="or">termination</text><text x="984" y="1356" class="bl">Flow control</text><text x="984" y="1412" class="pu">Congestion</text><text x="984" y="1432" class="pu">control</text><text x="984" y="1488" class="rd">Retransmission</text></g>
+<g><text x="1116" y="1214">sets up the</text><text x="1116" y="1234">connection</text><text x="1116" y="1280">closes each</text><text x="1116" y="1300">direction</text><text x="1116" y="1346">protects the</text><text x="1116" y="1366">receiver</text><text x="1116" y="1412">protects the</text><text x="1116" y="1432">network</text><text x="1116" y="1478">recovers lost</text><text x="1116" y="1498">segments</text></g>
+<g class="m" font-size="14"><text x="1236" y="1214">SYN → SYN-ACK</text><text x="1236" y="1234">→ ACK</text><text x="1236" y="1280">FIN / ACK ×2,</text><text x="1236" y="1300">TIME_WAIT</text><text x="1236" y="1356">rwnd (0 = pause)</text><text x="1236" y="1412">cwnd,</text><text x="1236" y="1432">min(cwnd, rwnd)</text><text x="1236" y="1488">RTO, 3 dup ACKs</text></g>
+<g><text x="1396" y="1214">keep-alive +</text><text x="1396" y="1234">connection pools</text><text x="1396" y="1280">persistent</text><text x="1396" y="1300">connections</text><text x="1396" y="1346">watch slow</text><text x="1396" y="1366">consumers</text><text x="1396" y="1412">watch packet loss,</text><text x="1396" y="1432">not just CPU</text><text x="1396" y="1478">timeouts, breakers,</text><text x="1396" y="1498">idempotency</text></g>
+</g>
+
+<text x="800" y="1456" class="c dk" font-size="18" font-weight="600">“TCP buys reliability with round trips: reuse connections, budget for the tail.”</text>
 </svg>

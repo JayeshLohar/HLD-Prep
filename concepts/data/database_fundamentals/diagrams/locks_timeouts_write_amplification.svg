@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 910" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.d{fill:#475569}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+</defs>
+<rect width="1600" height="910" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#c0504d"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🚦 Lock Contention, Timeouts &amp; <tspan class="or">Write Amplification</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">Fast reads still degrade if writers block readers, long transactions hold locks for minutes, or background maintenance multiplies disk I/O.</text>
+
+<!-- ========== TIMEOUTS ========== -->
+<rect x="30" y="140" width="500" height="420" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="290" height="30" rx="6" fill="#3b65c4"/><text x="190" y="147" class="c w">⏱️ TIMEOUTS &amp; GUARDRAILS</text>
+<g font-size="13.5"><text x="50" y="180"><tspan class="b bl">Fail fast</tspan> instead of letting queues pile up,</text><text x="50" y="198">and keep transactions <tspan class="b bl">short</tspan>.</text></g>
+<g fill="#eef3fc"><rect x="46" y="212" width="468" height="40" rx="8"/><rect x="46" y="258" width="468" height="40" rx="8"/><rect x="46" y="304" width="468" height="40" rx="8"/></g>
+<g class="m b bl" font-size="11.5"><text x="58" y="229">statement_timeout</text><text x="58" y="275">lock_timeout</text><text x="58" y="321">idle_in_transaction_session_timeout</text></g>
+<g class="e m g" font-size="11"><text x="502" y="229">e.g. 30s</text><text x="502" y="275">e.g. 5s</text><text x="502" y="321">e.g. 60s</text></g>
+<g font-size="11.5"><text x="58" y="245">query runs too long → cancel it</text><text x="58" y="291">waited too long for a lock → give up</text><text x="58" y="337">transaction left open, doing nothing → end it</text></g>
+<text x="50" y="364" class="b" font-size="12">🎛️ Set per role or workload:</text>
+<text x="50" y="382" class="m g" font-size="11">ALTER ROLE reporting SET statement_timeout = '5min';</text>
+<text x="50" y="406" class="b rd" font-size="12">❌ Lock held across an external call</text>
+<rect x="46" y="412" width="96" height="20" rx="4" fill="#3b65c4"/><rect x="144" y="412" width="250" height="20" rx="4" fill="#b8741f"/><rect x="396" y="412" width="70" height="20" rx="4" fill="#3b65c4"/>
+<g class="c b" fill="#fff" font-size="10.5"><text x="94" y="426">BEGIN · UPDATE</text><text x="269" y="426">🌐 HTTP / LLM call ⏳ 3 s</text><text x="431" y="426">COMMIT</text></g>
+<path d="M46 438V442H466V438" stroke="#c0504d" stroke-width="1.8" fill="none"/>
+<text x="256" y="455" class="c rd" font-size="11">🔒 row lock held the whole time</text>
+<text x="50" y="476" class="b gr" font-size="12">✅ Do external work first, then a short transaction</text>
+<rect x="46" y="482" width="250" height="20" rx="4" fill="#b8741f"/><rect x="300" y="482" width="96" height="20" rx="4" fill="#3b65c4"/><rect x="398" y="482" width="70" height="20" rx="4" fill="#3b65c4"/>
+<g class="c b" fill="#fff" font-size="10.5"><text x="171" y="496">🌐 HTTP / LLM call ⏳ 3 s</text><text x="348" y="496">BEGIN · UPDATE</text><text x="433" y="496">COMMIT</text></g>
+<path d="M300 508V512H468V508" stroke="#2f855a" stroke-width="1.8" fill="none"/>
+<text x="384" y="525" class="c gr" font-size="11">🔒 held for ms</text>
+<text x="50" y="548" class="g" font-size="11.5">🚫 No locks across HTTP calls, LLM / API round trips or user prompts</text>
+
+<!-- ========== LOCK CONTENTION ========== -->
+<rect x="550" y="140" width="500" height="420" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="565" y="126" width="220" height="30" rx="6" fill="#c0504d"/><text x="675" y="147" class="c w">🔒 LOCK CONTENTION</text>
+<g font-size="13.5"><text x="570" y="180">Row locks and DDL metadata locks <tspan class="b rd">stall</tspan></text><text x="570" y="198">dependent reads and migrations.</text></g>
+<rect x="566" y="212" width="468" height="40" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6"/>
+<text x="578" y="229" class="b" font-size="12.5">🅰️ txn A: <tspan class="m" font-size="11.5">SELECT … FOR UPDATE</tspan></text>
+<text x="578" y="245" class="g" font-size="11.5">holds 🔒 row 42, then sits idle (e.g. waiting on an API)</text>
+<g stroke="#c0504d" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ar)"><path d="M676 276V256"/><path d="M918 276V256"/><path d="M918 340V324"/></g>
+<g class="rd" font-size="10.5"><text x="682" y="270">waits</text><text x="924" y="270">waits</text></g>
+<g fill="#fbefee" stroke="#c0504d" stroke-opacity=".5"><rect x="566" y="276" width="220" height="44" rx="8"/><rect x="802" y="276" width="232" height="44" rx="8"/></g>
+<g class="b" font-size="12"><text x="578" y="294">🅱️ UPDATE row 42</text><text x="814" y="294">🛠️ ALTER TABLE (migration)</text></g>
+<g class="g" font-size="11"><text x="578" y="311">⏳ waits for A to commit</text><text x="814" y="311">⏳ wants <tspan class="m">ACCESS EXCLUSIVE</tspan></text></g>
+<rect x="802" y="340" width="232" height="40" rx="8" fill="#c0504d"/>
+<text x="814" y="357" class="b" fill="#fff" font-size="12">📖📖📖 new SELECTs queue</text>
+<text x="814" y="373" fill="#fff" font-size="11">behind the DDL → reads stall</text>
+<g font-size="11.5"><text x="578" y="352" class="b">🌲 A blocking tree:</text><text x="578" y="370" class="g">one idle txn stalls everyone</text></g>
+<text x="570" y="404" class="b" font-size="13">🧰 Fixes</text>
+<g fill="#f8fafc" stroke="#e2e8f0"><rect x="566" y="412" width="468" height="40" rx="8"/><rect x="566" y="458" width="468" height="40" rx="8"/><rect x="566" y="504" width="468" height="40" rx="8"/></g>
+<g class="b" font-size="12"><text x="578" y="429">🔁 Same lock-acquisition order in every service</text><text x="578" y="475" class="m" font-size="11.5">FOR UPDATE SKIP LOCKED</text><text x="578" y="521" class="m" font-size="11.5">FOR UPDATE NOWAIT</text></g>
+<g class="g" font-size="11.5"><text x="578" y="445">always accounts → orders, so no A ⇄ B deadlock cycle</text><text x="578" y="491">queue-like workers take the next free row, no waiting</text><text x="578" y="537">callers that should fail immediately get an error</text></g>
+
+<!-- ========== WRITE AMPLIFICATION ========== -->
+<rect x="1070" y="140" width="500" height="420" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1085" y="126" width="270" height="30" rx="6" fill="#b8741f"/><text x="1220" y="147" class="c w">💾 WRITE AMPLIFICATION</text>
+<g font-size="13.5"><text x="1090" y="180">One logical write can rewrite <tspan class="b or">many more</tspan></text><text x="1090" y="198">bytes than the payload.</text></g>
+<rect x="1086" y="212" width="230" height="30" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6"/>
+<text x="1098" y="232" class="b gr" font-size="12.5">📝 UPDATE 1 row ≈ 100 B</text>
+<text x="1554" y="232" class="e g" font-size="11">bar = bytes written (illustrative)</text>
+<g font-size="12"><text x="1090" y="258">📦 logical payload</text><text x="1090" y="286">📄 heap page / new MVCC version</text><text x="1090" y="314">📜 WAL / redo log</text><text x="1090" y="342">🗂️ each secondary index</text><text x="1090" y="370">✂️ B-tree page split</text><text x="1090" y="398">🧹 dead tuple → vacuum rewrite</text><text x="1090" y="426">🪜 LSM compaction levels</text></g>
+<rect x="1320" y="246" width="12" height="16" rx="3" fill="#2f855a"/>
+<g fill="#b8741f"><rect x="1320" y="274" width="70" height="16" rx="3"/><rect x="1320" y="302" width="90" height="16" rx="3"/><rect x="1320" y="330" width="150" height="16" rx="3"/><rect x="1320" y="358" width="110" height="16" rx="3"/><rect x="1320" y="386" width="80" height="16" rx="3"/></g>
+<rect x="1320" y="414" width="220" height="16" rx="3" fill="#7c5cbf"/>
+<g class="g" font-size="10.5"><text x="1478" y="343">× N indexes</text><text x="1438" y="371">when full</text><text x="1408" y="399">later</text></g>
+<text x="1330" y="426" fill="#fff" class="b" font-size="10.5">LSM engines: rewritten per level</text>
+<rect x="1086" y="446" width="468" height="44" rx="8" fill="#fdf4e8"/>
+<text x="1100" y="465" class="b or" font-size="12.5">Σ physical bytes ≫ logical payload</text>
+<text x="1100" y="482" font-size="11.5">every extra secondary index adds work to every single write</text>
+<g class="g" font-size="11.5"><text x="1090" y="516">B-tree + MVCC (e.g. PostgreSQL): splits, WAL, dead tuples, vacuum</text><text x="1090" y="534">LSM (e.g. RocksDB, Cassandra): data rewritten at each compaction ✳️</text></g>
+
+<!-- ========== PROS / CONS ========== -->
+<rect x="30" y="610" width="500" height="200" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="596" width="200" height="30" rx="6" fill="#475569"/><text x="145" y="617" class="c w">⚖️ PROS · CONS</text>
+<rect x="46" y="634" width="468" height="66" rx="10" fill="#eef7f1"/>
+<text x="62" y="654" class="b gr" font-size="13.5">✅ Pros</text>
+<g font-size="12.5"><text x="62" y="674">🛡️ Prevents one slow query, leaked transaction, or index-heavy</text><text x="62" y="692">backfill from cascading into a full outage.</text></g>
+<rect x="46" y="708" width="468" height="88" rx="10" fill="#fbefee"/>
+<text x="62" y="728" class="b rd" font-size="13.5">❌ Cons</text>
+<g font-size="12.5"><text x="62" y="748">🔁 Tighter timeouts can surface retries on legitimately heavy</text><text x="62" y="766">exports or reports if they aren't routed to read replicas or</text><text x="62" y="784">analytical warehouses.</text></g>
+
+<!-- ========== WATCH-OUTS ========== -->
+<rect x="550" y="610" width="1020" height="200" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="565" y="596" width="190" height="30" rx="6" fill="#b8741f"/><text x="660" y="617" class="c w">⚠️ WATCH-OUTS</text>
+<g fill="#fdf4e8"><rect x="566" y="634" width="318" height="162" rx="10"/><rect x="900" y="634" width="318" height="162" rx="10"/><rect x="1234" y="634" width="320" height="162" rx="10"/></g>
+<g class="b" font-size="13"><text x="580" y="656">📊 Monitor contention</text><text x="914" y="656">🐢 Batch &amp; pace writes</text><text x="1248" y="656">🧩 Online DDL &amp; lean indexes</text></g>
+<g font-size="12"><text x="580" y="678">Watch blocking trees, lock-wait queues</text><text x="580" y="696">and deadlocks alongside slow-query logs.</text>
+<text x="914" y="678">Prefer batched updates with pacing /</text><text x="914" y="696">sleep intervals over one giant</text><text x="914" y="714">single-statement mutation.</text>
+<text x="1248" y="678">Expand-contract DDL: add nullable or</text><text x="1248" y="694">defaulted columns safely, backfill in</text><text x="1248" y="710">chunks, validate constraints separately.</text><text x="1248" y="726">Audit unused secondary indexes on</text><text x="1248" y="742">write-heavy tables.</text></g>
+<g fill="#fff" stroke="#b8741f" stroke-opacity=".5"><rect x="580" y="748" width="290" height="36" rx="8"/><rect x="914" y="748" width="290" height="36" rx="8"/></g>
+<g class="m" font-size="11"><text x="592" y="770">SELECT pg_blocking_pids(pid) ✳️</text><text x="926" y="764">UPDATE … WHERE id BETWEEN :a AND :b</text><text x="926" y="779" class="g">sleep(200ms); repeat ✳️</text></g>
+<g fill="#fff" stroke-width="1.2"><rect x="1248" y="762" width="92" height="24" rx="12" stroke="#2f855a"/><rect x="1348" y="762" width="96" height="24" rx="12" stroke="#3b65c4"/><rect x="1452" y="762" width="92" height="24" rx="12" stroke="#7c5cbf"/></g>
+<g class="c b" font-size="11"><text x="1294" y="778" class="gr">① expand</text><text x="1396" y="778" class="bl">② backfill</text><text x="1498" y="778" class="pu">③ contract</text></g>
+
+<text x="800" y="870" class="c dk" font-size="18" font-weight="600">“Keep transactions short, fail fast on locks, and remember every index you add is paid for on every write.”</text>
+</svg>

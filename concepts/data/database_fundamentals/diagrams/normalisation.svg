@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1130" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.d{fill:#475569}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<rect width="1600" height="1130" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧱 Normalisation: <tspan class="bl">one fact, one place</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">Organize tables cleanly so the same fact is not repeated across multiple places where it can quietly go out of sync. Each form builds on the one before.</text>
+
+<!-- ========== 1NF ========== -->
+<rect x="30" y="140" width="373" height="380" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="250" height="30" rx="6" fill="#3b65c4"/><text x="170" y="147" class="c w">1️⃣ 1NF · ATOMIC CELLS</text>
+<g font-size="12.5"><text x="46" y="180">Each cell holds <tspan class="b bl">one atomic value</tspan>: no comma lists</text><text x="46" y="198">(<tspan class="m" font-size="11.5">tags = "a,b,c"</tspan>) or <tspan class="m" font-size="11.5">item1, item2…</tspan> columns.</text><text x="46" y="216">Every row gets a <tspan class="b">unique identifier</tspan>.</text></g>
+<rect x="40" y="230" width="353" height="118" rx="10" fill="#fbefee"/><rect x="40" y="358" width="353" height="150" rx="10" fill="#eef7f1"/>
+<text x="50" y="248" class="b rd" font-size="12">❌ Before</text><text x="50" y="376" class="b gr" font-size="12">✅ After</text>
+<text x="50" y="340" class="rd" font-size="11">also ❌ repeating columns: item1, item2, item3</text><text x="50" y="498" class="gr" font-size="11">one value per cell · a primary key on every row</text>
+<rect x="46" y="271" width="341" height="18" rx="3" fill="#e2e8f0"/><text x="52" y="284" class="m b" font-size="11">id │ title   │ tags</text>
+<text x="52" y="302" class="m" font-size="11">1  │ Intro   │ <tspan class="b rd">"sql,db"</tspan></text>
+<text x="52" y="318" class="m" font-size="11">2  │ Indexes │ "db"</text>
+<text x="46" y="394" class="b d" font-size="11.5">posts</text>
+<rect x="46" y="399" width="150" height="18" rx="3" fill="#e2e8f0"/><text x="52" y="412" class="m b" font-size="11">id │ title</text>
+<text x="52" y="430" class="m" font-size="11">1  │ Intro</text>
+<text x="52" y="446" class="m" font-size="11">2  │ Indexes</text>
+<text x="212" y="394" class="b d" font-size="11.5">post_tags</text>
+<rect x="212" y="399" width="160" height="18" rx="3" fill="#e2e8f0"/><text x="218" y="412" class="m b" font-size="11">post_id │ tag</text>
+<text x="218" y="430" class="m" font-size="11">1       │ sql</text>
+<text x="218" y="446" class="m" font-size="11">1       │ db</text>
+<text x="218" y="462" class="m" font-size="11">2       │ db</text>
+
+<!-- ========== 2NF ========== -->
+<rect x="419" y="140" width="373" height="380" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="434" y="126" width="220" height="30" rx="6" fill="#2b8a87"/><text x="544" y="147" class="c w">2️⃣ 2NF · WHOLE KEY</text>
+<g font-size="12.5"><text x="435" y="180">Already 1NF; with a <tspan class="b tl">composite key</tspan>, every non-key</text><text x="435" y="198">column depends on the <tspan class="b">whole</tspan> key, not just part.</text><text x="435" y="216"><tspan class="g">(Single-column keys already satisfy 2NF.)</tspan></text></g>
+<rect x="429" y="230" width="353" height="118" rx="10" fill="#fbefee"/><rect x="429" y="358" width="353" height="150" rx="10" fill="#eef7f1"/>
+<text x="439" y="248" class="b rd" font-size="12">❌ Before</text><text x="439" y="376" class="b gr" font-size="12">✅ After</text>
+<text x="439" y="340" class="rd" font-size="11">product_name depends on product_id only (part of key)</text><text x="439" y="498" class="gr" font-size="11">the name is stored once, under the key it depends on</text>
+<rect x="435" y="271" width="341" height="18" rx="3" fill="#e2e8f0"/><text x="441" y="284" class="m b" font-size="11"><tspan text-decoration="underline">order_id</tspan> <tspan text-decoration="underline">product_id</tspan> │ qty │ product_name</text>
+<text x="441" y="302" class="m" font-size="11">101      7          │ 2   │ <tspan class="b rd">Mouse</tspan></text>
+<text x="441" y="318" class="m" font-size="11">102      7          │ 1   │ <tspan class="b rd">Mouse</tspan></text>
+<text x="435" y="394" class="b d" font-size="11.5">order_items</text>
+<rect x="435" y="399" width="190" height="18" rx="3" fill="#e2e8f0"/><text x="441" y="412" class="m b" font-size="11">order_id │ prod_id │ qty</text>
+<text x="441" y="430" class="m" font-size="11">101      │ 7       │ 2</text>
+<text x="441" y="446" class="m" font-size="11">102      │ 7       │ 1</text>
+<text x="641" y="394" class="b d" font-size="11.5">products</text>
+<rect x="641" y="399" width="135" height="18" rx="3" fill="#e2e8f0"/><text x="647" y="412" class="m b" font-size="11">prod_id │ name</text>
+<text x="647" y="430" class="m" font-size="11">7       │ Mouse</text>
+
+<!-- ========== 3NF ========== -->
+<rect x="808" y="140" width="373" height="380" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="823" y="126" width="300" height="30" rx="6" fill="#7c5cbf"/><text x="973" y="147" class="c w">3️⃣ 3NF · NO TRANSITIVE DEPS</text>
+<g font-size="12.5"><text x="824" y="180">Already 2NF; non-key columns must not depend on</text><text x="824" y="198"><tspan class="b pu">other non-key columns</tspan>. Don't keep city and</text><text x="824" y="216">state in <tspan class="m" font-size="11.5">orders</tspan> when <tspan class="m" font-size="11.5">zip_code</tspan> decides them.</text></g>
+<rect x="818" y="230" width="353" height="118" rx="10" fill="#fbefee"/><rect x="818" y="358" width="353" height="150" rx="10" fill="#eef7f1"/>
+<text x="828" y="248" class="b rd" font-size="12">❌ Before</text><text x="828" y="376" class="b gr" font-size="12">✅ After</text>
+<text x="828" y="340" class="rd" font-size="11">zip_code → city, state (non-key → non-key)</text><text x="828" y="498" class="gr" font-size="11">city / state stored once per zip code</text>
+<rect x="824" y="271" width="341" height="18" rx="3" fill="#e2e8f0"/><text x="830" y="284" class="m b" font-size="11">id │ customer │ zip   │ city │ state</text>
+<text x="830" y="302" class="m" font-size="11">1  │ Ann      │ 94107 │ <tspan class="b rd">SF   │ CA</tspan></text>
+<text x="830" y="318" class="m" font-size="11">2  │ Bo       │ 94107 │ <tspan class="b rd">SF   │ CA</tspan></text>
+<text x="824" y="394" class="b d" font-size="11.5">orders</text>
+<rect x="824" y="399" width="190" height="18" rx="3" fill="#e2e8f0"/><text x="830" y="412" class="m b" font-size="11">id │ customer │ zip</text>
+<text x="830" y="430" class="m" font-size="11">1  │ Ann      │ 94107</text>
+<text x="830" y="446" class="m" font-size="11">2  │ Bo       │ 94107</text>
+<text x="1030" y="394" class="b d" font-size="11.5">zip_codes</text>
+<rect x="1030" y="399" width="135" height="18" rx="3" fill="#e2e8f0"/><text x="1036" y="412" class="m b" font-size="11">zip   │ city │ st</text>
+<text x="1036" y="430" class="m" font-size="11">94107 │ SF   │ CA</text>
+
+<!-- ========== BCNF ========== -->
+<rect x="1197" y="140" width="373" height="380" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1212" y="126" width="340" height="30" rx="6" fill="#b8741f"/><text x="1382" y="147" class="c w">🅱️ BCNF · DETERMINANTS = KEYS</text>
+<g font-size="12.5"><text x="1213" y="180">Stricter 3NF for <tspan class="b or">overlapping candidate keys</tspan>: any</text><text x="1213" y="198">column(s) that determine another value must be a</text><text x="1213" y="216">candidate key. Each professor teaches one course.</text></g>
+<rect x="1207" y="230" width="353" height="118" rx="10" fill="#fbefee"/><rect x="1207" y="358" width="353" height="150" rx="10" fill="#eef7f1"/>
+<text x="1217" y="248" class="b rd" font-size="12">❌ Before</text><text x="1217" y="376" class="b gr" font-size="12">✅ After</text>
+<text x="1217" y="340" class="rd" font-size="11">professor → course, but professor is not a key</text><text x="1217" y="498" class="gr" font-size="11">every determinant is now a key of its table</text>
+<rect x="1213" y="261" width="341" height="18" rx="3" fill="#e2e8f0"/><text x="1219" y="274" class="m b" font-size="11">student │ course │ professor</text>
+<text x="1219" y="292" class="m" font-size="11">Ann     │ DB101  │ Codd</text>
+<text x="1219" y="308" class="m" font-size="11">Bo      │ DB101  │ Codd</text>
+<text x="1219" y="324" class="m" font-size="11">Ann     │ OS201  │ Ritchie</text>
+<text x="1213" y="394" class="b d" font-size="11.5">teaches</text>
+<rect x="1213" y="399" width="170" height="18" rx="3" fill="#e2e8f0"/><text x="1219" y="412" class="m b" font-size="11">professor │ course</text>
+<text x="1219" y="430" class="m" font-size="11">Codd      │ DB101</text>
+<text x="1219" y="446" class="m" font-size="11">Ritchie   │ OS201</text>
+<text x="1399" y="394" class="b d" font-size="11.5">enrolments</text>
+<rect x="1399" y="399" width="155" height="18" rx="3" fill="#e2e8f0"/><text x="1405" y="412" class="m b" font-size="11">student │ professor</text>
+<text x="1405" y="430" class="m" font-size="11">Ann     │ Codd</text>
+<text x="1405" y="446" class="m" font-size="11">Bo      │ Codd</text>
+<text x="1405" y="462" class="m" font-size="11">Ann     │ Ritchie</text>
+
+<!-- ========== ANOMALIES ========== -->
+<rect x="30" y="570" width="1030" height="230" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="556" width="350" height="30" rx="6" fill="#c0504d"/><text x="220" y="577" class="c w">🧨 WHY IT MATTERS: 3 ANOMALIES</text>
+<g fill="#fbefee"><rect x="46" y="594" width="326" height="190" rx="10"/><rect x="380" y="594" width="326" height="190" rx="10"/><rect x="714" y="594" width="330" height="190" rx="10"/></g>
+<g class="b rd" font-size="13.5"><text x="60" y="616">➕ Insert anomaly</text><text x="394" y="616">✏️ Update anomaly</text><text x="728" y="616">🗑️ Delete anomaly</text></g>
+<g font-size="12"><text x="60" y="636">Can't add a new department or tax tier</text><text x="60" y="653">without a placeholder employee / order row.</text>
+<text x="394" y="636">A customer moves, only some duplicated</text><text x="394" y="653">rows get updated → conflicting values.</text>
+<text x="728" y="636">Deleting a customer's last order also</text><text x="728" y="653">removes their contact details.</text></g>
+<rect x="60" y="667" width="298" height="18" rx="3" fill="#e2e8f0"/><text x="66" y="680" class="m b" font-size="11">emp  │ dept</text>
+<text x="66" y="698" class="m" font-size="11">Ann  │ Sales</text>
+<text x="66" y="714" class="m" font-size="11"><tspan class="b rd">NULL │ Research  ← fake row ⚠️</tspan></text>
+<rect x="394" y="667" width="298" height="18" rx="3" fill="#e2e8f0"/><text x="400" y="680" class="m b" font-size="11">order │ customer │ address</text>
+<text x="400" y="698" class="m" font-size="11">1     │ Ann      │ 12 Oak St</text>
+<text x="400" y="714" class="m" font-size="11">2     │ Ann      │ <tspan class="b rd">9 Elm Rd ⚠️</tspan></text>
+<rect x="728" y="667" width="302" height="18" rx="3" fill="#e2e8f0"/><text x="734" y="680" class="m b" font-size="11">order │ customer │ phone</text>
+<text x="734" y="698" class="m" font-size="11">6     │ Ann      │ 555-0142</text>
+<text x="734" y="714" class="m" font-size="11"><tspan class="rd">7     │ Bo       │ 555-0199</tspan></text>
+<path d="M732 710H914" stroke="#c0504d" stroke-width="1.6"/>
+<text x="922" y="714" class="b rd" font-size="11">← Bo is gone</text>
+<g class="gr" font-size="11.5"><text x="60" y="766">✅ fix: departments get their own table</text><text x="394" y="766">✅ fix: address lives once, in customers</text><text x="728" y="766">✅ fix: customers separate from orders</text></g>
+
+<!-- ========== 4NF / 5NF ========== -->
+<rect x="1080" y="570" width="490" height="230" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="1095" y="556" width="290" height="30" rx="6" fill="#475569"/><text x="1240" y="577" class="c w">🎓 4NF &amp; 5NF · GOOD TO KNOW</text>
+<rect x="1096" y="594" width="458" height="110" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1110" y="614" class="b" font-size="13">4NF · keep independent multi-value facts apart</text>
+<text x="1110" y="633" class="g" font-size="11.5">Roles and regions are unrelated: don't store every combination.</text>
+<g font-size="12"><text x="1110" y="656"><tspan class="b rd">❌</tspan> <tspan class="m" font-size="11">(user, role, region)</tspan>: 2 roles × 3 regions = <tspan class="b rd">6 rows</tspan></text>
+<text x="1110" y="678"><tspan class="b gr">✅</tspan> <tspan class="m" font-size="11">user_roles</tspan> (2 rows) + <tspan class="m" font-size="11">user_regions</tspan> (3 rows) = <tspan class="b gr">5 rows</tspan></text>
+<text x="1110" y="696" class="g" font-size="11">and adding a 4th region is 1 row, not 2</text></g>
+<rect x="1096" y="712" width="458" height="72" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1110" y="732" class="b" font-size="13">5NF · split only if the join is lossless</text>
+<g font-size="11.5"><text x="1110" y="751">Split tables only when joining them back cannot produce</text><text x="1110" y="768">extra, unintended rows. <tspan class="g">Mostly theoretical in app databases.</tspan></text></g>
+
+<!-- ========== PRACTICE ========== -->
+<rect x="30" y="850" width="1540" height="180" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="836" width="300" height="30" rx="6" fill="#2f855a"/><text x="195" y="857" class="c w">🛠️ APPLYING IT IN PRACTICE</text>
+<rect x="46" y="874" width="368" height="140" rx="10" fill="#eef3fc"/><rect x="426" y="874" width="368" height="140" rx="10" fill="#eef7f1"/><rect x="806" y="874" width="368" height="140" rx="10" fill="#fbefee"/><rect x="1186" y="874" width="368" height="140" rx="10" fill="#fdf4e8"/>
+<g class="b" font-size="13.5"><text x="62" y="896" class="bl">⚙️ How it works</text><text x="442" y="896" class="gr">✅ Pros</text><text x="822" y="896" class="rd">❌ Cons</text><text x="1202" y="896" class="or">⚠️ Watch-outs</text></g>
+<g font-size="12.5">
+<text x="62" y="922">① Keep core transactional tables ~3NF / BCNF</text>
+<text x="62" y="946">② Enforce foreign keys, uniqueness, CHECKs</text>
+<text x="62" y="970">③ Check join counts and index coverage</text>
+<text x="80" y="988" class="g" font-size="11.5">on the hot queries</text>
+<text x="442" y="922">🎯 Single source of truth</text>
+<text x="442" y="946">🛡️ Safer updates</text>
+<text x="442" y="970">🧩 Fewer conflicting copies</text>
+<text x="442" y="994">✍️ Smaller transactional writes</text>
+<text x="822" y="922">🔗 More joins can raise read latency</text>
+<text x="822" y="946">🧮 Ad-hoc queries get more complex</text>
+<text x="822" y="970">🔒 Can add lock contention across tables</text>
+<text x="1202" y="922">🧪 Avoid over-normalising into tiny tables</text>
+<text x="1202" y="940">just for textbook purity.</text>
+<text x="1202" y="964">🎯 Aim for clear boundaries, data integrity</text>
+<text x="1202" y="982">and measured query performance.</text>
+</g>
+
+<text x="800" y="1090" class="c dk" font-size="18" font-weight="600">“Normalise until every fact lives in one place, then stop before the joins hurt more than the duplicates did.”</text>
+</svg>

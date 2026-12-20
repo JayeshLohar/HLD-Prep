@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1114" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+</defs>
+<rect width="1600" height="1114" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🗄️ ⚙️ <tspan class="bl">Stored Procedures</tspan> &amp; <tspan class="pu">Triggers</tspan>: logic inside the database</text>
+<text x="30" y="94" class="g" font-size="15.5">Procedural database objects put logic inside the database engine instead of the application tier: what each does, what it buys, what it costs.</text>
+
+<!-- ========== STORED PROCEDURES ========== -->
+<rect x="30" y="140" width="760" height="570" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="250" height="30" rx="6" fill="#3b65c4"/><text x="170" y="147" class="c w">🧩 STORED PROCEDURES</text>
+<text x="50" y="186" font-size="14.5">Predefined SQL / procedural blocks <tspan class="b bl">stored in the DB</tspan> and invoked by name via <tspan class="m b bl">CALL</tspan> / <tspan class="m b bl">EXEC</tspan>.</text>
+<rect x="50" y="250" width="170" height="56" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="135" y="283" class="c b" font-size="14">💻 App service</text>
+<rect x="50" y="316" width="170" height="28" rx="6" fill="#fff" stroke="#3b65c4" stroke-width="1.2"/>
+<text x="135" y="334" class="c m bl" font-size="11.5">CALL place_order(42,7)</text>
+<g class="c g" font-size="12"><text x="135" y="368">1 call · 1 round trip</text><text x="135" y="386">params in, result out</text></g>
+<path d="M222 272H264" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
+<path d="M266 290H226" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ad)"/>
+<rect x="270" y="222" width="500" height="196" rx="12" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="286" y="242" class="b bl" font-size="13">🗄️ Database engine</text>
+<rect x="286" y="252" width="290" height="152" rx="8" fill="#fff" stroke="#3b65c4" stroke-width="1.2"/>
+<g class="m" font-size="11.5"><text x="298" y="272" class="b bl">PROCEDURE place_order(u, sku)</text><text x="298" y="292">BEGIN</text><text x="298" y="310">  IF stock(sku) &lt; 1 THEN</text><text x="298" y="328">    ROLLBACK; RETURN;</text><text x="298" y="346">  UPDATE inventory …;</text><text x="298" y="364">  INSERT INTO orders …;</text><text x="298" y="382">COMMIT;</text></g>
+<g class="e g" font-size="11"><text x="566" y="310">🔀 branching</text><text x="566" y="355">✏️ writes</text><text x="566" y="382">🔒 one txn</text></g>
+<g stroke="#3b65c4" stroke-width="1.6"><path d="M578 330L600 293" marker-end="url(#ab)"/><path d="M578 360L600 366" marker-end="url(#ab)"/></g>
+<g fill="#fff" stroke="#94a3b8" stroke-width="1.2"><rect x="604" y="262" width="150" height="58" rx="8"/><rect x="604" y="338" width="150" height="58" rx="8"/></g>
+<g class="c b" font-size="13"><text x="679" y="286">📦 inventory</text><text x="679" y="362">🧾 orders</text></g>
+<g class="c m g" font-size="11"><text x="679" y="306">sku · qty</text><text x="679" y="382">id · user · sku</text></g>
+<g font-size="13.5"><text x="50" y="446">⚙️ <tspan class="b">How it works:</tspan> parameters, branching, loops and transactions run inside the engine;</text><text x="50" y="466">the app sends one <tspan class="m bl">CALL</tspan> instead of a chain of separate statements.</text></g>
+<rect x="50" y="484" width="352" height="112" rx="10" fill="#eef7f1"/>
+<text x="68" y="508" class="b gr" font-size="14">✅ Pros</text>
+<g font-size="13"><text x="68" y="532">🧩 Encapsulates multi-step DB workflows</text><text x="68" y="554">📉 Fewer network round trips</text><text x="68" y="576">🛡️ Centralizes DB-side guards</text></g>
+<rect x="418" y="484" width="352" height="112" rx="10" fill="#fbefee"/>
+<text x="436" y="508" class="b rd" font-size="14">❌ Cons</text>
+<g font-size="13"><text x="436" y="532">🧪 Harder to unit-test, version and diff</text><text x="436" y="554">🔒 Vendor lock-in (dialect-specific)</text><text x="436" y="576">🔥 Opaque CPU load on the database</text></g>
+<rect x="50" y="610" width="720" height="80" rx="10" fill="#fdf4e8"/>
+<text x="68" y="634" class="b or" font-size="14">⚠️ Watch-outs</text>
+<g font-size="13.5"><text x="68" y="656">Avoid burying <tspan class="b">business rules</tspan> or <tspan class="b">external calls</tspan> inside procedures,</text><text x="68" y="676">where observability is weak.</text></g>
+
+<!-- ========== TRIGGERS ========== -->
+<rect x="810" y="140" width="760" height="570" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="160" height="30" rx="6" fill="#7c5cbf"/><text x="905" y="147" class="c w">⚡ TRIGGERS</text>
+<text x="830" y="186" font-size="14.5"><tspan class="b pu">Event-driven hooks</tspan> that fire automatically when rows change; nobody has to call them.</text>
+<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="830" y="236" width="150" height="40" rx="8"/><rect x="830" y="290" width="150" height="40" rx="8"/><rect x="830" y="344" width="150" height="40" rx="8"/></g>
+<g class="c b" font-size="13"><text x="905" y="261">🛒 Order service</text><text x="905" y="315">🧾 Billing service</text><text x="905" y="369">🛠️ Admin script</text></g>
+<text x="905" y="404" class="c g" font-size="12">any writer, any service</text>
+<g stroke="#64748b" stroke-width="1.6"><path d="M982 256L1026 298" marker-end="url(#ad)"/><path d="M982 310H1026" marker-end="url(#ad)"/><path d="M982 364L1026 322" marker-end="url(#ad)"/></g>
+<rect x="1010" y="222" width="540" height="196" rx="12" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".6" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="1026" y="242" class="b pu" font-size="13">🗄️ Database engine</text>
+<rect x="1030" y="272" width="150" height="76" rx="8" fill="#fff" stroke="#475569" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="1105" y="298" class="c b" font-size="14">📋 orders</text>
+<g class="c m g" font-size="11"><text x="1105" y="318">INSERT / UPDATE</text><text x="1105" y="334">/ DELETE</text></g>
+<path d="M1182 300H1222" stroke="#7c5cbf" stroke-width="2" marker-end="url(#ap)"/>
+<rect x="1226" y="236" width="314" height="114" rx="10" fill="#fff" stroke="#7c5cbf" stroke-width="1.5"/>
+<text x="1242" y="258" class="b pu" font-size="13.5">⚡ TRIGGER audit_orders</text>
+<g fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".7"><rect x="1242" y="268" width="72" height="22" rx="11"/><rect x="1320" y="268" width="64" height="22" rx="11"/><rect x="1390" y="268" width="100" height="22" rx="11"/></g>
+<g class="c m b pu" font-size="11"><text x="1278" y="283">BEFORE</text><text x="1352" y="283">AFTER</text><text x="1440" y="283">INSTEAD OF</text></g>
+<g class="m" font-size="11.5"><text x="1242" y="314">ON INSERT | UPDATE | DELETE</text><text x="1242" y="336">FOR EACH ROW | STATEMENT</text></g>
+<path d="M1390 352V376" stroke="#7c5cbf" stroke-width="2" marker-end="url(#ap)"/>
+<rect x="1310" y="380" width="160" height="30" rx="8" fill="#fff" stroke="#2f855a" stroke-width="1.5"/>
+<text x="1390" y="400" class="c b gr" font-size="13">📜 audit_log ✅</text>
+<text x="1300" y="400" class="e g" font-size="11.5">auto-fires on every write</text>
+<g font-size="13.5"><text x="830" y="446">⚙️ <tspan class="b">How it works:</tspan> <tspan class="m pu">BEFORE</tspan> / <tspan class="m pu">AFTER</tspan> / <tspan class="m pu">INSTEAD OF</tspan> on <tspan class="m">INSERT</tspan>, <tspan class="m">UPDATE</tspan>, <tspan class="m">DELETE</tspan>,</text><text x="830" y="466">per row or per statement: the engine runs it on every matching write, whoever wrote.</text></g>
+<rect x="830" y="484" width="352" height="112" rx="10" fill="#eef7f1"/>
+<text x="848" y="508" class="b gr" font-size="14">✅ Pros</text>
+<g font-size="13"><text x="848" y="532">🛡️ Enforces invariants on the table</text><text x="848" y="554">📜 Builds audit trails automatically</text><text x="848" y="576">👥 Holds even if many services write</text></g>
+<rect x="1198" y="484" width="352" height="112" rx="10" fill="#fbefee"/>
+<text x="1216" y="508" class="b rd" font-size="14">❌ Cons</text>
+<g font-size="13"><text x="1216" y="532">👻 Hidden side effects</text><text x="1216" y="554">🔒 Surprise lock contention</text><text x="1216" y="576">🔁 Recursive loops · 🐢 slow bulk loads</text></g>
+<rect x="830" y="610" width="720" height="80" rx="10" fill="#fdf4e8"/>
+<text x="848" y="634" class="b or" font-size="14">⚠️ Watch-outs</text>
+<g font-size="13.5"><text x="848" y="656">Prefer explicit <tspan class="b">application / outbox / CDC</tspan> pipelines for cross-system side effects;</text><text x="848" y="676">keep triggers <tspan class="b">tiny and deterministic</tspan>.</text></g>
+
+<!-- ========== AT A GLANCE ========== -->
+<rect x="30" y="760" width="1540" height="254" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="746" width="200" height="30" rx="6" fill="#475569"/><text x="145" y="767" class="c w">⚖️ AT A GLANCE</text>
+<rect x="50" y="800" width="1500" height="36" rx="6" fill="#f1f5f9"/>
+<g class="b dk" font-size="14"><text x="70" y="823">Aspect</text><text x="300" y="823" class="bl">🧩 Stored procedure</text><text x="930" y="823" class="pu">⚡ Trigger</text></g>
+<path d="M50 870H1550M50 904H1550M50 938H1550M50 972H1550" stroke="#e2e8f0" stroke-width="1.2"/>
+<path d="M285 840V1004M915 840V1004" stroke="#f1f5f9" stroke-width="1.2"/>
+<g class="b" font-size="14"><text x="70" y="858">▶️ Invoked by</text><text x="70" y="892">🎯 Scope</text><text x="70" y="926">✅ Best for</text><text x="70" y="960">⚠️ Main risks</text><text x="70" y="994">🚫 Keep out of it</text></g>
+<g font-size="14">
+<text x="300" y="858">an explicit <tspan class="m">CALL</tspan> / <tspan class="m">EXEC</tspan> from the app or a job</text>
+<text x="300" y="892">a multi-step workflow: parameters, branching, loops, transactions</text>
+<text x="300" y="926">multi-step DB workflows, fewer round trips, DB-side guards</text>
+<text x="300" y="960">hard to test / version / diff, vendor lock-in, opaque CPU load</text>
+<text x="300" y="994">business rules and external calls (weak observability)</text>
+<text x="930" y="858">the engine, automatically on <tspan class="m">INSERT</tspan> / <tspan class="m">UPDATE</tspan> / <tspan class="m">DELETE</tspan></text>
+<text x="930" y="892">one row or one statement · <tspan class="m">BEFORE</tspan> / <tspan class="m">AFTER</tspan> / <tspan class="m">INSTEAD OF</tspan></text>
+<text x="930" y="926">invariants and audit trails when many services write</text>
+<text x="930" y="960">hidden side effects, lock contention, recursion, slow bulk loads</text>
+<text x="930" y="994">cross-system side effects → use app / outbox / CDC instead</text>
+</g>
+
+<text x="800" y="1074" class="c dk" font-size="18" font-weight="600">“Put logic in the database only when it must live next to the data: keep procedures explicit and triggers tiny.”</text>
+</svg>

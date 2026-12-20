@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1777" width="1600" height="1777" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1627" width="1600" height="1627" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
 <style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.h{font-weight:700;font-size:14px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.pu{fill:#7c5cbf}.or{fill:#b8741f}.tl{fill:#1f8a8a}.pk{fill:#b5487a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
 <defs>
 <marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
@@ -13,7 +13,7 @@
 <marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
 <linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#3b65c4"/><stop offset=".5" stop-color="#b5487a"/><stop offset="1" stop-color="#475569"/></linearGradient>
 </defs>
-<rect width="1600" height="1777" fill="#f6f7fb"/>
+<rect width="1600" height="1627" fill="#f6f7fb"/>
 
 <!-- ============ HEADER ============ -->
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
@@ -195,45 +195,47 @@
 </g>
 </g>
 <g transform="translate(0,-60)">
-<rect x="30" y="1287" width="1540" height="260" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="30" y="1287" width="1150" height="260" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
 <rect x="50" y="1273" width="273" height="30" rx="6" fill="#475569"/><text x="186" y="1294" class="c w">⚖️ WRITE PATTERN TRADE-OFFS</text>
-<rect x="50" y="1317" width="1500" height="40" rx="8" fill="#475569"/>
-<text x="64" y="1342.5" class="w" font-size="14">Pattern</text>
-<text x="324" y="1342.5" class="w" font-size="14">Write latency</text>
-<text x="684" y="1342.5" class="w" font-size="14">Read-after-write freshness</text>
-<text x="954" y="1342.5" class="w" font-size="14">Data loss risk</text>
-<text x="1234" y="1342.5" class="w" font-size="14">Primary complexity</text>
-<rect x="50" y="1357" width="1500" height="42" fill="#fff" stroke="#e2e8f0"/><rect x="60" y="1365" width="240" height="26" rx="13" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.4"/><text x="180" y="1382.5" class="c b" fill="#3b65c4" font-size="13.5">Write-through</text>
-<text x="324" y="1383" class="t" font-size="13.5">Higher (sync two-way, lower with async DB)</text>
-<text x="684" y="1383" class="t" font-size="13.5">High (if coordinated)</text>
-<text x="954" y="1383" class="t" font-size="13.5">Low (moderate with async DB)</text>
-<text x="1234" y="1383" class="t" font-size="13.5">Partial write recovery, rollbacks</text>
-<rect x="50" y="1399" width="1500" height="42" fill="#f8fafc" stroke="#e2e8f0"/><rect x="60" y="1407" width="240" height="26" rx="13" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.4"/><text x="180" y="1424.5" class="c b" fill="#b8741f" font-size="13.5">Write-back</text>
-<text x="324" y="1425" class="t" font-size="13.5">Lowest (async)</text>
-<text x="684" y="1425" class="t" font-size="13.5">High on same cache</text>
-<text x="954" y="1425" class="t" font-size="13.5">Higher before flush</text>
-<text x="1234" y="1425" class="t" font-size="13.5">Crash recovery, backpressure</text>
-<rect x="50" y="1441" width="1500" height="42" fill="#fff" stroke="#e2e8f0"/><rect x="60" y="1449" width="240" height="26" rx="13" fill="#eef7f1" stroke="#2f855a" stroke-width="1.4"/><text x="180" y="1466.5" class="c b" fill="#2f855a" font-size="13.5">Write-around</text>
-<text x="324" y="1467" class="t" font-size="13.5">DB-bound</text>
-<text x="684" y="1467" class="t" font-size="13.5">Low unless invalidated</text>
-<text x="954" y="1467" class="t" font-size="13.5">Low (DB is source)</text>
-<text x="1234" y="1467" class="t" font-size="13.5">Stale key eviction</text>
-<rect x="50" y="1483" width="1500" height="42" fill="#f8fafc" stroke="#e2e8f0"/><rect x="60" y="1491" width="240" height="26" rx="13" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.4"/><text x="180" y="1508.5" class="c b" fill="#7c5cbf" font-size="13.5">Write-invalidate</text>
-<text x="324" y="1509" class="t" font-size="13.5">DB-bound + delete</text>
-<text x="684" y="1509" class="t" font-size="13.5">Reloads on next read</text>
-<text x="954" y="1509" class="t" font-size="13.5">Low (DB is source)</text>
-<text x="1234" y="1509" class="t" font-size="13.5">Delete races, failed evictions</text>
-<rect x="30" y="1587" width="1540" height="110" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
-<rect x="50" y="1573" width="147" height="30" rx="6" fill="#475569"/><text x="123" y="1594" class="c w">🧭 QUICK PICK</text>
-<rect x="50" y="1617" width="360" height="58" rx="10" fill="#eef3fc"/><rect x="50" y="1617" width="6" height="58" rx="3" fill="#3b65c4"/>
-<text x="70" y="1640" class="dk" font-size="14">🔄 Read-after-write, moderate writes</text><text x="70" y="1663" class="b" fill="#3b65c4" font-size="14.5">→ Write-through</text>
-<rect x="430" y="1617" width="360" height="58" rx="10" fill="#fdf4e8"/><rect x="430" y="1617" width="6" height="58" rx="3" fill="#b8741f"/>
-<text x="450" y="1640" class="dk" font-size="14">📈 Counters, telemetry, brief loss OK</text><text x="450" y="1663" class="b" fill="#b8741f" font-size="14.5">→ Write-back</text>
-<rect x="810" y="1617" width="360" height="58" rx="10" fill="#eef7f1"/><rect x="810" y="1617" width="6" height="58" rx="3" fill="#2f855a"/>
-<text x="830" y="1640" class="dk" font-size="14">📜 Logs, audit trails, cold blobs</text><text x="830" y="1663" class="b" fill="#2f855a" font-size="14.5">→ Write-around</text>
-<rect x="1190" y="1617" width="360" height="58" rx="10" fill="#f4f0fb"/><rect x="1190" y="1617" width="6" height="58" rx="3" fill="#7c5cbf"/>
-<text x="1210" y="1640" class="dk" font-size="14">🧩 Most cache-aside systems</text><text x="1210" y="1663" class="b" fill="#7c5cbf" font-size="14.5">→ Write-invalidate</text>
-<text x="50" y="1741" class="g" font-size="13">✳️ Key names, step numbering and latency bar lengths are illustrative.</text>
-<text x="800" y="1793" class="c g" font-size="17" font-style="italic">“Pick the write path by what you can least afford to lose: latency, freshness, or data.”</text>
+<rect x="50" y="1317" width="1110" height="40" rx="8" fill="#475569"/>
+<text x="64" y="1342.5" class="w" font-size="13">Pattern</text>
+<text x="224" y="1342.5" class="w" font-size="13">Write latency</text>
+<text x="500" y="1342.5" class="w" font-size="13">Read-after-write freshness</text>
+<text x="706" y="1342.5" class="w" font-size="13">Data loss risk</text>
+<text x="890" y="1342.5" class="w" font-size="13">Primary complexity</text>
+<rect x="50" y="1357" width="1110" height="42" fill="#fff" stroke="#e2e8f0"/><rect x="60" y="1365" width="150" height="26" rx="13" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.4"/><text x="135" y="1382.5" class="c b" fill="#3b65c4" font-size="13">Write-through</text>
+<text x="224" y="1383" class="t" style="font-size:12px">Higher (sync two-way, lower with async DB)</text>
+<text x="500" y="1383" class="t" style="font-size:12px">High (if coordinated)</text>
+<text x="706" y="1383" class="t" style="font-size:12px">Low (moderate with async DB)</text>
+<text x="890" y="1383" class="t" style="font-size:12px">Partial write recovery, rollbacks</text>
+<rect x="50" y="1399" width="1110" height="42" fill="#f8fafc" stroke="#e2e8f0"/><rect x="60" y="1407" width="150" height="26" rx="13" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.4"/><text x="135" y="1424.5" class="c b" fill="#b8741f" font-size="13">Write-back</text>
+<text x="224" y="1425" class="t" style="font-size:12px">Lowest (async)</text>
+<text x="500" y="1425" class="t" style="font-size:12px">High on same cache</text>
+<text x="706" y="1425" class="t" style="font-size:12px">Higher before flush</text>
+<text x="890" y="1425" class="t" style="font-size:12px">Crash recovery, backpressure</text>
+<rect x="50" y="1441" width="1110" height="42" fill="#fff" stroke="#e2e8f0"/><rect x="60" y="1449" width="150" height="26" rx="13" fill="#eef7f1" stroke="#2f855a" stroke-width="1.4"/><text x="135" y="1466.5" class="c b" fill="#2f855a" font-size="13">Write-around</text>
+<text x="224" y="1467" class="t" style="font-size:12px">DB-bound</text>
+<text x="500" y="1467" class="t" style="font-size:12px">Low unless invalidated</text>
+<text x="706" y="1467" class="t" style="font-size:12px">Low (DB is source)</text>
+<text x="890" y="1467" class="t" style="font-size:12px">Stale key eviction</text>
+<rect x="50" y="1483" width="1110" height="42" fill="#f8fafc" stroke="#e2e8f0"/><rect x="60" y="1491" width="150" height="26" rx="13" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.4"/><text x="135" y="1508.5" class="c b" fill="#7c5cbf" font-size="13">Write-invalidate</text>
+<text x="224" y="1509" class="t" style="font-size:12px">DB-bound + delete</text>
+<text x="500" y="1509" class="t" style="font-size:12px">Reloads on next read</text>
+<text x="706" y="1509" class="t" style="font-size:12px">Low (DB is source)</text>
+<text x="890" y="1509" class="t" style="font-size:12px">Delete races, failed evictions</text>
+
+<rect x="1200" y="1287" width="370" height="260" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="1220" y="1273" width="147" height="30" rx="6" fill="#475569"/><text x="1293.5" y="1294" class="c w">🧭 QUICK PICK</text>
+<rect x="1220" y="1315" width="330" height="50" rx="10" fill="#eef3fc"/><rect x="1220" y="1315" width="6" height="50" rx="3" fill="#3b65c4"/>
+<text x="1238" y="1335" class="dk" font-size="13">🔄 Read-after-write, moderate writes</text><text x="1238" y="1355" class="b" fill="#3b65c4" font-size="13.5">→ Write-through</text>
+<rect x="1220" y="1373" width="330" height="50" rx="10" fill="#fdf4e8"/><rect x="1220" y="1373" width="6" height="50" rx="3" fill="#b8741f"/>
+<text x="1238" y="1393" class="dk" font-size="13">📈 Counters, telemetry, brief loss OK</text><text x="1238" y="1413" class="b" fill="#b8741f" font-size="13.5">→ Write-back</text>
+<rect x="1220" y="1431" width="330" height="50" rx="10" fill="#eef7f1"/><rect x="1220" y="1431" width="6" height="50" rx="3" fill="#2f855a"/>
+<text x="1238" y="1451" class="dk" font-size="13">📜 Logs, audit trails, cold blobs</text><text x="1238" y="1471" class="b" fill="#2f855a" font-size="13.5">→ Write-around</text>
+<rect x="1220" y="1489" width="330" height="50" rx="10" fill="#f4f0fb"/><rect x="1220" y="1489" width="6" height="50" rx="3" fill="#7c5cbf"/>
+<text x="1238" y="1509" class="dk" font-size="13">🧩 Most cache-aside systems</text><text x="1238" y="1529" class="b" fill="#7c5cbf" font-size="13.5">→ Write-invalidate</text>
+
+<text x="50" y="1591" class="g" font-size="13">✳️ Key names, step numbering and latency bar lengths are illustrative.</text>
+<text x="800" y="1643" class="c g" font-size="17" font-style="italic">“Pick the write path by what you can least afford to lose: latency, freshness, or data.”</text>
 </g>
 </svg>

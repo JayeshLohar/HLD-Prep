@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 940" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.d{fill:#475569}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+</defs>
+<rect width="1600" height="940" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔍 📈 Query Optimisation: <tspan class="bl">read the plan</tspan>, then fix it</text>
+<text x="30" y="94" class="g" font-size="15.5">EXPLAIN (and EXPLAIN ANALYZE on safe reads) shows how the planner intends to execute a query versus what actually happened at runtime.</text>
+
+<!-- ========== HOW THE PLANNER WORKS ========== -->
+<rect x="30" y="140" width="760" height="350" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="270" height="30" rx="6" fill="#3b65c4"/><text x="180" y="147" class="c w">🔁 HOW THE PLANNER WORKS</text>
+<text x="50" y="184" font-size="14.5">The planner <tspan class="b bl">guesses</tspan> from statistics; EXPLAIN shows the guess, ANALYZE shows <tspan class="b pu">reality</tspan>.</text>
+<g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".7" stroke-width="1.5"><rect x="50" y="204" width="128" height="84" rx="10"/><rect x="198" y="204" width="128" height="84" rx="10"/><rect x="346" y="204" width="128" height="84" rx="10"/></g>
+<g fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".7" stroke-width="1.5"><rect x="494" y="204" width="128" height="84" rx="10"/><rect x="642" y="204" width="128" height="84" rx="10"/></g>
+<g class="c" font-size="18"><text x="114" y="228">📝</text><text x="262" y="228">📊</text><text x="410" y="228">🧭</text><text x="558" y="228">⚙️</text><text x="706" y="228">⚖️</text></g>
+<g class="c b" font-size="12.5"><text x="114" y="248">Parse &amp; rewrite</text><text x="262" y="248">Estimate rows</text><text x="410" y="248">Pick the plan</text><text x="558" y="248">Execute</text><text x="706" y="248">Compare</text></g>
+<g class="c g" font-size="11"><text x="114" y="265">SQL → query tree</text><text x="262" y="265">from table</text><text x="262" y="279">statistics</text><text x="410" y="265">join order, access</text><text x="410" y="279">path, sort / hash</text><text x="558" y="265">run the operators</text><text x="706" y="265">estimated vs</text><text x="706" y="279">actual rows</text></g>
+<g stroke="#3b65c4" stroke-width="1.8" marker-end="url(#ab)"><path d="M179 246H195"/><path d="M327 246H343"/><path d="M475 246H491"/><path d="M623 246H639"/></g>
+<rect x="50" y="300" width="424" height="6" rx="3" fill="#3b65c4"/>
+<text x="50" y="324" font-size="12.5"><tspan class="b bl">🔍 EXPLAIN</tspan>: plan + estimates only, the query is <tspan class="b">not run</tspan></text>
+<rect x="50" y="338" width="720" height="6" rx="3" fill="#7c5cbf"/>
+<text x="50" y="362" font-size="12.5"><tspan class="b pu">🧪 EXPLAIN ANALYZE</tspan>: <tspan class="b">really runs</tspan> the query and adds actual rows, time and loops</text>
+<rect x="50" y="376" width="720" height="34" rx="8" fill="#fdf4e8"/>
+<text x="64" y="398" font-size="12.5">💡 Use ANALYZE on <tspan class="b or">safe reads</tspan>; add <tspan class="m b" font-size="11.5">BUFFERS</tspan> (PostgreSQL) to see how many pages each step touched.</text>
+<g font-size="13.5"><text x="50" y="444">⚙️ <tspan class="b">How it works:</tspan> parse and rewrite SQL → estimate row counts from statistics → pick join</text><text x="50" y="466">orders, access paths and sort / hash operators → execute and compare estimated vs actual rows.</text></g>
+
+<!-- ========== READING A PLAN ========== -->
+<rect x="810" y="140" width="760" height="350" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="330" height="30" rx="6" fill="#7c5cbf"/><text x="990" y="147" class="c w">🧾 READING A PLAN (POSTGRESQL)</text>
+<rect x="830" y="166" width="460" height="304" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="838" y="233" width="444" height="36" rx="4" fill="#c0504d" fill-opacity=".1"/>
+<rect x="838" y="270" width="444" height="17" rx="4" fill="#b8741f" fill-opacity=".14"/>
+<rect x="838" y="287" width="444" height="17" rx="4" fill="#c0504d" fill-opacity=".1"/>
+<rect x="838" y="338" width="444" height="17" rx="4" fill="#c0504d" fill-opacity=".1"/>
+<rect x="838" y="355" width="444" height="17" rx="4" fill="#2b8a87" fill-opacity=".14"/>
+<g class="m" font-size="11.5">
+<text x="846" y="188" class="b pu">EXPLAIN (ANALYZE, BUFFERS)</text>
+<text x="846" y="205" class="pu">SELECT * FROM orders</text>
+<text x="846" y="222" class="pu">WHERE customer_id = 42 ORDER BY created_at;</text>
+<text x="846" y="246">Sort  (cost=1834..1837 <tspan class="b rd">rows=12</tspan>)</text>
+<text x="846" y="263">      (actual time=48.1..48.3 <tspan class="b rd">rows=9840</tspan>)</text>
+<text x="846" y="282">  Sort Method: <tspan class="b or">external merge  Disk: 1520kB</tspan></text>
+<text x="846" y="299">  -&gt;  <tspan class="b rd">Seq Scan on orders</tspan>  (cost=0..1820 rows=12)</text>
+<text x="846" y="316">        (actual time=0.02..41.7 rows=9840)</text>
+<text x="846" y="333">        Filter: (customer_id = 42)</text>
+<text x="846" y="350">        <tspan class="b rd">Rows Removed by Filter: 90160</tspan></text>
+<text x="846" y="367">        <tspan class="b tl">Buffers: shared read=820</tspan></text>
+<text x="846" y="391" class="g">Planning Time: 0.2 ms</text>
+<text x="846" y="408" class="g">Execution Time: 48.9 ms</text>
+</g>
+<text x="846" y="440" class="g" font-size="11.5">🌳 Read inside-out: the most indented node runs first and feeds its parent.</text>
+<text x="846" y="458" class="g" font-size="11.5">Plan is illustrative.</text>
+<g fill="#c0504d"><circle cx="1272" cy="251" r="9"/><circle cx="1272" cy="297" r="9"/></g>
+<circle cx="1272" cy="277" r="9" fill="#b8741f"/><circle cx="1272" cy="363" r="9" fill="#2b8a87"/>
+<g class="c b" fill="#fff" font-size="11"><text x="1272" y="255">1</text><text x="1272" y="301">2</text><text x="1272" y="281">3</text><text x="1272" y="367">4</text></g>
+<g fill="#fbefee"><rect x="1304" y="166" width="250" height="68" rx="8"/><rect x="1304" y="242" width="250" height="68" rx="8"/></g>
+<rect x="1304" y="318" width="250" height="68" rx="8" fill="#fdf4e8"/><rect x="1304" y="394" width="250" height="76" rx="8" fill="#e8f5f4"/>
+<g class="b" font-size="12.5"><text x="1316" y="186" class="rd">1 · 📉 Estimate 12, actual 9,840</text><text x="1316" y="262" class="rd">2 · 🐢 Seq Scan, 90k rows thrown away</text><text x="1316" y="338" class="or">3 · 💾 Sort spilled to disk</text><text x="1316" y="414" class="tl">4 · 📚 820 pages read from disk</text></g>
+<g font-size="11.5"><text x="1316" y="205">Stats are stale or skewed: run</text><text x="1316" y="221">ANALYZE, then re-check the plan.</text>
+<text x="1316" y="281">No usable index on customer_id:</text><text x="1316" y="297">add one, or fix the predicate.</text>
+<text x="1316" y="357">Memory too small for the sort: an</text><text x="1316" y="373">index on the ORDER BY can skip it.</text>
+<text x="1316" y="433">High buffer reads = I/O cost.</text><text x="1316" y="449">A good index cuts pages touched</text><text x="1316" y="465">to a handful.</text></g>
+
+<!-- ========== WHAT TO SPOT FIRST ========== -->
+<rect x="30" y="540" width="500" height="300" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="526" width="240" height="30" rx="6" fill="#c0504d"/><text x="165" y="547" class="c w">🎯 WHAT TO SPOT FIRST</text>
+<g fill="#f8fafc" stroke="#e2e8f0"><rect x="50" y="568" width="460" height="56" rx="8"/><rect x="50" y="632" width="460" height="56" rx="8"/><rect x="50" y="696" width="460" height="56" rx="8"/><rect x="50" y="760" width="460" height="56" rx="8"/></g>
+<rect x="50" y="568" width="5" height="56" rx="2" fill="#c0504d"/><rect x="50" y="632" width="5" height="56" rx="2" fill="#c0504d"/><rect x="50" y="696" width="5" height="56" rx="2" fill="#b8741f"/><rect x="50" y="760" width="5" height="56" rx="2" fill="#2b8a87"/>
+<g font-size="22"><text x="66" y="604">📉</text><text x="66" y="668">🐢</text><text x="66" y="732">💾</text><text x="66" y="796">📚</text></g>
+<g class="b" font-size="13.5"><text x="100" y="591">Huge rows estimate mismatch</text><text x="100" y="655">Unexpected sequential scan on a big table</text><text x="100" y="719">Disk spills in sorts / hashes</text><text x="100" y="783">High buffer reads</text></g>
+<g class="g" font-size="12"><text x="100" y="611">estimated ≪ or ≫ actual → stale statistics, run ANALYZE</text><text x="100" y="675">index missing, unusable, or predicate not SARGable</text><text x="100" y="739">external merge / extra hash batches → memory or input size</text><text x="100" y="803">many pages touched → I/O cost; aim for fewer, cached reads</text></g>
+
+<!-- ========== SARGABILITY & INDEXES ========== -->
+<rect x="550" y="540" width="500" height="300" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="565" y="526" width="280" height="30" rx="6" fill="#2b8a87"/><text x="705" y="547" class="c w">🔎 SARGABILITY &amp; INDEXES</text>
+<text x="570" y="584" class="b" font-size="13">🧮 Keep the indexed column unwrapped</text>
+<rect x="566" y="592" width="468" height="26" rx="6" fill="#fbefee"/>
+<rect x="566" y="622" width="468" height="42" rx="6" fill="#eef7f1"/>
+<g class="m" font-size="11.5"><text x="578" y="609">❌ WHERE YEAR(created_at) = 2024</text><text x="578" y="639">✅ WHERE created_at &gt;= '2024-01-01'</text><text x="578" y="656">     AND created_at &lt;  '2025-01-01'</text></g>
+<g class="e" font-size="11.5"><text x="1022" y="609" class="rd">function hides the index</text><text x="1022" y="639" class="gr">range → index seek</text></g>
+<text x="570" y="690" class="b" font-size="13">🧱 Composite order: equality → range → sort</text>
+<g fill="#fff" stroke-width="1.2"><rect x="566" y="700" width="148" height="24" rx="12" stroke="#3b65c4"/><rect x="726" y="700" width="148" height="24" rx="12" stroke="#2b8a87"/><rect x="886" y="700" width="148" height="24" rx="12" stroke="#7c5cbf"/></g>
+<g class="c" font-size="11.5"><text x="640" y="716" class="bl">① = tenant_id</text><text x="800" y="716" class="tl">② created_at &gt; ?</text><text x="960" y="716" class="pu">③ ORDER BY created_at</text></g>
+<text x="570" y="746" class="m" font-size="11">→ CREATE INDEX ON orders (tenant_id, created_at);</text>
+<text x="570" y="774" class="b" font-size="13">📦 Covering / partial indexes, where they fit</text>
+<g class="m" font-size="11"><text x="570" y="794">INCLUDE (total)</text><text x="570" y="812">WHERE status = 'open'</text></g>
+<g class="g" font-size="11.5"><text x="760" y="794">← answer from the index alone</text><text x="760" y="812">← index only the hot rows</text></g>
+
+<!-- ========== PROS / CONS / WATCH-OUTS ========== -->
+<rect x="1070" y="540" width="500" height="300" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="1085" y="526" width="330" height="30" rx="6" fill="#475569"/><text x="1250" y="547" class="c w">⚖️ PROS · CONS · WATCH-OUTS</text>
+<rect x="1086" y="566" width="468" height="62" rx="10" fill="#eef7f1"/>
+<text x="1102" y="586" class="b gr" font-size="13.5">✅ Pros</text>
+<text x="1102" y="610" font-size="13">📏 Turns guesswork into measurable I/O and latency fixes</text>
+<rect x="1086" y="638" width="468" height="80" rx="10" fill="#fbefee"/>
+<text x="1102" y="658" class="b rd" font-size="13.5">❌ Cons</text>
+<g font-size="13"><text x="1102" y="680">🔀 Plans can flip with parameter sniffing, data skew,</text><text x="1102" y="699">or stale statistics</text></g>
+<rect x="1086" y="728" width="468" height="96" rx="10" fill="#fdf4e8"/>
+<text x="1102" y="748" class="b or" font-size="13.5">⚠️ Watch-outs</text>
+<g font-size="12.5"><text x="1102" y="768">🧪 EXPLAIN ANALYZE really executes mutations: check side</text><text x="1102" y="787">effects first (or wrap in BEGIN … ROLLBACK ✳️)</text><text x="1102" y="808">⚖️ Verify index gains against write amplification</text></g>
+
+<text x="800" y="900" class="c dk" font-size="18" font-weight="600">“Don't guess, EXPLAIN: compare the planner's estimates with what really happened, then fix the biggest gap first.”</text>
+</svg>

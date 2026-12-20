@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+</defs>
+<rect width="1600" height="980" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🗄️ Database per Service vs Shared Database: <tspan class="bl">who owns the data?</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">This is an organizational and coupling boundary as much as a storage choice: the database split usually mirrors the team split.</text>
+
+<!-- ========== DATABASE PER SERVICE ========== -->
+<rect x="30" y="140" width="760" height="480" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="270" height="30" rx="6" fill="#3b65c4"/><text x="180" y="147" class="c w">🏢 DATABASE PER SERVICE</text>
+<text x="46" y="180" font-size="13">Each service owns its <tspan class="b bl">private tables / schemas</tspan>; nobody else touches them directly.</text>
+<text x="46" y="198" class="g" font-size="11.5">Other services get the data through APIs, events or CDC, never through a SQL join.</text>
+<g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".5"><rect x="46" y="212" width="224" height="50" rx="8"/><rect x="298" y="212" width="224" height="50" rx="8"/><rect x="550" y="212" width="224" height="50" rx="8"/></g>
+<g class="b" font-size="12"><text x="58" y="232">① Own a private schema</text><text x="310" y="232">② Expose via API / events</text><text x="562" y="232">③ Others consume or copy</text></g>
+<g class="m bl" font-size="10.5"><text x="58" y="252">orders_db: orders, items</text><text x="310" y="252">GET /orders · OrderPlaced</text><text x="562" y="252">CDC → billing read model</text></g>
+<g stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ag)"><path d="M272 237H295"/><path d="M524 237H547"/></g>
+<text x="46" y="290" class="b" font-size="11.5">🧱 Each box owns its data</text>
+<g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="56" y="300" width="120" height="28" rx="6"/><rect x="216" y="300" width="120" height="28" rx="6"/><rect x="376" y="300" width="120" height="28" rx="6"/></g>
+<g class="c b" font-size="11.5"><text x="116" y="318">📦 Orders</text><text x="276" y="318">💳 Billing</text><text x="436" y="318">🚚 Shipping</text></g>
+<g stroke="#94a3b8" stroke-width="1.6" marker-end="url(#ag)"><path d="M178 320H213"/><path d="M338 320H373"/></g>
+<g class="c" font-size="11"><text x="196" y="310">📨</text><text x="356" y="310">📨</text></g>
+<g stroke="#3b65c4" stroke-width="1.4"><path d="M116 328V350M276 328V350M436 328V350"/></g>
+<g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6"><rect x="66" y="350" width="100" height="24" rx="12"/><rect x="226" y="350" width="100" height="24" rx="12"/><rect x="386" y="350" width="100" height="24" rx="12"/></g>
+<g class="c m bl" font-size="10"><text x="116" y="366">orders_db</text><text x="276" y="366">billing_db</text><text x="436" y="366">shipping_db</text></g>
+<text x="46" y="390" class="g" font-size="10.5">📨 data crosses boundaries only as API calls, events or CDC</text>
+<rect x="540" y="280" width="234" height="112" rx="10" fill="#fbefee"/>
+<text x="552" y="300" class="b rd" font-size="12">🚫 Not allowed</text>
+<g class="m" font-size="10"><text x="552" y="320">SELECT … FROM orders o</text><text x="552" y="335" class="rd b">JOIN billing.invoices i</text><text x="552" y="350">  ON i.order_id = o.id;</text></g>
+<text x="552" y="374" class="g" font-size="10.5">a cross-service join = hidden coupling</text>
+<rect x="46" y="404" width="728" height="50" rx="8" fill="#eef7f1"/><rect x="46" y="462" width="728" height="68" rx="8" fill="#fbefee"/><rect x="46" y="540" width="728" height="64" rx="8" fill="#fdf4e8"/>
+<g font-size="12">
+<text x="58" y="424"><tspan class="b gr">✅ Pros:</tspan> independent schemas, deploys and scaling; each team migrates on its own</text><text x="58" y="442">schedule, and a lock storm or runaway query stays inside one blast radius.</text>
+<text x="58" y="482"><tspan class="b rd">❌ Cons:</tspan> no cross-service ACID transactions or joins. Multi-step writes need sagas</text><text x="58" y="500">(with compensating actions) and the outbox pattern; reads are eventually consistent,</text><text x="58" y="518">and reference data (customers, products) gets duplicated across services.</text>
+<text x="58" y="560" class="b or">💡 Outbox: save the change and its event in one local transaction ✳️</text><text x="58" y="578" class="m" font-size="11">BEGIN; INSERT orders …; INSERT outbox (OrderPlaced); COMMIT;</text><text x="58" y="596">A relay or CDC publishes outbox rows at-least-once, so consumers must be idempotent.</text>
+</g>
+
+<!-- ========== SHARED DATABASE ========== -->
+<rect x="810" y="140" width="760" height="480" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="240" height="30" rx="6" fill="#b8741f"/><text x="945" y="147" class="c w">🤝 SHARED DATABASE</text>
+<text x="826" y="180" font-size="13">Multiple services <tspan class="b or">read and write the same database</tspan>.</text>
+<text x="826" y="198" class="g" font-size="11.5">Sometimes separate schemas, often the very same tables.</text>
+<g fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".5"><rect x="826" y="212" width="224" height="50" rx="8"/><rect x="1078" y="212" width="224" height="50" rx="8"/><rect x="1330" y="212" width="224" height="50" rx="8"/></g>
+<g class="b" font-size="12"><text x="838" y="232">① Shared tables (often)</text><text x="1090" y="232">② …or separate schemas</text><text x="1342" y="232">③ One server, one pool</text></g>
+<g class="m or" font-size="10.5"><text x="838" y="252">3 services → orders</text><text x="1090" y="252">orders.* · billing.*</text><text x="1342" y="252">same DSN everywhere</text></g>
+<text x="826" y="290" class="b" font-size="11.5">🕸️ Everyone touches everything</text>
+<g fill="#fff" stroke="#b8741f" stroke-opacity=".6"><rect x="836" y="300" width="120" height="28" rx="6"/><rect x="996" y="300" width="120" height="28" rx="6"/><rect x="1156" y="300" width="120" height="28" rx="6"/></g>
+<g class="c b" font-size="11.5"><text x="896" y="318">📦 Orders</text><text x="1056" y="318">💳 Billing</text><text x="1216" y="318">🚚 Shipping</text></g>
+<g stroke="#b8741f" stroke-width="1.4"><path d="M896 328L1010 350M1056 328V350M1216 328L1102 350"/></g>
+<rect x="880" y="350" width="352" height="24" rx="12" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6"/>
+<text x="1056" y="366" class="c m or b" font-size="10">🛢️ app_db: orders · invoices · shipments</text>
+<text x="826" y="390" class="g" font-size="10.5">⚠️ who may ALTER <tspan class="m">orders</tspan>? nobody is quite sure</text>
+<rect x="1320" y="280" width="234" height="112" rx="10" fill="#eef7f1"/>
+<text x="1332" y="300" class="b gr" font-size="12">✅ Easy today</text>
+<g class="m" font-size="10"><text x="1332" y="318">SELECT o.id, i.total</text><text x="1332" y="332">FROM orders o</text><text x="1332" y="346" class="gr b">JOIN invoices i</text><text x="1332" y="360">  ON i.order_id = o.id;</text></g>
+<text x="1332" y="380" class="g" font-size="10.5">one query, one ACID transaction</text>
+<rect x="826" y="404" width="728" height="50" rx="8" fill="#eef7f1"/><rect x="826" y="462" width="728" height="68" rx="8" fill="#fbefee"/><rect x="826" y="540" width="728" height="64" rx="8" fill="#fdf4e8"/>
+<g font-size="12">
+<text x="838" y="424"><tspan class="b gr">✅ Pros:</tspan> simple local ACID transactions, fast ad-hoc joins and reporting, and lower</text><text x="838" y="442">infra and ops overhead early on: one database to back up, monitor and tune.</text>
+<text x="838" y="482"><tspan class="b rd">❌ Cons:</tspan> tight schema coupling: renaming a column can break a service you don't own.</text><text x="838" y="500">Surprise contention: one team's migration or long query locks tables another team</text><text x="838" y="518">needs. Ownership is unclear, so nobody dares to clean up or drop anything.</text>
+<text x="838" y="560" class="b or">💡 Make the coupling explicit ✳️</text><text x="838" y="578">Give every table one owning service; others read through views or a replica,</text><text x="838" y="596">and the owner runs migrations as expand → migrate → contract.</text>
+</g>
+
+<!-- ========== WATCH-OUTS ========== -->
+<rect x="30" y="670" width="1540" height="226" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="656" width="200" height="30" rx="6" fill="#7c5cbf"/><text x="145" y="677" class="c w">🧭 WATCH-OUTS</text>
+<rect x="46" y="698" width="490" height="184" rx="10" fill="#eef7f1"/><rect x="555" y="698" width="490" height="184" rx="10" fill="#eef3fc"/><rect x="1064" y="698" width="490" height="184" rx="10" fill="#fbefee"/>
+<g class="b" font-size="14"><text x="58" y="722" class="gr">🏁 Start with clear table ownership</text><text x="567" y="722" class="bl">✂️ Split the database when…</text><text x="1076" y="722" class="rd">🛑 Stay shared (for now) when… ✳️</text></g>
+<!-- card 1 -->
+<text x="58" y="741" font-size="12">Even in a <tspan class="b">modular monolith</tspan>: one DB, one owner per table.</text>
+<rect x="58" y="752" width="112" height="24" rx="12" fill="#fff" stroke="#c0504d" stroke-opacity=".6"/><rect x="192" y="752" width="132" height="24" rx="12" fill="#2f855a"/><rect x="346" y="752" width="120" height="24" rx="12" fill="#fff" stroke="#3b65c4" stroke-opacity=".6"/>
+<g class="c m" font-size="10.5"><text x="114" y="768" class="rd">shared tables</text><text x="258" y="768" class="b" fill="#fff">schema per module</text><text x="406" y="768" class="bl">DB per service</text></g>
+<g stroke="#94a3b8" stroke-width="1.5" marker-end="url(#ag)"><path d="M172 764H189"/><path d="M326 764H343"/></g>
+<g class="c g" font-size="9.5"><text x="114" y="790">tightest coupling</text><text x="258" y="790" class="gr b">✅ start here</text><text x="406" y="790">split later</text></g>
+<g font-size="11"><text x="58" y="812">• one schema per module: <tspan class="m" font-size="10.5">orders.*</tspan>, <tspan class="m" font-size="10.5">billing.*</tspan></text><text x="58" y="830">• only the owner writes; others read via its API or a view</text><text x="58" y="848">• a CI / lint check flags SQL touching another module's tables ✳️</text><text x="58" y="866">• a later split becomes a move, not a rewrite</text></g>
+<!-- card 2 -->
+<g font-size="12"><text x="567" y="741"><tspan class="b">Team autonomy</tspan> or <tspan class="b">workload isolation</tspan> outweighs the cost of</text><text x="567" y="757">distributed data (sagas, outbox, eventual consistency).</text></g>
+<text x="567" y="782" class="b bl" font-size="11">Signals:</text>
+<g font-size="11"><text x="567" y="800">• teams queue behind each other's migrations and releases</text><text x="567" y="818">• one workload (reporting, batch, hot path) starves the others</text><text x="567" y="836">• a service needs its own scaling, engine or compliance boundary</text><text x="567" y="854">• its data is mostly self-contained, with few cross-service writes</text></g>
+<!-- card 3 -->
+<g font-size="12"><text x="1076" y="741">Splitting too early buys distributed-data pain</text><text x="1076" y="757">with no autonomy payoff.</text></g>
+<text x="1076" y="782" class="b rd" font-size="11">Signals:</text>
+<g font-size="11"><text x="1076" y="800">• most writes must change several "services" in one transaction</text><text x="1076" y="818">• one small team builds and ships everything together</text><text x="1076" y="836">• there is no event bus, outbox or CDC plumbing yet</text><text x="1076" y="854">• the service boundaries themselves are still moving</text></g>
+
+<text x="800" y="940" class="c dk" font-size="18" font-weight="600">“Own every table first; split the database only when autonomy or isolation is worth giving up joins and transactions.”</text>
+</svg>

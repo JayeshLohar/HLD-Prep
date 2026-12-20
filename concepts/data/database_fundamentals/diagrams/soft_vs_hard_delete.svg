@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+</defs>
+<rect width="1600" height="980" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#c0504d"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🗑️ Soft Delete vs Hard Delete: <tspan class="rd">recover, or reclaim</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">Deleting rows affects storage bloat, foreign keys, compliance, and auditability: choose per table, not per database.</text>
+
+<!-- ========== SOFT DELETE ========== -->
+<rect x="30" y="140" width="760" height="480" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="190" height="30" rx="6" fill="#3b65c4"/><text x="140" y="147" class="c w">♻️ SOFT DELETE</text>
+<text x="46" y="180" font-size="13">Mark the row as deleted instead of removing it, using <tspan class="m b bl" font-size="12">deleted_at</tspan> or <tspan class="m b bl" font-size="12">is_deleted</tspan>.</text>
+<text x="46" y="198" class="g" font-size="11.5"><tspan class="m" font-size="10.5">deleted_at</tspan> beats a boolean: it also records <tspan class="b">when</tspan>, which retention jobs need.</text>
+<g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".5"><rect x="46" y="212" width="224" height="50" rx="8"/><rect x="298" y="212" width="224" height="50" rx="8"/><rect x="550" y="212" width="224" height="50" rx="8"/></g>
+<g class="b" font-size="12"><text x="58" y="232">① Stamp, don't remove</text><text x="310" y="232">② Filter every read</text><text x="562" y="232">③ Archive later (optional)</text></g>
+<g class="m bl" font-size="10.5"><text x="58" y="252">SET deleted_at = now()</text><text x="310" y="252">WHERE deleted_at IS NULL</text><text x="562" y="252">INSERT INTO …_archive</text></g>
+<g stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ag)"><path d="M272 237H295"/><path d="M524 237H547"/></g>
+<text x="46" y="290" class="b" font-size="11.5">📋 users</text>
+<rect x="46" y="298" width="212" height="18" rx="3" fill="#e2e8f0" fill-opacity=".7"/>
+<rect x="46" y="335" width="212" height="16" rx="3" fill="#fbefee"/>
+<g class="m" font-size="11"><text x="54" y="311" class="b">id │ email      │ deleted_at</text><text x="54" y="330">1  │ ann@ex.com │ NULL</text><text x="54" y="346" class="g">2  │ bo@ex.com  │ <tspan class="b rd">2025-03-02</tspan></text><text x="54" y="362">3  │ cy@ex.com  │ NULL</text></g>
+<text x="266" y="347" class="rd b" font-size="10.5">👻 hidden from reads</text>
+<text x="46" y="384" class="g" font-size="11">row 2 is still on disk, so FKs from orders stay valid</text>
+<rect x="400" y="280" width="374" height="112" rx="10" fill="#eef3fc"/>
+<text x="412" y="300" class="b bl" font-size="12">🧷 Partial unique index (live rows only)</text>
+<g class="m" font-size="10.5"><text x="412" y="320">CREATE UNIQUE INDEX users_email_live</text><text x="412" y="336">ON users(email) WHERE deleted_at IS NULL;</text></g>
+<g font-size="11"><text x="412" y="358">A plain <tspan class="m" font-size="10.5">UNIQUE(email)</tspan> would stop bo@ex.com</text><text x="412" y="374">from ever signing up again ❌</text></g>
+<rect x="46" y="404" width="728" height="50" rx="8" fill="#eef7f1"/><rect x="46" y="462" width="728" height="68" rx="8" fill="#fbefee"/><rect x="46" y="540" width="728" height="64" rx="8" fill="#fdf4e8"/>
+<g font-size="12">
+<text x="58" y="424"><tspan class="b gr">✅ Pros:</tspan> easy undo / recovery (set <tspan class="m" font-size="11">deleted_at</tspan> back to NULL); preserves audit trails</text><text x="58" y="442">and foreign-key history: old orders still point to a real customer row.</text>
+<text x="58" y="482"><tspan class="b rd">❌ Cons:</tspan> every query, unique index and join must remember the filter: one missed</text><text x="58" y="500">WHERE leaks "deleted" data. Table and index bloat grow with dead-but-kept rows,</text><text x="58" y="518">and deleted PII still sits on disk: a GDPR / data-retention risk.</text>
+<text x="58" y="560" class="b or">💡 Make the filter impossible to forget ✳️</text><text x="58" y="578">Use a view like <tspan class="m" font-size="11">active_users</tspan>, an ORM default scope, or a Postgres row-level</text><text x="58" y="596">security policy, so only purge and audit jobs ever see deleted rows.</text>
+</g>
+
+<!-- ========== HARD DELETE ========== -->
+<rect x="810" y="140" width="760" height="480" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="190" height="30" rx="6" fill="#c0504d"/><text x="920" y="147" class="c w">🗑️ HARD DELETE</text>
+<text x="826" y="180" font-size="13">Physically remove the row, then let the engine <tspan class="b rd">reclaim the space</tspan>.</text>
+<text x="826" y="198" class="g" font-size="11.5">Gone from tables and indexes once vacuum / compaction runs (backups still hold it).</text>
+<g fill="#fbefee" stroke="#c0504d" stroke-opacity=".5"><rect x="826" y="212" width="224" height="50" rx="8"/><rect x="1078" y="212" width="224" height="50" rx="8"/><rect x="1330" y="212" width="224" height="50" rx="8"/></g>
+<g class="b" font-size="12"><text x="838" y="232">① Delete rows</text><text x="1090" y="232">② …or drop a partition</text><text x="1342" y="232">③ Reclaim space</text></g>
+<g class="m rd" font-size="10.5"><text x="838" y="252">DELETE … WHERE id = 2</text><text x="1090" y="252">DROP TABLE logs_2024_01</text><text x="1342" y="252">VACUUM / compaction</text></g>
+<g stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ag)"><path d="M1052 241H1075"/><path d="M1304 237H1327"/></g>
+<text x="1064" y="231" class="c g b" font-size="10">or</text>
+<text x="826" y="290" class="b" font-size="11.5">🧱 Heap page lifecycle (illustrative)</text>
+<g class="m" font-size="10.5"><text x="826" y="317">before</text><text x="826" y="347">DELETE</text><text x="826" y="377">VACUUM</text></g>
+<g fill="#e2e8f0"><rect x="900" y="302" width="52" height="22" rx="3"/><rect x="958" y="302" width="52" height="22" rx="3"/><rect x="1016" y="302" width="52" height="22" rx="3"/><rect x="1074" y="302" width="52" height="22" rx="3"/>
+<rect x="900" y="332" width="52" height="22" rx="3"/><rect x="1016" y="332" width="52" height="22" rx="3"/><rect x="1074" y="332" width="52" height="22" rx="3"/>
+<rect x="900" y="362" width="52" height="22" rx="3"/><rect x="1016" y="362" width="52" height="22" rx="3"/><rect x="1074" y="362" width="52" height="22" rx="3"/></g>
+<rect x="958" y="332" width="52" height="22" rx="3" fill="#fbefee" stroke="#c0504d" stroke-dasharray="3 2"/>
+<rect x="958" y="362" width="52" height="22" rx="3" fill="#eef7f1" stroke="#2f855a" stroke-dasharray="3 2"/>
+<g class="c m" font-size="10.5"><text x="926" y="317">r1</text><text x="984" y="317">r2</text><text x="1042" y="317">r3</text><text x="1100" y="317">r4</text>
+<text x="926" y="347">r1</text><text x="984" y="347" class="rd b">✗ r2</text><text x="1042" y="347">r3</text><text x="1100" y="347">r4</text>
+<text x="926" y="377">r1</text><text x="984" y="377" class="gr b">free</text><text x="1042" y="377">r3</text><text x="1100" y="377">r4</text></g>
+<g font-size="10.5" class="b"><text x="1136" y="347" class="rd">dead tuple</text><text x="1136" y="377" class="gr">reusable</text></g>
+<rect x="1270" y="280" width="284" height="112" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1282" y="300" class="b rd" font-size="12">🐢 Batch big deletes ✳️</text>
+<g class="m" font-size="10.5"><text x="1282" y="318">DELETE FROM events</text><text x="1282" y="333">WHERE id IN (SELECT id FROM events</text><text x="1282" y="348">  WHERE created_at &lt; :cutoff</text><text x="1282" y="363">  LIMIT 5000);  <tspan class="g">-- repeat</tspan></text></g>
+<text x="1282" y="382" class="g" font-size="10.5">short locks, steady replication lag</text>
+<rect x="826" y="404" width="728" height="50" rx="8" fill="#eef7f1"/><rect x="826" y="462" width="728" height="68" rx="8" fill="#fbefee"/><rect x="826" y="540" width="728" height="64" rx="8" fill="#fdf4e8"/>
+<g font-size="12">
+<text x="838" y="424"><tspan class="b gr">✅ Pros:</tspan> cleanest constraints (UNIQUE and FKs just work), smaller working sets</text><text x="838" y="442">and indexes, and simpler privacy / GDPR erasure: the data is actually gone.</text>
+<text x="838" y="482"><tspan class="b rd">❌ Cons:</tspan> irreversible without backups or point-in-time recovery. <tspan class="m" font-size="11">ON DELETE</tspan></text><text x="838" y="500"><tspan class="m" font-size="11">CASCADE</tspan> can fan out into thousands of child deletes, and one huge unbatched</text><text x="838" y="518">DELETE causes lock spikes, WAL / replication-lag bursts and vacuum debt.</text>
+<text x="838" y="560" class="b or">💡 Expire data by partition, not by row ✳️</text><text x="838" y="578">Time-partition tables like logs or events so retention is a metadata-only</text><text x="838" y="596"><tspan class="m" font-size="11">DROP</tspan> / <tspan class="m" font-size="11">DETACH PARTITION</tspan> instead of millions of row deletes.</text>
+</g>
+
+<!-- ========== PRACTICAL PATTERN ========== -->
+<rect x="30" y="670" width="1540" height="226" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="656" width="240" height="30" rx="6" fill="#2b8a87"/><text x="165" y="677" class="c w">🧭 PRACTICAL PATTERN</text>
+<rect x="46" y="698" width="490" height="184" rx="10" fill="#eef3fc"/><rect x="555" y="698" width="490" height="184" rx="10" fill="#fbefee"/><rect x="1064" y="698" width="490" height="184" rx="10" fill="#e8f5f4"/>
+<g class="b" font-size="14"><text x="58" y="722" class="bl">♻️ Soft delete + retention / archival</text><text x="567" y="722" class="rd">🗑️ Hard delete</text><text x="1076" y="722" class="tl">📜 Append-only audit / outbox log</text></g>
+<g font-size="12"><text x="58" y="741">For <tspan class="b">recoverable business entities</tspan></text><text x="567" y="741">For <tspan class="b">ephemeral or compliance-purged data</tspan></text><text x="1076" y="741">When <tspan class="b">history must outlive the entity</tspan></text></g>
+<g fill="#fff" stroke="#3b65c4" stroke-opacity=".5"><rect x="58" y="750" width="52" height="22" rx="11"/><rect x="116" y="750" width="58" height="22" rx="11"/><rect x="180" y="750" width="70" height="22" rx="11"/><rect x="256" y="750" width="70" height="22" rx="11"/></g>
+<g class="c m bl" font-size="10.5"><text x="84" y="765">users</text><text x="145" y="765">orders</text><text x="215" y="765">projects</text><text x="291" y="765">invoices</text></g>
+<g fill="#fff" stroke="#c0504d" stroke-opacity=".5"><rect x="567" y="750" width="70" height="22" rx="11"/><rect x="643" y="750" width="78" height="22" rx="11"/><rect x="727" y="750" width="96" height="22" rx="11"/><rect x="829" y="750" width="84" height="22" rx="11"/></g>
+<g class="c m rd" font-size="10.5"><text x="602" y="765">sessions</text><text x="682" y="765">OTP codes</text><text x="775" y="765">temp uploads</text><text x="871" y="765">cache rows</text></g>
+<g fill="#fff" stroke="#2b8a87" stroke-opacity=".5"><rect x="1076" y="750" width="82" height="22" rx="11"/><rect x="1164" y="750" width="64" height="22" rx="11"/><rect x="1234" y="750" width="64" height="22" rx="11"/><rect x="1304" y="750" width="84" height="22" rx="11"/></g>
+<g class="c m tl" font-size="10.5"><text x="1117" y="765">audit_log</text><text x="1196" y="765">outbox</text><text x="1266" y="765">ledger</text><text x="1346" y="765">CDC stream</text></g>
+<!-- card 1 timeline -->
+<g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="58" y="784" width="100" height="26" rx="6"/><rect x="180" y="784" width="100" height="26" rx="6"/><rect x="302" y="784" width="100" height="26" rx="6"/><rect x="424" y="784" width="100" height="26" rx="6"/></g>
+<g class="c b" font-size="11"><text x="108" y="801" class="gr">🟢 live</text><text x="230" y="801" class="bl">soft-deleted</text><text x="352" y="801" class="or">archived</text><text x="474" y="801" class="rd">purged</text></g>
+<g stroke="#94a3b8" stroke-width="1.5" marker-end="url(#ag)"><path d="M160 797H177"/><path d="M282 797H299"/><path d="M404 797H421"/></g>
+<g class="c g" font-size="10"><text x="108" y="826">visible</text><text x="230" y="826">restorable · grace period</text><text x="352" y="826">cold storage</text><text x="474" y="826">hard-deleted</text></g>
+<text x="58" y="852" font-size="11">A retention job archives rows after the grace window, then hard-deletes</text>
+<text x="58" y="868" font-size="11">them, so soft delete never means "keep forever".</text>
+<!-- card 2 -->
+<g font-size="11"><text x="567" y="798">⏱️ <tspan class="b">TTL / cron job:</tspan> <tspan class="m" font-size="10.5">DELETE … WHERE expires_at &lt; now()</tspan></text>
+<text x="567" y="820">📅 <tspan class="b">Time-partitioned:</tspan> <tspan class="m" font-size="10.5">DROP</tspan> whole old partitions on schedule</text>
+<text x="567" y="842">🧹 <tspan class="b">GDPR erasure:</tspan> delete or anonymise the PII, not just hide it,</text>
+<text x="567" y="858">including replicas, caches and search indexes.</text></g>
+<!-- card 3 -->
+<rect x="1076" y="780" width="466" height="58" rx="6" fill="#fff" stroke="#2b8a87" stroke-opacity=".4"/>
+<g class="m" font-size="10.5"><text x="1086" y="797">10:02 │ user 2 │ created</text><text x="1086" y="813">10:14 │ user 2 │ email_changed</text><text x="1086" y="829">11:30 │ user 2 │ <tspan class="b rd">deleted</tspan>  <tspan class="tl b">← row gone, history stays</tspan></text></g>
+<g font-size="11"><text x="1076" y="856">INSERT-only (no UPDATE / DELETE); outbox events also tell</text><text x="1076" y="872">downstream services the entity was removed.</text></g>
+
+<text x="800" y="940" class="c dk" font-size="18" font-weight="600">“Soft-delete what users may want back, hard-delete what you must forget, and log what history must remember.”</text>
+</svg>

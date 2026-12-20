@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#7c5cbf"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧰 Multi-tenancy, Evolution &amp; Partitioning: <tspan class="pu">schemas that age well</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">Real schemas rarely stay static once multiple customers, regions, and years of data pile up.</text>
+
+<!-- ========== MULTI-TENANCY ========== -->
+<rect x="30" y="140" width="1540" height="296" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="290" height="30" rx="6" fill="#7c5cbf"/><text x="190" y="147" class="c w">🏘️ MULTI-TENANCY MODELS</text>
+<text x="350" y="165" class="g" font-size="12.5">How tenants share (or don't share) infrastructure decides isolation, cost and blast radius.</text>
+<rect x="46" y="172" width="490" height="252" rx="10" fill="#eef3fc"/><rect x="555" y="172" width="490" height="252" rx="10" fill="#eef7f1"/><rect x="1064" y="172" width="490" height="252" rx="10" fill="#fdf4e8"/>
+<g class="b" font-size="14"><text x="58" y="196" class="bl">🏰 Silo</text><text x="567" y="196" class="gr">🏊 Pool</text><text x="1076" y="196" class="or">🌉 Bridge</text></g>
+<g font-size="12"><text x="58" y="214">Separate database per tenant</text><text x="567" y="214">Shared tables with <tspan class="m" font-size="11">tenant_id</tspan> + RLS / scoping</text><text x="1076" y="214">Middle ground for enterprise tiers</text></g>
+<!-- silo diagram -->
+<g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="58" y="228" width="140" height="22" rx="6"/><rect x="214" y="228" width="140" height="22" rx="6"/><rect x="370" y="228" width="140" height="22" rx="6"/></g>
+<g class="c b" font-size="11"><text x="128" y="243">🏢 Acme</text><text x="284" y="243">🏢 Globex</text><text x="440" y="243">🏢 Initech</text></g>
+<g stroke="#3b65c4" stroke-width="1.4"><path d="M128 250V272M284 250V272M440 250V272"/></g>
+<g fill="#dbe5f8" stroke="#3b65c4" stroke-opacity=".6"><rect x="78" y="272" width="100" height="22" rx="11"/><rect x="234" y="272" width="100" height="22" rx="11"/><rect x="390" y="272" width="100" height="22" rx="11"/></g>
+<g class="c m bl" font-size="10.5"><text x="128" y="287">acme_db</text><text x="284" y="287">globex_db</text><text x="440" y="287">initech_db</text></g>
+<text x="58" y="314" class="g" font-size="10.5">one DB (or cluster) per tenant: own backups, keys, region</text>
+<!-- pool diagram -->
+<rect x="567" y="227" width="200" height="16" rx="3" fill="#e2e8f0" fill-opacity=".8"/>
+<g fill="#e9e1f7"><rect x="567" y="247" width="200" height="16" rx="3"/><rect x="567" y="279" width="200" height="16" rx="3"/></g>
+<g class="m" font-size="10.5"><text x="574" y="239" class="b">tenant_id │ order_id</text><text x="574" y="259"><tspan class="b pu">acme</tspan>      │ 101</text><text x="574" y="275">globex    │ 101</text><text x="574" y="291"><tspan class="b pu">acme</tspan>      │ 102</text></g>
+<g class="m" font-size="9.5"><text x="786" y="239">CREATE POLICY tenant_rls</text><text x="786" y="253">  ON orders USING (</text><text x="786" y="267">  tenant_id = current_setting(</text><text x="786" y="281">    'app.tenant_id'));</text></g>
+<text x="567" y="314" class="g" font-size="10.5">one schema for all; every query is scoped to one tenant</text>
+<!-- bridge diagram -->
+<g fill="#fff" stroke="#b8741f" stroke-opacity=".6"><rect x="1076" y="228" width="40" height="22" rx="6"/><rect x="1122" y="228" width="40" height="22" rx="6"/><rect x="1168" y="228" width="40" height="22" rx="6"/><rect x="1330" y="228" width="190" height="22" rx="6"/></g>
+<g class="c b" font-size="10.5"><text x="1096" y="243">t1</text><text x="1142" y="243">t2</text><text x="1188" y="243">t3</text><text x="1425" y="243">🏢 Acme (enterprise)</text></g>
+<g stroke="#b8741f" stroke-width="1.4"><path d="M1096 250L1130 272M1142 250V272M1188 250L1154 272M1425 250V272"/></g>
+<g fill="#fae6cc" stroke="#b8741f" stroke-opacity=".6"><rect x="1082" y="272" width="120" height="22" rx="11"/><rect x="1365" y="272" width="120" height="22" rx="11"/></g>
+<g class="c m or" font-size="10.5"><text x="1142" y="287">pooled_db</text><text x="1425" y="287">acme_db</text></g>
+<path d="M1262 226V298" stroke="#b8741f" stroke-opacity=".4" stroke-dasharray="4 3"/>
+<text x="1076" y="314" class="g" font-size="10.5">free / SMB tiers pooled · enterprise gets its own DB or schema</text>
+<!-- metrics -->
+<g font-size="11" class="g"><text x="58" y="338">Isolation</text><text x="58" y="356">Cost per tenant</text><text x="58" y="374">Ops effort</text><text x="567" y="338">Isolation</text><text x="567" y="356">Cost per tenant</text><text x="567" y="374">Ops effort</text><text x="1076" y="338">Isolation</text><text x="1076" y="356">Cost per tenant</text><text x="1076" y="374">Ops effort</text></g>
+<g font-size="12" letter-spacing="2"><text x="170" y="338" class="bl">●●●●●</text><text x="170" y="356" class="rd">●●●●●</text><text x="170" y="374" class="rd">●●●●○</text>
+<text x="679" y="338" class="rd">●●○○○</text><text x="679" y="356" class="gr">●○○○○</text><text x="679" y="374" class="gr">●○○○○</text>
+<text x="1188" y="338" class="or">●●●●○</text><text x="1188" y="356" class="or">●●●○○</text><text x="1188" y="374" class="or">●●●○○</text></g>
+<g font-size="11"><text x="58" y="398">✅ strongest isolation; per-tenant restore and data residency</text><text x="58" y="414">❌ highest cost: N databases to migrate, monitor and pay for</text>
+<text x="567" y="398">✅ cheapest and simplest to run at scale</text><text x="567" y="414">⚠️ <tspan class="b">noisy neighbors</tspan>: rate-limit and monitor per <tspan class="m" font-size="10.5">tenant_id</tspan></text>
+<text x="1076" y="398">✅ isolation only where contracts demand it</text><text x="1076" y="414">❌ two routing and migration paths to maintain</text></g>
+
+<!-- ========== SCHEMA EVOLUTION ========== -->
+<rect x="30" y="486" width="760" height="420" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="472" width="400" height="30" rx="6" fill="#2f855a"/><text x="245" y="493" class="c w">🔄 SCHEMA EVOLUTION: EXPAND → CONTRACT</text>
+<text x="46" y="526" font-size="13">Change live schemas in backward-compatible steps: <tspan class="b gr">old and new code work at every point</tspan>.</text>
+<path d="M74 571V791" stroke="#cbd5e1" stroke-width="2"/>
+<g fill="#f8fafc" stroke="#e2e8f0"><rect x="46" y="540" width="728" height="62" rx="8"/><rect x="46" y="610" width="728" height="62" rx="8"/><rect x="46" y="680" width="728" height="62" rx="8"/><rect x="46" y="750" width="728" height="62" rx="8"/></g>
+<circle cx="74" cy="571" r="14" fill="#3b65c4"/><circle cx="74" cy="641" r="14" fill="#b8741f"/><circle cx="74" cy="711" r="14" fill="#b8741f"/><circle cx="74" cy="781" r="14" fill="#c0504d"/>
+<g class="c b" fill="#fff" font-size="13"><text x="74" y="576">1</text><text x="74" y="646">2</text><text x="74" y="716">3</text><text x="74" y="786">4</text></g>
+<rect x="664" y="550" width="98" height="20" rx="10" fill="#3b65c4"/><rect x="664" y="620" width="98" height="20" rx="10" fill="#b8741f"/><rect x="664" y="690" width="98" height="20" rx="10" fill="#b8741f"/><rect x="664" y="760" width="98" height="20" rx="10" fill="#c0504d"/>
+<g class="c b" fill="#fff" font-size="10" letter-spacing=".6"><text x="713" y="564">EXPAND</text><text x="713" y="634">MIGRATE</text><text x="713" y="704">MIGRATE</text><text x="713" y="774">CONTRACT</text></g>
+<g class="b" font-size="12.5"><text x="100" y="562">Add nullable / defaulted columns</text><text x="100" y="632">Backfill in batches</text><text x="100" y="702">Dual-write / dual-read if renaming</text><text x="100" y="772">Drop old columns only after consumers move</text></g>
+<g font-size="11.5" class="g"><text x="100" y="579">Cheap and non-blocking on modern engines; old code simply ignores it.</text><text x="100" y="649">Small chunks with pauses: no long locks, no replication-lag spikes.</text><text x="100" y="719">Write both columns; read the new one, falling back to the old.</text><text x="100" y="789">Every service, BI report, ETL job and CDC consumer is on the new column.</text></g>
+<g class="m" font-size="10.5"><text x="100" y="595">ALTER TABLE users ADD COLUMN full_name TEXT;</text><text x="100" y="665">UPDATE users SET full_name = name WHERE id BETWEEN :a AND :b;</text><text x="100" y="735">write: name + full_name · read: COALESCE(full_name, name)</text><text x="100" y="805">ALTER TABLE users DROP COLUMN name;</text></g>
+<rect x="46" y="824" width="728" height="66" rx="8" fill="#fdf4e8"/>
+<g font-size="12"><text x="58" y="844" class="b or">⚠️ Never all in one deploy</text><text x="58" y="862">A rename, type change or new NOT NULL in a single migration breaks the old code still</text><text x="58" y="879">running during a rolling deploy. Ship each step separately, each one safe to roll back. ✳️</text></g>
+
+<!-- ========== PARTITIONING & INDEXING ========== -->
+<rect x="810" y="486" width="760" height="420" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="472" width="380" height="30" rx="6" fill="#2b8a87"/><text x="1015" y="493" class="c w">🧱 PARTITIONING &amp; INDEXING HYGIENE</text>
+<text x="826" y="526" font-size="13">Keep big append / time tables <tspan class="b tl">cheap to scan, prune and expire</tspan> as data piles up.</text>
+<g class="b" font-size="12.5"><text x="826" y="552">📅 Range by time → cheap retention</text><text x="1200" y="552">🏢 By tenant key → pruned scans</text></g>
+<rect x="826" y="566" width="80" height="34" rx="4" fill="#fbefee" stroke="#c0504d" stroke-dasharray="3 2"/>
+<g fill="#e8f5f4" stroke="#2b8a87" stroke-opacity=".6"><rect x="912" y="566" width="80" height="34" rx="4"/><rect x="998" y="566" width="80" height="34" rx="4"/><rect x="1084" y="566" width="80" height="34" rx="4"/></g>
+<g class="c m" font-size="10"><text x="866" y="587" class="rd">2025-01</text><text x="952" y="587">2025-02</text><text x="1038" y="587">2025-03</text><text x="1124" y="587" class="b tl">2025-04</text></g>
+<g class="c b" font-size="10"><text x="866" y="616" class="rd">✂️ DROP</text><text x="1124" y="616" class="tl">← new rows</text></g>
+<g font-size="11"><text x="826" y="638">Retention = drop the oldest partition,</text><text x="826" y="654">not a <tspan class="m" font-size="10.5">DELETE</tspan> of millions of rows.</text></g>
+<rect x="1200" y="566" width="112" height="34" rx="4" fill="#2b8a87"/>
+<g fill="#f1f5f9" stroke="#cbd5e1"><rect x="1321" y="566" width="112" height="34" rx="4"/><rect x="1442" y="566" width="112" height="34" rx="4"/></g>
+<g class="c m" font-size="10.5"><text x="1256" y="587" class="b" fill="#fff">p_acme</text><text x="1377" y="587" class="g">p_globex</text><text x="1498" y="587" class="g">p_other</text></g>
+<g class="c" font-size="10"><text x="1256" y="616" class="b tl">✅ scanned</text><text x="1377" y="616" class="g">skipped</text><text x="1498" y="616" class="g">skipped</text></g>
+<g font-size="11"><text x="1200" y="638" class="m" font-size="10.5">WHERE tenant_id = 'acme'</text><text x="1200" y="654">touches one partition only.</text></g>
+<text x="826" y="688" class="b" font-size="12.5">🔍 Pair <tspan class="m" font-size="11.5">tenant_id</tspan> with composite indexes</text>
+<rect x="826" y="698" width="728" height="40" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<g class="m" font-size="10.5"><text x="838" y="714">CREATE INDEX orders_tenant_created</text><text x="838" y="730">  ON orders (<tspan class="b tl">tenant_id</tspan>, created_at DESC);</text></g>
+<rect x="826" y="746" width="358" height="54" rx="8" fill="#eef7f1"/><rect x="1196" y="746" width="358" height="54" rx="8" fill="#fbefee"/>
+<g class="m" font-size="10"><text x="838" y="766">WHERE tenant_id = ? AND created_at &gt; ?</text><text x="1208" y="766">INDEX (created_at) only</text></g>
+<g font-size="11"><text x="838" y="788">✅ seeks straight to one tenant's slice</text><text x="1208" y="788">❌ reads every tenant's rows, then filters</text></g>
+<rect x="826" y="810" width="728" height="80" rx="8" fill="#fdf4e8"/>
+<g font-size="11.5"><text x="838" y="830" class="b or">⚠️ Hygiene checklist ✳️</text><text x="838" y="848">• filter on the partition key in queries (Postgres also needs it in PK / unique keys), or nothing prunes</text><text x="838" y="865">• pre-create future partitions on a schedule; avoid thousands of tiny ones</text><text x="838" y="882">• keep <tspan class="m" font-size="10.5">tenant_id</tspan> first in composite indexes, unique keys and FKs</text></g>
+
+<text x="800" y="955" class="c dk" font-size="18" font-weight="600">“Pick the tenancy model per tier, evolve schemas in reversible steps, and partition so old data is a DROP, not a DELETE.”</text>
+</svg>

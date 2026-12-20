@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1278" width="1600" height="1278" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.h{font-weight:700;font-size:14px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.pu{fill:#7c5cbf}.or{fill:#b8741f}.tl{fill:#1f8a8a}.pk{fill:#b5487a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
+<defs>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="a-pu" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<marker id="a-tl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f8a8a"/></marker>
+<marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+<marker id="a-pk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5487a"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#3b65c4"/><stop offset=".5" stop-color="#b5487a"/><stop offset="1" stop-color="#475569"/></linearGradient>
+</defs>
+<rect width="1600" height="1278" fill="#f6f7fb"/>
+
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🪟 💾 <tspan class="bl">Views</tspan> vs <tspan class="pu">Materialized Views</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">A view is a saved query definition; a materialized view stores a precomputed snapshot of that query on disk</text>
+<text x="30" y="124" class="sl" font-size="14">🪟 VIEW = compute at read time  ·  💾 MATERIALIZED VIEW = compute at refresh time  ·  🏛️ Semantic layer = thin views + materialized rollups + tested ELT</text>
+
+<!-- ============ S1 ============ -->
+<rect x="30" y="170" width="1540" height="356" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="156" width="320" height="30" rx="6" fill="#475569"/><text x="210" y="177" class="c w">⚖️ COMPUTE AT READ vs AT REFRESH</text>
+<g transform="translate(50,192)">
+<rect width="742" height="320" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H732A10 10 0 0 1 742 10V40H0Z" fill="#eef3fc"/>
+<rect width="742" height="320" rx="10" fill="none" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🪟 Standard view <tspan class="m g" style="font-size:12.5px">(VIEW)</tspan></text>
+<rect x="614" y="9" width="112" height="22" rx="11" fill="#fff" stroke="#3b65c4"/><text x="670" y="24.5" class="tag" fill="#3b65c4">SAVED QUERY</text>
+<text x="16" y="62" class="t">A saved query definition, rewritten into your SQL each time someone queries it.</text>
+<rect x="16" y="72" width="710" height="134" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<line x1="440" y1="82" x2="440" y2="196" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="454" y="92" class="b bl" font-size="11">⚙️ HOW IT WORKS</text>
+<rect x="28" y="84" width="180" height="24" rx="5" fill="#fff" stroke="#475569"/><text x="118" y="100" class="c m dk" font-size="10">SELECT * FROM v_sales</text>
+<line x1="210" y1="96" x2="246" y2="96" stroke="#3b65c4" stroke-width="1.5" marker-end="url(#a-bl)"/>
+<rect x="250" y="84" width="178" height="24" rx="5" fill="#eef3fc" stroke="#3b65c4" stroke-dasharray="4 3"/><text x="339" y="100" class="c b bl" font-size="10.5">📜 definition only</text>
+<line x1="339" y1="110" x2="339" y2="128" stroke="#3b65c4" stroke-width="1.5" marker-end="url(#a-bl)"/>
+<rect x="28" y="130" width="400" height="24" rx="5" fill="#fff" stroke="#3b65c4" stroke-width="1.3"/><text x="38" y="146" class="m dk" font-size="10">SELECT … FROM orders o JOIN customers c …</text>
+<text x="420" y="146" class="e g" font-size="9.5">inlined</text>
+<g stroke="#3b65c4" stroke-width="1.5"><line x1="83" y1="156" x2="83" y2="174" marker-end="url(#a-bl)"/><line x1="220" y1="156" x2="220" y2="174" marker-end="url(#a-bl)"/></g>
+<rect x="28" y="176" width="110" height="24" rx="5" fill="#fff" stroke="#475569"/><text x="83" y="192" class="c b dk" font-size="10.5">🗄️ orders</text>
+<rect x="160" y="176" width="120" height="24" rx="5" fill="#fff" stroke="#475569"/><text x="220" y="192" class="c b dk" font-size="10.5">🗄️ customers</text>
+<text x="428" y="186" class="e b gr" font-size="10">✅ fresh</text><text x="428" y="199" class="e g" font-size="9.5">0-byte copy</text>
+<rect x="454" y="100" width="260" height="30" rx="6" fill="#fff" stroke="#3b65c4" stroke-width="1.3"/><circle cx="469" cy="115" r="8" fill="#3b65c4"/><text x="469" y="119" class="c b" fill="#fff" font-size="10">1</text><text x="484" y="113" class="dk" font-size="11">Rewrite / inline the underlying SQL</text><text x="484" y="126" class="dk" font-size="11">at query time</text>
+<rect x="454" y="134" width="260" height="30" rx="6" fill="#fff" stroke="#3b65c4" stroke-width="1.3"/><circle cx="469" cy="149" r="8" fill="#3b65c4"/><text x="469" y="153" class="c b" fill="#fff" font-size="10">2</text><text x="484" y="153" class="dk" font-size="11">Read fresh base data</text>
+<rect x="454" y="168" width="260" height="30" rx="6" fill="#fff" stroke="#3b65c4" stroke-width="1.3"/><circle cx="469" cy="183" r="8" fill="#3b65c4"/><text x="469" y="187" class="c b" fill="#fff" font-size="10">3</text><text x="484" y="187" class="dk" font-size="11">No extra storage copy</text>
+<rect x="16" y="216" width="104" height="22" rx="11" fill="#eef7f1"/><text x="68" y="231.5" class="c b gr" font-size="11.5">✅ Pros</text>
+<text x="132" y="231" class="t" style="font-size:12.5px">Always up to date; zero refresh lag; good for access control or simplifying joins.</text>
+<rect x="16" y="246" width="104" height="22" rx="11" fill="#fdf0f0"/><text x="68" y="261.5" class="c b rd" font-size="11.5">❌ Cons</text>
+<text x="132" y="261" class="t" style="font-size:12.5px">Repeats compute on every query; nested views can hide expensive plans.</text>
+<rect x="16" y="276" width="104" height="22" rx="11" fill="#fdf4e8"/><text x="68" y="291.5" class="c b or" font-size="11.5">⚠️ Watch-outs</text>
+<text x="132" y="291" class="t" style="font-size:12.5px">Check <tspan class="m">EXPLAIN</tspan>: views do not automatically cache results.</text>
+</g>
+<g transform="translate(808,192)">
+<rect width="742" height="320" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H732A10 10 0 0 1 742 10V40H0Z" fill="#f4f0fb"/>
+<rect width="742" height="320" rx="10" fill="none" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">💾 Materialized view <tspan class="m g" style="font-size:12.5px">(MATERIALIZED VIEW)</tspan></text>
+<rect x="586" y="9" width="140" height="22" rx="11" fill="#fff" stroke="#7c5cbf"/><text x="656" y="24.5" class="tag" fill="#7c5cbf">STORED SNAPSHOT</text>
+<text x="16" y="62" class="t">A precomputed snapshot of the query, persisted on disk and refreshed over time.</text>
+<rect x="16" y="72" width="710" height="134" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<line x1="440" y1="82" x2="440" y2="196" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="454" y="92" class="b pu" font-size="11">⚙️ HOW IT WORKS</text>
+<rect x="28" y="84" width="90" height="24" rx="5" fill="#fff" stroke="#475569"/><text x="73" y="100" class="c b dk" font-size="10.5">🗄️ orders</text>
+<line x1="120" y1="96" x2="150" y2="96" stroke="#7c5cbf" stroke-width="1.5" marker-end="url(#a-pu)"/>
+<rect x="154" y="84" width="96" height="24" rx="5" fill="#f4f0fb" stroke="#7c5cbf"/><text x="202" y="100" class="c b pu" font-size="10.5">⚙️ compute</text>
+<line x1="252" y1="96" x2="282" y2="96" stroke="#7c5cbf" stroke-width="1.5" marker-end="url(#a-pu)"/>
+<rect x="286" y="84" width="142" height="64" rx="6" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"/>
+<text x="357" y="100" class="c m b pu" font-size="10">mv_daily_sales</text>
+<g fill="#7c5cbf" fill-opacity=".55"><rect x="298" y="108" width="118" height="9" rx="2"/><rect x="298" y="120" width="118" height="9" rx="2"/><rect x="298" y="132" width="80" height="9" rx="2"/></g>
+<rect x="28" y="124" width="222" height="24" rx="5" fill="#fff" stroke="#2f855a"/><text x="139" y="140" class="c m dk" font-size="10">⚡ SELECT * FROM mv_…</text>
+<line x1="252" y1="136" x2="282" y2="136" stroke="#2f855a" stroke-width="1.5" marker-end="url(#a-gr)"/>
+<text x="28" y="168" class="g" font-size="10">🔁 refresh: full · incremental · background</text>
+<line x1="28" y1="180" x2="428" y2="180" stroke="#cbd5e1" stroke-width="2"/>
+<g stroke="#b8741f" stroke-width="3" stroke-opacity=".5"><line x1="66" y1="180" x2="222" y2="180"/><line x1="234" y1="180" x2="390" y2="180"/></g>
+<g fill="#7c5cbf"><circle cx="60" cy="180" r="4.5"/><circle cx="228" cy="180" r="4.5"/><circle cx="396" cy="180" r="4.5"/></g>
+<g class="c b or" font-size="9.5"><text x="144" y="196">⏳ stale window</text><text x="312" y="196">⏳ stale window</text></g>
+<rect x="454" y="100" width="260" height="30" rx="6" fill="#fff" stroke="#7c5cbf" stroke-width="1.3"/><circle cx="469" cy="115" r="8" fill="#7c5cbf"/><text x="469" y="119" class="c b" fill="#fff" font-size="10">1</text><text x="484" y="119" class="dk" font-size="11">Compute and persist results upfront</text>
+<rect x="454" y="134" width="260" height="30" rx="6" fill="#fff" stroke="#7c5cbf" stroke-width="1.3"/><circle cx="469" cy="149" r="8" fill="#7c5cbf"/><text x="469" y="153" class="c b" fill="#fff" font-size="10">2</text><text x="484" y="153" class="dk" font-size="11">Serve fast reads from stored blocks</text>
+<rect x="454" y="168" width="260" height="30" rx="6" fill="#fff" stroke="#7c5cbf" stroke-width="1.3"/><circle cx="469" cy="183" r="8" fill="#7c5cbf"/><text x="469" y="187" class="c b" fill="#fff" font-size="10">3</text><text x="484" y="181" class="dk" font-size="11">Refresh: full, incremental,</text><text x="484" y="194" class="dk" font-size="11">or background</text>
+<rect x="16" y="216" width="104" height="22" rx="11" fill="#eef7f1"/><text x="68" y="231.5" class="c b gr" font-size="11.5">✅ Pros</text>
+<text x="132" y="231" class="t" style="font-size:12.5px">Predictable, low-latency reads for heavy aggregations or joins.</text>
+<rect x="16" y="246" width="104" height="22" rx="11" fill="#fdf0f0"/><text x="68" y="261.5" class="c b rd" font-size="11.5">❌ Cons</text>
+<text x="132" y="261" class="t" style="font-size:12.5px">Stale between refreshes; extra storage and refresh-job maintenance.</text>
+<rect x="16" y="276" width="104" height="22" rx="11" fill="#fdf4e8"/><text x="68" y="291.5" class="c b or" font-size="11.5">⚠️ Watch-outs</text>
+<text x="132" y="291" class="t" style="font-size:12.5px">Verify refresh semantics (locking, concurrency, incremental support) before using</text>
+<text x="132" y="307" class="t" style="font-size:12.5px">it for near-real-time dashboards.</text>
+</g>
+
+<!-- ============ S2 TABLE (left) ============ -->
+<rect x="30" y="556" width="755" height="482" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="542" width="230" height="30" rx="6" fill="#475569"/><text x="165" y="563" class="c w">📊 SIDE-BY-SIDE</text>
+<rect x="50" y="578" width="715" height="36" rx="6" fill="#f1f5f9"/>
+<text x="62" y="601" class="b sl" font-size="13">Dimension</text>
+<text x="212" y="601" class="b bl" font-size="13.5">🪟 View</text>
+<text x="482" y="601" class="b pu" font-size="13.5">💾 Materialized view</text>
+<rect x="50" y="614" width="715" height="58" fill="#fff"/><line x1="50" y1="672" x2="765" y2="672" stroke="#e2e8f0"/>
+<text x="62" y="648" class="b dk" font-size="12.5">💾 What is stored</text><text x="212" y="648" class="t" style="font-size:12.5px">Only the query definition</text><text x="482" y="640" class="t" style="font-size:12.5px">A precomputed snapshot of the results,</text><text x="482" y="657" class="t" style="font-size:12.5px">on disk</text>
+<rect x="50" y="672" width="715" height="58" fill="#fafbfd"/><line x1="50" y1="730" x2="765" y2="730" stroke="#e2e8f0"/>
+<text x="62" y="706" class="b dk" font-size="12.5">🔄 Freshness</text><text x="212" y="706" class="t" style="font-size:12.5px">Always up to date; zero refresh lag</text><text x="482" y="706" class="t" style="font-size:12.5px">Stale between refreshes</text>
+<rect x="50" y="730" width="715" height="58" fill="#fff"/><line x1="50" y1="788" x2="765" y2="788" stroke="#e2e8f0"/>
+<text x="62" y="764" class="b dk" font-size="12.5">⚡ Read cost</text><text x="212" y="764" class="t" style="font-size:12.5px">Repeats compute on every query</text><text x="482" y="756" class="t" style="font-size:12.5px">Predictable, low-latency reads</text><text x="482" y="773" class="t" style="font-size:12.5px">from stored blocks</text>
+<rect x="50" y="788" width="715" height="58" fill="#fafbfd"/><line x1="50" y1="846" x2="765" y2="846" stroke="#e2e8f0"/>
+<text x="62" y="822" class="b dk" font-size="12.5">🧱 Storage</text><text x="212" y="822" class="t" style="font-size:12.5px">No extra copy</text><text x="482" y="822" class="t" style="font-size:12.5px">Extra storage for the snapshot</text>
+<rect x="50" y="846" width="715" height="58" fill="#fff"/><line x1="50" y1="904" x2="765" y2="904" stroke="#e2e8f0"/>
+<text x="62" y="880" class="b dk" font-size="12.5">🛠️ Maintenance</text><text x="212" y="872" class="t" style="font-size:12.5px">Just the SQL, but nested views can</text><text x="212" y="889" class="t" style="font-size:12.5px">hide expensive plans</text><text x="482" y="872" class="t" style="font-size:12.5px">Refresh jobs: full, incremental, or</text><text x="482" y="889" class="t" style="font-size:12.5px">background by engine</text>
+<rect x="50" y="904" width="715" height="58" fill="#fafbfd"/><line x1="50" y1="962" x2="765" y2="962" stroke="#e2e8f0"/>
+<text x="62" y="938" class="b dk" font-size="12.5">🎯 Best for</text><text x="212" y="930" class="t" style="font-size:12.5px">Access control, simplifying joins,</text><text x="212" y="947" class="t" style="font-size:12.5px">thin contracts</text><text x="482" y="930" class="t" style="font-size:12.5px">Heavy aggregations, joins,</text><text x="482" y="947" class="t" style="font-size:12.5px">and repeated rollups</text>
+<rect x="50" y="962" width="715" height="58" fill="#fff"/><line x1="50" y1="1020" x2="765" y2="1020" stroke="#e2e8f0"/>
+<text x="62" y="996" class="b dk" font-size="12.5">🔍 Check first</text><text x="212" y="988" class="t" style="font-size:12.5px"><tspan class="m">EXPLAIN</tspan>: views do not automatically</text><text x="212" y="1005" class="t" style="font-size:12.5px">cache results</text><text x="482" y="988" class="t" style="font-size:12.5px">Refresh semantics: locking, concurrency,</text><text x="482" y="1005" class="t" style="font-size:12.5px">incremental support</text>
+<line x1="200" y1="578" x2="200" y2="1020" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="470" y1="578" x2="470" y2="1020" stroke="#e2e8f0" stroke-width="1.5"/>
+
+<!-- ============ S3 SEMANTIC LAYER (right) ============ -->
+<rect x="815" y="556" width="755" height="482" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="835" y="542" width="240" height="30" rx="6" fill="#475569"/><text x="955" y="563" class="c w">🌐 PRACTICAL ADDITION</text>
+<g transform="translate(835,578)">
+<rect width="715" height="440" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H705A10 10 0 0 1 715 10V40H0Z" fill="#e9f6f6"/>
+<rect width="715" height="440" rx="10" fill="none" stroke="#1f8a8a" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🏛️ Semantic / reporting layer</text>
+<rect x="489" y="9" width="210" height="22" rx="11" fill="#fff" stroke="#1f8a8a"/><text x="594" y="24.5" class="tag" fill="#1f8a8a">THIN · MATERIALIZE · TEST</text>
+<text x="16" y="62" class="t" style="font-size:12.5px">Keep base views thin for contracts, use materialized views for repeated rollups, and push raw-to-curated</text>
+<text x="16" y="79" class="t" style="font-size:12.5px">transformations into scheduled ELT/table models when you need lineage and tests.</text>
+<rect x="16" y="90" width="683" height="216" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="26" y="100" width="203" height="52" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/><text x="127" y="122" class="c b dk" font-size="12.5">🗄️ Raw / base tables</text><text x="127" y="139" class="c g" font-size="10">source schemas · columns get renamed</text>
+<rect x="256" y="100" width="203" height="52" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="357" y="122" class="c b dk" font-size="12.5">🪟 Thin views</text><text x="357" y="139" class="c g" font-size="10">stable names · types · PII masking</text>
+<rect x="486" y="100" width="203" height="52" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"/><text x="587" y="122" class="c b dk" font-size="12.5">💾 MVs / scheduled tables</text><text x="587" y="139" class="c g" font-size="10">heavy joins · recurring aggregates</text>
+<rect x="372" y="180" width="317" height="52" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="530" y="202" class="c b dk" font-size="12.5">🧪 ELT models + tests</text><text x="530" y="219" class="c g" font-size="10">dbt / Airflow / Spark / Iceberg</text>
+<rect x="26" y="180" width="314" height="52" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="183" y="202" class="c b dk" font-size="12.5">📊 BI dashboards</text><text x="183" y="219" class="c g" font-size="10">predictable latency · auditable metrics</text>
+<g stroke-width="1.8"><line x1="231" y1="126" x2="252" y2="126" stroke="#475569" marker-end="url(#a-sl)"/><line x1="461" y1="126" x2="482" y2="126" stroke="#3b65c4" marker-end="url(#a-bl)"/><line x1="587" y1="154" x2="587" y2="176" stroke="#7c5cbf" marker-end="url(#a-pu)"/><line x1="370" y1="206" x2="344" y2="206" stroke="#2f855a" marker-end="url(#a-gr)"/></g>
+<text x="26" y="261" class="b tl" font-size="12">🛡️ Gates before BI:</text>
+<rect x="168" y="246" width="134" height="22" rx="11" fill="#fff" stroke="#1f8a8a"/><text x="235" y="261" class="c dk" font-size="11">⏱️ freshness checks</text>
+<rect x="310" y="246" width="202" height="22" rx="11" fill="#fff" stroke="#1f8a8a"/><text x="411" y="261" class="c dk" font-size="11">🔢 row-count / null assertions</text>
+<rect x="520" y="246" width="164" height="22" rx="11" fill="#fff" stroke="#1f8a8a"/><text x="602" y="261" class="c dk" font-size="11">🧬 column-level lineage</text>
+<rect x="168" y="274" width="200" height="22" rx="11" fill="#fff" stroke="#1f8a8a"/><text x="268" y="289" class="c dk" font-size="11">🔁 incremental or full refresh</text>
+<rect x="376" y="274" width="190" height="22" rx="11" fill="#fff" stroke="#1f8a8a"/><text x="471" y="289" class="c dk" font-size="11">📝 owner: SLA vs freshness</text>
+<rect x="16" y="316" width="104" height="22" rx="11" fill="#eef7f1"/><text x="68" y="331.5" class="c b gr" font-size="11.5">✅ Pros</text>
+<text x="132" y="331" class="t" style="font-size:12.5px">Decouples dashboards from underlying schema renames, keeps interactive query latency</text>
+<text x="132" y="347" class="t" style="font-size:12.5px">predictable, and makes metric definitions auditable across teams.</text>
+<rect x="16" y="356" width="104" height="22" rx="11" fill="#fdf0f0"/><text x="68" y="371.5" class="c b rd" font-size="11.5">❌ Cons</text>
+<text x="132" y="371" class="t" style="font-size:12.5px">Adds layer sprawl, refresh-schedule drift, and coordination overhead when a metric</text>
+<text x="132" y="387" class="t" style="font-size:12.5px">formula changes in one place but not another.</text>
+<rect x="16" y="396" width="104" height="22" rx="11" fill="#fdf4e8"/><text x="68" y="411.5" class="c b or" font-size="11.5">⚠️ Watch-outs</text>
+<text x="132" y="411" class="t" style="font-size:12.5px">Watch out for “view-on-view” chains that hide full table scans, verify whether BI filters</text>
+<text x="132" y="427" class="t" style="font-size:12.5px">push down past computed columns, and document which layer owns SLAs versus freshness.</text>
+</g>
+
+<g transform="translate(0,-254)">
+<!-- ============ QUICK PICK ============ -->
+<rect x="30" y="1336" width="1540" height="92" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="1322" width="147" height="30" rx="6" fill="#475569"/><text x="123" y="1343" class="c w">🧭 QUICK PICK</text>
+<rect x="50" y="1358" width="360" height="56" rx="10" fill="#eef3fc"/><rect x="50" y="1358" width="6" height="56" rx="3" fill="#3b65c4"/>
+<text x="70" y="1380" class="dk" font-size="14">🔐 Access control, simpler joins, fresh</text><text x="70" y="1402" class="b" fill="#3b65c4" font-size="14.5">→ VIEW</text>
+<rect x="430" y="1358" width="360" height="56" rx="10" fill="#f4f0fb"/><rect x="430" y="1358" width="6" height="56" rx="3" fill="#7c5cbf"/>
+<text x="450" y="1380" class="dk" font-size="14">📈 Repeated heavy rollups, latency matters</text><text x="450" y="1402" class="b" fill="#7c5cbf" font-size="14.5">→ MATERIALIZED VIEW</text>
+<rect x="810" y="1358" width="360" height="56" rx="10" fill="#fdf4e8"/><rect x="810" y="1358" width="6" height="56" rx="3" fill="#b8741f"/>
+<text x="830" y="1380" class="dk" font-size="14">⏱️ Near-real-time dashboard</text><text x="830" y="1402" class="b" fill="#b8741f" font-size="14.5">→ VIEW, or MV with verified refresh</text>
+<rect x="1190" y="1358" width="360" height="56" rx="10" fill="#e9f6f6"/><rect x="1190" y="1358" width="6" height="56" rx="3" fill="#1f8a8a"/>
+<text x="1210" y="1380" class="dk" font-size="14">🧪 Need lineage, tests, freshness checks</text><text x="1210" y="1402" class="b" fill="#1f8a8a" font-size="14.5">→ Scheduled ELT / table models</text>
+
+<text x="50" y="1458" class="g" font-size="13">✳️ Table, view and model names, sample SQL and refresh ticks are illustrative; refresh behavior varies by engine.</text>
+<text x="800" y="1496" class="c g" font-size="17" font-style="italic">“Views pay at read time; materialized views pay at refresh time.”</text>
+</g>
+</svg>

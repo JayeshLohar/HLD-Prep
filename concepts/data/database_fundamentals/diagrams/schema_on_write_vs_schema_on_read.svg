@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1110" width="1600" height="1110" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.h{font-weight:700;font-size:14px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.pu{fill:#7c5cbf}.or{fill:#b8741f}.tl{fill:#1f8a8a}.pk{fill:#b5487a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
+<defs>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
+<marker id="a-pu" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<marker id="a-tl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f8a8a"/></marker>
+<marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+<marker id="a-pk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5487a"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#3b65c4"/><stop offset=".5" stop-color="#b5487a"/><stop offset="1" stop-color="#475569"/></linearGradient>
+</defs>
+<rect width="1600" height="1110" fill="#f6f7fb"/>
+
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧹 🗂️ Schema-on-<tspan class="bl">write</tspan> vs Schema-on-<tspan class="or">read</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">Deciding when to clean up the mess: before data enters the store, or only when someone actually queries it</text>
+<text x="30" y="124" class="sl" font-size="14">🛡️ Schema-on-write = validate before storing  ·  🪣 Schema-on-read = interpret when querying  ·  🔁 Land loose, then promote strict</text>
+
+<!-- ============ S1 ============ -->
+<rect x="30" y="170" width="1540" height="356" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="156" width="260" height="30" rx="6" fill="#475569"/><text x="180" y="177" class="c w">⏱️ WHEN THE SCHEMA IS APPLIED</text>
+<g transform="translate(50,192)">
+<rect width="742" height="320" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H732A10 10 0 0 1 742 10V40H0Z" fill="#eef3fc"/>
+<rect width="742" height="320" rx="10" fill="none" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🛡️ Schema-on-write</text>
+<rect x="566" y="9" width="160" height="22" rx="11" fill="#fff" stroke="#3b65c4"/><text x="646" y="24.5" class="tag" fill="#3b65c4">VALIDATE ON INGEST</text>
+<text x="16" y="62" class="t">You lock in the table structure upfront and validate every record as it arrives.</text>
+<rect x="16" y="72" width="710" height="134" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<line x1="440" y1="82" x2="440" y2="196" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="454" y="92" class="b bl" font-size="11">⚙️ HOW IT WORKS</text>
+<g fill="#fff" stroke-width="1.3"><rect x="28" y="86" width="120" height="22" rx="5" stroke="#2f855a"/><rect x="28" y="116" width="120" height="22" rx="5" stroke="#c0504d"/><rect x="28" y="146" width="120" height="22" rx="5" stroke="#c0504d"/></g>
+<g class="m dk" font-size="9.5"><text x="34" y="101">{id:1, amt:12.50}</text><text x="34" y="131">{id:2, amt:"abc"}</text><text x="34" y="161">{id:3}</text></g>
+<g class="e b" font-size="10.5"><text x="143" y="101" class="gr">✓</text><text x="143" y="131" class="rd">✗</text><text x="143" y="161" class="rd">✗</text></g>
+<g stroke="#94a3b8" stroke-width="1.3"><line x1="150" y1="97" x2="182" y2="113" marker-end="url(#a-g)"/><line x1="150" y1="127" x2="182" y2="127" marker-end="url(#a-g)"/><line x1="150" y1="157" x2="182" y2="141" marker-end="url(#a-g)"/></g>
+<rect x="186" y="86" width="80" height="82" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/>
+<text x="226" y="104" class="c b bl" font-size="10.5">🛡️ schema</text>
+<g class="c g" font-size="10"><text x="226" y="122">types</text><text x="226" y="138">required</text><text x="226" y="154">constraints</text></g>
+<rect x="308" y="86" width="120" height="60" rx="5" fill="#fff" stroke="#3b65c4" stroke-width="1.3"/><rect x="308" y="86" width="120" height="18" rx="5" fill="#3b65c4"/>
+<text x="368" y="99" class="c b" fill="#fff" font-size="10">orders (typed)</text>
+<g class="m dk" font-size="10"><text x="318" y="120">id  INT │ 1</text><text x="318" y="138">amt DEC │ 12.50</text></g>
+<rect x="308" y="156" width="120" height="30" rx="5" fill="#fdf0f0" stroke="#c0504d"/>
+<text x="368" y="175" class="c b rd" font-size="10">☠️ DLQ · 2 rejected</text>
+<line x1="268" y1="116" x2="304" y2="116" stroke="#2f855a" stroke-width="1.6" marker-end="url(#a-gr)"/>
+<path d="M268 152H286V171H304" fill="none" stroke="#c0504d" stroke-width="1.6" marker-end="url(#a-rd)"/>
+<text x="28" y="190" class="g" font-size="10">🚫 bad payloads stop at the door</text>
+<rect x="454" y="100" width="260" height="30" rx="6" fill="#fff" stroke="#3b65c4" stroke-width="1.3"/><circle cx="469" cy="115" r="8" fill="#3b65c4"/><text x="469" y="119" class="c b" fill="#fff" font-size="10">1</text><text x="484" y="119" class="dk" font-size="11">Data comes in</text>
+<rect x="454" y="134" width="260" height="30" rx="6" fill="#fff" stroke="#3b65c4" stroke-width="1.3"/><circle cx="469" cy="149" r="8" fill="#3b65c4"/><text x="469" y="153" class="c b" fill="#fff" font-size="10">2</text><text x="484" y="147" class="dk" font-size="11">Database checks types, required</text><text x="484" y="160" class="dk" font-size="11">fields, constraints</text>
+<rect x="454" y="168" width="260" height="30" rx="6" fill="#fff" stroke="#3b65c4" stroke-width="1.3"/><circle cx="469" cy="183" r="8" fill="#3b65c4"/><text x="469" y="187" class="c b" fill="#fff" font-size="10">3</text><text x="484" y="187" class="dk" font-size="11">Writes clean, typed rows</text>
+<rect x="16" y="216" width="104" height="22" rx="11" fill="#eef7f1"/><text x="68" y="231.5" class="c b gr" font-size="11.5">✅ Pros</text>
+<text x="132" y="231" class="t" style="font-size:12.5px">Catches bad payloads early; smaller storage and faster, more predictable reads.</text>
+<rect x="16" y="246" width="104" height="22" rx="11" fill="#fdf0f0"/><text x="68" y="261.5" class="c b rd" font-size="11.5">❌ Cons</text>
+<text x="132" y="261" class="t" style="font-size:12.5px">Changing columns, running migrations, or backfilling history takes more planning.</text>
+<rect x="16" y="276" width="104" height="22" rx="11" fill="#fdf4e8"/><text x="68" y="291.5" class="c b or" font-size="11.5">⚠️ Watch-outs</text>
+<text x="132" y="291" class="t" style="font-size:12.5px">If upstream producers change fields without versioning, strict checks can drop</text>
+<text x="132" y="307" class="t" style="font-size:12.5px">events or pile up dead-letter queues.</text>
+</g>
+<g transform="translate(808,192)">
+<rect width="742" height="320" rx="10" fill="#fff"/>
+<path d="M0 10A10 10 0 0 1 10 0H732A10 10 0 0 1 742 10V40H0Z" fill="#fdf4e8"/>
+<rect width="742" height="320" rx="10" fill="none" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="16" y="26" class="b dk" font-size="15">🪣 Schema-on-read</text>
+<rect x="561" y="9" width="165" height="22" rx="11" fill="#fff" stroke="#b8741f"/><text x="644" y="24.5" class="tag" fill="#b8741f">PARSE AT QUERY TIME</text>
+<text x="16" y="62" class="t">You dump raw or semi-structured data in first and figure out its shape at query time.</text>
+<rect x="16" y="72" width="710" height="134" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<line x1="440" y1="82" x2="440" y2="196" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="454" y="92" class="b or" font-size="11">⚙️ HOW IT WORKS</text>
+<rect x="28" y="84" width="130" height="112" rx="7" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="93" y="101" class="c b or" font-size="10.5">🪣 raw bucket</text>
+<g fill="#fff" stroke="#b8741f"><rect x="36" y="110" width="114" height="22" rx="4"/><rect x="36" y="138" width="114" height="22" rx="4"/><rect x="36" y="166" width="114" height="22" rx="4"/></g>
+<g class="m dk" font-size="9.5"><text x="42" y="125">📄 events.json</text><text x="42" y="153">📜 app.log</text><text x="42" y="181">🧱 part-01.parquet</text></g>
+<line x1="160" y1="114" x2="196" y2="114" stroke="#b8741f" stroke-width="1.6" marker-end="url(#a-or)"/>
+<rect x="200" y="84" width="228" height="60" rx="6" fill="#fff" stroke="#b8741f" stroke-width="1.3"/>
+<g class="m dk" font-size="10"><text x="210" y="102">SELECT j:amt::DECIMAL,</text><text x="210" y="118">  COALESCE(j:user, j:uid)</text><text x="210" y="134" class="g">FROM raw -- shape now</text></g>
+<rect x="200" y="156" width="228" height="40" rx="6" fill="#fdf0f0" stroke="#c0504d"/>
+<text x="314" y="172" class="c m dk" font-size="10">amt: 12.5 · null · "abc" → ?</text>
+<text x="314" y="188" class="c b rd" font-size="10">⚠️ mixed types, every read</text>
+<rect x="454" y="100" width="260" height="30" rx="6" fill="#fff" stroke="#b8741f" stroke-width="1.3"/><circle cx="469" cy="115" r="8" fill="#b8741f"/><text x="469" y="119" class="c b" fill="#fff" font-size="10">1</text><text x="484" y="119" class="dk" font-size="11">Land JSON, logs, or Parquet files fast</text>
+<rect x="454" y="134" width="260" height="30" rx="6" fill="#fff" stroke="#b8741f" stroke-width="1.3"/><circle cx="469" cy="149" r="8" fill="#b8741f"/><text x="469" y="153" class="c b" fill="#fff" font-size="10">2</text><text x="484" y="147" class="dk" font-size="11">Pick and cast columns when a</text><text x="484" y="160" class="dk" font-size="11">query or job runs</text>
+<rect x="454" y="168" width="260" height="30" rx="6" fill="#fff" stroke="#b8741f" stroke-width="1.3"/><circle cx="469" cy="183" r="8" fill="#b8741f"/><text x="469" y="187" class="c b" fill="#fff" font-size="10">3</text><text x="484" y="181" class="dk" font-size="11">Handle missing or mixed fields</text><text x="484" y="194" class="dk" font-size="11">on the fly</text>
+<rect x="16" y="216" width="104" height="22" rx="11" fill="#eef7f1"/><text x="68" y="231.5" class="c b gr" font-size="11.5">✅ Pros</text>
+<text x="132" y="231" class="t" style="font-size:12.5px">Great when sources are messy or evolving; easy to re-run old data with new parsing logic.</text>
+<rect x="16" y="246" width="104" height="22" rx="11" fill="#fdf0f0"/><text x="68" y="261.5" class="c b rd" font-size="11.5">❌ Cons</text>
+<text x="132" y="261" class="t" style="font-size:12.5px">Silent type mismatches, duplicate field names, and heavier compute costs on every read.</text>
+<rect x="16" y="276" width="104" height="22" rx="11" fill="#fdf4e8"/><text x="68" y="291.5" class="c b or" font-size="11.5">⚠️ Watch-outs</text>
+<text x="132" y="291" class="t" style="font-size:12.5px">Without basic contracts or quality checks, “flexible schema” turns into a swamp</text>
+<text x="132" y="307" class="t" style="font-size:12.5px">nobody trusts.</text>
+</g>
+
+<!-- ============ S2 TABLE (left) ============ -->
+<rect x="30" y="556" width="1000" height="328" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="542" width="230" height="30" rx="6" fill="#475569"/><text x="165" y="563" class="c w">📊 SIDE-BY-SIDE</text>
+<rect x="50" y="580" width="960" height="34" rx="6" fill="#f1f5f9"/>
+<text x="64" y="602" class="b sl" font-size="13">Dimension</text>
+<text x="264" y="602" class="b bl" font-size="13.5">🛡️ Schema-on-write</text>
+<text x="614" y="602" class="b or" font-size="13.5">🪣 Schema-on-read</text>
+<rect x="50" y="614" width="960" height="36" fill="#fff"/><line x1="50" y1="650" x2="1010" y2="650" stroke="#e2e8f0"/>
+<text x="64" y="637" class="b dk" font-size="12.5">⏱️ When structure is applied</text><text x="264" y="637" class="t" style="font-size:12px">Upfront: validated as each record arrives</text><text x="614" y="637" class="t" style="font-size:12px">At query / job time, after the data has landed</text>
+<rect x="50" y="650" width="960" height="36" fill="#fafbfd"/><line x1="50" y1="686" x2="1010" y2="686" stroke="#e2e8f0"/>
+<text x="64" y="673" class="b dk" font-size="12.5">🧪 Bad data</text><text x="264" y="673" class="t" style="font-size:12px">Caught early at ingest (rejected or dead-lettered)</text><text x="614" y="673" class="t" style="font-size:12px">Surfaces later as silent type mismatches or duplicate fields</text>
+<rect x="50" y="686" width="960" height="36" fill="#fff"/><line x1="50" y1="722" x2="1010" y2="722" stroke="#e2e8f0"/>
+<text x="64" y="709" class="b dk" font-size="12.5">⚡ Reads &amp; storage</text><text x="264" y="709" class="t" style="font-size:12px">Smaller storage; faster, more predictable reads</text><text x="614" y="709" class="t" style="font-size:12px">Heavier compute costs on every read</text>
+<rect x="50" y="722" width="960" height="36" fill="#fafbfd"/><line x1="50" y1="758" x2="1010" y2="758" stroke="#e2e8f0"/>
+<text x="64" y="745" class="b dk" font-size="12.5">🔧 Changing the shape</text><text x="264" y="745" class="t" style="font-size:12px">Migrations and history backfills need planning</text><text x="614" y="745" class="t" style="font-size:12px">Re-run old data with new parsing logic</text>
+<rect x="50" y="758" width="960" height="36" fill="#fff"/><line x1="50" y1="794" x2="1010" y2="794" stroke="#e2e8f0"/>
+<text x="64" y="781" class="b dk" font-size="12.5">🌊 Upstream drift</text><text x="264" y="781" class="t" style="font-size:12px">Unversioned field changes drop events or pile up DLQs</text><text x="614" y="781" class="t" style="font-size:12px">Absorbed at landing, but becomes a swamp without contracts</text>
+<rect x="50" y="794" width="960" height="36" fill="#fafbfd"/><line x1="50" y1="830" x2="1010" y2="830" stroke="#e2e8f0"/>
+<text x="64" y="817" class="b dk" font-size="12.5">🎯 Best for</text><text x="264" y="817" class="t" style="font-size:12px">Money, orders, and core app state</text><text x="614" y="817" class="t" style="font-size:12px">Raw intake buckets and early exploration</text>
+<rect x="50" y="830" width="960" height="36" fill="#fff"/><line x1="50" y1="866" x2="1010" y2="866" stroke="#e2e8f0"/>
+<text x="64" y="853" class="b dk" font-size="12.5">🧯 Guardrail</text><text x="264" y="853" class="t" style="font-size:12px">Versioned producer schemas and DLQ replay</text><text x="614" y="853" class="t" style="font-size:12px">Basic contracts + quality checks, then promote to versioned tables</text>
+<line x1="250" y1="580" x2="250" y2="866" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="600" y1="580" x2="600" y2="866" stroke="#e2e8f0" stroke-width="1.5"/>
+
+<!-- ============ S3 PROMOTION (right) ============ -->
+<rect x="1050" y="556" width="520" height="328" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="1070" y="542" width="330" height="30" rx="6" fill="#475569"/><text x="1235" y="563" class="c w">🔁 RULE OF THUMB: LAND → PROMOTE</text>
+<rect x="1070" y="582" width="230" height="38" rx="9" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/><text x="1185" y="598" class="c b dk" font-size="13">📡 Messy / evolving sources</text><text x="1185" y="613" class="c g" font-size="11">logs · events · partner feeds</text>
+<line x1="1185" y1="622" x2="1185" y2="642" stroke="#475569" stroke-width="1.8" marker-end="url(#a-sl)"/>
+<rect x="1070" y="644" width="230" height="38" rx="9" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="1185" y="660" class="c b dk" font-size="13">🪣 Raw intake bucket</text><text x="1185" y="675" class="c g" font-size="11">schema-on-read · JSON / Parquet</text>
+<line x1="1185" y1="684" x2="1185" y2="704" stroke="#b8741f" stroke-width="1.8" marker-end="url(#a-or)"/>
+<rect x="1070" y="706" width="230" height="38" rx="9" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="1185" y="722" class="c b dk" font-size="13">🔍 Explore &amp; parse</text><text x="1185" y="737" class="c g" font-size="11">cast at query · re-run old data</text>
+<line x1="1185" y1="746" x2="1185" y2="766" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
+<rect x="1070" y="768" width="230" height="38" rx="9" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="1185" y="784" class="c b dk" font-size="13">✅ Shape settles</text><text x="1185" y="799" class="c g" font-size="11">basic contracts + quality checks</text>
+<line x1="1185" y1="808" x2="1185" y2="828" stroke="#3b65c4" stroke-width="1.8" marker-end="url(#a-bl)"/>
+<rect x="1070" y="830" width="230" height="38" rx="9" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="1185" y="846" class="c b dk" font-size="13">🏛️ Clean, versioned tables</text><text x="1185" y="861" class="c g" font-size="11">schema-on-write · v1 → v2</text>
+<rect x="1320" y="582" width="230" height="38" rx="9" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/>
+<text x="1435" y="606" class="c b dk" font-size="13">💳 Money · orders · app state</text>
+<line x1="1435" y1="622" x2="1435" y2="642" stroke="#3b65c4" stroke-width="1.8" marker-end="url(#a-bl)"/>
+<rect x="1320" y="644" width="230" height="224" rx="9" fill="#fff" stroke="#3b65c4" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g class="c" font-size="13.5">
+<text x="1435" y="710" class="b bl">🛡️ Schema-on-write</text>
+<text x="1435" y="730" class="b bl">from day one:</text>
+<text x="1435" y="760" class="dk">typed tables, constraints,</text>
+<text x="1435" y="780" class="dk">planned migrations;</text>
+<text x="1435" y="800" class="dk">no raw-bucket detour</text>
+</g>
+
+<g transform="translate(0,-264)">
+<!-- ============ QUICK PICK ============ -->
+<rect x="30" y="1178" width="1540" height="92" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="50" y="1164" width="147" height="30" rx="6" fill="#475569"/><text x="123" y="1185" class="c w">🧭 QUICK PICK</text>
+<rect x="50" y="1200" width="360" height="56" rx="10" fill="#eef3fc"/><rect x="50" y="1200" width="6" height="56" rx="3" fill="#3b65c4"/>
+<text x="70" y="1222" class="dk" font-size="14">💳 Money, orders, core app state</text><text x="70" y="1244" class="b" fill="#3b65c4" font-size="14.5">→ Schema-on-write</text>
+<rect x="430" y="1200" width="360" height="56" rx="10" fill="#fdf4e8"/><rect x="430" y="1200" width="6" height="56" rx="3" fill="#b8741f"/>
+<text x="450" y="1222" class="dk" font-size="14">🪣 Raw intake from messy sources</text><text x="450" y="1244" class="b" fill="#b8741f" font-size="14.5">→ Schema-on-read</text>
+<rect x="810" y="1200" width="360" height="56" rx="10" fill="#f4f0fb"/><rect x="810" y="1200" width="6" height="56" rx="3" fill="#7c5cbf"/>
+<text x="830" y="1222" class="dk" font-size="14">🔍 Early exploration, shape unknown</text><text x="830" y="1244" class="b" fill="#7c5cbf" font-size="14.5">→ Read first, decide later</text>
+<rect x="1190" y="1200" width="360" height="56" rx="10" fill="#eef7f1"/><rect x="1190" y="1200" width="6" height="56" rx="3" fill="#2f855a"/>
+<text x="1210" y="1222" class="dk" font-size="14">✅ Shape settled, many consumers</text><text x="1210" y="1244" class="b" fill="#2f855a" font-size="14.5">→ Promote to versioned tables</text>
+
+<text x="50" y="1300" class="g" font-size="13">✳️ Sample payloads, field names, file names, the query snippet and the DLQ count are illustrative.</text>
+<text x="800" y="1338" class="c g" font-size="17" font-style="italic">“Land it loose, promote it strict.”</text>
+</g>
+</svg>

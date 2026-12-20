@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 940" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.d{fill:#475569}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+</defs>
+<rect width="1600" height="940" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#c0504d"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🐌 🔁 The N+1 Query Problem: <tspan class="rd">one query per row</tspan> adds up fast</text>
+<text x="30" y="94" class="g" font-size="15.5">Fetching N parent records, then one separate query per parent for its children, multiplies network round trips and planner overhead.</text>
+
+<!-- ========== THE PROBLEM ========== -->
+<rect x="30" y="140" width="760" height="350" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="290" height="30" rx="6" fill="#c0504d"/><text x="190" y="147" class="c w">🐌 THE PROBLEM: 1 + N QUERIES</text>
+<text x="50" y="184" font-size="14.5">One query for the list, then <tspan class="b rd">one more query per row</tspan>, run one after another.</text>
+<rect x="50" y="198" width="720" height="94" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<g class="m" font-size="12"><text x="62" y="220">orders = db.query("SELECT ... FROM orders LIMIT 50")</text><text x="62" y="238">for o in orders:</text><text x="62" y="256">    o.items = db.query("SELECT ... FROM line_items WHERE order_id = ?", o.id)</text><text x="62" y="278" class="b rd"># total: 1 + 50 = 51 queries</text></g>
+<g class="e m" font-size="12"><text x="760" y="220" class="g"># 1 query</text><text x="760" y="238" class="g"># 50 rows</text><text x="760" y="256" class="b rd"># × 50</text></g>
+<text x="50" y="316" class="g" font-size="11.5">⏱️ timeline: each bar is one round trip</text>
+<rect x="50" y="324" width="60" height="18" rx="2" fill="#3b65c4"/>
+<g fill="#c0504d"><rect x="114" y="324" width="11" height="18" rx="2"/><rect x="127" y="324" width="11" height="18" rx="2"/><rect x="140" y="324" width="11" height="18" rx="2"/><rect x="153" y="324" width="11" height="18" rx="2"/><rect x="166" y="324" width="11" height="18" rx="2"/><rect x="179" y="324" width="11" height="18" rx="2"/><rect x="192" y="324" width="11" height="18" rx="2"/><rect x="205" y="324" width="11" height="18" rx="2"/><rect x="218" y="324" width="11" height="18" rx="2"/><rect x="231" y="324" width="11" height="18" rx="2"/><rect x="244" y="324" width="11" height="18" rx="2"/><rect x="257" y="324" width="11" height="18" rx="2"/><rect x="270" y="324" width="11" height="18" rx="2"/><rect x="283" y="324" width="11" height="18" rx="2"/><rect x="296" y="324" width="11" height="18" rx="2"/><rect x="309" y="324" width="11" height="18" rx="2"/><rect x="322" y="324" width="11" height="18" rx="2"/><rect x="335" y="324" width="11" height="18" rx="2"/><rect x="348" y="324" width="11" height="18" rx="2"/><rect x="361" y="324" width="11" height="18" rx="2"/><rect x="374" y="324" width="11" height="18" rx="2"/><rect x="387" y="324" width="11" height="18" rx="2"/><rect x="400" y="324" width="11" height="18" rx="2"/><rect x="413" y="324" width="11" height="18" rx="2"/><rect x="426" y="324" width="11" height="18" rx="2"/><rect x="439" y="324" width="11" height="18" rx="2"/><rect x="452" y="324" width="11" height="18" rx="2"/><rect x="465" y="324" width="11" height="18" rx="2"/><rect x="478" y="324" width="11" height="18" rx="2"/><rect x="491" y="324" width="11" height="18" rx="2"/><rect x="504" y="324" width="11" height="18" rx="2"/><rect x="517" y="324" width="11" height="18" rx="2"/><rect x="530" y="324" width="11" height="18" rx="2"/><rect x="543" y="324" width="11" height="18" rx="2"/><rect x="556" y="324" width="11" height="18" rx="2"/><rect x="569" y="324" width="11" height="18" rx="2"/><rect x="582" y="324" width="11" height="18" rx="2"/><rect x="595" y="324" width="11" height="18" rx="2"/><rect x="608" y="324" width="11" height="18" rx="2"/><rect x="621" y="324" width="11" height="18" rx="2"/><rect x="634" y="324" width="11" height="18" rx="2"/><rect x="647" y="324" width="11" height="18" rx="2"/><rect x="660" y="324" width="11" height="18" rx="2"/><rect x="673" y="324" width="11" height="18" rx="2"/><rect x="686" y="324" width="11" height="18" rx="2"/><rect x="699" y="324" width="11" height="18" rx="2"/><rect x="712" y="324" width="11" height="18" rx="2"/><rect x="725" y="324" width="11" height="18" rx="2"/><rect x="738" y="324" width="11" height="18" rx="2"/><rect x="751" y="324" width="11" height="18" rx="2"/></g>
+<g font-size="11"><text x="50" y="358" class="bl">▲ list query</text><text x="440" y="358" class="c rd">50 child queries, one after another</text><text x="770" y="358" class="e g">≈ 51 × 2 ms ≈ 100 ms+</text></g>
+<g fill="#fbefee" stroke="#c0504d" stroke-opacity=".5"><rect x="50" y="374" width="230" height="30" rx="15"/><rect x="295" y="374" width="230" height="30" rx="15"/><rect x="540" y="374" width="230" height="30" rx="15"/></g>
+<g class="c b rd" font-size="12.5"><text x="165" y="394">🔁 51 queries</text><text x="410" y="394">🌐 51 network round trips</text><text x="655" y="394">🧠 51 × planner overhead</text></g>
+<g font-size="13.5"><text x="50" y="444">⚙️ <tspan class="b">How it works:</tspan> <tspan class="m" font-size="12.5">SELECT … FROM orders LIMIT 50</tspan> → loop over 50 rows → run</text><text x="50" y="466"><tspan class="m" font-size="12.5">SELECT … FROM line_items WHERE order_id = ?</tspan> 50 times → <tspan class="b rd">51 queries total</tspan>.</text></g>
+
+<!-- ========== THE FIX ========== -->
+<rect x="810" y="140" width="760" height="350" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="825" y="126" width="300" height="30" rx="6" fill="#2f855a"/><text x="975" y="147" class="c w">🚀 THE FIX: BATCH IT (2 QUERIES)</text>
+<text x="830" y="184" font-size="14.5">Collect the parent IDs, fetch <tspan class="b gr">every child in one query</tspan>, stitch them in memory.</text>
+<rect x="830" y="198" width="720" height="94" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<g class="m" font-size="12"><text x="842" y="220">orders = db.query("SELECT ... FROM orders LIMIT 50")</text><text x="842" y="238">ids    = [o.id for o in orders]</text><text x="842" y="256">items  = db.query("SELECT ... FROM line_items WHERE order_id = ANY(:ids)", ids)</text><text x="842" y="278" class="g"># group items by order_id, attach to each order</text></g>
+<g class="e m" font-size="12"><text x="1540" y="220" class="g"># 1 query</text><text x="1540" y="256" class="b gr"># 1 query</text></g>
+<text x="830" y="316" class="g" font-size="11.5">⏱️ same timeline scale</text>
+<rect x="830" y="324" width="60" height="18" rx="2" fill="#3b65c4"/><rect x="894" y="324" width="72" height="18" rx="2" fill="#2f855a"/>
+<rect x="972" y="324" width="578" height="18" rx="4" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<text x="1261" y="337" class="c b gr" font-size="11.5">⏩ time saved</text>
+<g font-size="11"><text x="830" y="358" class="bl">▲ list query</text><text x="930" y="358" class="c gr">▲ all children</text><text x="1550" y="358" class="e g">≈ 2 × 3 ms ≈ 6 ms</text></g>
+<g fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5"><rect x="830" y="374" width="230" height="30" rx="15"/><rect x="1075" y="374" width="230" height="30" rx="15"/><rect x="1320" y="374" width="230" height="30" rx="15"/></g>
+<g class="c b gr" font-size="12.5"><text x="945" y="394">🔁 2 queries</text><text x="1190" y="394">🌐 2 round trips</text><text x="1435" y="394">📉 ~25× fewer queries</text></g>
+<g font-size="13.5"><text x="830" y="444">🔗 SQL side: <tspan class="m" font-size="12.5">WHERE order_id IN (…)</tspan> or <tspan class="m" font-size="12.5">= ANY(:ids)</tspan>, or a <tspan class="b">JOIN</tspan> when</text><text x="830" y="466">cardinality won't explode. <tspan class="g" font-size="12">(timings illustrative)</tspan></text></g>
+
+<!-- ========== FIXES ========== -->
+<rect x="30" y="540" width="500" height="300" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="526" width="140" height="30" rx="6" fill="#3b65c4"/><text x="115" y="547" class="c w">🧰 FIXES</text>
+<g fill="#f8fafc" stroke="#e2e8f0"><rect x="50" y="568" width="460" height="76" rx="8"/><rect x="50" y="652" width="460" height="76" rx="8"/><rect x="50" y="736" width="460" height="76" rx="8"/></g>
+<g><rect x="50" y="568" width="5" height="76" rx="2" fill="#2f855a"/><rect x="50" y="652" width="5" height="76" rx="2" fill="#7c5cbf"/><rect x="50" y="736" width="5" height="76" rx="2" fill="#2b8a87"/></g>
+<g font-size="22"><text x="66" y="614">📦</text><text x="66" y="698">🧺</text><text x="66" y="782">✂️</text></g>
+<g class="b" font-size="13.5"><text x="100" y="590" class="gr">Batch loading · <tspan class="m" font-size="12.5">IN</tspan> / <tspan class="m" font-size="12.5">ANY</tspan> / JOIN</text><text x="100" y="674" class="pu">DataLoader · request-scoped coalescing</text><text x="100" y="758" class="tl">Projection / denormalization</text></g>
+<g font-size="12.5"><text x="100" y="610">Fetch all needed child rows in one batched query;</text><text x="100" y="628">JOIN instead when cardinality will not explode.</text>
+<text x="100" y="694">Group IDs within one request / resolver tick and</text><text x="100" y="712">resolve them together in a single call.</text>
+<text x="100" y="778">Pull only the fields the screen actually needs;</text><text x="100" y="796">fewer columns, smaller rows, less to fetch.</text></g>
+
+<!-- ========== DATALOADER ========== -->
+<rect x="550" y="540" width="500" height="300" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="565" y="526" width="300" height="30" rx="6" fill="#7c5cbf"/><text x="715" y="547" class="c w">🧺 DATALOADER, ONE TICK</text>
+<text x="570" y="584" font-size="13">Calls in one request tick are <tspan class="b pu">queued, de-duped, sent once</tspan>.</text>
+<g fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".6"><rect x="566" y="600" width="124" height="28" rx="6"/><rect x="566" y="636" width="124" height="28" rx="6"/><rect x="566" y="672" width="124" height="28" rx="6"/></g>
+<g class="m" font-size="11.5"><text x="576" y="619">🧩 load(7)</text><text x="576" y="655">🧩 load(9)</text><text x="576" y="691">🧩 load(7)</text></g>
+<g stroke="#7c5cbf" stroke-width="1.6" marker-end="url(#ap)"><path d="M692 614L722 636"/><path d="M692 650H722"/><path d="M692 686L722 664"/></g>
+<rect x="726" y="604" width="140" height="92" rx="10" fill="#fff" stroke="#7c5cbf" stroke-width="1.8"/>
+<text x="796" y="626" class="c b pu" font-size="13">🧺 DataLoader</text>
+<text x="796" y="648" class="c m" font-size="11.5">batch [7, 9]</text>
+<g class="c g" font-size="11"><text x="796" y="667">7 asked twice →</text><text x="796" y="682">fetched once</text></g>
+<path d="M868 650H900" stroke="#2f855a" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="904" y="612" width="130" height="76" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/>
+<text x="969" y="634" class="c b gr" font-size="13">🗄️ 1 query</text>
+<text x="969" y="656" class="c m" font-size="11">WHERE id</text><text x="969" y="672" class="c m" font-size="11">IN (7, 9)</text>
+<path d="M969 690V716H628V704" stroke="#2f855a" stroke-width="1.5" stroke-dasharray="5 4" fill="none" marker-end="url(#ag)"/>
+<text x="798" y="732" class="c g" font-size="11.5">results fanned back to each caller</text>
+<rect x="566" y="746" width="468" height="78" rx="10" fill="#fdf4e8"/>
+<text x="580" y="766" class="b or" font-size="13">🕵️ Spot it ✳️</text>
+<g font-size="12"><text x="580" y="786">Query log shows the same SELECT repeated, only the id changing</text><text x="580" y="806">Count queries per request in tests / APM and alert on growth</text></g>
+
+<!-- ========== PROS / CONS / WATCH-OUTS ========== -->
+<rect x="1070" y="540" width="500" height="300" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="1085" y="526" width="330" height="30" rx="6" fill="#475569"/><text x="1250" y="547" class="c w">⚖️ PROS · CONS · WATCH-OUTS</text>
+<rect x="1086" y="566" width="468" height="62" rx="10" fill="#eef7f1"/>
+<text x="1102" y="586" class="b gr" font-size="13.5">✅ Pros</text>
+<text x="1102" y="610" font-size="13">📉 Dramatically cuts p99 latency and DB QPS on list endpoints</text>
+<rect x="1086" y="638" width="468" height="80" rx="10" fill="#fbefee"/>
+<text x="1102" y="658" class="b rd" font-size="13.5">❌ Cons</text>
+<g font-size="13"><text x="1102" y="680">🧱 Oversized <tspan class="m" font-size="12">IN</tspan> lists or wide joins can hurt memory</text><text x="1102" y="699">or plan stability</text></g>
+<rect x="1086" y="728" width="468" height="96" rx="10" fill="#fdf4e8"/>
+<text x="1102" y="748" class="b or" font-size="13.5">⚠️ Watch-outs</text>
+<g font-size="12.5"><text x="1102" y="768">🪤 ORM lazy-loading traps inside serializers</text><text x="1102" y="788">📏 Cap page sizes so batch queries stay bounded</text><text x="1102" y="808">🔍 Eager-load explicitly (e.g. includes / select_related) ✳️</text></g>
+
+<text x="800" y="900" class="c dk" font-size="18" font-weight="600">“If the query count grows with the page size, it's an N+1: fetch the children in one batch.”</text>
+</svg>

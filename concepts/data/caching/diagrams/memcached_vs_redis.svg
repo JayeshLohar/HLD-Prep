@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1710" width="1600" height="1710" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1552" width="1600" height="1552" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
 <style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.h{font-weight:700;font-size:14px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.pu{fill:#7c5cbf}.or{fill:#b8741f}.tl{fill:#1f8a8a}.pk{fill:#b5487a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
 <defs>
 <marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
@@ -13,7 +13,7 @@
 <marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
 <linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#3b65c4"/><stop offset=".5" stop-color="#b5487a"/><stop offset="1" stop-color="#475569"/></linearGradient>
 </defs>
-<rect width="1600" height="1710" fill="#f6f7fb"/>
+<rect width="1600" height="1552" fill="#f6f7fb"/>
 
 <rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
 <text x="48" y="60" class="dk" font-size="30" font-weight="700">⚖️ 🧠 <tspan class="tl">Memcached</tspan> vs <tspan class="rd">Redis</tspan></text>
@@ -89,52 +89,52 @@
 <text x="16" y="249" class="t" font-size="12.5">Native replication, Sentinel and Cluster; also a queue, lock coordinator or lightweight database.</text>
 </g>
 
-<!-- ============ COMPARISON TABLE ============ -->
-<rect x="30" y="498" width="1540" height="374" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<!-- ============ COMPARISON TABLE (left) ============ -->
+<rect x="30" y="498" width="1150" height="336" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
 <rect x="50" y="484" width="290" height="30" rx="6" fill="#475569"/><text x="195" y="505" class="c w">📊 SIDE-BY-SIDE COMPARISON</text>
-<rect x="50" y="520" width="260" height="36" fill="#f1f5f9"/>
-<rect x="310" y="520" width="620" height="36" fill="#e9f6f6"/>
-<rect x="930" y="520" width="620" height="36" fill="#fdf0f0"/>
-<text x="66" y="543" class="b sl" font-size="13">DIMENSION</text>
-<text x="620" y="543" class="c b tl" font-size="14">🧊 Memcached</text>
-<text x="1240" y="543" class="c b rd" font-size="14">🧠 Redis</text>
-<rect x="50" y="606" width="1500" height="50" fill="#f8fafc"/>
-<rect x="50" y="706" width="1500" height="50" fill="#f8fafc"/>
-<rect x="50" y="806" width="1500" height="50" fill="#f8fafc"/>
-<g stroke="#e2e8f0"><line x1="50" y1="556" x2="1550" y2="556"/><line x1="50" y1="606" x2="1550" y2="606"/><line x1="50" y1="656" x2="1550" y2="656"/><line x1="50" y1="706" x2="1550" y2="706"/><line x1="50" y1="756" x2="1550" y2="756"/><line x1="50" y1="806" x2="1550" y2="806"/><line x1="310" y1="520" x2="310" y2="856"/><line x1="930" y1="520" x2="930" y2="856"/></g>
-<rect x="50" y="520" width="1500" height="336" rx="6" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="50" y="520" width="180" height="34" fill="#f1f5f9"/>
+<rect x="230" y="520" width="430" height="34" fill="#e9f6f6"/>
+<rect x="660" y="520" width="500" height="34" fill="#fdf0f0"/>
+<text x="66" y="542" class="b sl" font-size="13">DIMENSION</text>
+<text x="445" y="542" class="c b tl" font-size="14">🧊 Memcached</text>
+<text x="910" y="542" class="c b rd" font-size="14">🧠 Redis</text>
+<text x="66" y="581" class="b dk" font-size="12.5">🧱 Data model</text>
+<text x="246" y="573" class="t" style="font-size:12.5px">Plain key-value strings / blobs</text><text x="246" y="589" class="g" style="font-size:12px">default max value ~1 MB · keys up to 250 bytes</text>
+<text x="676" y="573" class="t" style="font-size:12.5px">Rich types: strings up to 512 MB, hashes, sets, ZSETs, streams,</text><text x="676" y="589" class="g" style="font-size:12px">HLL, bitmaps, geo, plus Redis 8 models</text>
+<rect x="50" y="598" width="1110" height="44" fill="#f8fafc"/>
+<text x="66" y="625" class="b dk" font-size="12.5">🧵 Threading &amp; scaling</text>
+<text x="246" y="617" class="t" style="font-size:12.5px">Multi-threaded worker model per node</text><text x="246" y="633" class="g" style="font-size:12px">uses many cores in one process</text>
+<text x="676" y="617" class="t" style="font-size:12.5px">Single-threaded command loop (+ background threads, I/O threading)</text><text x="676" y="633" class="g" style="font-size:12px">scales horizontally via Cluster</text>
+<text x="66" y="669" class="b dk" font-size="12.5">💾 Persistence</text>
+<text x="246" y="669" class="t" style="font-size:12.5px"><tspan class="b rd">None</tspan>: ephemeral RAM only · restarts wipe data</text>
+<text x="676" y="669" class="t" style="font-size:12.5px"><tspan class="b gr">Optional</tspan>: RDB snapshots, AOF logs, or both</text>
+<rect x="50" y="686" width="1110" height="44" fill="#f8fafc"/>
+<text x="66" y="713" class="b dk" font-size="12.5">🛡️ Replication &amp; HA</text>
+<text x="246" y="713" class="t" style="font-size:12.5px">Client-side consistent hashing · <tspan class="b rd">no</tspan> built-in replication</text>
+<text x="676" y="713" class="t" style="font-size:12.5px">Native primary-replica replication, Sentinel and Cluster failover</text>
+<text x="66" y="757" class="b dk" font-size="12.5">🧮 Memory management</text>
+<text x="246" y="749" class="t" style="font-size:12.5px">Slab allocator: lower per-key overhead for small uniform items</text><text x="246" y="765" class="g" style="font-size:12px">slab-scoped LRU</text>
+<text x="676" y="749" class="t" style="font-size:12.5px"><tspan class="m">jemalloc</tspan> + scopes (<tspan class="m">noeviction</tspan>, <tspan class="m">volatile-*</tspan>, <tspan class="m">allkeys-*</tspan>)</text><text x="676" y="765" class="g" style="font-size:12px">sampled LRU / LFU</text>
+<rect x="50" y="774" width="1110" height="44" fill="#f8fafc"/>
+<text x="66" y="801" class="b dk" font-size="12.5">🎯 Best fit</text>
+<text x="246" y="801" class="b tl" font-size="13">Pure, high-throughput, simple object caching</text>
+<text x="676" y="793" class="b rd" font-size="13">Caching plus counters, leaderboards, locks, queues,</text><text x="676" y="809" class="b rd" font-size="13">rate limits and warm state</text>
+<g stroke="#e2e8f0"><line x1="50" y1="554" x2="1160" y2="554"/><line x1="50" y1="598" x2="1160" y2="598"/><line x1="50" y1="642" x2="1160" y2="642"/><line x1="50" y1="686" x2="1160" y2="686"/><line x1="50" y1="730" x2="1160" y2="730"/><line x1="50" y1="774" x2="1160" y2="774"/><line x1="230" y1="520" x2="230" y2="818"/><line x1="660" y1="520" x2="660" y2="818"/></g>
+<rect x="50" y="520" width="1110" height="298" rx="6" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
 
-<text x="66" y="586" class="b dk" font-size="13.5">🧱 Data model</text>
-<text x="326" y="577" class="t" font-size="12.5">Plain key-value strings / blobs</text>
-<text x="326" y="594" class="g" font-size="12">default max value ~1 MB · keys up to 250 bytes</text>
-<text x="946" y="577" class="t" font-size="12.5">Rich types: strings up to 512 MB, hashes, sets, ZSETs, streams,</text>
-<text x="946" y="594" class="g" font-size="12">HLL, bitmaps, geo, plus Redis 8 models</text>
+<!-- ============ QUICK PICK (right) ============ -->
+<rect x="1200" y="498" width="370" height="336" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="1220" y="484" width="147" height="30" rx="6" fill="#475569"/><text x="1293" y="505" class="c w">🧭 QUICK PICK</text>
+<rect x="1220" y="522" width="330" height="66" rx="10" fill="#e9f6f6"/><rect x="1220" y="522" width="6" height="66" rx="3" fill="#1f8a8a"/>
+<text x="1238" y="549" class="dk" font-size="13">🧊 Simple blobs, max throughput, cache only</text><text x="1238" y="571" class="b" fill="#1f8a8a" font-size="14">→ Memcached</text>
+<rect x="1220" y="598" width="330" height="66" rx="10" fill="#fdf0f0"/><rect x="1220" y="598" width="6" height="66" rx="3" fill="#c0504d"/>
+<text x="1238" y="625" class="dk" font-size="13">🏆 Counters, leaderboards, locks, queues</text><text x="1238" y="647" class="b" fill="#c0504d" font-size="14">→ Redis</text>
+<rect x="1220" y="674" width="330" height="66" rx="10" fill="#fdf4e8"/><rect x="1220" y="674" width="6" height="66" rx="3" fill="#b8741f"/>
+<text x="1238" y="701" class="dk" font-size="13">💥 Cache must survive restarts / deploys</text><text x="1238" y="723" class="b" fill="#b8741f" font-size="14">→ Redis persistence or staged warming</text>
+<rect x="1220" y="750" width="330" height="66" rx="10" fill="#eef3fc"/><rect x="1220" y="750" width="6" height="66" rx="3" fill="#3b65c4"/>
+<text x="1238" y="777" class="dk" font-size="13">🐢 Cache latency feels high</text><text x="1238" y="799" class="b" fill="#3b65c4" font-size="14">→ Cut round trips before switching</text>
 
-<text x="66" y="636" class="b dk" font-size="13.5">🧵 Threading &amp; scaling</text>
-<text x="326" y="627" class="t" font-size="12.5">Multi-threaded worker model per node</text>
-<text x="326" y="644" class="g" font-size="12">uses many cores in one process</text>
-<text x="946" y="627" class="t" font-size="12.5">Single-threaded command loop (+ background threads, I/O threading)</text>
-<text x="946" y="644" class="g" font-size="12">scales horizontally via Cluster</text>
-
-<text x="66" y="686" class="b dk" font-size="13.5">💾 Persistence</text>
-<text x="326" y="686" class="t" font-size="12.5"><tspan class="b rd">None</tspan>: ephemeral RAM only · restarts wipe data</text>
-<text x="946" y="686" class="t" font-size="12.5"><tspan class="b gr">Optional</tspan>: RDB snapshots, AOF logs, or both</text>
-
-<text x="66" y="736" class="b dk" font-size="13.5">🛡️ Replication &amp; HA</text>
-<text x="326" y="736" class="t" font-size="12.5">Client-side consistent hashing · <tspan class="b rd">no</tspan> built-in replication</text>
-<text x="946" y="736" class="t" font-size="12.5">Native primary-replica replication, Sentinel and Cluster failover</text>
-
-<text x="66" y="786" class="b dk" font-size="13.5">🧮 Memory management</text>
-<text x="326" y="777" class="t" font-size="12.5">Slab allocator: lower per-key overhead for small uniform items</text>
-<text x="326" y="794" class="g" font-size="12">slab-scoped LRU</text>
-<text x="946" y="777" class="t" font-size="12.5"><tspan class="m">jemalloc</tspan> + scopes (<tspan class="m">noeviction</tspan>, <tspan class="m">volatile-*</tspan>, <tspan class="m">allkeys-*</tspan>)</text>
-<text x="946" y="794" class="g" font-size="12">sampled LRU / LFU</text>
-
-<text x="66" y="836" class="b dk" font-size="13.5">🎯 Best fit</text>
-<text x="326" y="836" class="b tl" font-size="13">Pure, high-throughput, simple object caching</text>
-<text x="946" y="827" class="b rd" font-size="13">Caching plus counters, leaderboards, locks, queues,</text>
-<text x="946" y="844" class="b rd" font-size="13">rate limits and warm state</text>
-
+<g transform="translate(0,-38)">
 <!-- ============ TRADE-OFFS ============ -->
 <rect x="30" y="902" width="1540" height="298" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
 <rect x="50" y="888" width="270" height="30" rx="6" fill="#475569"/><text x="185" y="909" class="c w">⚖️ PRACTICAL TRADE-OFFS</text>
@@ -239,18 +239,7 @@
 <text x="16" y="216" class="t" font-size="12.5">analytical or session workloads, Redis persistence, warm standbys or staged warming soften it.</text>
 </g>
 
-<!-- ============ QUICK PICK ============ -->
-<rect x="30" y="1526" width="1540" height="90" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
-<rect x="50" y="1512" width="147" height="30" rx="6" fill="#475569"/><text x="123" y="1533" class="c w">🧭 QUICK PICK</text>
-<rect x="50" y="1548" width="360" height="56" rx="10" fill="#e9f6f6"/><rect x="50" y="1548" width="6" height="56" rx="3" fill="#1f8a8a"/>
-<text x="70" y="1570" class="dk" font-size="14">🧊 Simple blobs, max throughput, cache only</text><text x="70" y="1592" class="b" fill="#1f8a8a" font-size="14.5">→ Memcached</text>
-<rect x="430" y="1548" width="360" height="56" rx="10" fill="#fdf0f0"/><rect x="430" y="1548" width="6" height="56" rx="3" fill="#c0504d"/>
-<text x="450" y="1570" class="dk" font-size="14">🏆 Counters, leaderboards, locks, queues</text><text x="450" y="1592" class="b" fill="#c0504d" font-size="14.5">→ Redis</text>
-<rect x="810" y="1548" width="360" height="56" rx="10" fill="#fdf4e8"/><rect x="810" y="1548" width="6" height="56" rx="3" fill="#b8741f"/>
-<text x="830" y="1570" class="dk" font-size="14">💥 Cache must survive restarts / deploys</text><text x="830" y="1592" class="b" fill="#b8741f" font-size="14.5">→ Redis persistence or staged warming</text>
-<rect x="1190" y="1548" width="360" height="56" rx="10" fill="#eef3fc"/><rect x="1190" y="1548" width="6" height="56" rx="3" fill="#3b65c4"/>
-<text x="1210" y="1570" class="dk" font-size="14">🐢 Cache latency feels high</text><text x="1210" y="1592" class="b" fill="#3b65c4" font-size="14.5">→ Cut round trips before switching</text>
-
-<text x="50" y="1646" class="g" font-size="13">✳️ Latencies, slab sizes and load curves are illustrative; size limits shown are defaults.</text>
-<text x="800" y="1684" class="c g" font-size="17" font-style="italic">“Memcached caches values; Redis operates on them.”</text>
+</g>
+<text x="50" y="1488" class="g" font-size="13">✳️ Latencies, slab sizes and load curves are illustrative; size limits shown are defaults.</text>
+<text x="800" y="1526" class="c g" font-size="17" font-style="italic">“Memcached caches values; Redis operates on them.”</text>
 </svg>

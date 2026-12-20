@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 970" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
+<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.d{fill:#475569}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<defs>
+<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b8a87"/></marker>
+</defs>
+<rect width="1600" height="970" fill="#f6f7f9"/>
+
+<!-- Header -->
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔑 Database Keys: <tspan class="bl">identity, uniqueness &amp; links</tspan></text>
+<text x="30" y="94" class="g" font-size="15.5">Keys give every row a reliable identity, enforce uniqueness, and define how tables connect without creating orphaned or duplicate records.</text>
+
+<!-- ========== CANDIDATE KEY ========== -->
+<rect x="30" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="45" y="126" width="210" height="30" rx="6" fill="#7c5cbf"/><text x="150" y="147" class="c w">🎟️ CANDIDATE KEY</text>
+<g font-size="13"><text x="46" y="178">Any <tspan class="b pu">minimal</tspan> column(s) that uniquely identify a row.</text><text x="46" y="196" class="g">Minimal: remove any column and uniqueness is lost.</text></g>
+<g fill="#f4f0fb"><rect x="54" y="244" width="54" height="54" rx="3"/><rect x="120" y="244" width="98" height="54" rx="3"/><rect x="232" y="244" width="88" height="54" rx="3"/></g>
+<g class="c b" font-size="10.5"><text x="81" y="236" class="pu">🔑 candidate</text><text x="169" y="236" class="pu">🔑 candidate</text><text x="276" y="236" class="pu">🔑 candidate</text><text x="350" y="236" class="rd">✗ not unique</text></g>
+<text x="46" y="216" class="b" font-size="11.5">📋 users</text>
+<rect x="46" y="244" width="468" height="18" rx="3" fill="#e2e8f0" fill-opacity=".7"/>
+<g class="m" font-size="11"><text x="58" y="257" class="b">user_id │ email          │ phone_number │ name</text><text x="58" y="276">1       │ ann@ex.com     │ +1-555-0142  │ Ann</text><text x="58" y="292">2       │ bo@ex.com      │ +1-555-0199  │ <tspan class="b rd">Ann</tspan></text></g>
+<text x="46" y="316" class="g" font-size="11">📱 phone_number counts only if it is unique and verified</text>
+<text x="46" y="334" font-size="11.5">❌ <tspan class="m" font-size="10.5">(email, name)</tspan> is unique but <tspan class="b">not minimal</tspan>: email alone already is.</text>
+<rect x="46" y="344" width="468" height="58" rx="10" fill="#f4f0fb"/>
+<g font-size="12"><text x="60" y="362">✅ <tspan class="b pu">Why it matters:</tspan> give every candidate key a <tspan class="m" font-size="11">UNIQUE</tspan></text><text x="60" y="378">constraint, even the ones you don't pick as the primary key,</text><text x="60" y="394">so duplicates never sneak in.</text></g>
+<rect x="46" y="410" width="468" height="48" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<g class="m" font-size="11"><text x="58" y="429">CREATE TABLE users (user_id BIGINT PRIMARY KEY,</text><text x="58" y="445">  email TEXT NOT NULL <tspan class="b pu">UNIQUE</tspan>, phone TEXT <tspan class="b pu">UNIQUE</tspan>);</text></g>
+
+<!-- ========== PRIMARY KEY ========== -->
+<rect x="550" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="565" y="126" width="190" height="30" rx="6" fill="#3b65c4"/><text x="660" y="147" class="c w">🗝️ PRIMARY KEY</text>
+<text x="566" y="178" font-size="13">The candidate key you officially choose as each row's identifier.</text>
+<g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".5"><rect x="566" y="190" width="96" height="24" rx="12"/><rect x="670" y="190" width="110" height="24" rx="12"/><rect x="788" y="190" width="134" height="24" rx="12"/></g>
+<g class="c b bl" font-size="11.5"><text x="614" y="206">✅ UNIQUE</text><text x="725" y="206">🚫 NOT NULL</text><text x="855" y="206">🧊 never changes</text></g>
+<rect x="566" y="226" width="228" height="136" rx="10" fill="#eef3fc"/>
+<rect x="802" y="226" width="232" height="136" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<g class="b" font-size="11.5"><text x="578" y="244">🐬 MySQL InnoDB · clustered</text><text x="814" y="244">🐘 PostgreSQL · heap + index</text></g>
+<rect x="650" y="254" width="60" height="16" rx="3" fill="#3b65c4"/><text x="680" y="266" class="c b" fill="#fff" font-size="9.5">PK B-tree</text>
+<g stroke="#3b65c4" stroke-width="1.2"><path d="M680 270L608 286M680 270V286M680 270L752 286"/></g>
+<g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="574" y="286" width="68" height="42" rx="4"/><rect x="646" y="286" width="68" height="42" rx="4"/><rect x="718" y="286" width="68" height="42" rx="4"/></g>
+<g class="m" font-size="9.5"><text x="582" y="302">1 Ann …</text><text x="582" y="318">2 Bo  …</text><text x="654" y="302">3 Cy  …</text><text x="654" y="318">4 Di  …</text><text x="726" y="302">5 Ed  …</text><text x="726" y="318">6 Fi  …</text></g>
+<text x="680" y="350" class="c g" font-size="10.5">full rows stored in PK order on disk</text>
+<rect x="812" y="254" width="212" height="18" rx="3" fill="#fff" stroke="#3b65c4" stroke-opacity=".6"/>
+<text x="820" y="267" class="m" font-size="10">PK index: 1  2  3  4  5  6</text>
+<g stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 2"><path d="M884 272L985 300M906 272L845 300M950 272L918 300M995 272L850 300"/></g>
+<g fill="#fff" stroke="#cbd5e1"><rect x="812" y="300" width="66" height="30" rx="4"/><rect x="884" y="300" width="66" height="30" rx="4"/><rect x="956" y="300" width="66" height="30" rx="4"/></g>
+<g class="c m" font-size="9.5"><text x="845" y="319">r4 r1</text><text x="917" y="319">r6 r2 r5</text><text x="989" y="319">r3</text></g>
+<text x="918" y="350" class="c g" font-size="10.5">index → ctid pointer → heap row</text>
+<rect x="566" y="372" width="468" height="96" rx="10" fill="#fdf4e8"/>
+<text x="580" y="392" class="b or" font-size="12.5">⚠️ Keep it narrow and stable</text>
+<g font-size="11.5"><text x="580" y="411">Every secondary index (InnoDB) and every referencing FK stores</text><text x="580" y="427">a copy of the PK, so its width is paid many times over.</text></g>
+<text x="580" y="447" class="m b" font-size="10.5">📏 BIGINT 8 B · UUID 16 B · UUID-as-text 36 B</text>
+<text x="580" y="462" class="g" font-size="10.5">…copied into every secondary index entry and FK column ✳️</text>
+
+<!-- ========== FOREIGN KEY ========== -->
+<rect x="1070" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1085" y="126" width="190" height="30" rx="6" fill="#2b8a87"/><text x="1180" y="147" class="c w">🔗 FOREIGN KEY</text>
+<g font-size="13"><text x="1086" y="178">A child column pointing to a parent PK or candidate key.</text><text x="1086" y="196">Enforces <tspan class="b tl">referential integrity</tspan>: no orphan references.</text></g>
+<rect x="1086" y="212" width="170" height="62" rx="8" fill="#e8f5f4" stroke="#2b8a87" stroke-opacity=".6"/>
+<rect x="1340" y="212" width="214" height="62" rx="8" fill="#fff" stroke="#2b8a87" stroke-opacity=".6"/>
+<g class="m" font-size="10.5"><text x="1098" y="230" class="b">customers (parent)</text><text x="1098" y="248">🔑 id │ name</text><text x="1098" y="264">   7  │ Ann</text>
+<text x="1352" y="230" class="b">orders (child)</text><text x="1352" y="248">id  │ 🔗 customer_id</text><text x="1352" y="264">101 │    <tspan class="b tl">7</tspan></text></g>
+<path d="M1340 258H1260" stroke="#2b8a87" stroke-width="1.8" marker-end="url(#at)"/>
+<text x="1299" y="250" class="c tl b" font-size="10">FK → PK</text>
+<text x="1086" y="294" class="rd" font-size="11.5">❌ INSERT orders(customer_id = 99) → rejected, no parent 99</text>
+<rect x="1086" y="304" width="468" height="38" rx="8" fill="#eef7f1"/><rect x="1086" y="346" width="468" height="38" rx="8" fill="#fbefee"/><rect x="1086" y="388" width="468" height="38" rx="8" fill="#eef3fc"/>
+<g class="m b" font-size="11.5"><text x="1098" y="320" class="gr">RESTRICT / NO ACTION</text><text x="1098" y="362" class="rd">CASCADE</text><text x="1098" y="404" class="bl">SET NULL / SET DEFAULT</text></g>
+<g class="e g" font-size="10.5"><text x="1542" y="320">🛡️ safest default</text><text x="1542" y="362">⚡ convenient · risky</text><text x="1542" y="404">🧷 keeps the child</text></g>
+<g font-size="11"><text x="1098" y="335">blocks deleting the parent while child rows exist (financial / audit data)</text><text x="1098" y="377">children follow the parent: fine for owned sub-items, risky on huge tables</text><text x="1098" y="419">the child row stays; its link is cleared or reset to the default</text></g>
+<rect x="1086" y="434" width="468" height="38" rx="8" fill="#fdf4e8"/>
+<g font-size="11.5"><text x="1098" y="450">⚠️ <tspan class="b or">Always index FK columns</tspan> on the child table: otherwise parent</text><text x="1098" y="465">deletes and joins trigger slow full scans and long locks.</text></g>
+
+<!-- ========== SURROGATE vs NATURAL ========== -->
+<rect x="30" y="530" width="1030" height="340" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="45" y="516" width="320" height="30" rx="6" fill="#475569"/><text x="205" y="537" class="c w">⚖️ SURROGATE vs NATURAL KEY</text>
+<path d="M546 566V804" stroke="#e2e8f0" stroke-width="1.5"/>
+<g class="b" font-size="14"><text x="46" y="584" class="bl">🤖 Surrogate key</text><text x="562" y="584" class="or">🌍 Natural key</text></g>
+<g font-size="12"><text x="46" y="604">System-generated identifier with no business meaning:</text><text x="562" y="604">A real-world identifier that already exists:</text></g>
+<g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".5"><rect x="46" y="614" width="116" height="22" rx="11"/><rect x="170" y="614" width="64" height="22" rx="11"/><rect x="242" y="614" width="64" height="22" rx="11"/><rect x="314" y="614" width="50" height="22" rx="11"/><rect x="372" y="614" width="94" height="22" rx="11"/></g>
+<g class="c m bl" font-size="10.5"><text x="104" y="629">BIGINT IDENTITY</text><text x="202" y="629">UUIDv4</text><text x="274" y="629">UUIDv7</text><text x="339" y="629">ULID</text><text x="419" y="629">Snowflake ID</text></g>
+<g fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".5"><rect x="562" y="614" width="110" height="22" rx="11"/><rect x="680" y="614" width="122" height="22" rx="11"/><rect x="810" y="614" width="56" height="22" rx="11"/><rect x="874" y="614" width="50" height="22" rx="11"/></g>
+<g class="c m or" font-size="10.5"><text x="617" y="629">country IN/US</text><text x="741" y="629">currency INR/USD</text><text x="838" y="629">ISBN</text><text x="899" y="629">SKU</text></g>
+<g class="m" font-size="10.5"><text x="46" y="661">UUIDv4</text><text x="46" y="685">UUIDv7/ULID</text></g>
+<g fill="#e2e8f0"><rect x="150" y="650" width="24" height="14" rx="2"/><rect x="210" y="650" width="24" height="14" rx="2"/><rect x="240" y="650" width="24" height="14" rx="2"/><rect x="300" y="650" width="24" height="14" rx="2"/><rect x="330" y="650" width="24" height="14" rx="2"/><rect x="360" y="650" width="24" height="14" rx="2"/><rect x="420" y="650" width="24" height="14" rx="2"/>
+<rect x="150" y="674" width="24" height="14" rx="2"/><rect x="180" y="674" width="24" height="14" rx="2"/><rect x="210" y="674" width="24" height="14" rx="2"/><rect x="240" y="674" width="24" height="14" rx="2"/><rect x="270" y="674" width="24" height="14" rx="2"/><rect x="300" y="674" width="24" height="14" rx="2"/><rect x="330" y="674" width="24" height="14" rx="2"/><rect x="360" y="674" width="24" height="14" rx="2"/><rect x="390" y="674" width="24" height="14" rx="2"/></g>
+<g fill="#c0504d"><rect x="180" y="650" width="24" height="14" rx="2"/><rect x="270" y="650" width="24" height="14" rx="2"/><rect x="390" y="650" width="24" height="14" rx="2"/></g>
+<rect x="420" y="674" width="24" height="14" rx="2" fill="#2f855a"/>
+<g font-size="10.5" class="b"><text x="452" y="661" class="rd">🔀 scattered</text><text x="452" y="685" class="gr">➡️ append</text></g>
+<text x="150" y="644" class="g" font-size="10">B-tree leaf pages · coloured = page hit by new inserts (illustrative)</text>
+<rect x="562" y="644" width="210" height="18" rx="3" fill="#e2e8f0" fill-opacity=".7"/>
+<g class="m" font-size="10.5"><text x="570" y="657" class="b">🔑 code │ name</text><text x="570" y="676">   INR  │ Indian rupee</text><text x="570" y="692">   USD  │ US dollar</text></g>
+<g font-size="11"><text x="790" y="664" class="m">orders.currency = 'INR'</text><text x="790" y="682" class="g">→ readable without a join</text></g>
+<rect x="46" y="700" width="490" height="50" rx="8" fill="#eef7f1"/><rect x="46" y="756" width="490" height="50" rx="8" fill="#fbefee"/>
+<rect x="562" y="700" width="482" height="50" rx="8" fill="#eef7f1"/><rect x="562" y="756" width="482" height="50" rx="8" fill="#fbefee"/>
+<g font-size="11.5">
+<text x="58" y="720">✅ Immutable even when an email or SKU changes; safe to expose without</text><text x="58" y="738">leaking attributes; time-ordered IDs (UUIDv7 / ULID) avoid fragmentation.</text>
+<text x="58" y="776">❌ Not self-describing on its own; needs an extra lookup or join when</text><text x="58" y="794">callers query by a business identifier.</text>
+<text x="574" y="720">✅ Readable in queries and logs, blocks duplicate business values, and</text><text x="574" y="738">avoids extra joins for small lookup tables.</text>
+<text x="574" y="776">❌ Formats change or get recycled. 🚫 Never use PII (SSN, PAN, email) as</text><text x="574" y="794">a primary key: it leaks across every index and log.</text>
+</g>
+<rect x="46" y="814" width="998" height="44" rx="8" fill="#f1f5f9"/>
+<g font-size="12.5"><text x="60" y="832">📏 <tspan class="b">Practical rule:</tspan> <tspan class="b bl">surrogate keys</tspan> for core business entities (users, orders, payments); <tspan class="b or">natural keys</tspan> mainly for small,</text><text x="60" y="850">truly immutable reference tables (country, currency codes), while keeping <tspan class="m" font-size="11.5">UNIQUE</tspan> on business identifiers like <tspan class="m" font-size="11.5">email</tspan> or <tspan class="m" font-size="11.5">sku</tspan>.</text></g>
+
+<!-- ========== COMPOSITE KEY ========== -->
+<rect x="1080" y="530" width="490" height="340" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1095" y="516" width="210" height="30" rx="6" fill="#2f855a"/><text x="1200" y="537" class="c w">🧩 COMPOSITE KEY</text>
+<g font-size="12.5"><text x="1096" y="568">Two or more columns that are <tspan class="b gr">unique only together</tspan></text><text x="1096" y="586" class="g">(no single column is unique on its own).</text></g>
+<rect x="1092" y="598" width="142" height="66" rx="3" fill="#eef7f1"/>
+<rect x="1092" y="598" width="226" height="16" rx="3" fill="#e2e8f0" fill-opacity=".7"/>
+<g class="m" font-size="10.5"><text x="1098" y="610" class="b">order_id │ product_id │ qty</text><text x="1098" y="628">101      │ 7          │ 2</text><text x="1098" y="644">101      │ 9          │ 1</text><text x="1098" y="660">102      │ 7          │ 5</text></g>
+<g font-size="10.5"><text x="1332" y="612" class="m b gr">PRIMARY KEY (order_id, product_id)</text><text x="1332" y="632">✅ 101 and 7 each repeat…</text><text x="1332" y="650" class="g">…but every pair is unique</text></g>
+<text x="1096" y="682" class="rd" font-size="11">❌ insert (101, 7) again → duplicate pair rejected</text>
+<text x="1096" y="702" font-size="11"><tspan class="b">📍 (tenant_id, order_id)</tspan>: one tenant's rows sit together in the index</text>
+<g stroke="#fff"><rect x="1096" y="708" width="171" height="18" fill="#dbe5f8"/><rect x="1267" y="708" width="114" height="18" fill="#fbe8d0"/><rect x="1381" y="708" width="171" height="18" fill="#e9e1f7"/></g>
+<g class="c m" font-size="9.5"><text x="1124" y="721">t1·o1</text><text x="1181" y="721">t1·o2</text><text x="1238" y="721">t1·o3</text><text x="1295" y="721">t2·o1</text><text x="1352" y="721">t2·o2</text><text x="1409" y="721">t3·o1</text><text x="1466" y="721">t3·o2</text><text x="1523" y="721">t3·o3</text></g>
+<rect x="1096" y="734" width="458" height="36" rx="8" fill="#eef7f1"/><rect x="1096" y="774" width="458" height="36" rx="8" fill="#fbefee"/><rect x="1096" y="814" width="458" height="44" rx="8" fill="#fdf4e8"/>
+<g font-size="11.5">
+<text x="1108" y="749"><tspan class="b gr">✅ Pros:</tspan> blocks duplicate pairs at the DB level; good ordering</text><text x="1108" y="764">gives data locality (tenant_id first keeps a customer together).</text>
+<text x="1108" y="789"><tspan class="b rd">❌ Cons:</tspan> more verbose joins and FKs for tables that reference</text><text x="1108" y="804">it, and wider secondary indexes.</text>
+<text x="1108" y="831"><tspan class="b or">⚠️ Order columns</tspan> from the most common equality / partition filter</text><text x="1108" y="847">to the most specific id, so queries can use the index prefix.</text>
+</g>
+
+<text x="800" y="930" class="c dk" font-size="18" font-weight="600">“Pick a narrow, stable primary key, put UNIQUE on every other candidate key, and index every foreign key.”</text>
+</svg>

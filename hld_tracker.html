@@ -356,6 +356,12 @@ const SECTIONS = [
     "d": "concepts/data/database_fundamentals/queries_and_joins.md"
    },
    {
+    "n": "SQL command types",
+    "p": "X",
+    "h": "Covers: DDL (Data Definition Language); DQL (Data Query Language); DML (Data Manipulation Language); DCL (Data Control Language); TCL (Transaction Control Language).",
+    "d": "concepts/data/database_fundamentals/sql_command_types.md"
+   },
+   {
     "n": "Query performance",
     "p": "X",
     "h": "Covers: Connection pooling; Query optimisation, execution plans, EXPLAIN; The N+1 query problem; Pagination performance (offset vs keyset).",
@@ -377,32 +383,69 @@ const SECTIONS = [
    {
     "n": "Index variants",
     "p": "X",
-    "h": "Covers: Unique index; Composite (multi-column) index and the leftmost-prefix rule; Covering index (index-only scan); Partial / filtered index; Functional / expression index.",
+    "h": "Covers: Unique index; Composite (multi-column) index and the leftmost-prefix rule; Covering index (index-only scan); Partial / filtered index; Functional / expression index; Full-text index; Postgres index types; ClickHouse sparse primary index, granules, skip indexes (relevant to your work).",
     "d": "concepts/data/indexing/index_variants.md"
    },
    {
-    "n": "Specialised indexes",
+    "n": "Index tuning",
     "p": "X",
-    "h": "Covers: Hash index; Bitmap index; Inverted index; Spatial indexes; Full-text index; Postgres index types; ClickHouse sparse primary index, granules, skip indexes (relevant to your work).",
-    "d": "concepts/data/indexing/specialised_indexes.md"
+    "h": "Covers: Index selectivity and cardinality; When not to index; Index maintenance cost, fragmentation.",
+    "d": "concepts/data/indexing/index_tuning.md"
+   }
+  ]
+ },
+ {
+  "id": "c8b",
+  "title": "9. Indexing structures",
+  "dir": "concepts/data/indexing_structures/",
+  "items": [
+   {
+    "n": "B-tree",
+    "p": "X",
+    "h": "Covers: B-tree.",
+    "d": "concepts/data/indexing_structures/b_tree.md"
    },
    {
-    "n": "Index structures and tuning",
+    "n": "B+ tree",
     "p": "X",
-    "h": "Covers: Index data structures; Index selectivity and cardinality; When not to index; Index maintenance cost, fragmentation.",
-    "d": "concepts/data/indexing/index_structures_and_tuning.md"
+    "h": "Covers: B+ tree (why databases use B+ trees).",
+    "d": "concepts/data/indexing_structures/b+_tree.md"
    },
    {
-    "n": "Database indexing structures",
+    "n": "Hash index",
     "p": "X",
-    "h": "Covers: B-tree; B+ tree; Hash index; LSM tree; Skip list; Bitmap index; Inverted index; Spatial indexes (R-tree, GiST, geohash, quadtree).",
-    "d": "concepts/data/indexing/database_indexing_structures.md"
+    "h": "Covers: Hash index.",
+    "d": "concepts/data/indexing_structures/hash_index.md"
+   },
+   {
+    "n": "LSM tree",
+    "p": "X",
+    "h": "Covers: LSM tree.",
+    "d": "concepts/data/indexing_structures/lsm_tree.md"
+   },
+   {
+    "n": "Skip list",
+    "p": "X",
+    "h": "Covers: Skip list.",
+    "d": "concepts/data/indexing_structures/skip_list.md"
+   },
+   {
+    "n": "Bitmap index",
+    "p": "X",
+    "h": "Covers: Bitmap index.",
+    "d": "concepts/data/indexing_structures/bitmap_index.md"
+   },
+   {
+    "n": "Spatial index",
+    "p": "X",
+    "h": "Covers: Spatial indexes (R-tree, GiST, geohash, quadtree, k-d tree).",
+    "d": "concepts/data/indexing_structures/spatial_index.md"
    }
   ]
  },
  {
   "id": "c9",
-  "title": "9. Storage engines",
+  "title": "10. Storage engines",
   "dir": "concepts/data/storage_engines/",
   "items": [
    {
@@ -421,7 +464,7 @@ const SECTIONS = [
  },
  {
   "id": "c10",
-  "title": "10. Transactions and concurrency control",
+  "title": "11. Transactions and concurrency control",
   "dir": "concepts/data/transactions_concurrency_control/",
   "items": [
    {
@@ -446,7 +489,7 @@ const SECTIONS = [
  },
  {
   "id": "c11",
-  "title": "11. Replication",
+  "title": "12. Replication",
   "dir": "concepts/data/replication/",
   "items": [
    {
@@ -471,7 +514,7 @@ const SECTIONS = [
  },
  {
   "id": "c12",
-  "title": "12. Partitioning / sharding",
+  "title": "13. Partitioning / sharding",
   "dir": "concepts/data/partitioning_sharding/",
   "items": [
    {
@@ -496,7 +539,7 @@ const SECTIONS = [
  },
  {
   "id": "c13",
-  "title": "13. NoSQL systems (know one example of each well)",
+  "title": "14. NoSQL systems (know one example of each well)",
   "dir": "concepts/data/nosql_systems/",
   "items": [
    {
@@ -521,7 +564,7 @@ const SECTIONS = [
  },
  {
   "id": "c14",
-  "title": "14. Data modelling",
+  "title": "15. Data modelling",
   "dir": "concepts/data/data_modelling/",
   "items": [
    {
@@ -540,7 +583,7 @@ const SECTIONS = [
  },
  {
   "id": "c15",
-  "title": "15. Distributed systems theory",
+  "title": "16. Distributed systems theory",
   "dir": "concepts/distributed_systems/distributed_theory/",
   "items": [
    {
@@ -565,7 +608,7 @@ const SECTIONS = [
  },
  {
   "id": "c16",
-  "title": "16. Consensus and coordination",
+  "title": "17. Consensus and coordination",
   "dir": "concepts/distributed_systems/consensus_coordination/",
   "items": [
    {
@@ -584,7 +627,7 @@ const SECTIONS = [
  },
  {
   "id": "c17",
-  "title": "17. Distributed transactions",
+  "title": "18. Distributed transactions",
   "dir": "concepts/distributed_systems/distributed_transactions/",
   "items": [
    {
@@ -603,7 +646,7 @@ const SECTIONS = [
  },
  {
   "id": "c18",
-  "title": "18. Probabilistic data structures and algorithms",
+  "title": "19. Probabilistic data structures and algorithms",
   "dir": "concepts/distributed_systems/probabilistic_data_structures/",
   "items": [
    {
@@ -628,7 +671,7 @@ const SECTIONS = [
  },
  {
   "id": "c19",
-  "title": "19. Messaging and event-driven systems",
+  "title": "20. Messaging and event-driven systems",
   "dir": "concepts/async_and_processing/messaging_event_driven/",
   "items": [
    {
@@ -659,7 +702,7 @@ const SECTIONS = [
  },
  {
   "id": "c20",
-  "title": "20. Batch and stream processing",
+  "title": "21. Batch and stream processing",
   "dir": "concepts/async_and_processing/batch_stream_processing/",
   "items": [
    {
@@ -684,7 +727,7 @@ const SECTIONS = [
  },
  {
   "id": "c21",
-  "title": "21. Storage systems",
+  "title": "22. Storage systems",
   "dir": "concepts/specialised_systems/storage_systems/",
   "items": [
    {
@@ -709,7 +752,7 @@ const SECTIONS = [
  },
  {
   "id": "c22",
-  "title": "22. Search systems",
+  "title": "23. Search systems",
   "dir": "concepts/specialised_systems/search_systems/",
   "items": [
    {
@@ -728,7 +771,7 @@ const SECTIONS = [
  },
  {
   "id": "c23",
-  "title": "23. Geospatial",
+  "title": "24. Geospatial",
   "dir": "concepts/specialised_systems/geospatial/",
   "items": [
    {
@@ -747,7 +790,7 @@ const SECTIONS = [
  },
  {
   "id": "c24",
-  "title": "24. Real-time systems",
+  "title": "25. Real-time systems",
   "dir": "concepts/specialised_systems/real_time_systems/",
   "items": [
    {
@@ -766,7 +809,7 @@ const SECTIONS = [
  },
  {
   "id": "c25",
-  "title": "25. Media handling",
+  "title": "26. Media handling",
   "dir": "concepts/specialised_systems/media_handling/",
   "items": [
    {
@@ -785,7 +828,7 @@ const SECTIONS = [
  },
  {
   "id": "c26",
-  "title": "26. Architecture styles",
+  "title": "27. Architecture styles",
   "dir": "concepts/architecture/architecture_styles/",
   "items": [
    {
@@ -804,7 +847,7 @@ const SECTIONS = [
  },
  {
   "id": "c27",
-  "title": "27. Microservice patterns",
+  "title": "28. Microservice patterns",
   "dir": "concepts/architecture/microservice_patterns/",
   "items": [
    {
@@ -829,7 +872,7 @@ const SECTIONS = [
  },
  {
   "id": "c28",
-  "title": "28. Reliability and resilience",
+  "title": "29. Reliability and resilience",
   "dir": "concepts/operations/reliability_resilience/",
   "items": [
    {
@@ -860,7 +903,7 @@ const SECTIONS = [
  },
  {
   "id": "c29",
-  "title": "29. Scalability patterns",
+  "title": "30. Scalability patterns",
   "dir": "concepts/operations/scalability_patterns/",
   "items": [
    {
@@ -879,7 +922,7 @@ const SECTIONS = [
  },
  {
   "id": "c30",
-  "title": "30. Observability",
+  "title": "31. Observability",
   "dir": "concepts/operations/observability/",
   "items": [
    {
@@ -898,7 +941,7 @@ const SECTIONS = [
  },
  {
   "id": "c31",
-  "title": "31. Deployment and infrastructure",
+  "title": "32. Deployment and infrastructure",
   "dir": "concepts/operations/deployment_infrastructure/",
   "items": [
    {
@@ -917,7 +960,7 @@ const SECTIONS = [
  },
  {
   "id": "c32",
-  "title": "32. Security",
+  "title": "33. Security",
   "dir": "concepts/operations/security/",
   "items": [
    {
@@ -942,7 +985,7 @@ const SECTIONS = [
  },
  {
   "id": "c33",
-  "title": "33. Concurrency at system level",
+  "title": "34. Concurrency at system level",
   "dir": "concepts/operations/system_level_concurrency/",
   "items": [
    {
@@ -961,7 +1004,7 @@ const SECTIONS = [
  },
  {
   "id": "c34",
-  "title": "34. Interview framework and soft skills",
+  "title": "35. Interview framework and soft skills",
   "dir": "concepts/interview/interview_framework/",
   "items": [
    {

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.s{font-size:12px}.z5{font-size:12.5px}.z3{font-size:13px}.h{font-size:14.5px;font-weight:600}.s1{fill:#a06a7c}.s11{stroke:#a06a7c;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a06a7c" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🐘 <tspan class="s1">Postgres</tspan> Index Types</text>
+<text x="30" y="94" class="g" font-size="15">🌳 B-tree: normal columns · 🗂️ GIN: JSON/arrays/text · 📐 GiST: shapes/ranges · 🧱 BRIN: huge time-ordered tables</text>
+<!-- ============ B-TREE vs GIN ============ -->
+<rect x="30" y="140" width="1540" height="470" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#a06a7c"/><text x="240" y="147" class="c w">🔎 SORTED TREE vs INVERTED MAP</text>
+<g transform="translate(50,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h s1">🌳 B-tree (default) · balanced sorted tree</text><text x="719" y="24" class="e g s b">🔍 BETWEEN 24 AND 45</text>
+<path d="M367 78L149 100M367 78L403 100M367 78L618 100M149 126L59 160M149 126L145 160M403 126L317 160M403 126L403 160M403 126L489 160M618 126L575 160M618 126L661 160" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/>
+<path d="M367 78L149 100M149 126L231 160" fill="none" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c s">
+<rect x="307" y="52" width="120" height="26" rx="4" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/><text x="367" y="69" class="s1 b">28 | 60</text>
+<g fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"><rect x="94" y="100" width="110" height="26" rx="4"/><rect x="348" y="100" width="110" height="26" rx="4"/><rect x="563" y="100" width="110" height="26" rx="4"/></g>
+<text x="149" y="117" class="s1 b">12 | 20</text><text x="403" y="117" class="s1 b">40 | 50</text><text x="618" y="117" class="s1 b">70 | 80</text>
+<g fill="#fff" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"><rect x="20" y="160" width="78" height="26" rx="4"/><rect x="106" y="160" width="78" height="26" rx="4"/><rect x="450" y="160" width="78" height="26" rx="4"/><rect x="536" y="160" width="78" height="26" rx="4"/><rect x="622" y="160" width="78" height="26" rx="4"/></g>
+<g fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"><rect x="192" y="160" width="78" height="26" rx="4"/><rect x="278" y="160" width="78" height="26" rx="4"/><rect x="364" y="160" width="78" height="26" rx="4"/></g>
+<text x="59" y="177" class="dk">3 · 7</text><text x="145" y="177" class="dk">12 · 15</text><text x="231" y="177" class="gr b">20 · 24</text><text x="317" y="177" class="gr b">28 · 33</text><text x="403" y="177" class="gr b">40 · 45</text><text x="489" y="177" class="dk">50 · 55</text><text x="575" y="177" class="dk">60 · 70</text><text x="661" y="177" class="dk">80 · 90</text>
+</g>
+<text x="20" y="72" class="gr b s">1. seek down 3 levels</text>
+<path d="M200 200H436" fill="none" stroke="#4f8a62" stroke-width="1.4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<text x="20" y="222" class="gr b s">2. walk linked leaves in order → ranges + ORDER BY for free</text>
+<text x="20" y="252" class="b dk s">⚙️ operators it serves</text>
+<g class="c s">
+<g fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"><rect x="20" y="262" width="40" height="24" rx="5"/><rect x="66" y="262" width="56" height="24" rx="5"/><rect x="128" y="262" width="72" height="24" rx="5"/><rect x="206" y="262" width="80" height="24" rx="5"/><rect x="292" y="262" width="66" height="24" rx="5"/><rect x="364" y="262" width="102" height="24" rx="5"/></g>
+<text x="40" y="278" class="gr b">=</text><text x="94" y="278" class="gr b" xml:space="preserve">&lt; &gt;</text><text x="164" y="278" class="gr b">BETWEEN</text><text x="246" y="278" class="gr b">ORDER BY</text><text x="325" y="278" class="gr b">UNIQUE</text><text x="415" y="278" class="gr b">LIKE 'abc%'</text>
+<g fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-dasharray="4 3" stroke-opacity=".5"><rect x="20" y="296" width="82" height="24" rx="5"/><rect x="108" y="296" width="82" height="24" rx="5"/><rect x="196" y="296" width="102" height="24" rx="5"/></g>
+<text x="61" y="312" class="rd b">jsonb @&gt;</text><text x="149" y="312" class="rd b">array &amp;&amp;</text><text x="247" y="312" class="rd b">LIKE '%abc'</text>
+</g>
+<text x="480" y="278" class="gr b s">✅ sorted comparisons</text><text x="312" y="312" class="rd b s">❌ containment, leading %</text>
+<rect x="20" y="334" width="695" height="46" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="32" y="353" class="m dk s" xml:space="preserve">CREATE INDEX ON orders (created_at);   -- btree is the default</text>
+<text x="32" y="371" class="m g s">SELECT … WHERE created_at BETWEEN $1 AND $2 ORDER BY created_at;</text>
+<text x="367" y="407" class="c b z3" fill="#a06a7c" style="fill:#a06a7c">✅ start here for every normal scalar column</text>
+</g>
+<g transform="translate(815,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h s1">🗂️ GIN · element → posting list</text><text x="719" y="24" class="e g s b">🔍 tags @&gt; '{red,sale}'</text>
+<text x="20" y="60" class="sl b s">📄 rows (tags array / jsonb)</text><text x="330" y="60" class="s1 b s">🗂️ GIN: each element → row ids</text>
+<g class="s">
+<g fill="#fff" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"><rect x="20" y="70" width="220" height="26" rx="4"/><rect x="20" y="102" width="220" height="26" rx="4"/><rect x="20" y="134" width="220" height="26" rx="4"/><rect x="20" y="166" width="220" height="26" rx="4"/></g>
+<text x="30" y="87" class="dk" xml:space="preserve">r1  {red, sale}</text><text x="30" y="119" class="dk" xml:space="preserve">r2  {blue}</text><text x="30" y="151" class="dk" xml:space="preserve">r3  {red, new}</text><text x="30" y="183" class="dk" xml:space="preserve">r4  {red, sale, new}</text>
+<g fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"><rect x="330" y="70" width="70" height="26" rx="4"/><rect x="330" y="102" width="70" height="26" rx="4"/><rect x="330" y="134" width="70" height="26" rx="4"/><rect x="330" y="166" width="70" height="26" rx="4"/></g>
+<text x="342" y="87" class="s1 b">blue</text><text x="342" y="119" class="s1 b">new</text><text x="342" y="151" class="s1 b">red</text><text x="342" y="183" class="s1 b">sale</text>
+<g fill="#fff" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"><rect x="420" y="70" width="34" height="26" rx="4"/><rect x="420" y="102" width="34" height="26" rx="4"/><rect x="460" y="102" width="34" height="26" rx="4"/><rect x="460" y="134" width="34" height="26" rx="4"/></g>
+<g fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"><rect x="420" y="134" width="34" height="26" rx="4"/><rect x="500" y="134" width="34" height="26" rx="4"/><rect x="420" y="166" width="34" height="26" rx="4"/><rect x="460" y="166" width="34" height="26" rx="4"/></g>
+<text x="429" y="87" class="dk">r2</text><text x="429" y="119" class="dk">r3</text><text x="469" y="119" class="dk">r4</text><text x="429" y="151" class="gr b">r1</text><text x="469" y="151" class="dk">r3</text><text x="509" y="151" class="gr b">r4</text><text x="429" y="183" class="gr b">r1</text><text x="469" y="183" class="gr b">r4</text>
+</g>
+<g fill="none" stroke="#a06a7c" stroke-width="1.4" marker-end="url(#a-s1)" stroke-opacity=".65"><path d="M402 83H416"/><path d="M402 115H416"/><path d="M402 147H416"/><path d="M402 179H416"/></g>
+<path d="M248 131H322" fill="none" stroke="#64748b" stroke-width="1.4" marker-end="url(#a-g)" stroke-opacity=".65"/>
+<text x="285" y="122" class="c g b s">index</text>
+<text x="550" y="151" class="gr b s">🎯 red ∩ sale</text><text x="550" y="169" class="gr b s">= r1, r4</text><text x="550" y="187" class="g s">✅ no table scan</text>
+<text x="20" y="224" class="b dk s">⚙️ operators it serves</text>
+<g class="c s">
+<g fill="#f7eff2" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".5"><rect x="20" y="234" width="110" height="24" rx="5"/><rect x="136" y="234" width="116" height="24" rx="5"/><rect x="258" y="234" width="110" height="24" rx="5"/><rect x="374" y="234" width="166" height="24" rx="5"/></g>
+<text x="75" y="250" class="s1 b" xml:space="preserve">jsonb @&gt;  ?</text><text x="194" y="250" class="s1 b" xml:space="preserve">array &amp;&amp;  @&gt;</text><text x="313" y="250" class="s1 b">tsvector @@</text><text x="457" y="250" class="s1 b">pg_trgm LIKE '%abc%'</text>
+</g>
+<text x="20" y="288" class="b dk s">⚡ fast reads, 🐢 slower writes · INSERT latency over time</text>
+<path d="M20 296V372H520" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/>
+<path d="M22 362H120L126 306L132 362H260L266 302L272 362H400L406 308L412 362H518" fill="none" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="136" y="314" class="rd b s">💥 flush spike</text><text x="270" y="384" class="c g s">time →</text>
+<text x="540" y="318" class="dk b s">⏳ fastupdate=on</text><text x="540" y="336" class="g s">new entries buffered</text><text x="540" y="354" class="g s">→ merged in bulk</text>
+<text x="367" y="407" class="c s1 b z5">one row with many elements → many index entries to write</text>
+</g>
+<!-- ============ GiST ============ -->
+<rect x="30" y="650" width="760" height="320" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="676" width="740" height="284" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="636" width="320" height="30" rx="6" fill="#52708f"/><text x="210" y="657" class="c w">📐 GiST · BOUNDING SHAPES</text>
+<text x="50" y="692" class="b dk s">🌲 tree of bounding boxes · query box overlaps R2 only</text>
+<rect x="50" y="702" width="340" height="220" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/>
+<g fill="none" stroke="#52708f" stroke-width="1.3" stroke-dasharray="5 3" stroke-opacity=".5"><rect x="66" y="718" width="110" height="80"/><rect x="200" y="742" width="170" height="90"/><rect x="80" y="822" width="120" height="86"/></g>
+<rect x="230" y="762" width="120" height="96" fill="#eef2f7" fill-opacity=".8" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<g fill="#52708f"><circle cx="86" cy="738" r="4"/><circle cx="150" cy="762" r="4"/><circle cx="110" cy="784" r="4"/><circle cx="100" cy="842" r="4"/><circle cx="176" cy="882" r="4"/><circle cx="130" cy="898" r="4"/><circle cx="214" cy="818" r="4"/><circle cx="356" cy="754" r="4"/></g>
+<g fill="#4f8a62"><circle cx="250" cy="782" r="5"/><circle cx="300" cy="802" r="5"/><circle cx="330" cy="772" r="5"/></g>
+<g class="s b"><text x="70" y="714" class="s2">R1</text><text x="350" y="738" class="s2">R2</text><text x="84" y="918" class="s2">R3</text><text x="236" y="852" class="s2">🔍 query</text></g>
+<text x="410" y="718" class="s2 b s">⏭️ 1. skip R1, R3 entirely</text><text x="410" y="738" class="dk s">⬇️ 2. descend only into R2</text>
+<text x="410" y="758" class="gr b s">🟢 3. 3 points inside</text><text x="410" y="778" class="g s">🔍 lossy box test → recheck geometry</text>
+<text x="410" y="818" class="b dk s">📅 range overlap · room 101</text>
+<g class="c s">
+<rect x="410" y="828" width="122" height="22" rx="4" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".5"/><text x="471" y="843" class="s2">[Mar 1, Mar 4)</text>
+<rect x="540" y="828" width="122" height="22" rx="4" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".5"/><text x="601" y="843" class="s2">[Mar 5, Mar 8)</text>
+<rect x="475" y="856" width="122" height="22" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="536" y="871" class="rd b">[Mar 3, Mar 6)</text>
+</g>
+<text x="606" y="871" class="rd b s">❌ overlaps (&amp;&amp;)</text>
+<text x="410" y="900" class="m dk s">🛡️ EXCLUDE USING gist</text><text x="410" y="918" class="m dk s" xml:space="preserve">   (room WITH =, during WITH &amp;&amp;)</text>
+<text x="50" y="950" class="m dk s" xml:space="preserve">📍 ORDER BY geom &lt;-&gt; point LIMIT 5  <tspan class="g">→ nearest neighbour straight from the tree</tspan></text>
+<!-- ============ BRIN ============ -->
+<rect x="810" y="650" width="760" height="320" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="676" width="740" height="284" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="636" width="390" height="30" rx="6" fill="#5b8a7a"/><text x="1025" y="657" class="c w">🧱 BRIN · MIN/MAX PER BLOCK RANGE</text>
+<text x="830" y="692" class="b dk s">📦 events · 1 summary per 128 pages · WHERE ts = 'Jan 12'</text>
+<text x="830" y="720" class="gr b s">📈 correlated</text><text x="830" y="736" class="g s">(append-only)</text><text x="830" y="792" class="rd b s">🎲 scattered</text><text x="830" y="808" class="g s">(random order)</text>
+<g class="c s">
+<g fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"><rect x="950" y="706" width="96" height="40" rx="4"/><rect x="1054" y="706" width="96" height="40" rx="4"/><rect x="1262" y="706" width="96" height="40" rx="4"/><rect x="1366" y="706" width="96" height="40" rx="4"/></g>
+<rect x="1158" y="706" width="96" height="40" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="998" y="730" class="g">Jan 1–4</text><text x="1102" y="730" class="g">Jan 5–9</text><text x="1206" y="730" class="gr b">Jan 10–14</text><text x="1310" y="730" class="g">Jan 15–19</text><text x="1414" y="730" class="g">Jan 20–24</text>
+<g fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"><rect x="950" y="778" width="96" height="40" rx="4"/><rect x="1054" y="778" width="96" height="40" rx="4"/><rect x="1158" y="778" width="96" height="40" rx="4"/><rect x="1262" y="778" width="96" height="40" rx="4"/><rect x="1366" y="778" width="96" height="40" rx="4"/></g>
+<text x="998" y="802" class="rd">Jan 1–24</text><text x="1102" y="802" class="rd">Jan 1–24</text><text x="1206" y="802" class="rd">Jan 1–24</text><text x="1310" y="802" class="rd">Jan 1–24</text><text x="1414" y="802" class="rd">Jan 2–24</text>
+</g>
+<text x="1474" y="722" class="gr b s">✅ read 1</text><text x="1474" y="738" class="gr s">skip 4</text><text x="1474" y="796" class="rd b s">❌ read 5</text><text x="1474" y="812" class="rd s">skip 0</text>
+<text x="830" y="848" class="b dk s">💾 index size · 1 B-row events table (illustrative)</text>
+<text x="830" y="874" class="dk s b">B-tree (ts)</text><rect x="940" y="863" width="420" height="15" rx="3" fill="#5b8a7a" fill-opacity=".55"/><text x="1370" y="875" class="s3 b s">≈ 20 GB</text>
+<text x="830" y="898" class="dk s b">BRIN (ts)</text><rect x="940" y="887" width="5" height="15" rx="1" fill="#4f8a62" fill-opacity=".55"/><text x="954" y="899" class="gr b s">≈ 100s of KB · ⚡ near-free writes</text>
+<rect x="830" y="912" width="720" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="844" y="930" class="m dk s">CREATE INDEX ON events <tspan class="gr b">USING brin (ts)</tspan> WITH (pages_per_range = 128);</text>
+<text x="844" y="947" class="g s">📈 pg_stats.correlation ≈ ±1 → BRIN ✅ · ≈ 0 → use a B-tree</text>
+</svg>

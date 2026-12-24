@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1010" width="1600" height="1010" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.z1{font-size:13px}.z2{font-size:12px}.z3{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.gr1{stroke:#4f8a62;marker-end:url(#a-gr)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.s1{fill:#76689a}.s11{stroke:#76689a;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#a06a7c}.s31{stroke:#a06a7c;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1010" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#76689a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">🪜 <tspan class="s1">Multi-level</tspan> Index</text>
+<text x="30" y="94" class="g" font-size="15">Stack sparse index layers until the top fits in one page: a lookup reads one page per level, and height grows only logarithmically.</text>
+<rect x="30" y="140" width="1540" height="470" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="320" height="30" rx="6" fill="#76689a"/><text x="210" y="147" class="c w">🏗️ FROM FLAT INDEX TO TREE</text>
+<g transform="translate(50,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🪜 Sparse levels over data blocks</text><text x="719" y="24" class="e m g z2">lookup key = 4711</text>
+<path d="M330 76L205 100M405 76L530 100M170 126L95 150M240 126L270 150M490 126L455 150M570 126L640 150" fill="none" stroke-width="1.2" stroke="#94a3b8"/>
+<path d="M95 176L60 200M270 176L148 200M270 176L410 200M455 176L498 200" fill="none" stroke-width="1.2" stroke="#94a3b8"/>
+<g class="c m z5">
+<rect x="290" y="50" width="155" height="26" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.4"/><text x="367" y="67" class="s1 b">root · 5000</text>
+<rect x="120" y="100" width="170" height="26" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.4"/><text x="205" y="117" class="s1 b">L2 · 1 | 2500</text>
+<rect x="445" y="100" width="170" height="26" rx="5" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="530" y="117" class="dk">L2 · 5000 | 7500</text>
+<rect x="20" y="150" width="150" height="26" rx="5" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="95" y="167" class="dk">L1 · 1 | 500 | …</text>
+<rect x="195" y="150" width="150" height="26" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.4"/><text x="270" y="167" class="s1 b">L1 · 2500 | … | 4500</text>
+<rect x="380" y="150" width="150" height="26" rx="5" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="455" y="167" class="dk">L1 · 5000 | …</text>
+<rect x="565" y="150" width="150" height="26" rx="5" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="640" y="167" class="dk">L1 · 7500 | …</text>
+</g>
+<g class="c z5">
+<rect x="20" y="200" width="80" height="26" rx="4" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8"/><text x="60" y="217" class="g">1–499</text>
+<rect x="108" y="200" width="80" height="26" rx="4" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8"/><text x="148" y="217" class="g">2500–2999</text>
+<rect x="196" y="200" width="80" height="26" rx="4" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8"/><text x="236" y="217" class="g">…</text>
+<rect x="284" y="200" width="80" height="26" rx="4" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8"/><text x="324" y="217" class="g">…</text>
+<rect x="372" y="200" width="80" height="26" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4"/><text x="412" y="217" class="gr b">4500–4999 ✓</text>
+<rect x="460" y="200" width="80" height="26" rx="4" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8"/><text x="500" y="217" class="g">5000–5499</text>
+<rect x="548" y="200" width="80" height="26" rx="4" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8"/><text x="588" y="217" class="g">…</text>
+<rect x="636" y="200" width="79" height="26" rx="4" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8"/><text x="675" y="217" class="g">…</text>
+</g>
+<g class="z5">
+<rect x="20" y="246" width="166" height="44" rx="8" fill="#f2f0f7" stroke="#76689a" class="o"/><text x="30" y="264" class="b s1">1. root</text><text x="30" y="281" class="dk">4711 &lt; 5000 → left</text>
+<rect x="196" y="246" width="166" height="44" rx="8" fill="#f2f0f7" stroke="#76689a" class="o"/><text x="206" y="264" class="b s1">2. L2</text><text x="206" y="281" class="dk">≥ 2500 → 2nd child</text>
+<rect x="372" y="246" width="166" height="44" rx="8" fill="#f2f0f7" stroke="#76689a" class="o"/><text x="382" y="264" class="b s1">3. L1</text><text x="382" y="281" class="dk">≥ 4500 → block 4500–</text>
+<rect x="548" y="246" width="167" height="44" rx="8" fill="#eef5f0" stroke="#4f8a62" class="o"/><text x="558" y="264" class="b gr">4. data block</text><text x="558" y="281" class="dk">scan one block → row</text>
+</g>
+<text x="20" y="324" class="gr z3">✅ Each level is a sparse index over the level below it</text>
+<text x="20" y="346" class="gr z3">✅ One page read per level: 4 reads instead of a long binary search</text>
+<text x="20" y="368" class="s1 z3">⚠️ Fan-out (keys per page) decides how fast each level shrinks</text>
+<text x="367" y="407" class="c s1 z1">data blocks → L1 → L2 → root · traverse top-down</text>
+</g>
+<g transform="translate(815,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">📐 Height = log_fanout(N)</text><text x="719" y="24" class="e g z2">1 billion rows · 8 KB pages · fan-out 500</text>
+<g class="z5">
+<rect x="20" y="52" width="24" height="28" rx="4" fill="#76689a" fill-opacity=".75"/><text x="54" y="70" class="dk"><tspan class="b s1">root</tspan> · 1 page · 8 KB</text>
+<rect x="20" y="88" width="60" height="28" rx="4" fill="#76689a" fill-opacity=".6"/><text x="90" y="106" class="dk"><tspan class="b s1">level 3</tspan> · 8 pages · 64 KB</text>
+<rect x="20" y="124" width="210" height="28" rx="4" fill="#76689a" fill-opacity=".45"/><text x="240" y="142" class="dk"><tspan class="b s1">level 2</tspan> · 4,000 pages · 32 MB</text>
+<rect x="20" y="160" width="560" height="28" rx="4" fill="#76689a" fill-opacity=".35"/><text x="34" y="178" class="dk"><tspan class="b s1">leaves</tspan> · 2,000,000 pages · 16 GB</text>
+</g>
+<path d="M600 54V150" fill="none" stroke="#4f8a62" stroke-width="2"/><text x="610" y="98" class="gr b z5">🧠 ≈ 32 MB</text><text x="610" y="114" class="gr z5">pinned in RAM</text>
+<text x="610" y="178" class="s1 b z5">💾 1 disk read</text>
+<text x="20" y="216" class="dk z5">a point lookup = 3 cached hops + 1 leaf read, even at 1 B rows</text>
+<rect x="20" y="230" width="695" height="92" rx="8" fill="#fff" stroke-width="1" stroke="#cbd5e1"/>
+<rect x="20" y="230" width="695" height="22" rx="8" fill="#f1f5f9"/>
+<path d="M20 252H715M20 275H715M20 298H715M200 230V322M400 230V322" fill="none" stroke-width="1" stroke="#e2e8f0"/>
+<g class="z5"><text x="32" y="246" class="b sl">fan-out (keys/page)</text><text x="212" y="246" class="b sl">height for 1 B rows</text><text x="412" y="246" class="b sl">page reads per lookup</text>
+<text x="32" y="268" class="m rd">10</text><text x="212" y="268" class="rd">9 levels</text><rect x="412" y="259" width="270" height="12" rx="3" fill="#b65a5a" fill-opacity=".45"/>
+<text x="32" y="291" class="m s1">100</text><text x="212" y="291" class="s1">5 levels</text><rect x="412" y="282" width="150" height="12" rx="3" fill="#76689a" fill-opacity=".45"/>
+<text x="32" y="314" class="m gr">500</text><text x="212" y="314" class="gr">4 levels</text><rect x="412" y="305" width="120" height="12" rx="3" fill="#4f8a62" fill-opacity=".5"/></g>
+<text x="20" y="348" class="gr z3">✅ 10× more rows adds at most one level</text>
+<text x="20" y="370" class="s1 z3">⚠️ Wide keys mean fewer entries per page, which can add a level</text>
+<text x="367" y="407" class="c s1 z1">billions of rows → 3 to 5 page hops</text>
+</g>
+<rect x="30" y="650" width="760" height="330" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="676" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="636" width="320" height="30" rx="6" fill="#52708f"/><text x="210" y="657" class="c w">🌿 B+ TREE: LINKED LEAVES</text>
+<path d="M340 714L220 738M420 714L540 738M190 762L110 786M250 762L255 786M510 762L400 786M540 762L545 786M570 762L690 786" fill="none" stroke-width="1.2" stroke="#94a3b8"/>
+<g class="c m z5">
+<rect x="320" y="690" width="120" height="24" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f"/><text x="380" y="706" class="s2 b">40</text>
+<rect x="150" y="738" width="140" height="24" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f"/><text x="220" y="754" class="s2">20</text>
+<rect x="470" y="738" width="140" height="24" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f"/><text x="540" y="754" class="s2">60 | 80</text>
+<rect x="50" y="786" width="120" height="26" rx="5" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="110" y="803" class="dk">10 · 15</text>
+<rect x="195" y="786" width="120" height="26" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4"/><text x="255" y="803" class="gr b">20 · 30</text>
+<rect x="340" y="786" width="120" height="26" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4"/><text x="400" y="803" class="gr b">40 · 50</text>
+<rect x="485" y="786" width="120" height="26" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4"/><text x="545" y="803" class="gr b">60 · 70</text>
+<rect x="630" y="786" width="120" height="26" rx="5" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="690" y="803" class="dk">80 · 90</text>
+</g>
+<path d="M172 799H192M317 799H337M462 799H482M607 799H627" class="A gr1"/>
+<text x="400" y="832" class="c gr z5">range 30–70: descend once to the first leaf, then follow sibling links →</text>
+<text x="50" y="862" class="gr z3">✅ Shallow, predictable depth: 3–5 page hops for billions of rows</text>
+<text x="50" y="884" class="gr z3">✅ Compact upper levels stay pinned in the buffer pool</text>
+<text x="50" y="906" class="gr z3">✅ Range scans walk adjacent leaves without climbing back up</text>
+<text x="50" y="934" class="g z5">internal nodes: keys + child pointers only · leaves: keys + row pointers (or the rows)</text>
+<text x="50" y="956" class="g z5">balanced: every leaf is at the same depth, hundreds of keys per node</text>
+<rect x="810" y="650" width="760" height="330" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="676" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="636" width="360" height="30" rx="6" fill="#a06a7c"/><text x="1010" y="657" class="c w">✂️ WRITES, CONTENTION &amp; KEY WIDTH</text>
+<g class="c m z5">
+<rect x="930" y="690" width="110" height="26" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-dasharray="4 3"/><text x="985" y="707" class="rd b">root</text>
+<rect x="900" y="734" width="170" height="26" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a"/><text x="985" y="751" class="rd">internal (full)</text>
+<rect x="850" y="778" width="120" height="26" rx="5" fill="#fff" stroke-width="1.3" stroke="#b65a5a"/><text x="910" y="795" class="dk">leaf A 50%</text>
+<rect x="1000" y="778" width="120" height="26" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a"/><text x="1060" y="795" class="rd b">leaf B new</text>
+</g>
+<path d="M985 776V764M985 732V720" class="A rd1"/>
+<g class="z5"><text x="1150" y="707" class="rd">3. root splits → tree grows one level</text>
+<text x="1150" y="751" class="rd">2. parent full → it splits too</text>
+<text x="1150" y="795" class="rd">1. insert into a full leaf → 50/50 split</text></g>
+<text x="830" y="838" class="b dk z5">key width → fan-out → height (1 B rows)</text>
+<g class="z5">
+<text x="830" y="862" class="m gr">BIGINT 8 B</text><rect x="1040" y="852" width="320" height="14" rx="3" fill="#4f8a62" fill-opacity=".5"/><text x="1370" y="863" class="gr">≈ 400 keys/page · height 4</text>
+<text x="830" y="886" class="m s3">UUID 16 B</text><rect x="1040" y="876" width="200" height="14" rx="3" fill="#a06a7c" fill-opacity=".45"/><text x="1250" y="887" class="s3">≈ 250 keys/page · height 4</text>
+<text x="830" y="910" class="m rd">3-col key ~64 B</text><rect x="1040" y="900" width="80" height="14" rx="3" fill="#b65a5a" fill-opacity=".45"/><text x="1130" y="911" class="rd">≈ 100 keys/page · height 5</text>
+</g>
+<text x="830" y="938" class="s3 z3">⚠️ Monotonic keys: every insert hits the rightmost leaf → latch hot spot</text>
+<text x="830" y="960" class="s3 z3">⚠️ Watch page splits and buffer-pool hit ratio during bulk or out-of-order loads</text>
+</svg>

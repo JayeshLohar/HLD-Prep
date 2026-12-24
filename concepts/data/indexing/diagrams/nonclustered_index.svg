@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1010" width="1600" height="1010" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.z1{font-size:13px}.z2{font-size:12px}.z3{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.gr1{stroke:#4f8a62;marker-end:url(#a-gr)}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#76689a}.s21{stroke:#76689a;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1010" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">🧭 <tspan class="s1">Non-clustered</tspan> (Secondary) Index</text>
+<text x="30" y="94" class="g" font-size="15">A separate sorted structure of column values plus a row locator. It does not decide row order, so a table can have many of them.</text>
+<rect x="30" y="140" width="1540" height="470" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="360" height="30" rx="6" fill="#52708f"/><text x="230" y="147" class="c w">🔗 WHAT THE LOCATOR POINTS TO</text>
+<g transform="translate(50,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🐘 Heap engine: locator = ctid</text><text x="719" y="24" class="e g z2">PostgreSQL · 1 hop to the heap</text>
+<text x="20" y="58" class="b s1 z5">idx_users_email (B-tree leaves)</text><text x="430" y="58" class="b sl z5">heap pages (insert order)</text>
+<g class="m z5">
+<rect x="20" y="66" width="260" height="130" rx="6" fill="#eef2f7" stroke="#52708f" class="o"/>
+<path d="M20 92H280M20 118H280M20 144H280M20 170H280M190 66V196" fill="none" stroke-width="1" stroke="#cbd5e1"/>
+<text x="30" y="84" class="dk">asha@x.io</text><text x="200" y="84" class="g">(0,2)</text>
+<text x="30" y="110" class="dk">ben@q.io</text><text x="200" y="110" class="g">(2,1)</text>
+<rect x="21" y="119" width="258" height="24" fill="#4f8a62" fill-opacity=".15"/>
+<text x="30" y="136" class="gr b">mo@y.io</text><text x="200" y="136" class="gr b">(1,3)</text>
+<text x="30" y="162" class="dk">ravi@x.io</text><text x="200" y="162" class="g">(0,1)</text>
+<text x="30" y="188" class="dk">zoe@z.io</text><text x="200" y="188" class="g">(2,2)</text>
+</g>
+<g class="c m z5">
+<rect x="430" y="66" width="285" height="38" rx="5" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="460" y="89" class="b sl">p0</text><text x="590" y="89" class="dk">ravi · asha · …</text>
+<rect x="430" y="112" width="285" height="38" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4"/><text x="460" y="135" class="b gr">p1</text><text x="590" y="135" class="gr b">… · … · mo ✓</text>
+<rect x="430" y="158" width="285" height="38" rx="5" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="460" y="181" class="b sl">p2</text><text x="590" y="181" class="dk">ben · zoe · …</text>
+</g>
+<path d="M282 132H426" class="A gr1"/>
+<text x="20" y="222" class="dk z5">1. walk the index → 2. read ctid (page 1, slot 3) → 3. fetch the heap page for the other columns</text>
+<rect x="20" y="236" width="695" height="62" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o"/>
+<text x="34" y="256" class="b dk z5">🗺️ Index Only Scan still checks the visibility map</text>
+<g class="c z5">
+<rect x="34" y="266" width="110" height="22" rx="4" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62"/><text x="89" y="281" class="gr">p0 all-visible</text>
+<rect x="150" y="266" width="90" height="22" rx="4" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a"/><text x="195" y="281" class="rd">p1 dirty</text>
+<rect x="246" y="266" width="110" height="22" rx="4" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62"/><text x="301" y="281" class="gr">p2 all-visible</text>
+</g>
+<text x="370" y="281" class="dk z5">dirty page → heap fetch · VACUUM sets bits</text>
+<text x="20" y="324" class="gr z3">✅ Direct pointer: one hop from the index leaf to the row</text>
+<text x="20" y="346" class="rd z3">❌ Row moves (non-HOT update) → every index gets a new entry</text>
+<text x="20" y="368" class="s1 z3">⚠️ Many matches = many random heap reads → planner may seq-scan</text>
+<text x="367" y="407" class="c s1 z1">index leaf → (page, slot) → heap row</text>
+</g>
+<g transform="translate(815,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🐬 Clustered engine: locator = PK</text><text x="719" y="24" class="e g z2">InnoDB · 2 tree walks</text>
+<g class="c m z5">
+<rect x="20" y="56" width="200" height="26" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f"/><text x="120" y="73" class="s1 b">idx_email root</text>
+<rect x="20" y="110" width="200" height="88" rx="6" fill="#eef2f7" stroke="#52708f" class="o"/>
+<text x="120" y="130" class="dk">asha@x.io → 12</text><text x="120" y="150" class="gr b">mo@y.io → 57</text><text x="120" y="170" class="dk">ravi@x.io → 3</text><text x="120" y="190" class="g">leaf stores PK</text>
+<rect x="420" y="56" width="200" height="26" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f"/><text x="520" y="73" class="s1 b">PK tree root</text>
+<rect x="420" y="110" width="200" height="88" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4"/>
+<text x="520" y="130" class="dk">55 · …</text><text x="520" y="150" class="gr b">57 Mo Leeds 🧾</text><text x="520" y="170" class="dk">60 · …</text><text x="520" y="190" class="g">leaf = full row</text>
+</g>
+<path d="M120 84V108" class="A g1"/><path d="M520 84V108" class="A g1"/>
+<path d="M222 146C300 146 300 69 418 69" class="A s11"/>
+<text x="320" y="60" class="c s1 b z5">2. look up PK 57</text>
+<text x="120" y="216" class="c s1 z5">1. seek email</text><text x="520" y="216" class="c gr z5">3. row found</text>
+<rect x="20" y="232" width="695" height="66" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o"/>
+<g class="z5">
+<text x="34" y="252" class="gr">✅ page splits move rows, but secondary pointers stay valid (PK does not change)</text>
+<text x="34" y="270" class="rd">❌ every non-covering lookup walks two B+ trees</text>
+<text x="34" y="288" class="s1">⚠️ the PK is copied into every secondary leaf: wide PK = wide indexes</text>
+</g>
+<text x="20" y="324" class="b dk z5">pointer comparison</text>
+<g class="z5">
+<text x="20" y="346" class="m s1">ctid 6 B</text><rect x="120" y="337" width="60" height="12" rx="3" fill="#52708f" fill-opacity=".5"/>
+<text x="200" y="346" class="m gr">BIGINT PK 8 B</text><rect x="320" y="337" width="80" height="12" rx="3" fill="#4f8a62" fill-opacity=".5"/>
+<text x="420" y="346" class="m rd">UUID text 36 B</text><rect x="530" y="337" width="185" height="12" rx="3" fill="#b65a5a" fill-opacity=".45"/>
+</g>
+<text x="20" y="372" class="g z5">same index, different pointer width multiplied by every row</text>
+<text x="367" y="407" class="c s1 z1">secondary leaf → PK → clustered leaf row</text>
+</g>
+<rect x="30" y="650" width="760" height="330" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="676" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="636" width="340" height="30" rx="6" fill="#76689a"/><text x="220" y="657" class="c w">🎯 WHEN THE EXTRA HOP HURTS</text>
+<text x="50" y="690" class="b dk z5">cost vs rows matched (illustrative)</text>
+<path d="M70 700V860H500" fill="none" stroke-width="1.2" stroke="#94a3b8"/>
+<path d="M72 852C150 846 230 800 300 740S420 706 498 702" fill="none" stroke="#b65a5a" stroke-width="2.2"/>
+<path d="M72 780H498" fill="none" stroke="#76689a" stroke-width="2.2"/>
+<path d="M232 700V860" fill="none" stroke-width="1.3" stroke="#76689a" stroke-dasharray="4 3"/>
+<text x="236" y="712" class="s2 b z5">tipping point</text>
+<text x="80" y="840" class="rd z5">index + heap lookups</text><text x="380" y="774" class="s2 z5">sequential scan</text>
+<text x="285" y="878" class="c g z5" xml:space="preserve">% of table matched →   (often ~5–20%)</text>
+<g class="z5">
+<text x="530" y="712" class="b dk">planner picks</text>
+<text x="530" y="734" class="gr">few rows → Index Scan</text>
+<text x="530" y="754" class="s2">medium → Bitmap Heap Scan</text>
+<text x="530" y="774" class="rd">many rows → Seq Scan</text>
+<text x="530" y="806" class="b dk">avoid the hop</text>
+<text x="530" y="826" class="s2">INCLUDE (cols) → covering</text>
+<text x="530" y="846" class="s2">partial index → fewer rows</text>
+</g>
+<rect x="50" y="896" width="720" height="58" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o"/>
+<text x="62" y="916" class="m dk z5">CREATE INDEX idx_orders_cust ON orders (customer_id)</text>
+<text x="62" y="934" class="m s2 z5" xml:space="preserve">  INCLUDE (status, total);   -- answers the list query without the table</text>
+<text x="62" y="950" class="g z5">check with EXPLAIN (ANALYZE, BUFFERS): Heap Fetches: 0</text>
+<rect x="810" y="650" width="760" height="330" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="676" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="636" width="320" height="30" rx="6" fill="#5b8a7a"/><text x="990" y="657" class="c w">🧹 MANY INDEXES, CHOSEN WELL</text>
+<text x="830" y="690" class="b dk z5">one table, several secondary indexes</text>
+<g class="c m z5">
+<rect x="1080" y="700" width="160" height="50" rx="8" fill="#f1f5f9" stroke-width="1.3" stroke="#64748b"/><text x="1160" y="721" class="b sl">orders</text><text x="1160" y="739" class="g">rows</text>
+<rect x="830" y="700" width="200" height="22" rx="4" fill="#fff" stroke-width="1.3" stroke="#5b8a7a"/><text x="930" y="715" class="s3">(customer_id)</text>
+<rect x="830" y="728" width="200" height="22" rx="4" fill="#fff" stroke-width="1.3" stroke="#5b8a7a"/><text x="930" y="743" class="s3">(tenant_id, created_at)</text>
+<rect x="1290" y="700" width="260" height="22" rx="4" fill="#fff" stroke-width="1.3" stroke="#5b8a7a"/><text x="1420" y="715" class="s3">(status) WHERE status = 'PENDING'</text>
+<rect x="1290" y="728" width="260" height="22" rx="4" fill="#fff" stroke-width="1.3" stroke="#5b8a7a"/><text x="1420" y="743" class="s3">(lower(email))</text>
+</g>
+<path d="M1032 711L1055 725M1032 739L1055 725M1288 711L1265 725M1288 739L1265 725" fill="none" stroke="#94a3b8" stroke-width="1.3"/><path d="M1055 725H1078" class="A g1"/><path d="M1265 725H1242" class="A g1"/>
+<text x="830" y="784" class="b rd z5">❌ overlapping indexes waste writes</text>
+<g class="c m z5">
+<rect x="830" y="794" width="150" height="26" rx="4" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62"/><text x="905" y="811" class="gr">(a, b) ✓ keep</text>
+<rect x="1000" y="794" width="150" height="26" rx="4" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-dasharray="4 3"/><text x="1075" y="811" class="rd">(a) ✗ redundant</text>
+</g>
+<text x="1170" y="811" class="dk z5">(a, b) already serves lookups on a</text>
+<text x="830" y="850" class="gr z3">✅ Index FK columns, filters and sort keys of real queries</text>
+<text x="830" y="872" class="gr z3">✅ Partial and covering variants keep them small and hop-free</text>
+<text x="830" y="894" class="rd z3">❌ Each one adds write, WAL and lock overhead on matching changes</text>
+<text x="830" y="916" class="s3 z3">⚠️ Verify with EXPLAIN that you get the scan you expect</text>
+<text x="830" y="944" class="m g z5">SELECT indexrelname, idx_scan FROM pg_stat_user_indexes ORDER BY idx_scan;</text>
+</svg>

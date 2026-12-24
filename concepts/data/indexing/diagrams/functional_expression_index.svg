@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1010" width="1600" height="1010" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.z1{font-size:13px}.z2{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.s1{fill:#76689a}.s11{stroke:#76689a;marker-end:url(#a-s1)}.s2{fill:#5b8a7a}.s21{stroke:#5b8a7a;marker-end:url(#a-s2)}.s3{fill:#52708f}.s31{stroke:#52708f;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1010" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#76689a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">🧪 <tspan class="s1">Functional</tspan> / Expression Index</text>
+<text x="30" y="94" class="g" font-size="15">Store the result of an expression (LOWER(email), a JSON field, a computed key), so a query that wraps the column in that function can still seek.</text>
+<rect x="30" y="140" width="1540" height="470" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="340" height="30" rx="6" fill="#76689a"/><text x="220" y="147" class="c w">🔁 INDEX THE COMPUTED VALUE</text>
+<g transform="translate(50,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">⚙️ Raw value → expression → sorted key</text><text x="719" y="24" class="e m g z2">INDEX ON users (LOWER(email))</text>
+<g class="b z5"><text x="20" y="58" class="sl">table rows</text><text x="310" y="58" class="c s1">expression</text><text x="460" y="58" class="s1">index keys · sorted by LOWER(email)</text></g>
+<g class="m z5">
+<rect x="20" y="68" width="190" height="26" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="30" y="85" class="dk" xml:space="preserve">r1  Jay@Example.com</text>
+<rect x="20" y="100" width="190" height="26" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="30" y="117" class="dk" xml:space="preserve">r2  ana@x.io</text>
+<rect x="20" y="132" width="190" height="26" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="30" y="149" class="dk" xml:space="preserve">r3  BOB@x.io</text>
+<rect x="20" y="164" width="190" height="26" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="30" y="181" class="dk" xml:space="preserve">r4  Zoe@X.io</text>
+<rect x="460" y="68" width="255" height="26" rx="4" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a"/><text x="470" y="85" class="s1">ana@x.io → r2</text>
+<rect x="460" y="100" width="255" height="26" rx="4" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a"/><text x="470" y="117" class="s1">bob@x.io → r3</text>
+<rect x="460" y="132" width="255" height="26" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4"/><text x="470" y="149" class="gr b">jay@example.com → r1</text><text x="707" y="149" class="e gr b">◀ seek</text>
+<rect x="460" y="164" width="255" height="26" rx="4" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a"/><text x="470" y="181" class="s1">zoe@x.io → r4</text>
+</g>
+<path d="M212 81C232 81 228 129 244 129M212 113C232 113 230 129 244 129M212 145C232 145 230 129 244 129M212 177C232 177 228 129 244 129" fill="none" stroke="#94a3b8" stroke-width="1.3"/><path d="M244 129H258" class="A g1"/>
+<rect x="260" y="104" width="100" height="50" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.4"/><text x="310" y="126" class="c m b s1 z2">LOWER()</text><text x="310" y="143" class="c g z5">at write time</text>
+<path d="M362 129C400 129 410 81 458 81" class="A s11"/><path d="M362 129C400 129 410 113 458 113" class="A s11"/><path d="M362 129C400 129 410 145 458 145" class="A s11"/><path d="M362 129C400 129 410 177 458 177" class="A s11"/>
+<text x="20" y="216" class="gr z5">WHERE LOWER(email) = 'jay@example.com' → the planner matches the expression and seeks one key</text>
+<text x="20" y="246" class="b dk z5">same query, two indexes</text>
+<g class="z5">
+<text x="20" y="272" class="m dk">INDEX (email)</text><rect x="170" y="260" width="90" height="18" rx="4" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a"/><text x="215" y="273" class="c rd b">Seq Scan</text>
+<rect x="270" y="262" width="300" height="14" rx="3" fill="#b65a5a" fill-opacity=".45"/><text x="578" y="273" class="rd">LOWER() on every row</text>
+<text x="20" y="300" class="m dk">INDEX (LOWER(email))</text><rect x="170" y="288" width="90" height="18" rx="4" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62"/><text x="215" y="301" class="c gr b">Index Scan</text>
+<rect x="270" y="290" width="14" height="14" rx="3" fill="#4f8a62" fill-opacity=".6"/><text x="292" y="301" class="gr">1 seek</text>
+</g>
+<rect x="20" y="322" width="695" height="54" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o"/>
+<text x="32" y="343" class="m s1 z5">CREATE INDEX idx_users_email_lower ON users (LOWER(email));</text>
+<text x="32" y="362" class="m dk z5">SELECT * FROM users WHERE LOWER(email) = 'jay@example.com';</text>
+<text x="367" y="407" class="c s1 z1">fixes un-sargable WHERE f(column) without adding a column</text>
+</g>
+<g transform="translate(815,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🧩 The query must match the exact expression</text><text x="719" y="24" class="e g z2">token by token</text>
+<g class="z5 b"><text x="20" y="80" class="s1">index key</text><text x="20" y="130" class="sl">same</text><text x="20" y="180" class="sl">other function</text><text x="20" y="230" class="sl">extra function</text><text x="20" y="280" class="sl">other collation</text><text x="20" y="330" class="sl">no function</text></g>
+<path d="M20 98H715" fill="none" stroke-width="1" stroke="#e2e8f0"/>
+<g class="c m z5">
+<rect x="140" y="64" width="44" height="24" rx="4" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a"/><text x="162" y="80" class="s1 b">LOWER</text>
+<rect x="188" y="64" width="16" height="24" rx="4" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a"/><text x="196" y="80" class="s1">(</text>
+<rect x="208" y="64" width="44" height="24" rx="4" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a"/><text x="230" y="80" class="s1">email</text>
+<rect x="256" y="64" width="16" height="24" rx="4" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a"/><text x="264" y="80" class="s1">)</text>
+<g fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62"><rect x="140" y="114" width="44" height="24" rx="4"/><rect x="188" y="114" width="16" height="24" rx="4"/><rect x="208" y="114" width="44" height="24" rx="4"/><rect x="256" y="114" width="16" height="24" rx="4"/></g>
+<text x="162" y="130" class="gr">LOWER</text><text x="196" y="130" class="gr">(</text><text x="230" y="130" class="gr">email</text><text x="264" y="130" class="gr">)</text>
+<rect x="140" y="164" width="44" height="24" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4"/><text x="162" y="180" class="rd b">UPPER</text>
+<g fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62"><rect x="188" y="164" width="16" height="24" rx="4"/><rect x="208" y="164" width="44" height="24" rx="4"/><rect x="256" y="164" width="16" height="24" rx="4"/></g>
+<text x="196" y="180" class="gr">(</text><text x="230" y="180" class="gr">email</text><text x="264" y="180" class="gr">)</text>
+<g fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62"><rect x="140" y="214" width="44" height="24" rx="4"/><rect x="188" y="214" width="16" height="24" rx="4"/><rect x="269" y="214" width="44" height="24" rx="4"/><rect x="337" y="214" width="16" height="24" rx="4"/></g>
+<g fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4"><rect x="208" y="214" width="37" height="24" rx="4"/><rect x="249" y="214" width="16" height="24" rx="4"/><rect x="317" y="214" width="16" height="24" rx="4"/></g>
+<text x="162" y="230" class="gr">LOWER</text><text x="196" y="230" class="gr">(</text><text x="226" y="230" class="rd b">TRIM</text><text x="257" y="230" class="rd">(</text><text x="291" y="230" class="gr">email</text><text x="325" y="230" class="rd">)</text><text x="345" y="230" class="gr">)</text>
+<g fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62"><rect x="140" y="264" width="44" height="24" rx="4"/><rect x="188" y="264" width="16" height="24" rx="4"/><rect x="208" y="264" width="44" height="24" rx="4"/><rect x="256" y="264" width="16" height="24" rx="4"/></g>
+<rect x="276" y="264" width="85" height="24" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4"/>
+<text x="162" y="280" class="gr">LOWER</text><text x="196" y="280" class="gr">(</text><text x="230" y="280" class="gr">email</text><text x="264" y="280" class="gr">)</text><text x="318" y="280" class="rd b">COLLATE "C"</text>
+<rect x="140" y="314" width="44" height="24" rx="4" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8"/><text x="162" y="330" class="g">email</text>
+<rect x="188" y="314" width="44" height="24" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4"/><text x="210" y="330" class="rd b">ILIKE</text>
+</g>
+<g class="m g z5"><text x="390" y="130">= 'jay@x.io'</text><text x="390" y="180">= 'JAY@X.IO'</text><text x="390" y="230">= 'jay@x.io'</text><text x="390" y="280">= 'jay@x.io'</text><text x="390" y="330">'jay@x.io'</text></g>
+<g class="c z5">
+<rect x="560" y="114" width="155" height="24" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4"/><text x="637" y="130" class="gr b">✓ Index Scan</text>
+<rect x="560" y="164" width="155" height="24" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a"/><text x="637" y="180" class="rd b">✗ Seq Scan</text>
+<rect x="560" y="214" width="155" height="24" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a"/><text x="637" y="230" class="rd b">✗ Seq Scan</text>
+<rect x="560" y="264" width="155" height="24" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a"/><text x="637" y="280" class="rd b">✗ index not usable</text>
+<rect x="560" y="314" width="155" height="24" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a"/><text x="637" y="330" class="rd b">✗ Seq Scan</text>
+</g>
+<text x="20" y="366" class="g z5">matching is structural: function, nesting, casts, collation must all equal the index</text>
+<text x="367" y="407" class="c rd z1">put the indexed expression in one shared query helper</text>
+</g>
+<rect x="30" y="650" width="760" height="330" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="676" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="636" width="300" height="30" rx="6" fill="#5b8a7a"/><text x="200" y="657" class="c w">🛠️ COMMON EXPRESSIONS</text>
+<g class="z5 b"><text x="50" y="690" class="dk">case-insensitive lookup</text><text x="50" y="780" class="dk">field inside a JSON payload</text><text x="50" y="870" class="dk">fallback sort key</text></g>
+<g class="m z5">
+<rect x="50" y="698" width="240" height="40" rx="6" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="62" y="722" class="dk">'Jay@Example.COM'</text>
+<rect x="320" y="698" width="220" height="40" rx="6" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a"/><text x="430" y="722" class="c s2 b">LOWER(email)</text>
+<rect x="570" y="698" width="200" height="40" rx="6" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62"/><text x="670" y="722" class="c gr">jay@example.com</text>
+<rect x="50" y="788" width="240" height="40" rx="6" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="62" y="805" class="dk">{"order_id": "A-17",</text><text x="62" y="820" class="dk"> "items": 3, …}</text>
+<rect x="320" y="788" width="220" height="40" rx="6" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a"/><text x="430" y="812" class="c s2 b">(payload-&gt;&gt;'order_id')</text>
+<rect x="570" y="788" width="200" height="40" rx="6" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62"/><text x="670" y="812" class="c gr">A-17</text>
+<rect x="50" y="878" width="240" height="40" rx="6" fill="#fff" stroke-width="1.2" stroke="#94a3b8"/><text x="62" y="895" class="g">updated_at: NULL</text><text x="62" y="910" class="dk">created_at: 03-01</text>
+<rect x="320" y="878" width="220" height="40" rx="6" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a"/><text x="430" y="895" class="c s2 b">COALESCE(updated_at,</text><text x="430" y="910" class="c s2 b">created_at)</text>
+<rect x="570" y="878" width="200" height="40" rx="6" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62"/><text x="670" y="902" class="c gr">03-01</text>
+</g>
+<path d="M292 718H318" class="A g1"/><path d="M292 808H318" class="A g1"/><path d="M292 898H318" class="A g1"/><path d="M542 718H568" class="A s21"/><path d="M542 808H568" class="A s21"/><path d="M542 898H568" class="A s21"/>
+<g class="c b z5"><text x="170" y="944" class="sl">raw value</text><text x="430" y="944" class="s2">expression (computed on write)</text><text x="670" y="944" class="gr">stored, sorted key</text></g>
+<text x="410" y="966" class="c g z5">also: UPPER(sku) · date buckets · computed ranking keys</text>
+<rect x="810" y="650" width="760" height="330" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="676" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="636" width="320" height="30" rx="6" fill="#52708f"/><text x="990" y="657" class="c w">⚠️ RULES &amp; ALTERNATIVES</text>
+<text x="830" y="690" class="b dk z5">must be IMMUTABLE: the same input must always give the same key</text>
+<g class="z5">
+<rect x="830" y="702" width="200" height="56" rx="8" fill="#fff" stroke-width="1.3" stroke="#64748b"/><text x="842" y="722" class="b dk">same row, timestamptz</text><text x="842" y="742" class="m dk">2024-03-01 23:30 UTC</text>
+<rect x="1080" y="700" width="270" height="26" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f"/><text x="1092" y="717" class="m s3">TimeZone 'UTC' → 2024-03-01</text>
+<rect x="1080" y="734" width="270" height="26" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f"/><text x="1092" y="751" class="m s3">'Asia/Kolkata' → 2024-03-02</text>
+<rect x="1380" y="702" width="170" height="56" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4"/><text x="1465" y="724" class="c rd b">ts::date ✗</text><text x="1465" y="742" class="c rd">not IMMUTABLE</text>
+</g>
+<path d="M1032 730C1055 730 1055 713 1078 713" class="A g1"/><path d="M1032 730C1055 730 1055 747 1078 747" class="A g1"/>
+<text x="842" y="786" class="m gr z5" xml:space="preserve">fix: ((ts AT TIME ZONE 'UTC')::date)   -- zone pinned → immutable</text>
+<text x="830" y="826" class="b dk z5">extra CPU on every write</text>
+<g class="z5">
+<text x="830" y="852" class="dk">plain index</text><rect x="940" y="840" width="160" height="18" rx="3" fill="#52708f" fill-opacity=".45"/>
+<text x="830" y="880" class="dk">expression</text><rect x="940" y="868" width="160" height="18" rx="3" fill="#52708f" fill-opacity=".45"/><rect x="1100" y="868" width="50" height="18" rx="3" fill="#52708f" fill-opacity=".6"/><text x="1156" y="881" class="s3">eval</text>
+<text x="830" y="906" class="g">INSERT and any UPDATE of email</text>
+</g>
+<text x="1220" y="826" class="b dk z5">or: stored generated column</text>
+<g class="m z5">
+<rect x="1220" y="836" width="150" height="22" fill="#f1f5f9" stroke-width="1" stroke="#cbd5e1"/><text x="1230" y="851" class="sl b">email</text>
+<rect x="1370" y="836" width="180" height="22" fill="#eef2f7" stroke-width="1.3" stroke="#52708f"/><text x="1380" y="851" class="s3 b">email_lower ⚙</text>
+<rect x="1220" y="858" width="150" height="22" fill="#fff" stroke-width="1" stroke="#cbd5e1"/><text x="1230" y="873" class="dk">Jay@X.io</text>
+<rect x="1370" y="858" width="180" height="22" fill="#fff" stroke-width="1.3" stroke="#52708f"/><text x="1380" y="873" class="s3">jay@x.io</text>
+</g>
+<text x="1220" y="900" class="g z5">plain index · readable by every tool and ORM</text>
+<rect x="830" y="920" width="720" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o"/>
+<text x="844" y="944" class="m dk z5">ALTER TABLE users ADD email_lower text <tspan class="s3">GENERATED ALWAYS AS (LOWER(email)) STORED</tspan>;</text>
+</svg>

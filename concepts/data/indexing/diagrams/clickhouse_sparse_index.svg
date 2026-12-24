@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" width="1600" height="960" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.wt{fill:#fff}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.s12{font-size:12px}.s13{font-size:13px}.h{font-size:14.5px;font-weight:600}.s1{fill:#a06a7c}.s11{stroke:#a06a7c;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#a0804e}.s31{stroke:#a0804e;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1e293b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="960" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a06a7c" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧊 <tspan class="s1">ClickHouse</tspan> Sparse Index, Granules &amp; Skip Indexes</text>
+<text x="30" y="94" class="g" font-size="15">MergeTree sorts by ORDER BY, slices rows into 8,192-row granules and indexes only each granule's first key.</text>
+<!-- ============ SECTION 1 ============ -->
+<rect x="30" y="140" width="1540" height="470" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="360" height="30" rx="6" fill="#a06a7c"/><text x="230" y="147" class="c w">🎯 ONE MARK PER 8,192 ROWS</text>
+<!-- Panel A: sparse primary index -->
+<g transform="translate(50,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h s1">📍 Sparse primary index</text><text x="719" y="24" class="e g s12">ORDER BY (tenant_id, event_date)</text>
+<text x="20" y="58" class="b s1 s12">🗂️ primary.idx · first key of each granule</text>
+<rect x="505" y="44" width="210" height="22" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/><text x="610" y="59" class="c gr b s12">🔍 WHERE tenant_id = 42</text>
+<g class="c s12">
+<g fill="#f7eff2" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".5"><rect x="20" y="72" width="82" height="22" rx="4"/><rect x="106" y="72" width="82" height="22" rx="4"/><rect x="192" y="72" width="82" height="22" rx="4"/><rect x="278" y="72" width="82" height="22" rx="4"/><rect x="364" y="72" width="82" height="22" rx="4"/><rect x="450" y="72" width="82" height="22" rx="4"/><rect x="536" y="72" width="82" height="22" rx="4"/><rect x="622" y="72" width="82" height="22" rx="4"/></g>
+<text x="61" y="87" class="s1">3,03-01</text><text x="147" y="87" class="s1">7,03-04</text><text x="233" y="87" class="s1">19,03-02</text><text x="319" y="87" class="s1 b">42,03-01</text><text x="405" y="87" class="s1 b">42,03-05</text><text x="491" y="87" class="s1 b">42,03-09</text><text x="577" y="87" class="s1">57,03-02</text><text x="663" y="87" class="s1">88,03-01</text>
+<g fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"><rect x="20" y="104" width="82" height="56" rx="4"/><rect x="106" y="104" width="82" height="56" rx="4"/><rect x="536" y="104" width="82" height="56" rx="4"/><rect x="622" y="104" width="82" height="56" rx="4"/></g>
+<rect x="192" y="104" width="82" height="56" rx="4" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<g fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"><rect x="278" y="104" width="82" height="56" rx="4"/><rect x="364" y="104" width="82" height="56" rx="4"/><rect x="450" y="104" width="82" height="56" rx="4"/></g>
+<g class="b s13"><text x="61" y="128" class="g">g0</text><text x="147" y="128" class="g">g1</text><text x="233" y="128" class="s1">g2</text><text x="319" y="128" class="gr">g3</text><text x="405" y="128" class="gr">g4</text><text x="491" y="128" class="gr">g5</text><text x="577" y="128" class="g">g6</text><text x="663" y="128" class="g">g7</text></g>
+<g class="g"><text x="61" y="148">8,192</text><text x="147" y="148">8,192</text><text x="577" y="148">8,192</text><text x="663" y="148">8,192</text></g>
+<text x="233" y="148" class="s1 b">⚠️ edge</text><text x="319" y="148" class="gr b">✅ read</text><text x="405" y="148" class="gr b">✅ read</text><text x="491" y="148" class="gr b">✅ read</text>
+</g>
+<path d="M20 170H188M536 170H704" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 4" stroke-opacity=".5"/>
+<path d="M192 170H532" fill="none" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="s12 b"><text x="104" y="190" class="c g">⏭️ skipped</text><text x="362" y="190" class="c gr">read 4 of 8 granules</text><text x="620" y="190" class="c g">⏭️ skipped</text></g>
+<text x="20" y="214" class="s1 s12">⚠️ g2 starts at 19 but may hold tenant 42 rows before mark 42,03-01</text>
+<text x="20" y="248" class="b dk s13">🧠 entries kept in RAM · 1 billion rows</text>
+<g class="s12">
+<text x="20" y="276" class="dk b">dense (per row)</text><rect x="190" y="264" width="380" height="16" rx="3" fill="#b65a5a" fill-opacity=".55"/><text x="580" y="277" class="rd b">1,000,000,000</text>
+<text x="20" y="304" class="dk b">sparse (per granule)</text><rect x="190" y="292" width="5" height="16" rx="1" fill="#4f8a62" fill-opacity=".55"/><text x="205" y="305" class="gr b">≈ 122,000 marks → ✅ fits in memory</text>
+</g>
+<rect x="20" y="326" width="695" height="34" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="32" y="348" class="m dk s12" xml:space="preserve">ENGINE = MergeTree <tspan class="s1 b">ORDER BY (tenant_id, event_date)</tspan> SETTINGS index_granularity = 8192</text>
+<text x="367" y="397" class="c s1 b s13">🧊 granule = smallest unit ClickHouse reads from a column</text>
+</g>
+<!-- Panel B: query flow -->
+<g transform="translate(815,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h s1">🧭 Query flow: index → marks → data</text><text x="719" y="24" class="e g s12">only needed cols + granules</text>
+<g class="c">
+<rect x="20" y="50" width="210" height="54" rx="8" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/><text x="125" y="72" class="b s1 s13">🗂️ 1. primary.idx</text><text x="125" y="92" class="g s12">binary search → g2…g5</text>
+<rect x="262" y="50" width="210" height="54" rx="8" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/><text x="367" y="72" class="b s1 s13">📌 2. marks *.mrk2</text><text x="367" y="92" class="g s12">granule → byte offset</text>
+<rect x="504" y="50" width="211" height="54" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="609" y="72" class="b gr s13">💾 3. column *.bin</text><text x="609" y="92" class="g s12">seek, decompress, filter</text>
+</g>
+<line x1="232" y1="77" x2="258" y2="77" stroke="#a06a7c" stroke-width="1.4" marker-end="url(#a-s1)" stroke-opacity=".65"/><line x1="474" y1="77" x2="500" y2="77" stroke="#a06a7c" stroke-width="1.4" marker-end="url(#a-s1)" stroke-opacity=".65"/>
+<text x="20" y="139" class="b s1 s12">📌 date.mrk2</text>
+<g class="c s12">
+<g fill="#fff" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"><rect x="135" y="126" width="68" height="20" rx="3"/><rect x="207" y="126" width="68" height="20" rx="3"/><rect x="567" y="126" width="140" height="20" rx="3"/></g>
+<g fill="#f7eff2" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".5"><rect x="279" y="126" width="68" height="20" rx="3"/><rect x="351" y="126" width="68" height="20" rx="3"/><rect x="423" y="126" width="68" height="20" rx="3"/><rect x="495" y="126" width="68" height="20" rx="3"/></g>
+<text x="169" y="140" class="g">g0 @0</text><text x="241" y="140" class="g">g1 @9K</text><text x="313" y="140" class="s1 b">g2@17K</text><text x="385" y="140" class="s1 b">g3@26K</text><text x="457" y="140" class="s1 b">g4@34K</text><text x="529" y="140" class="s1 b">g5@43K</text><text x="637" y="140" class="g">…</text>
+</g>
+<line x1="385" y1="148" x2="385" y2="182" stroke="#a06a7c" stroke-width="1.4" marker-end="url(#a-s1)" stroke-opacity=".65"/>
+<text x="20" y="178" class="b dk s12">💾 one file per column</text>
+<g class="m s12"><text x="20" y="200" class="dk">tenant_id.bin</text><text x="20" y="228" class="dk">event_date.bin</text><text x="20" y="256" class="dk">revenue.bin</text><text x="20" y="284" class="g">payload.bin</text></g>
+<g fill="#f1f5f9" stroke="#64748b" stroke-width="1.1" stroke-opacity=".5">
+<rect x="135" y="188" width="68" height="18"/><rect x="207" y="188" width="68" height="18"/><rect x="567" y="188" width="68" height="18"/><rect x="639" y="188" width="68" height="18"/>
+<rect x="135" y="216" width="68" height="18"/><rect x="207" y="216" width="68" height="18"/><rect x="567" y="216" width="68" height="18"/><rect x="639" y="216" width="68" height="18"/>
+<rect x="135" y="244" width="68" height="18"/><rect x="207" y="244" width="68" height="18"/><rect x="567" y="244" width="68" height="18"/><rect x="639" y="244" width="68" height="18"/>
+</g>
+<g fill="#c4dccb" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5">
+<rect x="279" y="188" width="68" height="18"/><rect x="351" y="188" width="68" height="18"/><rect x="423" y="188" width="68" height="18"/><rect x="495" y="188" width="68" height="18"/>
+<rect x="279" y="216" width="68" height="18"/><rect x="351" y="216" width="68" height="18"/><rect x="423" y="216" width="68" height="18"/><rect x="495" y="216" width="68" height="18"/>
+<rect x="279" y="244" width="68" height="18"/><rect x="351" y="244" width="68" height="18"/><rect x="423" y="244" width="68" height="18"/><rect x="495" y="244" width="68" height="18"/>
+</g>
+<rect x="135" y="272" width="572" height="18" fill="#fff" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3" stroke-opacity=".5"/>
+<text x="421" y="285" class="c g s12">🚫 not in the query → file never opened</text>
+<g class="s12"><rect x="135" y="302" width="12" height="12" fill="#c4dccb" stroke="#4f8a62" fill-opacity=".55" stroke-opacity=".5"/><text x="153" y="312" class="dk">decompressed + filtered</text>
+<rect x="365" y="302" width="12" height="12" fill="#f1f5f9" stroke="#64748b" stroke-opacity=".5"/><text x="383" y="312" class="dk">⏭️ skipped by the index</text></g>
+<rect x="20" y="326" width="695" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="32" y="344" class="m dk s12">SELECT sum(revenue) FROM events WHERE tenant_id = 42 AND event_date &gt;= '2024-03-01'</text>
+<text x="32" y="362" class="m g s12" xml:space="preserve">EXPLAIN indexes = 1  →  PrimaryKey · <tspan class="gr b">Granules: 4/8</tspan></text>
+<text x="367" y="397" class="c b wt s13" style="fill:#2f6b47">✅ columnar + granule pruning: scan billions, read a sliver</text>
+</g>
+<!-- ============ SECTION 2: skip indexes ============ -->
+<rect x="30" y="650" width="760" height="270" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="676" width="740" height="234" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="636" width="340" height="30" rx="6" fill="#52708f"/><text x="220" y="657" class="c w">⏭️ DATA-SKIPPING INDEXES</text>
+<text x="50" y="692" class="b dk s12">🔍 filter on a non-ORDER-BY column · GRANULARITY 4 = 1 summary / 4 granules</text>
+<g class="c b s12 sl"><text x="312" y="716">block 1</text><text x="422" y="716">block 2</text><text x="532" y="716">block 3</text><text x="642" y="716">block 4</text></g>
+<g class="s12 b"><text x="50" y="738" class="s2">📏 minmax(price)</text><text x="50" y="778" class="s2">🧺 set(100)(status)</text><text x="50" y="818" class="s2">🌸 bloom(user_id)</text><text x="50" y="858" class="rd">🎲 bloom(rand UUID)</text></g>
+<g class="m s12"><text x="72" y="754" class="g">price &gt; 900</text><text x="72" y="794" class="g">status='ERROR'</text><text x="72" y="834" class="g">user_id='u-917'</text><text x="72" y="874" class="g">id='7f3a…'</text></g>
+<g class="c s12">
+<g fill="#f1f5f9" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"><rect x="260" y="726" width="105" height="30" rx="4"/><rect x="370" y="726" width="105" height="30" rx="4"/><rect x="590" y="726" width="105" height="30" rx="4"/>
+<rect x="260" y="766" width="105" height="30" rx="4"/><rect x="370" y="766" width="105" height="30" rx="4"/><rect x="590" y="766" width="105" height="30" rx="4"/>
+<rect x="260" y="806" width="105" height="30" rx="4"/><rect x="480" y="806" width="105" height="30" rx="4"/><rect x="590" y="806" width="105" height="30" rx="4"/></g>
+<g fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"><rect x="480" y="726" width="105" height="30" rx="4"/><rect x="480" y="766" width="105" height="30" rx="4"/><rect x="370" y="806" width="105" height="30" rx="4"/></g>
+<g fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"><rect x="260" y="846" width="105" height="30" rx="4"/><rect x="370" y="846" width="105" height="30" rx="4"/><rect x="480" y="846" width="105" height="30" rx="4"/><rect x="590" y="846" width="105" height="30" rx="4"/></g>
+<text x="312" y="745" class="g">10–220</text><text x="422" y="745" class="g">200–480</text><text x="532" y="745" class="gr b">450–960</text><text x="642" y="745" class="g">30–300</text>
+<text x="312" y="785" class="g">{OK}</text><text x="422" y="785" class="g">{OK,WARN}</text><text x="532" y="785" class="gr b">{OK,ERROR}</text><text x="642" y="785" class="g">{OK}</text>
+<text x="312" y="825" class="g">def. not</text><text x="422" y="825" class="gr b">maybe</text><text x="532" y="825" class="g">def. not</text><text x="642" y="825" class="g">def. not</text>
+<text x="312" y="865" class="rd">maybe</text><text x="422" y="865" class="rd">maybe</text><text x="532" y="865" class="rd">maybe</text><text x="642" y="865" class="rd">maybe</text>
+</g>
+<g class="s12 b"><text x="705" y="745" class="gr">1/4 ✅</text><text x="705" y="785" class="gr">1/4 ✅</text><text x="705" y="825" class="gr">1/4 ✅</text><text x="705" y="865" class="rd">4/4 ❌</text></g>
+<g class="s12"><rect x="260" y="890" width="12" height="12" fill="#f1f5f9" stroke="#64748b" stroke-opacity=".5"/><text x="278" y="900" class="dk">⏭️ skipped</text>
+<rect x="390" y="890" width="12" height="12" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".5"/><text x="408" y="900" class="dk">✅ read</text>
+<rect x="500" y="890" width="12" height="12" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".5"/><text x="518" y="900" class="dk">❌ no skip at all</text></g>
+<!-- ============ SECTION 3: ORDER BY design ============ -->
+<rect x="810" y="650" width="760" height="270" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="676" width="740" height="234" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="636" width="340" height="30" rx="6" fill="#a0804e"/><text x="1000" y="657" class="c w">🧱 DESIGNING ORDER BY</text>
+<text x="830" y="692" class="b dk s12">🔍 WHERE tenant_id = 42 AND event_date = '03-01' · 12 granules</text>
+<g class="m s12 b"><text x="830" y="718" class="gr">✅ (tenant_id, event_date, sku)</text><text x="830" y="770" class="rd">❌ (sku, event_date, tenant_id)</text></g>
+<g class="s12"><text x="1550" y="718" class="e gr">tenant rows contiguous</text><text x="1550" y="770" class="e rd">tenant 42 in every sku</text></g>
+<g fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5">
+<rect x="830" y="726" width="52" height="22" rx="3"/><rect x="886" y="726" width="52" height="22" rx="3"/><rect x="942" y="726" width="52" height="22" rx="3"/><rect x="998" y="726" width="52" height="22" rx="3"/><rect x="1166" y="726" width="52" height="22" rx="3"/><rect x="1222" y="726" width="52" height="22" rx="3"/><rect x="1278" y="726" width="52" height="22" rx="3"/><rect x="1334" y="726" width="52" height="22" rx="3"/><rect x="1390" y="726" width="52" height="22" rx="3"/><rect x="1446" y="726" width="52" height="22" rx="3"/>
+</g>
+<g fill="#c4dccb" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"><rect x="1054" y="726" width="52" height="22" rx="3"/><rect x="1110" y="726" width="52" height="22" rx="3"/></g>
+<g fill="#e6c6c6" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".5"><rect x="830" y="778" width="52" height="22" rx="3"/><rect x="886" y="778" width="52" height="22" rx="3"/><rect x="942" y="778" width="52" height="22" rx="3"/><rect x="998" y="778" width="52" height="22" rx="3"/><rect x="1054" y="778" width="52" height="22" rx="3"/><rect x="1110" y="778" width="52" height="22" rx="3"/><rect x="1166" y="778" width="52" height="22" rx="3"/><rect x="1222" y="778" width="52" height="22" rx="3"/><rect x="1278" y="778" width="52" height="22" rx="3"/><rect x="1334" y="778" width="52" height="22" rx="3"/><rect x="1390" y="778" width="52" height="22" rx="3"/><rect x="1446" y="778" width="52" height="22" rx="3"/></g>
+<g class="s13 b"><text x="1508" y="742" class="gr">2/12</text><text x="1508" y="794" class="rd">12/12</text></g>
+<text x="830" y="832" class="b dk s12">📉 low → high cardinality compresses better</text>
+<g class="c s12">
+<g fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"><rect x="830" y="842" width="34" height="22"/><rect x="864" y="842" width="34" height="22"/><rect x="898" y="842" width="34" height="22"/><rect x="932" y="842" width="34" height="22"/><rect x="966" y="842" width="34" height="22"/><rect x="1000" y="842" width="34" height="22"/></g>
+<text x="847" y="857" class="gr">42</text><text x="881" y="857" class="gr">42</text><text x="915" y="857" class="gr">42</text><text x="949" y="857" class="gr">42</text><text x="983" y="857" class="gr">42</text><text x="1017" y="857" class="gr">42</text>
+<g fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".5"><rect x="830" y="870" width="34" height="22"/><rect x="864" y="870" width="34" height="22"/><rect x="898" y="870" width="34" height="22"/><rect x="932" y="870" width="34" height="22"/><rect x="966" y="870" width="34" height="22"/><rect x="1000" y="870" width="34" height="22"/></g>
+<text x="847" y="885" class="rd">42</text><text x="881" y="885" class="rd">7</text><text x="915" y="885" class="rd">88</text><text x="949" y="885" class="rd">3</text><text x="983" y="885" class="rd">42</text><text x="1017" y="885" class="rd">19</text>
+</g>
+<g class="s12"><text x="1044" y="857" class="gr b">✅ 1 value × 6</text><text x="1044" y="885" class="rd b">❌ mixed</text></g>
+<text x="1200" y="832" class="b dk s12">🔀 2nd hot pattern → Projection</text>
+<g class="c s12">
+<rect x="1200" y="842" width="160" height="50" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="1280" y="862" class="b s3">📄 table</text><text x="1280" y="880" class="m g">ORDER BY tenant…</text>
+<rect x="1390" y="842" width="160" height="50" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-dasharray="5 3" stroke-opacity=".5"/><text x="1470" y="862" class="b s3">🔀 projection</text><text x="1470" y="880" class="m g">ORDER BY user_id</text>
+</g>
+<line x1="1362" y1="867" x2="1386" y2="867" stroke="#a0804e" stroke-width="1.4" marker-end="url(#a-s3)" stroke-opacity=".65"/>
+</svg>

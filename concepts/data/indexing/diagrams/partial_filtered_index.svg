@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1050" width="1600" height="1050" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.s12{font-size:12px}.s13{font-size:13px}.h{font-size:14.5px;font-weight:600}.s1{fill:#5b8a7a}.s11{stroke:#5b8a7a;marker-end:url(#a-s1)}.s2{fill:#76689a}.s21{stroke:#76689a;marker-end:url(#a-s2)}.s3{fill:#52708f}.s31{stroke:#52708f;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="cl" x="20" y="64" width="17" height="17" patternUnits="userSpaceOnUse"><rect width="14" height="14" rx="2" fill="#e2e8f0"/></pattern>
+<pattern id="fb" x="20" y="149" width="17" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" rx="1" fill="#94a3b8" fill-opacity=".55"/></pattern>
+<pattern id="dt" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="3.5" fill="#cbd5e1"/></pattern>
+<pattern id="dg" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="3.5" fill="#4f8a62" fill-opacity=".55"/></pattern>
+</defs>
+<rect width="1600" height="1050" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#5b8a7a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">✂️ <tspan class="s1">Partial</tspan> / Filtered Index</text>
+<text x="30" y="94" class="g" font-size="15">Index only the rows that match a WHERE condition: the index stays small and most writes skip it.</text>
+<!-- ============ SECTION 1 ============ -->
+<rect x="30" y="140" width="1540" height="496" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="340" height="30" rx="6" fill="#5b8a7a"/><text x="220" y="147" class="c w">🎯 INDEX A SLICE OF THE TABLE</text>
+<!-- Panel A -->
+<g transform="translate(50,170)">
+<rect width="735" height="446" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="396" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h s1">📉 Full index vs partial index</text><text x="719" y="24" class="e m g s12">🛢️ jobs table</text>
+<text x="20" y="57" class="b dk s12">🧮 40 rows (illustrative)</text>
+<rect x="20" y="64" width="340" height="31" fill="url(#cl)"/>
+<g fill="#5b8a7a" fill-opacity=".55"><rect x="71" y="64" width="14" height="14" rx="2"/><rect x="207" y="64" width="14" height="14" rx="2"/><rect x="122" y="81" width="14" height="14" rx="2"/><rect x="258" y="81" width="14" height="14" rx="2"/></g>
+<g class="s12"><rect x="390" y="64" width="12" height="12" rx="2" fill="#5b8a7a" fill-opacity=".55"/><text x="410" y="75" class="s1 b">⏳ PENDING · 4 rows</text>
+<rect x="390" y="83" width="12" height="12" rx="2" fill="#e2e8f0"/><text x="410" y="94" class="g">✅ DONE · 36 rows of history</text>
+<text x="390" y="118" class="g">📈 real queues: often &lt; 1% pending</text></g>
+<text x="20" y="142" class="m dk s12">🗂️ INDEX (created_at)</text>
+<rect x="20" y="149" width="340" height="14" fill="url(#fb)"/>
+<text x="375" y="160" class="rd b s12">40 entries · ≈ 2.1 GB</text>
+<text x="20" y="190" class="m dk s12">✂️ INDEX (created_at) WHERE status = 'PENDING'</text>
+<rect x="20" y="197" width="340" height="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" stroke-opacity=".5"/>
+<g fill="#5b8a7a" fill-opacity=".55"><rect x="20" y="197" width="14" height="14"/><rect x="37" y="197" width="14" height="14"/><rect x="54" y="197" width="14" height="14"/><rect x="71" y="197" width="14" height="14"/></g>
+<text x="375" y="208" class="gr b s12">4 entries · ≈ 18 MB</text>
+<text x="20" y="246" class="b dk s12">✍️ index work per event</text>
+<g class="c b s12"><text x="440" y="246" class="sl">🗂️ full index</text><text x="610" y="246" class="sl">✂️ partial index</text></g>
+<g class="s12">
+<text x="20" y="273" class="dk">➕ INSERT job as PENDING</text>
+<text x="20" y="307" class="dk">📚 INSERT / DELETE history rows</text>
+<text x="20" y="341" class="dk">🔁 UPDATE status PENDING → DONE</text>
+</g>
+<g class="c s12">
+<rect x="375" y="256" width="130" height="24" rx="5" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="440" y="273" class="s1">✍️ write</text>
+<rect x="545" y="256" width="130" height="24" rx="5" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="610" y="273" class="s1">✍️ write</text>
+<rect x="375" y="290" width="130" height="24" rx="5" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="440" y="307" class="s1">✍️ write</text>
+<rect x="545" y="290" width="130" height="24" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="610" y="307" class="gr b">⏭️ skip</text>
+<rect x="375" y="324" width="130" height="24" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="440" y="341" class="g">key unchanged</text>
+<rect x="545" y="324" width="130" height="24" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="610" y="341" class="rd">➖ remove entry</text>
+</g>
+<rect x="20" y="364" width="695" height="32" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="32" y="385" class="m dk s12">CREATE INDEX idx_jobs_pending ON jobs (created_at) <tspan class="s1 b">WHERE status = 'PENDING'</tspan>;</text>
+<text x="367" y="428" class="c s1 b s13">🎯 index only the rows the hot query asks for</text>
+</g>
+<!-- Panel B -->
+<g transform="translate(815,170)">
+<rect width="735" height="446" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="396" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h s1">🧠 Can the planner use it?</text><text x="719" y="24" class="e m g s12">index: WHERE status = 'PENDING'</text>
+<g class="c b s12"><text x="130" y="58" class="dk">A · query inside</text><text x="367" y="58" class="dk">B · query wider</text><text x="605" y="58" class="dk">C · parameter</text></g>
+<path d="M248 46V262M486 46V262" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5"/>
+<g stroke-width="1.3" stroke-opacity=".5">
+<circle cx="130" cy="125" r="55" fill="#5b8a7a" fill-opacity=".1" stroke="#5b8a7a" stroke-opacity=".5"/>
+<circle cx="140" cy="140" r="27" fill="#5b8a7a" fill-opacity=".14" stroke="#5b8a7a" stroke-opacity=".5"/>
+<ellipse cx="367" cy="125" rx="102" ry="56" fill="#5b8a7a" fill-opacity=".08" stroke="#5b8a7a" stroke-opacity=".5"/>
+<circle cx="325" cy="125" r="40" fill="#5b8a7a" fill-opacity=".14" stroke="#5b8a7a" stroke-opacity=".5"/>
+<circle cx="588" cy="125" r="52" fill="#5b8a7a" fill-opacity=".1" stroke="#5b8a7a" stroke-opacity=".5"/>
+<circle cx="645" cy="125" r="40" fill="#5b8a7a" fill-opacity=".07" stroke="#5b8a7a" stroke-dasharray="5 4" stroke-opacity=".5"/>
+</g>
+<g class="c s12">
+<text x="130" y="92" class="s1 b">index</text><text x="140" y="144" class="s1 b">query</text>
+<text x="325" y="129" class="s1 b">index</text><text x="420" y="122" class="s1 b">query</text><text x="420" y="138" class="rd">RETRYING</text>
+<text x="565" y="129" class="s1 b">index</text><text x="657" y="132" class="s1 b" font-size="20">?</text>
+</g>
+<g class="c m s12">
+<text x="130" y="206" class="dk">status = 'PENDING'</text><text x="130" y="221" class="dk">AND created_at &lt; now()</text>
+<text x="367" y="206" class="dk">status IN ('PENDING',</text><text x="367" y="221" class="dk">'RETRYING')</text>
+<text x="605" y="206" class="dk">status = $1</text><text x="605" y="221" class="g">generic prepared plan</text>
+</g>
+<g class="c s12">
+<rect x="35" y="234" width="190" height="26" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="130" y="251" class="gr b">✅ uses partial index</text>
+<rect x="272" y="234" width="190" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="367" y="251" class="rd b">❌ rows outside index</text>
+<rect x="510" y="234" width="190" height="26" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="605" y="251" class="s1 b">⚠️ often ignored</text>
+</g>
+<!-- decision flow -->
+<g class="c">
+<rect x="20" y="296" width="170" height="52" rx="8" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="105" y="318" class="b dk s13">🔍 1. query arrives</text><text x="105" y="337" class="g s12">its WHERE clause</text>
+<path d="M210 322L310 280L410 322L310 364Z" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="310" y="318" class="b dk s12">2. query WHERE</text><text x="310" y="334" class="b dk s12">⇒ index WHERE?</text>
+<rect x="470" y="276" width="245" height="38" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="592" y="300" class="b gr s13">✅ 3. partial index scan</text>
+<rect x="470" y="330" width="245" height="38" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="592" y="354" class="b rd s13">🐢 3. full scan / other idx</text>
+</g>
+<line x1="192" y1="322" x2="206" y2="322" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-s1)"/>
+<path d="M410 322H436V295H466" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<path d="M436 322V349H466" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-rd)"/>
+<text x="442" y="289" class="gr b s12">yes</text><text x="442" y="366" class="rd b s12">no</text>
+<rect x="20" y="378" width="695" height="26" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="32" y="395" class="m s12" xml:space="preserve"><tspan class="g">🔧 $1 params:</tspan> <tspan class="s1">SET plan_cache_mode = force_custom_plan;</tspan> <tspan class="g">-- PG 12+</tspan></text>
+<text x="367" y="428" class="c s1 b s13">🔍 verify with EXPLAIN on the exact query the app sends</text>
+</g>
+<!-- ============ SECTION 2: use cases ============ -->
+<rect x="30" y="680" width="760" height="330" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="706" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="666" width="340" height="30" rx="6" fill="#76689a"/><text x="220" y="687" class="c w">🏭 WHERE PARTIAL INDEXES SHINE</text>
+<g class="s13 b"><text x="60" y="726" class="s2">📬 job queues</text><text x="300" y="726" class="gr">🗑️ soft deletes</text><text x="540" y="726" class="rd">🚨 rare exceptions</text></g>
+<rect x="60" y="738" width="120" height="72" fill="url(#dt)"/>
+<g fill="#76689a"><circle cx="90" cy="756" r="4"/><circle cx="138" cy="780" r="4"/><circle cx="78" cy="804" r="4"/></g>
+<g class="c s12"><rect x="192" y="744" width="84" height="26" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="234" y="761" class="s2 b">🗂️ idx·3</text>
+<rect x="192" y="786" width="84" height="26" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="234" y="803" class="dk">⚙️ worker</text></g>
+<path d="M234 772V782" fill="none" stroke="#76689a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-s2)"/>
+<rect x="300" y="738" width="120" height="72" fill="url(#dg)"/>
+<g fill="#fff"><circle cx="330" cy="756" r="5"/><circle cx="378" cy="792" r="5"/><circle cx="402" cy="768" r="5"/></g>
+<g fill="#b65a5a" fill-opacity=".35" stroke="#b65a5a" stroke-width="1" stroke-opacity=".5"><circle cx="330" cy="756" r="3.5"/><circle cx="378" cy="792" r="3.5"/><circle cx="402" cy="768" r="3.5"/></g>
+<g class="s12"><text x="432" y="760" class="gr">live rows</text><text x="432" y="774" class="gr">indexed</text><text x="432" y="796" class="rd">deleted</text><text x="432" y="810" class="rd">left out</text></g>
+<rect x="540" y="738" width="120" height="72" fill="url(#dt)"/>
+<g fill="#b65a5a"><circle cx="570" cy="768" r="4"/><circle cx="642" cy="804" r="4"/></g>
+<g class="s12"><text x="670" y="768" class="rd b">2 in 60</text><text x="670" y="782" class="g">tiny index</text><text x="670" y="796" class="g">⚡ instant</text></g>
+<g class="s12"><text x="60" y="836" class="dk">only PENDING / RETRYING</text><text x="60" y="851" class="g">finished history ignored</text>
+<text x="300" y="836" class="dk">UNIQUE among live rows</text><text x="300" y="851" class="g">re-signup after delete ✅</text>
+<text x="540" y="836" class="dk">index rare states only</text><text x="540" y="851" class="g">healthy majority skipped</text></g>
+<g class="m s12">
+<rect x="60" y="862" width="228" height="40" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/><text x="70" y="878" class="dk">WHERE status IN</text><text x="70" y="894" class="s2">('PENDING','RETRYING')</text>
+<rect x="300" y="862" width="228" height="40" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/><text x="310" y="878" class="dk">UNIQUE (tenant_id, email)</text><text x="310" y="894" class="gr">WHERE deleted_at IS NULL</text>
+<rect x="540" y="862" width="230" height="40" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/><text x="548" y="878" class="dk">INDEX (created_at)</text><text x="548" y="894" class="rd">WHERE error_code IS NOT NULL</text>
+</g>
+<g class="s12">
+<text x="60" y="934" class="b dk">💾 index size</text>
+<rect x="60" y="942" width="300" height="11" rx="2" fill="#94a3b8" fill-opacity=".55"/><rect x="60" y="957" width="16" height="11" rx="2" fill="#76689a" fill-opacity=".55"/>
+<text x="420" y="934" class="b dk">✍️ index writes / sec</text>
+<rect x="420" y="942" width="300" height="11" rx="2" fill="#94a3b8" fill-opacity=".55"/><rect x="420" y="957" width="40" height="11" rx="2" fill="#76689a" fill-opacity=".55"/>
+<rect x="60" y="980" width="11" height="11" rx="2" fill="#94a3b8" fill-opacity=".55"/><text x="77" y="990" class="g">full index</text>
+<rect x="170" y="980" width="11" height="11" rx="2" fill="#76689a" fill-opacity=".55"/><text x="187" y="990" class="g">partial index</text>
+<text x="770" y="990" class="e g">illustrative · less disk and buffer pool</text>
+</g>
+<!-- ============ SECTION 3: boundary crossings ============ -->
+<rect x="810" y="680" width="760" height="330" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="706" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="666" width="380" height="30" rx="6" fill="#52708f"/><text x="1020" y="687" class="c w">🔁 BOUNDARY CROSSINGS &amp; COMBOS</text>
+<g class="c s12">
+<rect x="830" y="714" width="230" height="46" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="945" y="733" class="b dk s13">➕ 1. INSERT</text><text x="945" y="750" class="m s3">status = 'PENDING'</text>
+<rect x="1075" y="714" width="230" height="46" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="1190" y="733" class="b dk s13">🔁 2. UPDATE</text><text x="1190" y="750" class="m s3">PENDING → DONE</text>
+<rect x="1320" y="714" width="230" height="46" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="1435" y="733" class="b dk s13">📝 3. UPDATE DONE row</text><text x="1435" y="750" class="m g">notes = '…'</text>
+<rect x="830" y="782" width="230" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="945" y="801" class="gr b">➕ +1 entry (enters)</text>
+<rect x="1075" y="782" width="230" height="28" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="1190" y="801" class="s3 b">➖ −1 entry (leaves)</text>
+<rect x="1320" y="782" width="230" height="28" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="1435" y="801" class="g">⏭️ index untouched</text>
+</g>
+<g fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"><path d="M1062 737H1072"/><path d="M1307 737H1317"/><path d="M945 762V778"/><path d="M1190 762V778"/><path d="M1435 762V778"/></g>
+<text x="830" y="838" class="g s12">crossing the predicate costs 1 index write · rows outside cost nothing</text>
+<text x="830" y="872" class="b dk s12">🧩 row filter × column count: independent choices</text>
+<g class="s12">
+<g stroke="#94a3b8" stroke-width="1" stroke-opacity=".5">
+<rect x="830" y="882" width="120" height="26" fill="#f1f5f9"/><rect x="950" y="882" width="300" height="26" fill="#f1f5f9"/><rect x="1250" y="882" width="300" height="26" fill="#eef2f7"/>
+<rect x="830" y="908" width="120" height="40" fill="#f1f5f9"/><rect x="950" y="908" width="300" height="40" fill="#fff"/><rect x="1250" y="908" width="300" height="40" fill="#fff"/>
+<rect x="830" y="948" width="120" height="40" fill="#f1f5f9"/><rect x="950" y="948" width="300" height="40" fill="#fff"/><rect x="1250" y="948" width="300" height="40" fill="#fff"/>
+</g>
+<text x="1100" y="900" class="c b sl">🗂️ every row</text><text x="1400" y="900" class="c b s3">✂️ WHERE filter (partial)</text>
+<text x="842" y="932" class="b sl">1 column</text><text x="842" y="972" class="b sl">composite</text>
+<g class="m"><text x="962" y="932" class="dk">jobs (created_at)</text>
+<text x="1262" y="925" class="dk">jobs (created_at)</text><text x="1262" y="940" class="s3">WHERE status = 'PENDING'</text>
+<text x="962" y="972" class="dk">orders (tenant_id, status)</text>
+<text x="1262" y="965" class="dk">UNIQUE users (tenant_id, email)</text><text x="1262" y="980" class="s3">WHERE deleted_at IS NULL</text></g>
+</g>
+</svg>

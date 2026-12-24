@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" width="1600" height="960" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.s{font-size:12px}.z5{font-size:12.5px}.z3{font-size:13px}.h{font-size:14.5px;font-weight:600}.s1{fill:#a0804e}.s11{stroke:#a0804e;marker-end:url(#a-s1)}.s2{fill:#5b8a7a}.s21{stroke:#5b8a7a;marker-end:url(#a-s2)}.s3{fill:#76689a}.s31{stroke:#76689a;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="960" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a0804e" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="28" font-weight="700">🧰 <tspan class="s1">Practical</tspan> Indexing: Covering, Composite Order &amp; Write Hygiene</text>
+<text x="30" y="94" class="g" font-size="15">Match the index to the real query shape, then keep the write overhead under control.</text>
+<!-- ============ MATCH THE INDEX TO THE QUERY ============ -->
+<rect x="30" y="140" width="1540" height="412" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#a0804e"/><text x="240" y="147" class="c w">🎯 MATCH THE INDEX TO THE QUERY</text>
+<!-- Covering -->
+<g transform="translate(50,170)">
+<rect width="735" height="362" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="312" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h s1">📚 Covering index → Index Only Scan</text><text x="719" y="24" class="e g s b">🚫 no trip back to the table</text>
+<rect x="20" y="46" width="695" height="44" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="32" y="64" class="m dk s">SELECT created_at, status, total FROM orders</text>
+<text x="32" y="81" class="m dk s">WHERE customer_id = 42 ORDER BY created_at DESC LIMIT 20;</text>
+<text x="20" y="112" class="b rd s">❌ INDEX (customer_id)</text>
+<g class="c s">
+<rect x="20" y="120" width="150" height="40" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="95" y="145" class="dk b">🔍 1. index seek</text>
+<rect x="190" y="120" width="200" height="40" rx="7" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="290" y="137" class="rd b">🐢 2. heap fetch × N</text><text x="290" y="153" class="rd">random I/O</text>
+<rect x="410" y="120" width="120" height="40" rx="7" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="470" y="145" class="s1 b">🔃 3. Sort</text>
+<rect x="550" y="120" width="165" height="40" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="632" y="145" class="dk b">📄 result</text>
+</g>
+<g stroke="#b65a5a" stroke-width="1.4" marker-end="url(#a-rd)" stroke-opacity=".65"><line x1="172" y1="140" x2="186" y2="140"/><line x1="392" y1="140" x2="406" y2="140"/><line x1="532" y1="140" x2="546" y2="140"/></g>
+<text x="20" y="186" class="b gr s">✅ INDEX (customer_id, created_at) INCLUDE (status, total)</text>
+<rect x="20" y="194" width="380" height="32" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="210" y="215" class="c gr b s">⚡ 1. index range scan · already in order</text>
+<line x1="402" y1="210" x2="544" y2="210" stroke="#4f8a62" stroke-width="1.4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<text x="473" y="202" class="c gr s">0 heap · 0 sort</text>
+<rect x="550" y="194" width="165" height="32" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="632" y="215" class="c b s" fill="#2f6b47" style="fill:#2f6b47">✅ 2. result</text>
+<text x="20" y="261" class="b dk s">🍃 leaf entry</text>
+<g class="c m s">
+<rect x="170" y="244" width="250" height="26" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="295" y="261" class="gr b">customer_id | created_at</text>
+<rect x="420" y="244" width="180" height="26" rx="4" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="510" y="261" class="s1 b">status | total</text>
+<rect x="600" y="244" width="115" height="26" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="657" y="261" class="g b">ctid</text>
+</g>
+<g class="c s"><text x="295" y="286" class="gr">🔑 key: filter + sort</text><text x="510" y="286" class="s1">📎 INCLUDE payload</text><text x="657" y="286" class="g">👉 row ptr</text></g>
+<rect x="20" y="296" width="695" height="24" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/><text x="32" y="312" class="m s1 b s">EXPLAIN → Index Only Scan using idx_orders_cust · Heap Fetches: 0</text>
+<text x="367" y="347" class="c s1 b z5">filter + sort in the key · display columns in INCLUDE</text>
+</g>
+<!-- ESR -->
+<g transform="translate(815,170)">
+<rect width="735" height="362" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="312" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h s1">🧮 Composite order: the ESR rule</text><text x="719" y="24" class="e g s b">Equality → Sort → Range</text>
+<rect x="20" y="46" width="695" height="44" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="32" y="64" class="m dk s">WHERE tenant_id = ? AND status = ? AND total &gt; 100</text>
+<text x="32" y="81" class="m dk s">ORDER BY created_at DESC;</text>
+<g class="c s">
+<rect x="20" y="104" width="160" height="44" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="100" y="122" class="s1 b">1. tenant_id</text><text x="100" y="139" class="s1">🎯 E · equality</text>
+<rect x="198" y="104" width="160" height="44" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="278" y="122" class="s1 b">2. status</text><text x="278" y="139" class="s1">🎯 E · equality</text>
+<rect x="376" y="104" width="160" height="44" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="456" y="122" class="s1 b">3. created_at</text><text x="456" y="139" class="s1">🔃 S · sort</text>
+<rect x="555" y="104" width="160" height="44" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="635" y="122" class="s1 b">4. total</text><text x="635" y="139" class="s1">📏 R · range</text>
+</g>
+<g stroke="#64748b" stroke-width="1.4" marker-end="url(#a-g)" stroke-opacity=".65"><line x1="181" y1="126" x2="195" y2="126"/><line x1="359" y1="126" x2="373" y2="126"/><line x1="537" y1="126" x2="551" y2="126"/></g>
+<text x="20" y="183" class="m gr b s">✅ (tenant_id, status, created_at, total)</text>
+<rect x="400" y="166" width="315" height="26" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="557" y="183" class="c b s" fill="#2f6b47" style="fill:#2f6b47">⚡ Index Scan Backward · in order</text>
+<text x="20" y="217" class="m rd b s">❌ (tenant_id, status, total, created_at)</text>
+<rect x="400" y="200" width="315" height="26" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="557" y="217" class="c rd b s">🐢 Index Scan → Sort(created_at)</text>
+<text x="20" y="252" class="b dk s">⬅️ leftmost prefix of INDEX (a, b, c)</text>
+<g class="c m s">
+<g fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"><rect x="20" y="260" width="110" height="26" rx="4"/><rect x="137" y="260" width="110" height="26" rx="4"/><rect x="254" y="260" width="110" height="26" rx="4"/></g>
+<rect x="371" y="260" width="110" height="26" rx="4" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<g fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"><rect x="488" y="260" width="110" height="26" rx="4"/><rect x="605" y="260" width="110" height="26" rx="4"/></g>
+<text x="75" y="277" class="gr b">(a) ✓</text><text x="192" y="277" class="gr b">(a, b) ✓</text><text x="309" y="277" class="gr b">(a, b, c) ✓</text><text x="426" y="277" class="s1 b">(a, c) ~ a</text><text x="543" y="277" class="rd b">(b) ✗</text><text x="660" y="277" class="rd b">(c) ✗</text>
+</g>
+<text x="20" y="310" class="g s">⚠️ (a, c): seeks on a, then filters c inside that range</text>
+<text x="367" y="347" class="c s1 b z5">column order decides which queries can use the index</text>
+</g>
+<g transform="translate(0,-58)">
+<!-- ============ PARTIAL & EXPRESSION ============ -->
+<rect x="30" y="650" width="760" height="330" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="676" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="636" width="380" height="30" rx="6" fill="#5b8a7a"/><text x="240" y="657" class="c w">✂️ PARTIAL &amp; EXPRESSION INDEXES</text>
+<text x="50" y="692" class="b dk s">✂️ partial: index only the hot rows of jobs</text>
+<rect x="50" y="702" width="660" height="28" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/><text x="380" y="721" class="c g b s">🧊 DONE / ARCHIVED · 96% · no index writes</text>
+<rect x="710" y="702" width="60" height="28" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="740" y="721" class="c gr b s">🔥 4%</text>
+<text x="770" y="746" class="e gr b s">PENDING ↑</text>
+<text x="50" y="768" class="dk b s">full INDEX (created_at)</text><rect x="310" y="757" width="450" height="15" rx="3" fill="#b65a5a" fill-opacity=".55"/>
+<text x="50" y="792" class="dk b s">partial … WHERE status = 'PENDING'</text><rect x="310" y="781" width="20" height="15" rx="3" fill="#4f8a62" fill-opacity=".55"/><text x="340" y="793" class="gr b s">~25× smaller · 🧠 stays in RAM</text>
+<rect x="50" y="804" width="720" height="26" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/><text x="62" y="821" class="m gr b s">CREATE INDEX ON jobs (created_at) WHERE status = 'PENDING';</text>
+<text x="50" y="860" class="b dk s">🧮 expression: index what the query actually compares</text>
+<text x="50" y="888" class="m dk s">WHERE LOWER(email) = 'a@x.io' + INDEX (email)</text>
+<rect x="590" y="873" width="180" height="24" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="680" y="889" class="c rd b s">🐢 Seq Scan</text>
+<text x="50" y="920" class="m dk s">WHERE LOWER(email) = 'a@x.io' + INDEX (LOWER(email))</text>
+<rect x="590" y="905" width="180" height="24" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="680" y="921" class="c b s" fill="#2f6b47" style="fill:#2f6b47">✅ Index Scan</text>
+<text x="50" y="956" class="g s">🙈 wrapping a column in a function hides it from a plain index</text>
+<!-- ============ WRITE HYGIENE ============ -->
+<rect x="810" y="650" width="760" height="330" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="676" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="636" width="380" height="30" rx="6" fill="#76689a"/><text x="1020" y="657" class="c w">🧹 WRITE HYGIENE &amp; SAFE BUILDS</text>
+<g class="s">
+<rect x="830" y="684" width="355" height="50" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="844" y="704" class="b rd z3">🗑️ drop redundant</text><text x="844" y="722" class="dk">(a) is already served by (a, b)</text>
+<rect x="1195" y="684" width="355" height="50" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="1209" y="704" class="b s3 z3">📉 drop unused</text><text x="1209" y="722" class="m dk">pg_stat_user_indexes.idx_scan = 0</text>
+<rect x="830" y="742" width="355" height="50" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="844" y="762" class="b s3 z3">🪶 fill factor 80–90</text><text x="844" y="780" class="dk">free space/page → fewer page splits</text>
+<rect x="1195" y="742" width="355" height="50" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="1209" y="762" class="b s3 z3">📝 write-heavy tables</text><text x="1209" y="780" class="dk">logs/events: only measured-query idx</text>
+</g>
+<text x="830" y="822" class="b dk s">🏗️ build without stalling production</text>
+<text x="830" y="846" class="m dk b s">CREATE INDEX</text><rect x="1040" y="835" width="300" height="15" rx="3" fill="#b65a5a" fill-opacity=".55"/><text x="1350" y="847" class="rd b s">⛔ writes blocked</text>
+<text x="830" y="870" class="m dk b s">… CONCURRENTLY</text><rect x="1040" y="859" width="380" height="15" rx="3" fill="#4f8a62" fill-opacity=".55"/><text x="1430" y="871" class="gr b s">✅ writes go on</text>
+<text x="830" y="900" class="b dk s">🔍 verify with EXPLAIN (ANALYZE, BUFFERS)</text>
+<text x="830" y="924" class="dk b s">before: Seq Scan</text><rect x="1040" y="913" width="360" height="15" rx="3" fill="#b65a5a" fill-opacity=".55"/><text x="1410" y="925" class="rd b s">48,210 buffers</text>
+<text x="830" y="948" class="dk b s">after: Index Scan</text><rect x="1040" y="937" width="6" height="15" rx="2" fill="#4f8a62" fill-opacity=".55"/><text x="1056" y="949" class="gr b s">12 buffers</text>
+<text x="830" y="970" class="g s">MySQL: online DDL (ALGORITHM=INPLACE, LOCK=NONE) · numbers illustrative</text>
+</g>
+</svg>

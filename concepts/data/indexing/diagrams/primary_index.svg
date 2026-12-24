@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 940" width="1600" height="940" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.s{font-size:12px}.z5{font-size:12.5px}.z3{font-size:13px}.h{font-size:14.5px;font-weight:600}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#76689a}.s21{stroke:#76689a;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="940" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔑 <tspan class="s1">Primary</tspan> Index</text>
+<text x="30" y="94" class="g" font-size="15">An index on the ordering key field. Textbook and real engines mean slightly different things.</text>
+<!-- ============ TEXTBOOK vs MODERN ============ -->
+<rect x="30" y="140" width="1540" height="422" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#52708f"/><text x="240" y="147" class="c w">📚 TEXTBOOK vs MODERN ENGINES</text>
+<g transform="translate(50,170)">
+<rect width="735" height="372" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="322" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h s1">📘 Textbook: file sorted by the key</text><text x="719" y="24" class="e g s b">sparse primary · dense secondary</text>
+<text x="20" y="58" class="b s1 s">🔑 primary on id</text><text x="250" y="58" class="b sl s">📄 data file · ordered by id</text><text x="560" y="58" class="b s1 s">🏙️ secondary on city</text>
+<g class="m s">
+<rect x="20" y="66" width="150" height="132" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<path d="M20 110H170M20 154H170M95 66V198" fill="none" stroke="#52708f" stroke-width="1" stroke-opacity=".5"/>
+<text x="30" y="92" class="dk b">1</text><text x="105" y="92" class="s1 b">→ B1</text>
+<text x="30" y="136" class="dk b">4</text><text x="105" y="136" class="s1 b">→ B2</text>
+<text x="30" y="180" class="dk b">7</text><text x="105" y="180" class="s1 b">→ B3</text>
+<rect x="250" y="66" width="250" height="132" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/>
+<path d="M250 88H500M250 132H500M250 176H500M290 66V198" fill="none" stroke="#e2e8f0" stroke-opacity=".5"/>
+<path d="M250 110H500M250 154H500" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/>
+<text x="258" y="82" class="g">1</text><text x="300" y="82" class="dk">Asha · Pune</text>
+<text x="258" y="104" class="g">2</text><text x="300" y="104" class="dk">Ben · Oslo</text>
+<text x="258" y="126" class="g">4</text><text x="300" y="126" class="dk">Dev · Pune</text>
+<text x="258" y="148" class="g">5</text><text x="300" y="148" class="dk">Kim · Lima</text>
+<text x="258" y="170" class="g">7</text><text x="300" y="170" class="dk">Mo · Oslo</text>
+<text x="258" y="192" class="g">9</text><text x="300" y="192" class="dk">Zoe · Lima</text>
+<text x="492" y="93" class="e s1 b">B1</text><text x="492" y="137" class="e s1 b">B2</text><text x="492" y="181" class="e s1 b">B3</text>
+<rect x="560" y="66" width="155" height="132" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<path d="M560 88H715M560 110H715M560 132H715M560 154H715M560 176H715" fill="none" stroke="#c9d4e0" stroke-opacity=".5"/>
+<text x="568" y="82" class="dk">Lima</text><text x="650" y="82" class="s1 b">→ 5</text>
+<text x="568" y="104" class="dk">Lima</text><text x="650" y="104" class="s1 b">→ 9</text>
+<text x="568" y="126" class="dk">Oslo</text><text x="650" y="126" class="s1 b">→ 2</text>
+<text x="568" y="148" class="dk">Oslo</text><text x="650" y="148" class="s1 b">→ 7</text>
+<text x="568" y="170" class="dk">Pune</text><text x="650" y="170" class="s1 b">→ 1</text>
+<text x="568" y="192" class="dk">Pune</text><text x="650" y="192" class="s1 b">→ 4</text>
+</g>
+<g stroke="#52708f" stroke-width="1.4" marker-end="url(#a-s1)" stroke-opacity=".65"><line x1="172" y1="88" x2="246" y2="77"/><line x1="172" y1="132" x2="246" y2="121"/><line x1="172" y1="176" x2="246" y2="165"/></g>
+<g stroke="#52708f" stroke-width="1.4" marker-end="url(#a-s1)" stroke-opacity=".65"><line x1="558" y1="78" x2="504" y2="144"/><line x1="558" y1="122" x2="504" y2="100"/></g>
+<text x="20" y="222" class="s1 b s">one entry per block · relies on the sort order</text>
+<text x="560" y="222" class="s1 b s">one entry per row</text><text x="560" y="238" class="s1 s">rows not in city order</text>
+<text x="20" y="272" class="b dk s">🧭 id = 5</text>
+<g class="c s">
+<rect x="130" y="254" width="200" height="30" rx="7" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="230" y="274" class="s1 b">1. binary search anchors</text>
+<rect x="352" y="254" width="160" height="30" rx="7" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="432" y="274" class="s1 b">2. 4 ≤ 5 → B2</text>
+<rect x="534" y="254" width="181" height="30" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="624" y="274" class="gr b">✅ 3. scan B2 → 5</text>
+</g>
+<text x="20" y="312" class="b dk s">📏 range 2–7</text>
+<g class="c s">
+<rect x="130" y="294" width="200" height="30" rx="7" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="230" y="314" class="s1 b">1. seek to 2</text>
+<rect x="352" y="294" width="160" height="30" rx="7" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="432" y="314" class="s1 b">2. read B1 → B3</text>
+<rect x="534" y="294" width="181" height="30" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="624" y="314" class="gr b">✅ no sort · seq I/O</text>
+</g>
+<g stroke="#52708f" stroke-width="1.4" marker-end="url(#a-s1)" stroke-opacity=".65"><line x1="332" y1="269" x2="348" y2="269"/><line x1="514" y1="269" x2="530" y2="269"/><line x1="332" y1="309" x2="348" y2="309"/><line x1="514" y1="309" x2="530" y2="309"/></g>
+<text x="367" y="353" class="c s1 b z5">ordering key + sparse anchors · everything else is secondary</text>
+</g>
+<g transform="translate(815,170)">
+<rect width="735" height="372" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="322" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h s1">🛠️ Modern: what PRIMARY KEY builds</text><text x="719" y="24" class="e g s b">storage model decides</text>
+<rect x="20" y="50" width="335" height="256" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="34" y="72" class="b s1 z3">🐬 MySQL InnoDB</text><text x="34" y="90" class="g s">rows live inside the PK B+ tree</text>
+<g class="c m s">
+<rect x="140" y="102" width="76" height="26" rx="4" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="178" y="119" class="s1 b">4 | 7</text>
+<g fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"><rect x="34" y="150" width="96" height="62" rx="4"/><rect x="140" y="150" width="96" height="62" rx="4"/><rect x="246" y="150" width="96" height="62" rx="4"/></g>
+<text x="82" y="168" class="dk">1 Asha …</text><text x="82" y="184" class="dk">2 Ben …</text><text x="82" y="202" class="s1 b">📄 rows</text>
+<text x="188" y="168" class="dk">4 Dev …</text><text x="188" y="184" class="dk">5 Kim …</text><text x="188" y="202" class="s1 b">📄 rows</text>
+<text x="294" y="168" class="dk">7 Mo …</text><text x="294" y="184" class="dk">9 Zoe …</text><text x="294" y="202" class="s1 b">📄 rows</text>
+</g>
+<path d="M178 128L82 148M178 128L188 148M178 128L294 148" fill="none" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="34" y="234" class="gr b s">✅ PK lookup lands on the row</text><text x="34" y="252" class="dk s">🏷️ rows physically in PK order</text><text x="34" y="270" class="s1 b s">🔁 secondaries store the PK</text>
+<rect x="34" y="278" width="307" height="22" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="187" y="294" class="c b s" fill="#52708f" style="fill:#52708f">primary = clustered</text>
+<rect x="380" y="50" width="335" height="256" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="394" y="72" class="b s2 z3">🐘 PostgreSQL</text><text x="394" y="90" class="g s">heap table + a unique B-tree</text>
+<g class="c m s">
+<rect x="430" y="102" width="230" height="44" rx="4" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="545" y="120" class="s2 b">🗂️ users_pkey (B-tree)</text><text x="545" y="137" class="dk">1→(0,1) 4→(1,1) 5→(0,3)</text>
+<g fill="#fff" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"><rect x="394" y="164" width="98" height="48" rx="4"/><rect x="498" y="164" width="98" height="48" rx="4"/><rect x="602" y="164" width="98" height="48" rx="4"/></g>
+<text x="443" y="182" class="g b">💾 page 0</text><text x="443" y="200" class="dk">1 · 9 · 5</text>
+<text x="547" y="182" class="g b">💾 page 1</text><text x="547" y="200" class="dk">4 · 2 · 7</text>
+<text x="651" y="182" class="g b">💾 page 2</text><text x="651" y="200" class="dk">free</text>
+</g>
+<g stroke="#76689a" stroke-width="1.4" marker-end="url(#a-s2)" stroke-opacity=".65"><line x1="500" y1="148" x2="455" y2="160"/><line x1="580" y1="148" x2="552" y2="160"/></g>
+<text x="394" y="234" class="dk b s">👉 pointer = ctid (page, slot)</text><text x="394" y="252" class="s2 b s">⚠️ heap is NOT in PK order</text><text x="394" y="270" class="dk s">🔃 CLUSTER sorts once only</text>
+<rect x="394" y="278" width="307" height="22" rx="6" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="547" y="294" class="c b s" fill="#76689a" style="fill:#76689a">primary ≠ clustered</text>
+<text x="20" y="326" class="dk b s">🎤 state the storage model: textbook=sparse · InnoDB=clustered · PG=unique B-tree</text>
+<text x="367" y="353" class="c s1 b z5">same SQL, different physical layout</text>
+</g>
+<g transform="translate(0,-48)">
+<!-- ============ KEY CHANGES & SPLITS ============ -->
+<rect x="30" y="650" width="760" height="300" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="676" width="740" height="264" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="636" width="380" height="30" rx="6" fill="#76689a"/><text x="240" y="657" class="c w">⚖️ KEY CHANGES &amp; PAGE SPLITS</text>
+<g class="c s">
+<rect x="50" y="684" width="170" height="74" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="135" y="704" class="b s2">🔑 parent: users</text><text x="135" y="724" class="m dk b">PK id</text><text x="135" y="742" class="g">unique · not null</text>
+<rect x="290" y="672" width="180" height="40" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="380" y="689" class="b s2">📦 orders.user_id</text><text x="380" y="705" class="g">FK → users.id</text>
+<rect x="290" y="726" width="180" height="40" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="380" y="743" class="b s2">🔐 sessions.user_id</text><text x="380" y="759" class="g">FK → users.id</text>
+</g>
+<path d="M288 692L252 721M288 746L252 721" fill="none" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><line x1="252" y1="721" x2="224" y2="721" stroke="#76689a" stroke-width="1.4" marker-end="url(#a-s2)" stroke-opacity=".65"/>
+<text x="490" y="716" class="s2 b s">🔗 every child FK</text><text x="490" y="734" class="s2 b s">points at the PK</text>
+<text x="50" y="796" class="b rd s">❌ change the key = move the row + every FK</text>
+<g class="c s">
+<rect x="50" y="806" width="120" height="30" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="110" y="826" class="rd b">✏️ id 4 → 40</text>
+<rect x="190" y="806" width="140" height="30" rx="6" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="260" y="826" class="dk b">1. PK tree: move</text>
+<rect x="350" y="806" width="130" height="30" rx="6" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="415" y="826" class="dk b">2. FK checks ×N</text>
+<rect x="500" y="806" width="180" height="30" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="590" y="826" class="b" fill="#b65a5a" style="fill:#b65a5a">💥 3. cascade updates</text>
+</g>
+<g stroke="#b65a5a" stroke-width="1.4" marker-end="url(#a-rd)" stroke-opacity=".65"><line x1="172" y1="821" x2="186" y2="821"/><line x1="332" y1="821" x2="346" y2="821"/><line x1="482" y1="821" x2="496" y2="821"/></g>
+<text x="50" y="866" class="b rd s">❌ out-of-order insert splits a page</text>
+<g class="c s">
+<rect x="50" y="876" width="200" height="28" rx="4" fill="#fff" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="150" y="894" class="dk b">10 · 20 · 30 · 40 (full)</text>
+<text x="285" y="894" class="rd b">+ 25 →</text>
+<rect x="320" y="876" width="140" height="28" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="390" y="894" class="dk b">✂️ 10 · 20 · 25</text>
+<rect x="470" y="876" width="130" height="28" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="535" y="894" class="dk b">30 · 40</text>
+</g>
+<text x="50" y="932" class="gr b s">✅ monotonic keys (identity, UUIDv7) append to the right edge</text>
+<!-- ============ CHOOSING A PK ============ -->
+<rect x="810" y="650" width="760" height="300" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="676" width="740" height="264" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="636" width="340" height="30" rx="6" fill="#5b8a7a"/><text x="1000" y="657" class="c w">🏷️ CHOOSING A PRIMARY KEY</text>
+<rect x="830" y="680" width="720" height="210" rx="8" fill="#fff" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/>
+<path d="M831 706V688A8 8 0 0 1 838 681H1542A8 8 0 0 1 1549 688V706Z" fill="#f1f5f9"/>
+<path d="M830 706H1550" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/>
+<path d="M830 736H1550M830 766H1550M830 796H1550M830 826H1550M830 856H1550M1030 680V890M1130 680V890M1230 680V890M1330 680V890" fill="none" stroke="#cbd5e1" stroke-opacity=".5"/>
+<g class="s">
+<text x="842" y="698" class="b dk">📋 candidate</text><text x="1080" y="698" class="c b dk">📏 small</text><text x="1180" y="698" class="c b dk">🔒 fixed</text><text x="1280" y="698" class="c b dk">🙈 no PII</text><text x="1340" y="698" class="b dk">⚖️ verdict</text>
+<text x="842" y="726" class="m dk">BIGINT identity</text><text x="1080" y="726" class="c gr b">✅ 8 B</text><text x="1180" y="726" class="c">✅</text><text x="1280" y="726" class="c">✅</text><text x="1340" y="726" class="gr b">great default</text>
+<text x="842" y="756" class="m dk">UUIDv7 / ULID</text><text x="1080" y="756" class="c s3 b">⚠️ 16 B</text><text x="1180" y="756" class="c">✅</text><text x="1280" y="756" class="c">✅</text><text x="1340" y="756" class="gr b">good · time-ordered</text>
+<text x="842" y="786" class="m dk">UUIDv4</text><text x="1080" y="786" class="c s3 b">⚠️ 16 B</text><text x="1180" y="786" class="c">✅</text><text x="1280" y="786" class="c">✅</text><text x="1340" y="786" class="s3 b">🎲 random → splits</text>
+<text x="842" y="816" class="m dk">email</text><text x="1080" y="816" class="c rd b">❌ wide</text><text x="1180" y="816" class="c rd b">❌ changes</text><text x="1280" y="816" class="c">❌</text><text x="1340" y="816" class="rd b">unique index only</text>
+<text x="842" y="846" class="m dk">national id / SSN</text><text x="1080" y="846" class="c">⚠️</text><text x="1180" y="846" class="c">⚠️</text><text x="1280" y="846" class="c">❌</text><text x="1340" y="846" class="rd b">🚫 never as a key</text>
+<text x="842" y="876" class="m dk">(tenant_id, id)</text><text x="1080" y="876" class="c s3 b">⚠️ 16 B</text><text x="1180" y="876" class="c">✅</text><text x="1280" y="876" class="c">✅</text><text x="1340" y="876" class="gr b">🏢 tenant locality</text>
+</g>
+<text x="830" y="922" class="dk b s">📋 the PK is copied into every FK + InnoDB secondary → its size multiplies</text>
+</g>
+</svg>

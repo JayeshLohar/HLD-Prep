@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1010" width="1600" height="1010" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.s1{fill:#5b8a7a}.s11{stroke:#5b8a7a;marker-end:url(#a-s1)}.s2{fill:#76689a}.s21{stroke:#76689a;marker-end:url(#a-s2)}.s3{fill:#52708f}.s31{stroke:#52708f;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1010" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#5b8a7a" fill-opacity=".55"/>
+<text x="48" y="60" fill="#334155" font-size="30" font-weight="700">🪶 <tspan fill="#5b8a7a">Sparse</tspan> Index</text>
+<text x="30" y="94" fill="#64748b" font-size="15.5">One entry per block (the anchor key of each page), not per row. Works only because the data is physically sorted on that key.</text>
+<rect x="30" y="140" width="1540" height="450" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="340" height="30" rx="6" fill="#5b8a7a"/>
+<text x="220.0" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🔍 ONE ENTRY PER BLOCK</text>
+<rect x="50" y="170" width="735" height="400" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="60" y="212" width="715" height="350" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="66" y="194" fill="#5b8a7a" font-size="14.5" font-weight="600">🪶 Lookup: id = 55</text>
+<text x="769" y="194" fill="#64748b" font-size="11" text-anchor="end">12 rows · 4 blocks · 4 entries</text>
+<text x="66" y="230" fill="#5b8a7a" font-size="11" font-weight="600">🗂️ sparse index (anchors)</text>
+<text x="312" y="230" fill="#334155" font-size="11" font-weight="600">📄 data file · sorted by id</text>
+<rect x="66" y="240" width="190" height="36" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="84" y="263" fill="#5b8a7a" font-size="12" font-weight="600">10</text>
+<text x="170" y="263" fill="#64748b" font-size="11.5">→ B1</text>
+<rect x="312" y="240" width="453" height="36" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="326" y="263" fill="#334155" font-size="11.5" font-weight="600">B1</text>
+<text x="420" y="263" fill="#334155" font-size="12">10</text>
+<text x="530" y="263" fill="#334155" font-size="12">18</text>
+<text x="640" y="263" fill="#334155" font-size="12">31</text>
+<rect x="66" y="282" width="190" height="36" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="84" y="305" fill="#4f8a62" font-size="12" font-weight="600">40</text>
+<text x="170" y="305" fill="#64748b" font-size="11.5">→ B2</text>
+<rect x="312" y="282" width="453" height="36" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="326" y="305" fill="#334155" font-size="11.5" font-weight="600">B2</text>
+<text x="420" y="305" fill="#334155" font-size="12">40</text>
+<text x="530" y="305" fill="#334155" font-size="12">48</text>
+<rect x="632" y="288" width="76" height="24" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="640" y="305" fill="#4f8a62" font-size="12" font-weight="600">55 ✓</text>
+<rect x="66" y="324" width="190" height="36" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="84" y="347" fill="#5b8a7a" font-size="12" font-weight="600">70</text>
+<text x="170" y="347" fill="#64748b" font-size="11.5">→ B3</text>
+<rect x="312" y="324" width="453" height="36" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="326" y="347" fill="#334155" font-size="11.5" font-weight="600">B3</text>
+<text x="420" y="347" fill="#334155" font-size="12">70</text>
+<text x="530" y="347" fill="#334155" font-size="12">82</text>
+<text x="640" y="347" fill="#334155" font-size="12">95</text>
+<rect x="66" y="366" width="190" height="36" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="84" y="389" fill="#5b8a7a" font-size="12" font-weight="600">100</text>
+<text x="170" y="389" fill="#64748b" font-size="11.5">→ B4</text>
+<rect x="312" y="366" width="453" height="36" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="326" y="389" fill="#334155" font-size="11.5" font-weight="600">B4</text>
+<text x="420" y="389" fill="#334155" font-size="12">100</text>
+<text x="530" y="389" fill="#334155" font-size="12">117</text>
+<text x="640" y="389" fill="#334155" font-size="12">130</text>
+<line x1="258" y1="300" x2="310" y2="300" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<rect x="66" y="430" width="214" height="50" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="173.0" y="452.0" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">1. 🔍 seek the index</text>
+<text x="173.0" y="467.0" fill="#64748b" font-size="10.5" text-anchor="middle">largest key ≤ 55 → 40</text>
+<line x1="282" y1="455" x2="302" y2="455" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<rect x="304" y="430" width="214" height="50" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="411.0" y="452.0" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">2. 🦘 jump to block B2</text>
+<text x="411.0" y="467.0" fill="#64748b" font-size="10.5" text-anchor="middle">one page read</text>
+<line x1="520" y1="455" x2="540" y2="455" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<rect x="542" y="430" width="214" height="50" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="649.0" y="452.0" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">3. 📖 scan the block</text>
+<text x="649.0" y="467.0" fill="#64748b" font-size="10.5" text-anchor="middle">40 → 48 → 55 ✓</text>
+<rect x="66" y="492" width="230" height="26" rx="5" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="181.0" y="509.0" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">🧠 4 entries · fits in RAM</text>
+<text x="417.5" y="552.0" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">entries = blocks · find the block, then scan it</text>
+<rect x="815" y="170" width="735" height="400" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="825" y="212" width="715" height="350" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="831" y="194" fill="#5b8a7a" font-size="14.5" font-weight="600">📐 Why the data must be sorted</text>
+<text x="1534" y="194" fill="#64748b" font-size="11" text-anchor="end">anchors only bound sorted blocks</text>
+<text x="831" y="230" fill="#4f8a62" font-size="11.5" font-weight="600">✅ sorted: each block holds one contiguous key range</text>
+<rect x="831" y="242" width="166" height="46" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="914.0" y="262.0" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">10 · 18 · 31</text>
+<text x="914.0" y="277.0" fill="#64748b" font-size="10.5" text-anchor="middle">10 ≤ id &lt; 40</text>
+<rect x="1009" y="242" width="166" height="46" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1092.0" y="262.0" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">40 · 48 · 55</text>
+<text x="1092.0" y="277.0" fill="#64748b" font-size="10.5" text-anchor="middle">40 ≤ id &lt; 70</text>
+<rect x="1187" y="242" width="166" height="46" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1270.0" y="262.0" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">70 · 82 · 95</text>
+<text x="1270.0" y="277.0" fill="#64748b" font-size="10.5" text-anchor="middle">70 ≤ id &lt; 100</text>
+<rect x="1365" y="242" width="166" height="46" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1448.0" y="262.0" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">100 · 117 · 130</text>
+<text x="1448.0" y="277.0" fill="#64748b" font-size="10.5" text-anchor="middle">id ≥ 100</text>
+<text x="831" y="312" fill="#4f8a62" font-size="11">id 55 can only live in B2 → read 1 block</text>
+<text x="831" y="350" fill="#b65a5a" font-size="11.5" font-weight="600">❌ unsorted heap: anchors mean nothing</text>
+<rect x="831" y="362" width="166" height="46" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="914.0" y="382.0" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">82 · 10 · 55</text>
+<text x="914.0" y="397.0" fill="#64748b" font-size="10.5" text-anchor="middle">first = 82</text>
+<rect x="1009" y="362" width="166" height="46" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1092.0" y="382.0" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">40 · 130 · 18</text>
+<text x="1092.0" y="397.0" fill="#64748b" font-size="10.5" text-anchor="middle">first = 40</text>
+<rect x="1187" y="362" width="166" height="46" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1270.0" y="382.0" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">117 · 31 · 95</text>
+<text x="1270.0" y="397.0" fill="#64748b" font-size="10.5" text-anchor="middle">first = 117</text>
+<rect x="1365" y="362" width="166" height="46" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1448.0" y="382.0" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">70 · 48 · 100</text>
+<text x="1448.0" y="397.0" fill="#64748b" font-size="10.5" text-anchor="middle">first = 70</text>
+<text x="831" y="432" fill="#b65a5a" font-size="11">id 55 sits in a block anchored at 82 → wrong block → must scan all</text>
+<rect x="831" y="462" width="180" height="32" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="921.0" y="481.85" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ clustering key</text>
+<rect x="1021" y="462" width="270" height="32" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1156.0" y="481.85" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ append-only · time-ordered</text>
+<rect x="1301" y="462" width="240" height="32" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1421.0" y="481.85" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">❌ secondary cols on a heap</text>
+<text x="1182.5" y="552.0" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">sorted data is the precondition, not an optimisation</text>
+<rect x="30" y="630" width="770" height="340" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="656" width="750" height="304" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="616" width="340" height="30" rx="6" fill="#76689a"/>
+<text x="220.0" y="637" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🎚️ BLOCK SIZE TRADE-OFF</text>
+<text x="50" y="676" fill="#334155" font-size="11.5" font-weight="600">same 1,200 sorted rows, two block sizes</text>
+<text x="50" y="706" fill="#76689a" font-size="11.5" font-weight="600">🪶 small blocks · 100 rows</text>
+<rect x="50" y="718" width="54" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="110" y="718" width="54" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="170" y="718" width="54" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="230" y="718" width="54" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="290" y="718" width="54" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="350" y="718" width="54" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="410" y="718" width="54" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="470" y="718" width="54" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="530" y="718" width="54" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="590" y="718" width="54" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="650" y="718" width="54" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="710" y="718" width="54" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="50" y="764" fill="#76689a" font-size="10.5">12 index entries · scan ≤ 100 rows per lookup</text>
+<text x="50" y="800" fill="#76689a" font-size="11.5" font-weight="600">🧱 big blocks · 600 rows</text>
+<rect x="50" y="812" width="354" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="416" y="812" width="354" height="26" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="50" y="858" fill="#76689a" font-size="10.5">2 index entries · scan ≤ 600 rows per lookup</text>
+<rect x="50" y="878" width="350" height="46" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="225.0" y="898.0" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">🪶 smaller blocks</text>
+<text x="225.0" y="913.0" fill="#64748b" font-size="10.5" text-anchor="middle">more entries ↑ · shorter scan ↓</text>
+<rect x="420" y="878" width="350" height="46" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="595.0" y="898.0" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">🧱 larger blocks</text>
+<text x="595.0" y="913.0" fill="#64748b" font-size="10.5" text-anchor="middle">fewer entries ↓ · longer scan ↑</text>
+<text x="50" y="950" fill="#64748b" font-size="10.5">ClickHouse default: index_granularity = 8192 rows per mark</text>
+<rect x="830" y="630" width="740" height="340" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="840" y="656" width="720" height="304" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="850" y="616" width="460" height="30" rx="6" fill="#52708f"/>
+<text x="1080.0" y="637" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🧱 IN PRACTICE: ZONE MAPS &amp; GRANULES</text>
+<rect x="850" y="664" width="700" height="31" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="862" y="684" fill="#334155" font-size="11">WHERE ts BETWEEN '2025-06-10' AND '2025-06-12'</text>
+<rect x="850" y="714" width="160" height="78" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="930" y="734" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">block 1</text>
+<text x="930" y="756" fill="#334155" font-size="10.5" text-anchor="middle">min 06-01</text>
+<text x="930" y="772" fill="#334155" font-size="10.5" text-anchor="middle">max 06-04</text>
+<text x="930" y="812" fill="#64748b" font-size="10.5" text-anchor="middle">⏭️ skip</text>
+<rect x="1030" y="714" width="160" height="78" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1110" y="734" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">block 2</text>
+<text x="1110" y="756" fill="#334155" font-size="10.5" text-anchor="middle">min 06-04</text>
+<text x="1110" y="772" fill="#334155" font-size="10.5" text-anchor="middle">max 06-09</text>
+<text x="1110" y="812" fill="#64748b" font-size="10.5" text-anchor="middle">⏭️ skip</text>
+<rect x="1210" y="714" width="160" height="78" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1290" y="734" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">block 3</text>
+<text x="1290" y="756" fill="#334155" font-size="10.5" text-anchor="middle">min 06-09</text>
+<text x="1290" y="772" fill="#334155" font-size="10.5" text-anchor="middle">max 06-13</text>
+<text x="1290" y="812" fill="#4f8a62" font-size="10.5" font-weight="600" text-anchor="middle">✅ overlaps · read</text>
+<rect x="1390" y="714" width="160" height="78" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1470" y="734" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">block 4</text>
+<text x="1470" y="756" fill="#334155" font-size="10.5" text-anchor="middle">min 06-13</text>
+<text x="1470" y="772" fill="#334155" font-size="10.5" text-anchor="middle">max 06-18</text>
+<text x="1470" y="812" fill="#64748b" font-size="10.5" text-anchor="middle">⏭️ skip</text>
+<text x="850" y="840" fill="#64748b" font-size="10.5">a min/max per block is a sparse index: read 1 of 4 blocks, no per-row entries</text>
+<rect x="850" y="862" width="224" height="84" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="862" y="884" fill="#52708f" font-size="11.5" font-weight="600">📦 Parquet / Iceberg</text>
+<text x="862" y="906" fill="#334155" font-size="10.5">row-group and file stats</text>
+<text x="862" y="924" fill="#64748b" font-size="10.5">min / max per column</text>
+<rect x="1088" y="862" width="224" height="84" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1100" y="884" fill="#52708f" font-size="11.5" font-weight="600">🧮 ClickHouse</text>
+<text x="1100" y="906" fill="#334155" font-size="10.5">one mark per granule</text>
+<text x="1100" y="924" fill="#64748b" font-size="10.5">8192 rows · ORDER BY</text>
+<rect x="1326" y="862" width="224" height="84" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1338" y="884" fill="#52708f" font-size="11.5" font-weight="600">🌳 B+ tree</text>
+<text x="1338" y="906" fill="#334155" font-size="10.5">inner levels are sparse</text>
+<text x="1338" y="924" fill="#64748b" font-size="10.5">one key per child page</text>
+</svg>

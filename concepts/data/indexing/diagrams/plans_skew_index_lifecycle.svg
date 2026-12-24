@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 990" width="1600" height="990" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#a0804e}.s21{stroke:#a0804e;marker-end:url(#a-s2)}.s3{fill:#a06a7c}.s31{stroke:#a06a7c;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
+</defs>
+<rect width="1600" height="990" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" fill="#334155" font-size="30" font-weight="700">🔬 Execution <tspan fill="#52708f">Plans</tspan>, Skew &amp; Index Lifecycle</text>
+<text x="30" y="94" fill="#64748b" font-size="15.5">Index tuning connects to planner diagnostics and change management: read the plan, handle hot keys, then add → verify → retire safely.</text>
+<rect x="30" y="140" width="1540" height="460" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="300" height="30" rx="6" fill="#52708f"/>
+<text x="200.0" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🔍 READING EXPLAIN</text>
+<rect x="50" y="170" width="735" height="410" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="60" y="212" width="715" height="360" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="66" y="194" fill="#52708f" font-size="14.5" font-weight="600">🔬 Estimated vs actual rows</text>
+<text x="769" y="194" fill="#64748b" font-size="11" text-anchor="end">EXPLAIN ANALYZE</text>
+<rect x="66" y="224" width="300" height="40" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="216.0" y="241.0" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">🔁 Nested Loop</text>
+<text x="216.0" y="256.0" fill="#64748b" font-size="10.5" text-anchor="middle">est 120 · actual 2 M</text>
+<line x1="86" y1="266" x2="86" y2="356" stroke="#475569" stroke-width="1.2" stroke-opacity=".5"/>
+<line x1="86" y1="300" x2="110" y2="300" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<line x1="86" y1="354" x2="110" y2="354" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<rect x="110" y="280" width="256" height="40" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="238.0" y="297.0" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">🗂️ Index Scan · orders</text>
+<text x="238.0" y="312.0" fill="#64748b" font-size="10.5" text-anchor="middle">est 120 · actual 2 M</text>
+<rect x="110" y="334" width="256" height="40" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="238.0" y="351.0" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">🗂️ Index Scan · items</text>
+<text x="238.0" y="366.0" fill="#64748b" font-size="10.5" text-anchor="middle">loops 2 M</text>
+<text x="450" y="234" fill="#334155" font-size="11.5" font-weight="600">📏 row estimate error (log scale)</text>
+<text x="450" y="258" fill="#64748b" font-size="10.5">estimated</text>
+<rect x="530" y="247" width="6" height="14" rx="3" fill="#52708f" fill-opacity="0.55"/>
+<text x="544" y="258" fill="#52708f" font-size="10.5">120</text>
+<text x="450" y="282" fill="#64748b" font-size="10.5">actual</text>
+<rect x="530" y="271" width="220" height="14" rx="3" fill="#b65a5a" fill-opacity="0.55"/>
+<text x="750" y="300" fill="#b65a5a" font-size="10.5" text-anchor="end">2,000,000</text>
+<rect x="450" y="312" width="305" height="70" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="462" y="330" fill="#52708f" font-size="11" font-weight="600">16,000× off → usual suspects</text>
+<rect x="462" y="340" width="88" height="28" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="506.0" y="357.675" fill="#52708f" font-size="10.5" font-weight="600" text-anchor="middle">stale stats</text>
+<rect x="558" y="340" width="88" height="28" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="602.0" y="357.675" fill="#52708f" font-size="10.5" font-weight="600" text-anchor="middle">correlation</text>
+<rect x="654" y="340" width="88" height="28" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="698.0" y="357.675" fill="#52708f" font-size="10.5" font-weight="600" text-anchor="middle">skew</text>
+<text x="66" y="406" fill="#334155" font-size="11.5" font-weight="600">🧱 did the index actually save I/O? buffers: shared hit vs read</text>
+<text x="66" y="430" fill="#64748b" font-size="10.5">before</text>
+<rect x="130" y="419" width="100" height="14" rx="3" fill="#4f8a62" fill-opacity="0.55"/>
+<rect x="230" y="419" width="460" height="14" rx="3" fill="#b65a5a" fill-opacity="0.55"/>
+<text x="698" y="430" fill="#b65a5a" font-size="10.5">48 k read</text>
+<text x="66" y="454" fill="#64748b" font-size="10.5">after</text>
+<rect x="130" y="443" width="16" height="14" rx="3" fill="#4f8a62" fill-opacity="0.55"/>
+<rect x="146" y="443" width="3" height="14" rx="3" fill="#b65a5a" fill-opacity="0.55"/>
+<text x="158" y="454" fill="#4f8a62" font-size="10.5">12 hit · 1 read</text>
+<rect x="550" y="443" width="14" height="14" rx="3" fill="#4f8a62" fill-opacity="0.55"/>
+<text x="570" y="454" fill="#64748b" font-size="10.5">hit (RAM)</text>
+<rect x="650" y="443" width="14" height="14" rx="3" fill="#b65a5a" fill-opacity="0.55"/>
+<text x="670" y="454" fill="#64748b" font-size="10.5">read (disk)</text>
+<text x="66" y="486" fill="#b65a5a" font-size="11.5" font-weight="600">🚩 red flags in a plan</text>
+<rect x="66" y="494" width="166" height="42" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="149.0" y="512.0" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">Sort Method</text>
+<text x="149.0" y="527.0" fill="#64748b" font-size="10.5" text-anchor="middle">external merge</text>
+<rect x="244" y="494" width="166" height="42" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="327.0" y="512.0" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">Rows Removed</text>
+<text x="327.0" y="527.0" fill="#64748b" font-size="10.5" text-anchor="middle">by Filter: 9 M</text>
+<rect x="422" y="494" width="166" height="42" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="505.0" y="512.0" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">Heap Fetches</text>
+<text x="505.0" y="527.0" fill="#64748b" font-size="10.5" text-anchor="middle">» 0 on IOS</text>
+<rect x="600" y="494" width="166" height="42" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="683.0" y="512.0" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">loops × rows</text>
+<text x="683.0" y="527.0" fill="#64748b" font-size="10.5" text-anchor="middle">in the millions</text>
+<text x="417.5" y="562.0" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">compare estimates with reality · count buffers, not just milliseconds</text>
+<rect x="815" y="170" width="735" height="410" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="825" y="212" width="715" height="360" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="831" y="194" fill="#52708f" font-size="14.5" font-weight="600">🔥 Hot-key skew</text>
+<text x="1534" y="194" fill="#64748b" font-size="11" text-anchor="end">one key dominates traffic</text>
+<text x="831" y="232" fill="#334155" font-size="11.5" font-weight="600">rows per tenant</text>
+<rect x="845" y="246" width="44" height="100" rx="3" fill="#b65a5a" fill-opacity="0.55"/>
+<rect x="903" y="336" width="32" height="10" rx="3" fill="#52708f" fill-opacity="0.55"/>
+<rect x="947" y="338" width="32" height="8" rx="3" fill="#52708f" fill-opacity="0.55"/>
+<rect x="991" y="339" width="32" height="7" rx="3" fill="#52708f" fill-opacity="0.55"/>
+<rect x="1035" y="340" width="32" height="6" rx="3" fill="#52708f" fill-opacity="0.55"/>
+<rect x="1079" y="341" width="32" height="5" rx="3" fill="#52708f" fill-opacity="0.55"/>
+<line x1="835" y1="346" x2="1145" y2="346" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="867" y="362" fill="#b65a5a" font-size="10.5" text-anchor="middle">mega</text>
+<text x="911" y="362" fill="#64748b" font-size="10.5" text-anchor="middle">t2</text>
+<text x="955" y="362" fill="#64748b" font-size="10.5" text-anchor="middle">t3</text>
+<text x="999" y="362" fill="#64748b" font-size="10.5" text-anchor="middle">t4</text>
+<text x="1043" y="362" fill="#64748b" font-size="10.5" text-anchor="middle">t5</text>
+<text x="1087" y="362" fill="#64748b" font-size="10.5" text-anchor="middle">t6</text>
+<text x="899" y="260" fill="#b65a5a" font-size="10.5" font-weight="600">80% of rows and queries</text>
+<text x="1185" y="232" fill="#334155" font-size="11.5" font-weight="600">same query, same index</text>
+<text x="1185" y="274" fill="#334155" font-size="11.5">tenant = t4</text>
+<line x1="1305" y1="270" x2="1325" y2="270" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<rect x="1329" y="256" width="200" height="34" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1429.0" y="276.85" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ 3 ms · Index Scan</text>
+<text x="1185" y="326" fill="#334155" font-size="11.5">tenant = mega</text>
+<line x1="1305" y1="322" x2="1325" y2="322" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-rd)"/>
+<rect x="1329" y="308" width="200" height="34" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1429.0" y="328.85" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">🐢 4.2 s · huge range scan</text>
+<text x="831" y="392" fill="#334155" font-size="11.5" font-weight="600">🛠️ fixes</text>
+<rect x="831" y="402" width="166" height="130" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="841" y="420" fill="#52708f" font-size="11.5" font-weight="600">🏝️ isolate</text>
+<rect x="1009" y="402" width="166" height="130" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1019" y="420" fill="#52708f" font-size="11.5" font-weight="600">✂️ partial index</text>
+<rect x="1187" y="402" width="166" height="130" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1197" y="420" fill="#52708f" font-size="11.5" font-weight="600">⚡ cache</text>
+<rect x="1365" y="402" width="166" height="130" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1375" y="420" fill="#4f8a62" font-size="11.5" font-weight="600">📊 pre-aggregate</text>
+<rect x="841" y="432" width="66" height="24" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="874.0" y="447.675" fill="#b65a5a" font-size="10.5" font-weight="600" text-anchor="middle">mega</text>
+<rect x="915" y="432" width="66" height="24" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="948.0" y="447.675" fill="#52708f" font-size="10.5" font-weight="600" text-anchor="middle">rest</text>
+<text x="841" y="482" fill="#64748b" font-size="10.5">own partition / shard</text>
+<text x="841" y="498" fill="#64748b" font-size="10.5">plans fit both</text>
+<rect x="1019" y="440" width="146" height="10" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="1137" y="440" width="28" height="10" rx="3" fill="#4f8a62" fill-opacity=".55"/>
+<text x="1019" y="482" fill="#334155" font-size="10.5">WHERE status='FAILED'</text>
+<text x="1019" y="498" fill="#64748b" font-size="10.5">index only rare states</text>
+<rect x="1197" y="432" width="56" height="24" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1225.0" y="447.675" fill="#52708f" font-size="10.5" font-weight="600" text-anchor="middle">app</text>
+<line x1="1255" y1="444" x2="1273" y2="444" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-s1)"/>
+<rect x="1275" y="432" width="66" height="24" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1308.0" y="447.675" fill="#52708f" font-size="10.5" font-weight="600" text-anchor="middle">Redis</text>
+<text x="1197" y="482" fill="#64748b" font-size="10.5">hot key served</text>
+<text x="1197" y="498" fill="#64748b" font-size="10.5">before the DB</text>
+<rect x="1375" y="432" width="9" height="24" rx="3" fill="#52708f" fill-opacity="0.55"/>
+<rect x="1387" y="432" width="9" height="24" rx="3" fill="#52708f" fill-opacity="0.55"/>
+<rect x="1399" y="432" width="9" height="24" rx="3" fill="#52708f" fill-opacity="0.55"/>
+<rect x="1411" y="432" width="9" height="24" rx="3" fill="#52708f" fill-opacity="0.55"/>
+<line x1="1427" y1="444" x2="1455" y2="444" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-s1)"/>
+<rect x="1461" y="432" width="24" height="24" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="1375" y="482" fill="#64748b" font-size="10.5">rollup table</text>
+<text x="1375" y="498" fill="#64748b" font-size="10.5">read 1 row, not 1 M</text>
+<text x="1182.5" y="562.0" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">one index cannot serve hot and cold keys equally well</text>
+<rect x="30" y="640" width="1540" height="320" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="626" width="620" height="30" rx="6" fill="#a0804e"/>
+<text x="360.0" y="647" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">♻️ SAFE INDEX LIFECYCLE: ADD → VERIFY → RETIRE</text>
+<rect x="50" y="674" width="450" height="230" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="60" y="716" width="430" height="180" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="66" y="698" fill="#a0804e" font-size="14.5" font-weight="600">1. ➕ ADD · online</text>
+<rect x="64" y="722" width="422" height="31" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="76" y="742" fill="#334155" font-size="11">CREATE INDEX CONCURRENTLY idx_x ON t (…);</text>
+<text x="64" y="782" fill="#334155" font-size="11" font-weight="600">👀 watch while it builds</text>
+<text x="64" y="804" fill="#64748b" font-size="10.5">lock waits</text>
+<line x1="160" y1="801" x2="350" y2="801" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="360" y="804" fill="#4f8a62" font-size="10.5">flat ✓</text>
+<text x="64" y="826" fill="#64748b" font-size="10.5">replica lag</text>
+<path d="M160 824Q210 810 255 820T350 823" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".65"/>
+<text x="360" y="826" fill="#a0804e" font-size="10.5">small bump</text>
+<text x="64" y="850" fill="#a0804e" font-size="10.5">📈 EXPLAIN now shows Index Scan using idx_x</text>
+<text x="275.0" y="886.0" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">no write blocking · build can be cancelled</text>
+<rect x="575" y="674" width="450" height="230" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="585" y="716" width="430" height="180" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="591" y="698" fill="#a0804e" font-size="14.5" font-weight="600">2. ✅ VERIFY · after rollout</text>
+<line x1="605" y1="730" x2="605" y2="834" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<line x1="605" y1="834" x2="995" y2="834" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<path d="M611 758L665 752L715 760L755 754L785 756L810 794L855 800L905 798L990 802" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65"/>
+<path d="M611 798H810L820 814H990" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 3"/>
+<line x1="810" y1="734" x2="810" y2="834" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="3 3"/>
+<text x="817" y="744" fill="#a0804e" font-size="10.5">deploy</text>
+<text x="615" y="748" fill="#b65a5a" font-size="10.5" font-weight="600">p99</text>
+<text x="615" y="790" fill="#a0804e" font-size="10.5" font-weight="600">CPU</text>
+<text x="995" y="850" fill="#64748b" font-size="10.5" text-anchor="end">time →</text>
+<text x="589" y="856" fill="#64748b" font-size="10.5">also: buffer hit ratio up · no new slow queries</text>
+<text x="800.0" y="886.0" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">p95 / p99 · CPU · buffer hit ratio</text>
+<rect x="1100" y="674" width="450" height="230" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="1110" y="716" width="430" height="180" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1116" y="698" fill="#a0804e" font-size="14.5" font-weight="600">3. 🗑️ RETIRE · only after a full cycle</text>
+<text x="1114" y="732" fill="#334155" font-size="10.5">idx_scan per week over a business cycle</text>
+<line x1="1130" y1="824" x2="1530" y2="824" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<rect x="1140" y="821" width="28" height="3" rx="3" fill="#475569" fill-opacity="0.35"/>
+<text x="1154" y="838" fill="#64748b" font-size="10.5" text-anchor="middle">w1</text>
+<rect x="1188" y="821" width="28" height="3" rx="3" fill="#475569" fill-opacity="0.35"/>
+<text x="1202" y="838" fill="#64748b" font-size="10.5" text-anchor="middle">w2</text>
+<rect x="1236" y="821" width="28" height="3" rx="3" fill="#475569" fill-opacity="0.35"/>
+<text x="1250" y="838" fill="#64748b" font-size="10.5" text-anchor="middle">w3</text>
+<rect x="1284" y="762" width="28" height="62" rx="3" fill="#a0804e" fill-opacity="0.55"/>
+<text x="1298" y="838" fill="#64748b" font-size="10.5" text-anchor="middle">w4</text>
+<rect x="1332" y="821" width="28" height="3" rx="3" fill="#475569" fill-opacity="0.35"/>
+<text x="1346" y="838" fill="#64748b" font-size="10.5" text-anchor="middle">w5</text>
+<rect x="1380" y="821" width="28" height="3" rx="3" fill="#475569" fill-opacity="0.35"/>
+<text x="1394" y="838" fill="#64748b" font-size="10.5" text-anchor="middle">w6</text>
+<rect x="1428" y="821" width="28" height="3" rx="3" fill="#475569" fill-opacity="0.35"/>
+<text x="1442" y="838" fill="#64748b" font-size="10.5" text-anchor="middle">w7</text>
+<rect x="1476" y="821" width="28" height="3" rx="3" fill="#475569" fill-opacity="0.35"/>
+<text x="1490" y="838" fill="#64748b" font-size="10.5" text-anchor="middle">w8</text>
+<text x="1320" y="762" fill="#a0804e" font-size="10.5" font-weight="600">📆 month-end batch</text>
+<text x="1114" y="854" fill="#a0804e" font-size="10.5">a one-week look says 'unused' → dropping breaks month-end</text>
+<text x="1325.0" y="886.0" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">pg_stat_user_indexes.idx_scan across the whole cycle</text>
+<line x1="502" y1="789" x2="571" y2="789" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<line x1="1027" y1="789" x2="1096" y2="789" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="50" y="932" fill="#64748b" font-size="11">💡 MySQL 8: make it INVISIBLE first (ALTER INDEX … INVISIBLE), watch for regressions, then drop</text>
+</svg>

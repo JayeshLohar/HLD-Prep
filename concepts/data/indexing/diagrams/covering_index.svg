@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1010" width="1600" height="1010" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.z1{font-size:13px}.z2{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.s1{fill:#5b8a7a}.s11{stroke:#5b8a7a;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#76689a}.s31{stroke:#76689a;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1010" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#5b8a7a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">📦 <tspan class="s1">Covering</tspan> Index (Index-Only Scan)</text>
+<text x="30" y="94" class="g" font-size="15">If the index holds every column a query needs (filter, join, sort, return), the database answers from the index alone and never touches the table.</text>
+<rect x="30" y="140" width="1540" height="470" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="340" height="30" rx="6" fill="#5b8a7a"/><text x="220" y="147" class="c w">🎯 SKIP THE SECOND LOOKUP</text>
+<g transform="translate(50,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🚫 Heap lookups vs index-only</text><text x="719" y="24" class="e m g z2">SELECT total … WHERE tenant_id, status</text>
+<text x="20" y="56" class="b rd z5">❌ INDEX (tenant_id, status)</text>
+<text x="390" y="56" class="b gr z5">✅ … INCLUDE (total)</text>
+<path d="M367 46V244" fill="none" stroke-width="1" stroke="#cbd5e1" stroke-dasharray="4 3" stroke-opacity=".5"/>
+<path d="M187 90L57 112M187 90L142 112M187 90L227 112M187 90L312 112M549 90L425 112M549 90L508 112M549 90L591 112M549 90L674 112" fill="none" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/>
+<g class="c m z5">
+<rect x="150" y="66" width="75" height="24" rx="4" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="187" y="82" class="s1">🌳 root</text>
+<rect x="20" y="112" width="75" height="28" rx="4" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="57" y="130" class="s1">1|NEW</text>
+<rect x="105" y="112" width="75" height="28" rx="4" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="142" y="130" class="s1">1|PAID</text>
+<rect x="190" y="112" width="75" height="28" rx="4" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="227" y="130" class="s1">1|PAID</text>
+<rect x="275" y="112" width="75" height="28" rx="4" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="312" y="130" class="s1">2|NEW</text>
+<rect x="20" y="180" width="56" height="34" rx="3" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="48" y="201" class="rd">p12</text>
+<rect x="87" y="180" width="56" height="34" rx="3" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="115" y="201" class="rd">p88</text>
+<rect x="154" y="180" width="56" height="34" rx="3" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="182" y="201" class="g">p3</text>
+<rect x="221" y="180" width="56" height="34" rx="3" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="249" y="201" class="rd">p41</text>
+<rect x="288" y="180" width="56" height="34" rx="3" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="316" y="201" class="rd">p7</text>
+<rect x="512" y="66" width="75" height="24" rx="4" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="549" y="82" class="s1">🌳 root</text>
+<rect x="387" y="112" width="76" height="28" rx="4" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="425" y="130" class="gr">1|NEW|9</text>
+<rect x="470" y="112" width="76" height="28" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/><text x="508" y="130" class="gr b">1|PAID|42</text>
+<rect x="553" y="112" width="76" height="28" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/><text x="591" y="130" class="gr b">1|PAID|17</text>
+<rect x="636" y="112" width="76" height="28" rx="4" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="674" y="130" class="gr">2|NEW|5</text>
+</g>
+<rect x="390" y="180" width="324" height="34" rx="4" fill="#f8fafc" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<text x="552" y="201" class="c g z5">💤 heap pages · untouched</text>
+<path d="M57 142L247 177M142 142L50 177M227 142L314 177M312 142L117 177" class="A rd1"/>
+<g class="z5"><text x="20" y="234" class="rd">🎲 every match → random heap page</text><text x="390" y="234" class="gr">✅ total in the leaf → answer here</text></g>
+<text x="20" y="266" class="b dk z5">📄 pages read for 50 matching rows</text>
+<g class="z5">
+<text x="20" y="290" class="dk">🐢 index+heap</text><rect x="135" y="280" width="390" height="14" rx="3" fill="#b65a5a" fill-opacity=".5"/><text x="535" y="291" class="rd">≈ 53 (3 index + 50 heap)</text>
+<text x="20" y="314" class="dk">⚡ index-only</text><rect x="135" y="304" width="26" height="14" rx="3" fill="#4f8a62" fill-opacity=".6"/><text x="169" y="315" class="gr b">3 pages</text>
+</g>
+<rect x="20" y="330" width="695" height="46" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<text x="32" y="348" class="m dk z5">SELECT total FROM orders WHERE tenant_id = 1 AND status = 'PAID';</text>
+<text x="32" y="366" class="m gr z5">CREATE INDEX ON orders (tenant_id, status) INCLUDE (total);</text>
+<text x="367" y="407" class="c gr z1">⚡ no bookmark / heap lookup → less random I/O → lower p99</text>
+</g>
+<g transform="translate(815,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🧩 Covering vs composite</text><text x="719" y="24" class="e g z2">covering is about one query</text>
+<ellipse cx="210" cy="160" rx="150" ry="105" fill="#5b8a7a" fill-opacity=".08" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/>
+<ellipse cx="400" cy="160" rx="150" ry="105" fill="#4f8a62" fill-opacity=".08" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/>
+<g class="c z5">
+<text x="140" y="90" class="s1 b">🧮 composite</text><text x="140" y="104" class="g">2+ key columns</text>
+<text x="455" y="90" class="gr b">📦 covering</text><text x="455" y="104" class="g">every column needed</text>
+<text x="150" y="146" class="m dk">(tenant_id, status)</text><text x="150" y="164" class="m g">SELECT id, total</text><text x="150" y="184" class="rd">🐢 still needs heap</text>
+<text x="305" y="140" class="m dk">(tenant_id,</text><text x="305" y="154" class="m dk">status)</text><text x="305" y="168" class="m gr">INCLUDE</text><text x="305" y="182" class="m gr">(total)</text><text x="305" y="200" class="s1 b">🤝 both</text>
+<text x="458" y="146" class="m dk">(email)</text><text x="458" y="164" class="m g">SELECT email</text><text x="458" y="178" class="m g">WHERE email = ?</text><text x="458" y="196" class="gr">✅ 1 column, covers</text>
+</g>
+<g class="z5">
+<rect x="570" y="70" width="145" height="80" rx="8" fill="#eef5f2" stroke="#5b8a7a" class="o" stroke-opacity=".5"/><text x="582" y="90" class="b s1">🧮 composite</text><text x="582" y="108" class="dk">describes the</text><text x="582" y="124" class="dk">index shape</text>
+<rect x="570" y="166" width="145" height="80" rx="8" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="582" y="186" class="b gr">📦 covering</text><text x="582" y="204" class="dk">depends on the</text><text x="582" y="220" class="dk">query's columns</text>
+</g>
+<text x="20" y="292" class="b dk z5">🔍 column check for <tspan class="m">SELECT total WHERE tenant_id = ? AND status = ?</tspan></text>
+<g class="c m z5">
+<text x="20" y="320" class="dk" style="text-anchor:start">(tenant_id, status)</text>
+<rect x="270" y="306" width="86" height="22" rx="4" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="313" y="321" class="gr">tenant_id ✓</text>
+<rect x="362" y="306" width="86" height="22" rx="4" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="405" y="321" class="gr">status ✓</text>
+<rect x="454" y="306" width="86" height="22" rx="4" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-dasharray="4 3" stroke-opacity=".5"/><text x="497" y="321" class="rd">total ✗</text>
+<rect x="560" y="306" width="155" height="22" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="637" y="321" class="rd b">🐢 heap lookup</text>
+<text x="20" y="356" class="dk" style="text-anchor:start">… INCLUDE (total)</text>
+<rect x="270" y="342" width="86" height="22" rx="4" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="313" y="357" class="gr">tenant_id ✓</text>
+<rect x="362" y="342" width="86" height="22" rx="4" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="405" y="357" class="gr">status ✓</text>
+<rect x="454" y="342" width="86" height="22" rx="4" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="497" y="357" class="gr">total ✓</text>
+<rect x="560" y="342" width="155" height="22" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/><text x="637" y="357" class="gr b">⚡ Index-Only Scan</text>
+</g>
+<text x="367" y="407" class="c s1 z1">⚠️ one index can cover query A and still miss query B</text>
+</g>
+<rect x="30" y="650" width="760" height="330" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="676" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="636" width="340" height="30" rx="6" fill="#52708f"/><text x="220" y="657" class="c w">🌿 INCLUDE: PAYLOAD IN LEAVES ONLY</text>
+<g class="c z5 b"><text x="220" y="690" class="rd">🔑 key (tenant_id, status, total)</text><text x="600" y="690" class="gr">🔑 key (tenant_id, status) + 📦 INCLUDE (total)</text></g>
+<path d="M220 724L135 760M220 724L305 760M135 784L102 820M135 784L217 820M305 784L332 820M600 724L515 760M600 724L665 760M515 784L485 820M515 784L600 820M665 784L715 820" fill="none" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/>
+<g fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5">
+<rect x="145" y="700" width="50" height="24"/><rect x="195" y="700" width="50" height="24"/>
+<rect x="60" y="760" width="50" height="24"/><rect x="110" y="760" width="50" height="24"/><rect x="230" y="760" width="50" height="24"/><rect x="280" y="760" width="50" height="24"/>
+<rect x="50" y="820" width="35" height="24"/><rect x="85" y="820" width="35" height="24"/><rect x="165" y="820" width="35" height="24"/><rect x="200" y="820" width="35" height="24"/><rect x="280" y="820" width="35" height="24"/><rect x="315" y="820" width="35" height="24"/>
+<rect x="555" y="700" width="45" height="24"/><rect x="600" y="700" width="45" height="24"/>
+<rect x="470" y="760" width="45" height="24"/><rect x="515" y="760" width="45" height="24"/><rect x="620" y="760" width="45" height="24"/><rect x="665" y="760" width="45" height="24"/>
+<rect x="430" y="820" width="30" height="24"/><rect x="460" y="820" width="30" height="24"/><rect x="545" y="820" width="30" height="24"/><rect x="575" y="820" width="30" height="24"/><rect x="660" y="820" width="30" height="24"/><rect x="690" y="820" width="30" height="24"/>
+</g>
+<g fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"><rect x="245" y="700" width="50" height="24"/><rect x="160" y="760" width="50" height="24"/><rect x="330" y="760" width="50" height="24"/><rect x="120" y="820" width="35" height="24"/><rect x="235" y="820" width="35" height="24"/><rect x="350" y="820" width="35" height="24"/></g>
+<g fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"><rect x="490" y="820" width="45" height="24"/><rect x="605" y="820" width="45" height="24"/><rect x="720" y="820" width="45" height="24"/></g>
+<g class="c m z5">
+<text x="170" y="716" class="s2">t</text><text x="220" y="716" class="s2">s</text><text x="270" y="716" class="rd">total</text>
+<text x="577" y="716" class="s2">t</text><text x="622" y="716" class="s2">s</text>
+<text x="512" y="836" class="gr">total</text><text x="627" y="836" class="gr">total</text><text x="742" y="836" class="gr">total</text>
+</g>
+<g class="z5"><text x="50" y="872" class="rd">❌ total copied into every level</text><text x="50" y="888" class="rd">→ fewer keys per page, wider tree</text>
+<text x="430" y="872" class="gr">✅ total stored in leaves only</text><text x="430" y="888" class="gr">→ compact upper levels, still covers</text></g>
+<g class="z5"><rect x="50" y="910" width="12" height="12" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><text x="68" y="920" class="dk">🔑 key column (searchable, sorted)</text>
+<rect x="340" y="910" width="12" height="12" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="358" y="920" class="dk">📦 INCLUDE column (payload)</text></g>
+<text x="50" y="952" class="g z5">🛢️ PostgreSQL / SQL Server: INCLUDE (…) · MySQL InnoDB: add trailing key columns instead</text>
+<rect x="810" y="650" width="760" height="330" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="676" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="636" width="360" height="30" rx="6" fill="#76689a"/><text x="1010" y="657" class="c w">👁️ POSTGRES VISIBILITY MAP &amp; COSTS</text>
+<text x="830" y="690" class="b dk z5">🗺️ an Index-Only Scan still checks the visibility map per heap page</text>
+<g class="c m z5">
+<rect x="830" y="700" width="46" height="26" rx="3" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><rect x="882" y="700" width="46" height="26" rx="3" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><rect x="934" y="700" width="46" height="26" rx="3" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><rect x="986" y="700" width="46" height="26" rx="3" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><rect x="1038" y="700" width="46" height="26" rx="3" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><rect x="1090" y="700" width="46" height="26" rx="3" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><rect x="1142" y="700" width="46" height="26" rx="3" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><rect x="1194" y="700" width="46" height="26" rx="3" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/>
+<text x="853" y="717" class="g">p1</text><text x="905" y="717" class="g">p2</text><text x="957" y="717" class="rd">p3</text><text x="1009" y="717" class="g">p4</text><text x="1061" y="717" class="g">p5</text><text x="1113" y="717" class="rd">p6</text><text x="1165" y="717" class="rd">p7</text><text x="1217" y="717" class="g">p8</text>
+<g fill-opacity=".55"><rect x="830" y="730" width="46" height="16" fill="#4f8a62" fill-opacity=".55"/><rect x="882" y="730" width="46" height="16" fill="#4f8a62" fill-opacity=".55"/><rect x="934" y="730" width="46" height="16" fill="#b65a5a" fill-opacity=".55"/><rect x="986" y="730" width="46" height="16" fill="#4f8a62" fill-opacity=".55"/><rect x="1038" y="730" width="46" height="16" fill="#4f8a62" fill-opacity=".55"/><rect x="1090" y="730" width="46" height="16" fill="#b65a5a" fill-opacity=".55"/><rect x="1142" y="730" width="46" height="16" fill="#b65a5a" fill-opacity=".55"/><rect x="1194" y="730" width="46" height="16" fill="#4f8a62" fill-opacity=".55"/></g>
+<text x="853" y="742" class="b gr">1</text><text x="905" y="742" class="b gr">1</text><text x="957" y="742" class="b rd">0</text><text x="1009" y="742" class="b gr">1</text><text x="1061" y="742" class="b gr">1</text><text x="1113" y="742" class="b rd">0</text><text x="1165" y="742" class="b rd">0</text><text x="1217" y="742" class="b gr">1</text>
+</g>
+<g class="z5"><text x="1256" y="717" class="gr">✅ 1 all-visible → skip heap</text><text x="1256" y="742" class="rd">🐢 0 changed → heap fetch</text></g>
+<text x="830" y="778" class="b dk z5">📈 Heap Fetches in EXPLAIN ANALYZE</text>
+<path d="M830 790V890H1250" fill="none" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/>
+<path d="M940 790V890M1150 790V890" fill="none" stroke-width="1.3" stroke="#4f8a62" stroke-dasharray="4 3" stroke-opacity=".5"/>
+<path d="M832 880L940 852V884L1150 800V884L1248 870" fill="none" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="z5"><text x="944" y="800" class="gr">🧹 vacuum</text><text x="1154" y="800" class="gr">🧹 vacuum</text><text x="1000" y="878" class="rd">🐢 lagging vacuum</text><text x="1040" y="906" class="c g">⏰ time →</text></g>
+<text x="1290" y="778" class="b dk z5">💾 index size vs payload</text>
+<g class="z5">
+<text x="1290" y="804" class="m dk">(t, s)</text><rect x="1440" y="794" width="45" height="14" rx="3" fill="#76689a" fill-opacity=".5"/>
+<text x="1290" y="828" class="m dk">+ INCLUDE (total)</text><rect x="1440" y="818" width="60" height="14" rx="3" fill="#4f8a62" fill-opacity=".5"/>
+<text x="1290" y="852" class="m dk">+ INCLUDE (5 cols)</text><rect x="1440" y="842" width="110" height="14" rx="3" fill="#b65a5a" fill-opacity=".5"/>
+<text x="1290" y="878" class="rd">🧠 more RAM · more writes</text>
+</g>
+<rect x="830" y="920" width="720" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<text x="844" y="944" class="m dk z5">📋 Index Only Scan using idx_orders_ts_inc on orders · <tspan class="gr">Heap Fetches: 0</tspan> ✅</text>
+</svg>

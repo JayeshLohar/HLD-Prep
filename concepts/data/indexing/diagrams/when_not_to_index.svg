@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1050" width="1600" height="1050" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.s1{fill:#a06a7c}.s11{stroke:#a06a7c;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#a0804e}.s31{stroke:#a0804e;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1050" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#b65a5a" fill-opacity=".55"/>
+<text x="48" y="60" fill="#334155" font-size="30" font-weight="700">🚫 When <tspan fill="#b65a5a">Not</tspan> to Index</text>
+<text x="30" y="94" fill="#64748b" font-size="15.5">Adding an index is easy; removing a harmful one under live traffic takes care. Sometimes the best index is no index at all.</text>
+<rect x="30" y="140" width="1540" height="490" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#a06a7c"/>
+<text x="240.0" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">⚖️ WHEN THE INDEX COSTS MORE</text>
+<rect x="50" y="170" width="735" height="440" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="60" y="212" width="715" height="390" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="66" y="194" fill="#a06a7c" font-size="14.5" font-weight="600">🐜 Tiny tables &amp; unselective filters</text>
+<text x="769" y="194" fill="#64748b" font-size="11" text-anchor="end">a scan can be cheaper</text>
+<text x="66" y="230" fill="#334155" font-size="11.5" font-weight="600">📋 small lookup table · 40 rows · fits in 1 page</text>
+<text x="66" y="258" fill="#4f8a62" font-size="11.5" font-weight="600">Seq Scan</text>
+<rect x="160" y="242" width="80" height="26" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="200.0" y="258.85" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">📄 heap</text>
+<text x="256" y="260" fill="#4f8a62" font-size="10.5">1 page read</text>
+<text x="66" y="296" fill="#a06a7c" font-size="11.5" font-weight="600">Index Scan</text>
+<rect x="160" y="280" width="80" height="26" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="200.0" y="296.85" fill="#a06a7c" font-size="11" font-weight="600" text-anchor="middle">🗂️ idx</text>
+<line x1="242" y1="293" x2="262" y2="293" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<rect x="264" y="280" width="80" height="26" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="304.0" y="296.85" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">📄 heap</text>
+<text x="360" y="298" fill="#a06a7c" font-size="10.5">2 page reads + index memory + upkeep on every write</text>
+<text x="66" y="342" fill="#334155" font-size="11.5" font-weight="600">🎚️ low-selectivity filter: WHERE is_active = true matches 60%</text>
+<text x="66" y="370" fill="#b65a5a" font-size="11" font-weight="600">Index Scan</text>
+<rect x="160" y="356" width="230" height="26" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="275.0" y="372.675" fill="#a06a7c" font-size="10.5" font-weight="600" text-anchor="middle">idx: true · true · true · true …</text>
+<rect x="66" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<line x1="170" y1="384" x2="79" y2="416" stroke="#b65a5a" stroke-width="1" stroke-opacity=".5"/>
+<rect x="100" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<line x1="190" y1="384" x2="113" y2="416" stroke="#b65a5a" stroke-width="1" stroke-opacity=".5"/>
+<rect x="134" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<line x1="210" y1="384" x2="147" y2="416" stroke="#b65a5a" stroke-width="1" stroke-opacity=".5"/>
+<rect x="168" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<line x1="230" y1="384" x2="181" y2="416" stroke="#b65a5a" stroke-width="1" stroke-opacity=".5"/>
+<rect x="202" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<line x1="250" y1="384" x2="215" y2="416" stroke="#b65a5a" stroke-width="1" stroke-opacity=".5"/>
+<rect x="236" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<line x1="270" y1="384" x2="249" y2="416" stroke="#b65a5a" stroke-width="1" stroke-opacity=".5"/>
+<rect x="270" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<line x1="290" y1="384" x2="283" y2="416" stroke="#b65a5a" stroke-width="1" stroke-opacity=".5"/>
+<rect x="304" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<line x1="310" y1="384" x2="317" y2="416" stroke="#b65a5a" stroke-width="1" stroke-opacity=".5"/>
+<rect x="338" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<line x1="330" y1="384" x2="351" y2="416" stroke="#b65a5a" stroke-width="1" stroke-opacity=".5"/>
+<rect x="372" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<line x1="350" y1="384" x2="385" y2="416" stroke="#b65a5a" stroke-width="1" stroke-opacity=".5"/>
+<text x="66" y="462" fill="#b65a5a" font-size="10.5">random jumps: the same page is fetched again and again</text>
+<text x="450" y="370" fill="#4f8a62" font-size="11" font-weight="600">Seq Scan</text>
+<line x1="540" y1="370" x2="765" y2="370" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="650" y="362" fill="#4f8a62" font-size="10.5" text-anchor="middle">one pass, in order</text>
+<rect x="450" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="482" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="514" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="546" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="578" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="610" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="642" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="674" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="706" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="738" y="416" width="26" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="450" y="462" fill="#4f8a62" font-size="10.5">every page read once, sequentially</text>
+<text x="66" y="502" fill="#64748b" font-size="10.5">Index Scan</text>
+<rect x="160" y="490" width="340" height="16" rx="3" fill="#b65a5a" fill-opacity="0.55"/>
+<text x="510" y="502" fill="#b65a5a" font-size="10.5">1 random fetch per matching row</text>
+<text x="66" y="530" fill="#64748b" font-size="10.5">Seq Scan</text>
+<rect x="160" y="518" width="80" height="16" rx="3" fill="#4f8a62" fill-opacity="0.55"/>
+<text x="250" y="530" fill="#4f8a62" font-size="10.5">each page once</text>
+<text x="417.5" y="592.0" fill="#a06a7c" font-size="11.5" font-weight="600" text-anchor="middle">an index wins only on a small slice (often &lt; 5–10%) · else let it scan</text>
+<rect x="815" y="170" width="735" height="440" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="825" y="212" width="715" height="390" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="831" y="194" fill="#a06a7c" font-size="14.5" font-weight="600">✍️ Write-heavy ingest tables</text>
+<text x="1534" y="194" fill="#64748b" font-size="11" text-anchor="end">telemetry · logs · events</text>
+<rect x="831" y="282" width="110" height="60" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="886.0" y="309.0" fill="#a06a7c" font-size="11.5" font-weight="600" text-anchor="middle">📥 events</text>
+<text x="886.0" y="324.0" fill="#64748b" font-size="10.5" text-anchor="middle">50 k / s</text>
+<rect x="1005" y="226" width="190" height="30" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1100.0" y="244.85" fill="#334155" font-size="11" font-weight="600" text-anchor="middle">📄 heap row</text>
+<line x1="943" y1="312" x2="1003" y2="241" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-s1)"/>
+<line x1="1197" y1="241" x2="1253" y2="312" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-s1)"/>
+<rect x="1005" y="270" width="190" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1100.0" y="288.85" fill="#a06a7c" font-size="11" font-weight="600" text-anchor="middle">🗂️ idx_device_id</text>
+<line x1="943" y1="312" x2="1003" y2="285" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-s1)"/>
+<line x1="1197" y1="285" x2="1253" y2="312" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-s1)"/>
+<rect x="1005" y="314" width="190" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1100.0" y="332.85" fill="#a06a7c" font-size="11" font-weight="600" text-anchor="middle">🗂️ idx_ts</text>
+<line x1="943" y1="312" x2="1003" y2="329" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-s1)"/>
+<line x1="1197" y1="329" x2="1253" y2="312" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-s1)"/>
+<rect x="1005" y="358" width="190" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1100.0" y="376.85" fill="#a06a7c" font-size="11" font-weight="600" text-anchor="middle">🗂️ idx_event_type</text>
+<line x1="943" y1="312" x2="1003" y2="373" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-s1)"/>
+<line x1="1197" y1="373" x2="1253" y2="312" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-s1)"/>
+<rect x="1255" y="282" width="150" height="60" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1330.0" y="309.0" fill="#a06a7c" font-size="11.5" font-weight="600" text-anchor="middle">📒 WAL · flush</text>
+<text x="1330.0" y="324.0" fill="#64748b" font-size="10.5" text-anchor="middle">compaction</text>
+<text x="1427" y="308" fill="#a06a7c" font-size="11.5" font-weight="600">✍️ 4 writes</text>
+<text x="1427" y="324" fill="#64748b" font-size="10.5">per event</text>
+<text x="831" y="418" fill="#334155" font-size="11.5" font-weight="600">📈 insert throughput vs secondary indexes (illustrative)</text>
+<text x="831" y="444" fill="#64748b" font-size="10.5">0 idx</text>
+<rect x="895" y="432" width="450.0" height="15" rx="3" fill="#4f8a62" fill-opacity="0.55"/>
+<text x="1353.0" y="444" fill="#4f8a62" font-size="10.5">100 k/s</text>
+<text x="831" y="466" fill="#64748b" font-size="10.5">1 idx</text>
+<rect x="895" y="454" width="360.0" height="15" rx="3" fill="#a06a7c" fill-opacity="0.55"/>
+<text x="1263.0" y="466" fill="#a06a7c" font-size="10.5">80 k/s</text>
+<text x="831" y="488" fill="#64748b" font-size="10.5">3 idx</text>
+<rect x="895" y="476" width="202.5" height="15" rx="3" fill="#a06a7c" fill-opacity="0.55"/>
+<text x="1105.5" y="488" fill="#a06a7c" font-size="10.5">45 k/s</text>
+<text x="831" y="510" fill="#64748b" font-size="10.5">5 idx</text>
+<rect x="895" y="498" width="112.5" height="15" rx="3" fill="#a06a7c" fill-opacity="0.55"/>
+<text x="1015.5" y="510" fill="#a06a7c" font-size="10.5">25 k/s</text>
+<text x="831" y="538" fill="#334155" font-size="11.5" font-weight="600">🔎 what the table is actually used for</text>
+<text x="831" y="562" fill="#64748b" font-size="10.5">writes / day</text>
+<rect x="945" y="550" width="420" height="15" rx="3" fill="#a06a7c" fill-opacity="0.55"/>
+<text x="1375" y="562" fill="#a06a7c" font-size="10.5">4 billion</text>
+<text x="831" y="584" fill="#64748b" font-size="10.5">reads / day</text>
+<rect x="945" y="572" width="3" height="15" rx="3" fill="#4f8a62" fill-opacity="0.55"/>
+<text x="957" y="584" fill="#4f8a62" font-size="10.5">≈ 200 point reads → lean on time partitions or the sort key instead</text>
+<rect x="30" y="670" width="770" height="340" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="696" width="750" height="304" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="656" width="360" height="30" rx="6" fill="#52708f"/>
+<text x="230.0" y="677" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🙈 UN-SARGABLE PREDICATES</text>
+<text x="50" y="716" fill="#334155" font-size="11.5" font-weight="600">🌲 B-tree on created_at (sorted)</text>
+<rect x="50" y="726" width="80" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="90.0" y="743.675" fill="#334155" font-size="10.5" font-weight="600" text-anchor="middle">2024-11</text>
+<rect x="138" y="726" width="80" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="178.0" y="743.675" fill="#334155" font-size="10.5" font-weight="600" text-anchor="middle">2025-03</text>
+<rect x="226" y="726" width="80" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="266.0" y="743.675" fill="#334155" font-size="10.5" font-weight="600" text-anchor="middle">2025-09</text>
+<rect x="314" y="726" width="80" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="354.0" y="743.675" fill="#4f8a62" font-size="10.5" font-weight="600" text-anchor="middle">2026-01</text>
+<rect x="402" y="726" width="80" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="442.0" y="743.675" fill="#4f8a62" font-size="10.5" font-weight="600" text-anchor="middle">2026-06</text>
+<rect x="490" y="726" width="80" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="530.0" y="743.675" fill="#4f8a62" font-size="10.5" font-weight="600" text-anchor="middle">2026-12</text>
+<rect x="578" y="726" width="80" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="618.0" y="743.675" fill="#334155" font-size="10.5" font-weight="600" text-anchor="middle">2027-02</text>
+<rect x="666" y="726" width="80" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="706.0" y="743.675" fill="#334155" font-size="10.5" font-weight="600" text-anchor="middle">2027-05</text>
+<text x="50" y="780" fill="#b65a5a" font-size="10.5">YEAR(created_at) = 2026 → f(x) on every entry</text>
+<rect x="520" y="766" width="250" height="28" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="645.0" y="783.85" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">❌ full index / table scan</text>
+<text x="50" y="814" fill="#4f8a62" font-size="10.5">&gt;= '2026-01-01' AND &lt; '2027-01-01' → seek</text>
+<rect x="520" y="800" width="250" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="645.0" y="817.85" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ index range scan</text>
+<text x="50" y="856" fill="#334155" font-size="11.5" font-weight="600">🌲 B-tree on name (sorted)</text>
+<rect x="50" y="866" width="80" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="90.0" y="883.675" fill="#334155" font-size="10.5" font-weight="600" text-anchor="middle">aaron</text>
+<rect x="138" y="866" width="80" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="178.0" y="883.675" fill="#4f8a62" font-size="10.5" font-weight="600" text-anchor="middle">abc-co</text>
+<rect x="226" y="866" width="80" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="266.0" y="883.675" fill="#4f8a62" font-size="10.5" font-weight="600" text-anchor="middle">abcd</text>
+<rect x="314" y="866" width="80" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="354.0" y="883.675" fill="#334155" font-size="10.5" font-weight="600" text-anchor="middle">abel</text>
+<rect x="402" y="866" width="80" height="28" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5" stroke-dasharray="3 2"/>
+<text x="442.0" y="883.675" fill="#b65a5a" font-size="10.5" font-weight="600" text-anchor="middle">maxabc</text>
+<rect x="490" y="866" width="80" height="28" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5" stroke-dasharray="3 2"/>
+<text x="530.0" y="883.675" fill="#b65a5a" font-size="10.5" font-weight="600" text-anchor="middle">xabc</text>
+<rect x="578" y="866" width="80" height="28" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5" stroke-dasharray="3 2"/>
+<text x="618.0" y="883.675" fill="#b65a5a" font-size="10.5" font-weight="600" text-anchor="middle">zabc</text>
+<rect x="666" y="866" width="80" height="28" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="706.0" y="883.675" fill="#334155" font-size="10.5" font-weight="600" text-anchor="middle">zoe</text>
+<text x="50" y="920" fill="#4f8a62" font-size="10.5">LIKE 'abc%' → one contiguous range</text>
+<rect x="520" y="906" width="250" height="26" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="645.0" y="922.85" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ prefix → seek</text>
+<text x="50" y="950" fill="#b65a5a" font-size="10.5">LIKE '%abc' → matches anywhere</text>
+<rect x="520" y="936" width="250" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="645.0" y="952.85" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">❌ no prefix = no seek</text>
+<text x="50" y="982" fill="#334155" font-size="11" font-weight="600">🔧 fixes</text>
+<rect x="120" y="968" width="190" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="215.0" y="985.675" fill="#4f8a62" font-size="10.5" font-weight="600" text-anchor="middle">rewrite as a range</text>
+<rect x="320" y="968" width="230" height="28" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="435.0" y="985.675" fill="#52708f" font-size="10.5" font-weight="600" text-anchor="middle">matching expression index</text>
+<rect x="560" y="968" width="210" height="28" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="665.0" y="985.675" fill="#52708f" font-size="10.5" font-weight="600" text-anchor="middle">trigram GIN for '%abc%'</text>
+<rect x="830" y="670" width="740" height="340" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="840" y="696" width="720" height="304" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="850" y="656" width="420" height="30" rx="6" fill="#a0804e"/>
+<text x="1060.0" y="677" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🧩 REDUNDANT INDEXES &amp; EXCEPTIONS</text>
+<rect x="850" y="704" width="370" height="140" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="862" y="724" fill="#4f8a62" font-size="11" font-weight="600">(tenant_id, created_at, id) ✓ keep</text>
+<rect x="864" y="736" width="342" height="96" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<text x="876" y="756" fill="#b65a5a" font-size="10.5" font-weight="600">(tenant_id, created_at) ✗ redundant</text>
+<rect x="880" y="774" width="200" height="42" rx="6" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<text x="892" y="800" fill="#b65a5a" font-size="10.5" font-weight="600">(tenant_id) ✗ redundant</text>
+<text x="1250" y="724" fill="#334155" font-size="10.5" font-weight="600">leftmost prefixes are already served</text>
+<text x="1250" y="758" fill="#64748b" font-size="10.5">3 indexes</text>
+<rect x="1340" y="746" width="48" height="16" rx="3" fill="#b65a5a" fill-opacity="0.55"/>
+<rect x="1396" y="746" width="48" height="16" rx="3" fill="#b65a5a" fill-opacity="0.55"/>
+<rect x="1452" y="746" width="48" height="16" rx="3" fill="#b65a5a" fill-opacity="0.55"/>
+<text x="1250" y="794" fill="#64748b" font-size="10.5">1 index</text>
+<rect x="1340" y="782" width="48" height="16" rx="3" fill="#4f8a62" fill-opacity="0.55"/>
+<text x="1250" y="826" fill="#4f8a62" font-size="10.5">same reads, ⅓ of the writes</text>
+<text x="850" y="874" fill="#334155" font-size="11" font-weight="600">🛡️ keep these even with little read traffic: they enforce correctness</text>
+<rect x="850" y="886" width="340" height="34" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1020.0" y="900.0" fill="#52708f" font-size="11" font-weight="600" text-anchor="middle">🔑 PRIMARY KEY</text>
+<text x="1020.0" y="915.0" fill="#64748b" font-size="10.5" text-anchor="middle">row identity</text>
+<rect x="1210" y="886" width="340" height="34" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1380.0" y="900.0" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">🔒 UNIQUE</text>
+<text x="1380.0" y="915.0" fill="#64748b" font-size="10.5" text-anchor="middle">blocks duplicates</text>
+<rect x="850" y="942" width="120" height="34" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="910.0" y="962.675" fill="#334155" font-size="10.5" font-weight="600" text-anchor="middle">🆕 new index?</text>
+<line x1="972" y1="959" x2="988" y2="959" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<rect x="990" y="942" width="170" height="34" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1075.0" y="962.675" fill="#4f8a62" font-size="10.5" font-weight="600" text-anchor="middle">📈 read latency gain</text>
+<line x1="1162" y1="959" x2="1178" y2="959" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<rect x="1180" y="942" width="220" height="34" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1290.0" y="962.675" fill="#b65a5a" font-size="10.5" font-weight="600" text-anchor="middle">💾 write + storage headroom</text>
+<line x1="1402" y1="959" x2="1418" y2="959" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<rect x="1420" y="942" width="130" height="34" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1485.0" y="962.675" fill="#a0804e" font-size="10.5" font-weight="600" text-anchor="middle">✅ then create</text>
+<text x="850" y="1000" fill="#64748b" font-size="10.5">check both sides before adding · drop indexes with idx_scan = 0</text>
+</svg>

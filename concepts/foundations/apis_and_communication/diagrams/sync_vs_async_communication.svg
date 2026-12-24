@@ -1,121 +1,154 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1170" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1070" width="1600" height="1070" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.z1{font-size:13px}.z2{font-size:12px}.z3{font-size:12px}.z5{font-size:12px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.gr1{stroke:#4f8a62;marker-end:url(#a-gr)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#76689a}.s21{stroke:#76689a;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.s4{fill:#a0804e}.s41{stroke:#a0804e;marker-end:url(#a-s4)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
-<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
-<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
-<g id="sg"><rect width="60" height="70" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><g fill="#fff" stroke="#2f855a" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g></g>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
 </defs>
-<rect width="1600" height="1170" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">⏳ 📨 <tspan class="bl">Synchronous</tspan> vs <tspan class="gr">Asynchronous</tspan> Communication</text>
-<text x="30" y="94" class="g" font-size="15.5">Wait for the answer now, or hand off the work and move on</text>
-
-<!-- ========== SYNC ========== -->
-<rect x="30" y="140" width="760" height="560" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="220" height="30" rx="6" fill="#3b65c4"/><text x="155" y="147" class="c w">⏳ SYNCHRONOUS</text>
-<text x="50" y="186">The caller sends a request and <tspan class="b bl">waits (blocks / awaits)</tspan> for the downstream</text>
-<text x="50" y="208">service to respond before continuing that workflow step.</text>
-<g fill="#eef3fc"><rect x="50" y="222" width="70" height="26" rx="13"/><rect x="128" y="222" width="140" height="26" rx="13"/></g>
-<g class="c b bl" font-size="13"><text x="85" y="240">REST</text><text x="198" y="240">gRPC over HTTP</text></g>
-<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="85" y="270" width="110" height="34" rx="8"/><rect x="345" y="270" width="110" height="34" rx="8"/><rect x="605" y="270" width="110" height="34" rx="8"/></g>
-<g class="c b" font-size="14"><text x="140" y="292">💻 Client</text><text x="400" y="292">Service A</text><text x="660" y="292">Service B</text></g>
-<path d="M140 304V540M400 304V540M660 304V540" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
-<rect x="133" y="330" width="14" height="140" rx="3" fill="#3b65c4" fill-opacity=".3" stroke="#3b65c4" stroke-opacity=".6"/>
-<rect x="393" y="330" width="14" height="140" rx="3" fill="#3b65c4" fill-opacity=".3" stroke="#3b65c4" stroke-opacity=".6"/>
-<rect x="653" y="360" width="14" height="70" rx="3" fill="#3b65c4"/>
-<path d="M148 330H390" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
-<path d="M408 360H650" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
-<path d="M652 430H410" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ad)"/>
-<path d="M392 470H150" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ad)"/>
-<g class="c" font-size="13"><text x="270" y="322">request</text><text x="530" y="352">call B</text><text x="530" y="422" class="g">response</text><text x="270" y="462" class="g">response</text></g>
-<text x="126" y="396" class="e b bl" font-size="12.5">⏳ waits</text>
-<text x="415" y="400" class="b bl" font-size="12.5">⏳ waits on B</text>
-<text x="675" y="400" class="b" font-size="12.5">working</text>
-<text x="150" y="504" class="b gr" font-size="13">✅ 200 OK → continue next step</text>
-<text x="50" y="562" class="b" font-size="14">⏱️ End-to-end latency = A's work + B's work + every hop → <tspan class="rd">compounds along the chain</tspan></text>
-<rect x="50" y="585" width="345" height="95" rx="10" fill="#eef7f1"/><rect x="410" y="585" width="360" height="95" rx="10" fill="#fbefee"/>
-<g font-size="14"><text x="66" y="612">✅ Simple mental model</text><text x="66" y="638">✅ Immediate response / status</text><text x="66" y="664">✅ Direct error propagation to caller</text>
-<text x="426" y="612">❌ Tighter temporal coupling</text><text x="426" y="638">❌ Latency compounds across call chains</text><text x="426" y="664">❌ Cascading failures if downstream fails</text></g>
-
-<!-- ========== ASYNC ========== -->
-<rect x="810" y="140" width="760" height="560" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="126" width="230" height="30" rx="6" fill="#2f855a"/><text x="940" y="147" class="c w">📨 ASYNCHRONOUS</text>
-<text x="830" y="186">The caller dispatches a message / event / job (broker, queue, worker) and</text>
-<text x="830" y="208"><tspan class="b gr">moves on without waiting</tspan> for end-to-end execution to finish.</text>
-<g fill="#eef7f1"><rect x="830" y="222" width="100" height="26" rx="13"/><rect x="938" y="222" width="70" height="26" rx="13"/><rect x="1016" y="222" width="140" height="26" rx="13"/></g>
-<g class="c b gr" font-size="13"><text x="880" y="240">SQS / SNS</text><text x="973" y="240">Kafka</text><text x="1086" y="240">background jobs</text></g>
-<use href="#sg" transform="translate(860,296) scale(.9)"/>
-<text x="887" y="384" class="c b" font-size="13.5">Producer</text>
-<path d="M920 330H1038" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/><text x="979" y="320" class="c" font-size="13">publish</text>
-<rect x="1045" y="305" width="230" height="52" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"/>
-<g fill="#e6def5" stroke="#7c5cbf" stroke-opacity=".5"><rect x="1057" y="315" width="28" height="32" rx="3"/><rect x="1093" y="315" width="28" height="32" rx="3"/><rect x="1129" y="315" width="28" height="32" rx="3"/><rect x="1165" y="315" width="28" height="32" rx="3"/></g>
-<text x="1160" y="384" class="c b pu" font-size="13.5">queue / broker</text>
-<path d="M1278 330H1386" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/><text x="1332" y="320" class="c" font-size="13">consume</text>
-<use href="#sb" transform="translate(1394,296) scale(.9)"/><use href="#sb" transform="translate(1470,296) scale(.9)"/>
-<text x="1460" y="384" class="c b" font-size="13.5">Consumers</text>
-<text x="830" y="444" class="b" font-size="13">Producer</text><text x="830" y="504" class="b" font-size="13">Consumer</text>
-<path d="M920 440H1540M920 500H1540" stroke="#cbd5e1" stroke-width="1.5"/>
-<rect x="930" y="430" width="40" height="20" rx="3" fill="#2f855a"/>
-<g fill="#2f855a" fill-opacity=".35"><rect x="980" y="430" width="70" height="20" rx="3"/><rect x="1060" y="430" width="90" height="20" rx="3"/><rect x="1160" y="430" width="60" height="20" rx="3"/><rect x="1230" y="430" width="80" height="20" rx="3"/></g>
-<text x="1330" y="445" class="b gr" font-size="12.5">keeps working · no wait</text>
-<path d="M950 452C980 485 1110 470 1160 490" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" fill="none" marker-end="url(#ad)"/>
-<rect x="1166" y="490" width="130" height="20" rx="3" fill="#7c5cbf"/><text x="1231" y="505" class="c b" font-size="12" fill="#fff">process job</text>
-<text x="1310" y="505" class="g" font-size="12.5">later → ⏳ eventual</text>
-<text x="950" y="472" class="g" font-size="12">ack</text>
-<text x="830" y="562" class="b" font-size="14">📈 Producers and consumers scale and fail <tspan class="gr">independently</tspan>; the queue buffers the gap</text>
-<rect x="830" y="585" width="360" height="95" rx="10" fill="#eef7f1"/><rect x="1200" y="585" width="350" height="95" rx="10" fill="#fbefee"/>
-<g font-size="14"><text x="846" y="612">✅ Decouples producer &amp; consumer</text><text x="846" y="638">✅ Absorbs traffic bursts / spikes</text><text x="846" y="664">✅ Resilient when consumers lag</text>
-<text x="1216" y="612">❌ Eventual consistency</text><text x="1216" y="638">❌ Harder end-to-end tracing</text><text x="1216" y="664">❌ Retries, dupes, ordering, DLQs</text></g>
-
-<!-- ========== SYNC FAILURE ========== -->
-<rect x="30" y="750" width="760" height="320" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="736" width="300" height="30" rx="6" fill="#c0504d"/><text x="195" y="757" class="c w">💥 SYNC: CASCADING FAILURE</text>
-<text x="50" y="796">When a downstream service slows or fails, every caller up the chain waits too.</text>
-<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="50" y="816" width="120" height="50" rx="8"/><rect x="240" y="816" width="120" height="50" rx="8"/><rect x="430" y="816" width="120" height="50" rx="8"/></g>
-<rect x="620" y="816" width="150" height="50" rx="8" fill="#fbefee" stroke="#c0504d" stroke-width="1.5"/>
-<g class="c b" font-size="14"><text x="110" y="846">💻 Client</text><text x="300" y="846">Service A</text><text x="490" y="846">Service B</text><text x="695" y="846" class="rd">C 🐢 slow / down</text></g>
-<path d="M172 841H236M362 841H426M552 841H616" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
-<g fill="#c0504d" fill-opacity=".75"><rect x="70" y="876" width="80" height="8" rx="2"/><rect x="70" y="888" width="80" height="8" rx="2"/>
-<rect x="260" y="876" width="80" height="8" rx="2"/><rect x="260" y="888" width="80" height="8" rx="2"/><rect x="260" y="900" width="80" height="8" rx="2"/>
-<rect x="450" y="876" width="80" height="8" rx="2"/><rect x="450" y="888" width="80" height="8" rx="2"/><rect x="450" y="900" width="80" height="8" rx="2"/><rect x="450" y="912" width="80" height="8" rx="2"/></g>
-<path d="M700 940H80" stroke="#c0504d" stroke-width="2" marker-end="url(#ar)"/>
-<text x="560" y="900" class="rd" font-size="12.5">⬅ blocked threads /</text><text x="560" y="918" class="rd" font-size="12.5">connections pile up</text>
-<text x="390" y="932" class="c b rd" font-size="12.5">failure spreads upstream</text>
-<text x="50" y="972" class="b dk" font-size="14">🛡️ Mitigate with</text>
-<g fill="#fdf4e8"><rect x="50" y="984" width="171" height="66" rx="10"/><rect x="233" y="984" width="171" height="66" rx="10"/><rect x="416" y="984" width="171" height="66" rx="10"/><rect x="599" y="984" width="171" height="66" rx="10"/></g>
-<g class="c b or" font-size="14"><text x="135" y="1010">⏱️ Timeouts</text><text x="318" y="1010">🔁 Retries + jitter</text><text x="501" y="1010">🧱 Bulkheads</text><text x="684" y="1010">🔌 Circuit breakers</text></g>
-<g class="c g" font-size="12"><text x="135" y="1034">fail fast, free the thread</text><text x="318" y="1034">spread out retry storms</text><text x="501" y="1034">isolate resource pools</text><text x="684" y="1034">stop calling a failing dep</text></g>
-
-<!-- ========== ASYNC CHALLENGES ========== -->
-<rect x="810" y="750" width="760" height="320" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="736" width="320" height="30" rx="6" fill="#b8741f"/><text x="985" y="757" class="c w">🧰 ASYNC: WHAT YOU MUST HANDLE</text>
-<text x="830" y="796">Consumers can lag or fail without breaking the producer, but delivery gets messy.</text>
-<rect x="830" y="816" width="100" height="50" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
-<text x="880" y="846" class="c b" font-size="14">Producer</text><text x="880" y="886" class="c b gr" font-size="12.5">✅ unaffected</text>
-<path d="M932 841H966" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="970" y="816" width="268" height="50" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"/>
-<g fill="#7c5cbf" fill-opacity=".55"><rect x="980" y="825" width="24" height="32" rx="3"/><rect x="1009" y="825" width="24" height="32" rx="3"/><rect x="1038" y="825" width="24" height="32" rx="3"/><rect x="1067" y="825" width="24" height="32" rx="3"/><rect x="1096" y="825" width="24" height="32" rx="3"/><rect x="1125" y="825" width="24" height="32" rx="3"/><rect x="1154" y="825" width="24" height="32" rx="3"/><rect x="1183" y="825" width="24" height="32" rx="3"/></g>
-<text x="1104" y="886" class="c b pu" font-size="12.5">backlog grows, nothing lost</text>
-<path d="M1240 841H1276" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="1280" y="816" width="150" height="50" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/>
-<text x="1355" y="846" class="c b" font-size="14">Consumer 🐢 lag</text>
-<path d="M1300 868C1290 905 1240 905 1228 870" stroke="#b8741f" stroke-width="1.8" stroke-dasharray="5 4" fill="none" marker-end="url(#ao)"/>
-<text x="1265" y="916" class="c b or" font-size="12.5">🔁 retry</text>
-<path d="M1400 868V896" stroke="#c0504d" stroke-width="2" marker-end="url(#ar)"/>
-<text x="1410" y="888" class="rd" font-size="12">N failures</text>
-<rect x="1340" y="900" width="160" height="36" rx="8" fill="#fbefee" stroke="#c0504d" stroke-width="1.5"/>
-<g fill="#c0504d" fill-opacity=".5"><rect x="1350" y="908" width="14" height="20" rx="2"/><rect x="1368" y="908" width="14" height="20" rx="2"/></g>
-<text x="1440" y="923" class="c b rd" font-size="13">DLQ</text>
-<text x="830" y="972" class="b dk" font-size="14">🧰 Design for</text>
-<g fill="#fdf4e8"><rect x="830" y="984" width="171" height="66" rx="10"/><rect x="1013" y="984" width="171" height="66" rx="10"/><rect x="1196" y="984" width="171" height="66" rx="10"/><rect x="1379" y="984" width="171" height="66" rx="10"/></g>
-<g class="c b or" font-size="14"><text x="915" y="1010">⏳ Eventual consistency</text><text x="1098" y="1010">🔍 Tracing / debugging</text><text x="1281" y="1010">♻️ Duplicates</text><text x="1464" y="1010">🔀 Out-of-order</text></g>
-<g class="c g" font-size="12"><text x="915" y="1034">reads may lag the write</text><text x="1098" y="1034">propagate correlation IDs</text><text x="1281" y="1034">idempotent consumers</text><text x="1464" y="1034">sequence numbers / versions</text></g>
-
-<text x="800" y="1130" class="c dk" font-size="18" font-weight="600">“Sync is simple but couples you to the slowest hop; async decouples and absorbs bursts, at the cost of eventual consistency.”</text>
+<rect width="1600" height="1070" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">⇄ <tspan class="c1">Synchronous</tspan> vs. <tspan class="c3">Asynchronous</tspan> Communication</text>
+<text x="30" y="94" class="g" font-size="15">Sync: the caller blocks until the downstream service answers. Async: the caller hands a message to a broker or worker and moves on without waiting for the work.</text>
+<rect x="30" y="140" width="760" height="440" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="740" height="404" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="330" height="30" rx="6" fill="#52708f"/><text x="215" y="147" class="c w">🔗 SYNCHRONOUS · REQUEST / RESPONSE</text>
+<g transform="translate(50,174)">
+<text y="10" class="b dk z2">the caller waits on every hop · REST · gRPC</text>
+<g class="c b z3"><rect y="26" width="80" height="30" rx="6" fill="#f7f2ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="40" y="46" class="c4">📱 client</text>
+<rect x="115" y="26" width="90" height="30" rx="6" fill="#f1f5f9" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><text x="160" y="46" class="sl">🧾 orders</text>
+<rect x="235" y="26" width="90" height="30" rx="6" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="280" y="46" class="c2">💳 payments</text>
+<rect x="355" y="26" width="90" height="30" rx="6" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="400" y="46" class="c3">📦 inventory</text></g>
+<path d="M40 58V352M160 58V352M280 58V352M400 58V352" fill="none" stroke-width="1" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-opacity=".5"/>
+<rect x="35" y="80" width="10" height="256" fill="#b65a5a" fill-opacity=".3" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/>
+<rect x="155" y="80" width="10" height="256" fill="#64748b" fill-opacity=".25" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/>
+<rect x="275" y="100" width="10" height="120" fill="#76689a" fill-opacity=".3" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/>
+<rect x="395" y="236" width="10" height="80" fill="#5b8a7a" fill-opacity=".3" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/>
+<path d="M47 80H153" class="A c11"/><path d="M167 100H273" class="A c21"/><path d="M273 220H167" class="A c21 d"/>
+<path d="M167 236H393" class="A c31"/><path d="M393 316H167" class="A c31 d"/><path d="M153 336H47" class="A gr1 d"/>
+<g class="c m z5"><text x="100" y="75" class="c1">POST /orders</text><text x="220" y="95" class="c2">charge()</text><text x="220" y="215" class="c2">ok · 120 ms</text>
+<text x="280" y="229" class="c3">reserve()</text><text x="280" y="311" class="c3">ok · 80 ms</text><text x="100" y="331" class="gr b">201 Created</text></g>
+<text transform="translate(24 208) rotate(-90)" class="c rd z5 b">⏳ caller blocked ~250 ms</text>
+<text transform="translate(146 208) rotate(-90)" class="c sl z5">thread held the whole time</text>
+<text y="376" class="b dk z3">latency adds up</text>
+<rect x="110" y="364" width="32" height="16" fill="#64748b" fill-opacity=".45"/><rect x="142" y="364" width="192" height="16" fill="#76689a" fill-opacity=".45"/><rect x="334" y="364" width="128" height="16" fill="#5b8a7a" fill-opacity=".45"/><rect x="462" y="364" width="48" height="16" fill="#64748b" fill-opacity=".45"/>
+<g class="c z5 dk b"><text x="238" y="376">payments 120 ms</text><text x="398" y="376">inventory 80 ms</text></g>
+<text x="520" y="376" class="b rd z3">= 250 ms per request</text>
+<rect x="470" y="26" width="250" height="256" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<g class="m z3"><text x="482" y="46" class="c1 b">POST /orders HTTP/1.1</text>
+<text x="482" y="64" class="g">Content-Type: application/json</text>
+<text x="482" y="82" class="dk">{</text>
+<text x="482" y="100" class="dk" xml:space="preserve">  "sku": "A-12",</text>
+<text x="482" y="118" class="dk" xml:space="preserve">  "qty": 2</text>
+<text x="482" y="136" class="dk">}</text>
+<text x="482" y="156" class="g">── blocks until reply ──</text>
+<text x="482" y="176" class="gr b">HTTP/1.1 201 Created</text>
+<text x="482" y="194" class="dk">{</text>
+<text x="482" y="212" class="dk" xml:space="preserve">  "order_id": "ord_91",</text>
+<text x="482" y="230" class="dk" xml:space="preserve">  "status": "confirmed",</text>
+<text x="482" y="248" class="dk" xml:space="preserve">  "charged": true</text>
+<text x="482" y="266" class="dk">}</text></g>
+</g>
+<rect x="810" y="140" width="760" height="440" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="166" width="740" height="404" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="126" width="330" height="30" rx="6" fill="#76689a"/><text x="995" y="147" class="c w">📬 ASYNCHRONOUS · MESSAGE / EVENT</text>
+<g transform="translate(830,174)">
+<text y="10" class="b dk z2">hand a message to a broker and move on · SQS · SNS · Kafka · jobs</text>
+<g class="c b z3"><rect y="30" width="80" height="40" rx="6" fill="#f7f2ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="40" y="55" class="c4">📱 client</text>
+<rect x="120" y="30" width="100" height="40" rx="6" fill="#f1f5f9" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><text x="170" y="55" class="sl">🧾 orders</text></g>
+<rect x="270" y="30" width="190" height="40" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/>
+<g fill="#a0804e" fill-opacity=".55"><rect x="290" y="40" width="18" height="20" rx="3"/><rect x="314" y="40" width="18" height="20" rx="3"/><rect x="338" y="40" width="18" height="20" rx="3"/><rect x="362" y="40" width="18" height="20" rx="3"/></g>
+<g fill="none" stroke-width="1.3" stroke="#a0804e" stroke-dasharray="3 3" stroke-opacity=".5"><rect x="386" y="40" width="18" height="20" rx="3"/><rect x="410" y="40" width="18" height="20" rx="3"/><rect x="434" y="40" width="18" height="20" rx="3"/></g>
+<text x="365" y="88" class="c c4 z3 b">📬 broker · order.placed topic</text>
+<g class="b z3"><rect x="520" y="24" width="200" height="28" rx="6" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="532" y="43" class="c2">💳 payments worker</text>
+<rect x="520" y="60" width="200" height="28" rx="6" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="532" y="79" class="c3">📦 inventory worker</text>
+<rect x="520" y="96" width="200" height="28" rx="6" fill="#f7eff2" stroke-width="1.3" stroke="#a06a7c" stroke-opacity=".5"/><text x="532" y="115" class="c5">✉️ email worker</text></g>
+<path d="M82 44H118" class="A c11"/><path d="M118 60H82" class="A gr1 d"/><path d="M222 50H268" class="A c41"/>
+<path d="M462 50L518 38" class="A c41"/><path d="M462 50L518 74" class="A c41"/><path d="M462 50L518 110" class="A c41"/>
+<g class="c m z5"><text x="100" y="38" class="c1">POST</text><text x="100" y="82" class="gr b">202</text><text x="245" y="44" class="c4">publish</text></g>
+<text y="112" class="g z3">202 Accepted returns before the work is done</text>
+<text y="150" class="b dk z3">event payload (1 publish)</text>
+<rect y="160" width="290" height="168" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<g class="m z3 dk"><text x="12" y="180">{</text>
+<text x="12" y="198" xml:space="preserve">  "event_id": "evt_7f3a",</text>
+<text x="12" y="216" xml:space="preserve">  "type": "<tspan class="c3 b">order.placed</tspan>",</text>
+<text x="12" y="234" xml:space="preserve">  "order_id": "ord_91",</text>
+<text x="12" y="252" xml:space="preserve">  "sku": "A-12",</text>
+<text x="12" y="270" xml:space="preserve">  "qty": 2,</text>
+<text x="12" y="288" xml:space="preserve">  "occurred_at": "2026-12-22T10:05Z"</text>
+<text x="12" y="306">}</text></g>
+<text x="320" y="150" class="b dk z3">how long the caller waits</text>
+<g class="z3 dk"><text x="320" y="179">sync</text><text x="320" y="207">async</text></g>
+<rect x="370" y="166" width="325" height="18" rx="3" fill="#b65a5a" fill-opacity=".45"/><text x="688" y="179" class="e b dk z5">250 ms</text>
+<rect x="370" y="194" width="20" height="18" rx="3" fill="#4f8a62" fill-opacity=".6"/><text x="398" y="207" class="b gr z3">15 ms → caller free ✓</text>
+<text x="320" y="236" class="g z3">the work still happens, just later:</text>
+<rect x="390" y="246" width="156" height="12" rx="3" fill="#76689a" fill-opacity=".35" stroke-width="1.3" stroke="#76689a" stroke-dasharray="3 2" stroke-opacity=".5"/><text x="552" y="256" class="c2 z5">payments · +120 ms</text>
+<rect x="395" y="264" width="104" height="12" rx="3" fill="#5b8a7a" fill-opacity=".35" stroke-width="1.3" stroke="#5b8a7a" stroke-dasharray="3 2" stroke-opacity=".5"/><text x="505" y="274" class="c3 z5">inventory · +80 ms</text>
+<rect x="560" y="282" width="40" height="12" rx="3" fill="#a06a7c" fill-opacity=".35" stroke-width="1.3" stroke="#a06a7c" stroke-dasharray="3 2" stroke-opacity=".5"/><text x="606" y="292" class="c5 z5">email · later</text>
+<text x="320" y="318" class="c4 z5">"pending" until workers confirm</text>
+</g>
+<rect x="30" y="620" width="760" height="410" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="646" width="740" height="374" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="606" width="280" height="30" rx="6" fill="#5b8a7a"/><text x="190" y="627" class="c w">🛡️ TAMING SYNC CALL CHAINS</text>
+<g transform="translate(50,644)">
+<text y="10" class="b dk z2">one slow dependency can take down everything upstream</text>
+<g class="c b z3"><rect y="26" width="150" height="40" rx="6" fill="#f1f5f9" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><text x="75" y="51" class="sl">🚪 gateway</text>
+<rect x="200" y="26" width="150" height="40" rx="6" fill="#f1f5f9" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><text x="275" y="51" class="sl">🧾 orders</text>
+<rect x="400" y="26" width="150" height="40" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".5"/><text x="475" y="51" class="rd">🐢 payments · 30 s</text></g>
+<path d="M152 46H198" class="A g1"/><path d="M352 46H398" class="A g1"/>
+<g fill="#b65a5a" fill-opacity=".55"><rect x="5" y="76" width="14" height="14" rx="2"/><rect x="23" y="76" width="14" height="14" rx="2"/><rect x="41" y="76" width="14" height="14" rx="2"/><rect x="59" y="76" width="14" height="14" rx="2"/><rect x="77" y="76" width="14" height="14" rx="2"/><rect x="95" y="76" width="14" height="14" rx="2"/><rect x="113" y="76" width="14" height="14" rx="2"/><rect x="131" y="76" width="14" height="14" rx="2"/>
+<rect x="205" y="76" width="14" height="14" rx="2"/><rect x="223" y="76" width="14" height="14" rx="2"/><rect x="241" y="76" width="14" height="14" rx="2"/><rect x="259" y="76" width="14" height="14" rx="2"/><rect x="277" y="76" width="14" height="14" rx="2"/><rect x="295" y="76" width="14" height="14" rx="2"/><rect x="313" y="76" width="14" height="14" rx="2"/><rect x="331" y="76" width="14" height="14" rx="2"/>
+<rect x="405" y="76" width="14" height="14" rx="2"/><rect x="423" y="76" width="14" height="14" rx="2"/><rect x="441" y="76" width="14" height="14" rx="2"/><rect x="459" y="76" width="14" height="14" rx="2"/><rect x="477" y="76" width="14" height="14" rx="2"/><rect x="495" y="76" width="14" height="14" rx="2"/><rect x="513" y="76" width="14" height="14" rx="2"/><rect x="531" y="76" width="14" height="14" rx="2"/></g>
+<g class="c z5 rd"><text x="75" y="104">pool full → 503s</text><text x="275" y="104">threads wait on payments</text><text x="475" y="104">every call hangs</text></g>
+<path d="M540 118H10" class="A rd1 d"/><text x="275" y="132" class="c rd z5">waits pile up right to left</text>
+<g class="z3"><text x="570" y="40" class="b rd">🔥 cascading failure</text><text x="570" y="58" class="g">even /search fails,</text><text x="570" y="74" class="g">though it never</text><text x="570" y="90" class="g">calls payments</text></g>
+<g stroke-width="1.2"><rect y="146" width="172" height="92" rx="8" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><rect x="182" y="146" width="172" height="92" rx="8" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><rect x="364" y="146" width="172" height="92" rx="8" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><rect x="546" y="146" width="174" height="92" rx="8" fill="#f7f2ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/></g>
+<g class="z3"><text x="12" y="166" class="b c1">⏱️ timeouts</text><text x="12" y="184" class="g">fail after a deadline</text><text x="12" y="200" class="g">free the threads</text><text x="12" y="224" class="m c1">timeout = 800ms</text>
+<text x="194" y="166" class="b c2">🔁 retries + jitter</text><text x="194" y="184" class="g">retry transient</text><text x="194" y="200" class="g">random backoff</text><text x="194" y="224" class="m c2">100·2ⁿ ms ± rand</text>
+<text x="376" y="166" class="b c3">🚧 bulkheads</text><text x="376" y="184" class="g">pool per dependency</text><text x="376" y="200" class="g">limit blast radius</text>
+<text x="558" y="166" class="b c4">⚡ circuit breaker</text><text x="558" y="184" class="g">skip the sick dep</text><text x="558" y="200" class="g">serve a fallback</text><text x="558" y="224" class="m c4">states ↓</text></g>
+<g fill="#b65a5a" fill-opacity=".55"><rect x="376" y="214" width="12" height="12" rx="2"/><rect x="392" y="214" width="12" height="12" rx="2"/><rect x="408" y="214" width="12" height="12" rx="2"/></g>
+<g fill="#4f8a62" fill-opacity=".55"><rect x="436" y="214" width="12" height="12" rx="2"/><rect x="452" y="214" width="12" height="12" rx="2"/><rect x="468" y="214" width="12" height="12" rx="2"/></g>
+<path d="M427 210V230" fill="none" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text y="262" class="b dk z3">circuit breaker states</text>
+<rect y="274" width="170" height="56" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/>
+<rect x="275" y="274" width="170" height="56" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".5"/>
+<rect x="550" y="274" width="170" height="56" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/>
+<g class="c z3"><text x="85" y="296" class="b gr">✅ CLOSED</text><text x="85" y="316" class="g z5">calls flow</text>
+<text x="360" y="296" class="b rd">⛔ OPEN</text><text x="360" y="316" class="g z5">fail fast + fallback</text>
+<text x="635" y="296" class="b c4">🟡 HALF-OPEN</text><text x="635" y="316" class="g z5">1 trial call</text></g>
+<path d="M172 292H273" class="A rd1"/><path d="M447 290H548" class="A c41"/><path d="M548 316H447" class="A rd1 d"/>
+<path d="M635 332V352H85V334" class="A gr1"/>
+<g class="c z5"><text x="222" y="286" class="rd">≥50% errors</text><text x="497" y="284" class="c4">after 30 s</text><text x="497" y="310" class="rd">trial fails</text><text x="360" y="368" class="gr">trial succeeds → close the circuit</text></g>
+</g>
+<rect x="810" y="620" width="760" height="410" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="646" width="740" height="374" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="606" width="250" height="30" rx="6" fill="#a0804e"/><text x="955" y="627" class="c w">⚠️ ASYNC WATCH-OUTS</text>
+<g transform="translate(830,644)">
+<text y="10" class="b dk z2">the broker absorbs bursts, but delivery is at-least-once</text>
+<g fill="#a0804e" fill-opacity=".5"><rect y="118" width="16" height="22"/><rect x="20" y="120" width="16" height="20"/><rect x="40" y="116" width="16" height="24"/><rect x="60" y="120" width="16" height="20"/><rect x="80" y="118" width="16" height="22"/><rect x="100" y="60" width="16" height="80"/><rect x="120" y="40" width="16" height="100"/><rect x="140" y="34" width="16" height="106"/><rect x="160" y="50" width="16" height="90"/><rect x="180" y="118" width="16" height="22"/><rect x="200" y="120" width="16" height="20"/><rect x="220" y="117" width="16" height="23"/><rect x="240" y="120" width="16" height="20"/><rect x="260" y="118" width="16" height="22"/><rect x="280" y="121" width="16" height="19"/><rect x="300" y="119" width="16" height="21"/><rect x="320" y="120" width="16" height="20"/></g>
+<path d="M100 140L120 130L140 116L160 100L180 86L200 92L220 104L240 116L260 128L280 137L300 140Z" fill="#76689a" fill-opacity=".3" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/>
+<path d="M0 100H340" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity=".5"/>
+<path d="M0 140H340" fill="none" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/>
+<g class="z5"><text x="128" y="28" class="c b c4">📈 burst</text><text x="340" y="94" class="e gr b">consumer capacity</text><text x="232" y="70" class="c2 b">queue depth</text></g>
+<text y="160" class="g z3">spike is queued, then drained at a steady rate</text>
+<g class="z5"><text x="370" y="36" class="b c2 z3">🔁 duplicates</text><text x="370" y="52" class="g">at-least-once: same message twice</text><text x="370" y="66" class="gr">→ idempotent consumer, dedupe by event_id</text>
+<text x="370" y="90" class="b c1 z3">🔀 out-of-order</text><text x="370" y="106" class="g">v2 of an order arrives before v1</text><text x="370" y="120" class="gr">→ partition key = order_id · drop stale versions</text>
+<text x="370" y="144" class="b rd z3">☠️ poison message</text><text x="370" y="160" class="g">fails on every single attempt</text><text x="370" y="174" class="gr">→ N retries with backoff, then DLQ + alert</text></g>
+<g class="c b z3"><rect y="200" width="110" height="36" rx="6" fill="#f7f2ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="55" y="223" class="c4">📬 queue</text>
+<rect x="150" y="200" width="120" height="36" rx="6" fill="#f1f5f9" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><text x="210" y="223" class="sl">⚙️ consumer</text>
+<rect x="310" y="200" width="110" height="36" rx="6" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="365" y="223" class="gr">✅ ack · done</text>
+<rect x="150" y="270" width="120" height="36" rx="6" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="210" y="293" class="rd">☠️ DLQ</text></g>
+<path d="M112 218H148" class="A c41"/><path d="M272 218H308" class="A gr1"/><path d="M210 238V268" class="A rd1"/>
+<path d="M190 200V186H55V198" class="A c21 d"/>
+<g class="z5"><text x="122" y="180" class="c c2">retry · backoff</text><text x="218" y="258" class="rd">after 5 fails</text><text x="210" y="324" class="c g">inspect, fix, replay</text></g>
+<text x="450" y="200" class="b dk z3">idempotent consumer</text>
+<rect x="450" y="208" width="270" height="124" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<g class="m z3 dk"><text x="462" y="228"><tspan class="c2 b">def</tspan> handle(msg):</text>
+<text x="462" y="246" xml:space="preserve">  with db.tx():</text>
+<text x="462" y="264" xml:space="preserve">    if not mark_seen(msg.event_id):</text>
+<text x="462" y="282" xml:space="preserve">      return   <tspan class="g"># duplicate</tspan></text>
+<text x="462" y="300" xml:space="preserve">    apply(msg)</text>
+<text x="462" y="318" xml:space="preserve">  msg.ack()</text></g>
+<text y="356" class="g z3">🧵 propagate a trace_id / correlation_id in message headers to follow one request end to end</text>
+</g>
 </svg>

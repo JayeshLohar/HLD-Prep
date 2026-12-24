@@ -1,107 +1,140 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.pk{fill:#c2508a}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}.sans{font-family:Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:400}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1090" width="1600" height="1090" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.z1{font-size:13px}.z2{font-size:12px}.z3{font-size:12px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.s1{fill:#a0804e}.s11{stroke:#a0804e;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#76689a}.s31{stroke:#76689a;marker-end:url(#a-s3)}.s4{fill:#a06a7c}.s41{stroke:#a06a7c;marker-end:url(#a-s4)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b8a87"/></marker>
-<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2508a"/></marker>
-<marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
 </defs>
-<rect width="1600" height="1000" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#b8741f"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">SOAP — Simple Object Access Protocol</text>
-<rect x="690" y="36" width="150" height="28" rx="14" fill="#fdf0dc" stroke="#b8741f" stroke-opacity=".5"/><text x="765" y="55" class="c b or" font-size="13.5">awareness only</text>
-<text x="30" y="94" class="g" font-size="15.5">An older, protocol-heavy messaging standard (typically over HTTP or SMTP) — a protocol, not an architectural style like REST.</text>
-
-<!-- ========== ROW 1 ========== -->
-<!-- Envelope -->
-<rect x="30" y="140" width="760" height="420" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="220" height="30" rx="6" fill="#b8741f"/><text x="155" y="147" class="c w">THE XML ENVELOPE</text>
-<text x="50" y="186">Every message is a strict XML <tspan class="b or">Envelope</tspan>; nothing goes outside it.</text>
-<!-- nested boxes -->
-<rect x="50" y="206" width="300" height="330" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<text x="66" y="232" class="b or">Envelope</text><text x="334" y="232" class="e g" font-size="12.5">root wrapper</text>
-<rect x="68" y="248" width="264" height="74" rx="8" fill="#fff" stroke="#7c5cbf" stroke-opacity=".5"/>
-<text x="82" y="272" class="b pu">Header</text><text x="318" y="272" class="e g" font-size="12.5">optional</text>
-<text x="82" y="296" class="g" font-size="13">security token, transaction id,</text>
-<text x="82" y="313" class="g" font-size="13">routing (WS-* extensions)</text>
-<rect x="68" y="334" width="264" height="184" rx="8" fill="#fff" stroke="#2f855a" stroke-opacity=".5"/>
-<text x="82" y="358" class="b gr">Body</text><text x="318" y="358" class="e g" font-size="12.5">required</text>
-<text x="82" y="382" class="g" font-size="13">the operation + its arguments</text>
-<rect x="84" y="396" width="232" height="44" rx="6" fill="#eef7f1"/><text x="200" y="423" class="c m gr" font-size="13">GetOrder(orderId=42)</text>
-<rect x="84" y="452" width="232" height="52" rx="6" fill="#fbefee" stroke="#c0504d" stroke-opacity=".45"/>
-<text x="98" y="474" class="b rd" font-size="14">Fault</text><text x="302" y="474" class="e g" font-size="12">on error only</text>
-<text x="98" y="494" class="g" font-size="12.5">faultcode · faultstring · detail</text>
-<!-- XML -->
-<rect x="370" y="206" width="400" height="330" rx="10" fill="#f1f5f9"/>
-<text x="384" y="232" class="m or b" font-size="13">&lt;soap:Envelope</text>
-<text x="384" y="251" class="m g" font-size="13">  xmlns:soap="…/soap-envelope"&gt;</text>
-<text x="384" y="276" class="m pu b" font-size="13">  &lt;soap:Header&gt;</text>
-<text x="384" y="295" class="m" font-size="13">    &lt;wsse:Security&gt;…&lt;/wsse:Security&gt;</text>
-<text x="384" y="314" class="m pu b" font-size="13">  &lt;/soap:Header&gt;</text>
-<text x="384" y="339" class="m gr b" font-size="13">  &lt;soap:Body&gt;</text>
-<text x="384" y="358" class="m" font-size="13">    &lt;m:GetOrder&gt;</text>
-<text x="384" y="377" class="m" font-size="13">      &lt;m:orderId&gt;42&lt;/m:orderId&gt;</text>
-<text x="384" y="396" class="m" font-size="13">    &lt;/m:GetOrder&gt;</text>
-<text x="384" y="415" class="m gr b" font-size="13">  &lt;/soap:Body&gt;</text>
-<text x="384" y="434" class="m or b" font-size="13">&lt;/soap:Envelope&gt;</text>
-<line x1="384" y1="452" x2="756" y2="452" stroke="#cbd5e1"/>
-<text x="384" y="476" class="g" font-size="13">Same request in REST:</text>
-<text x="384" y="498" class="m b bl" font-size="14">GET /orders/42</text>
-<text x="756" y="520" class="e g" font-size="12.5">far more bytes for the same call</text>
-
-<!-- WSDL -->
-<rect x="810" y="140" width="760" height="200" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="126" width="230" height="30" rx="6" fill="#7c5cbf"/><text x="940" y="147" class="c w">WSDL CONTRACT</text>
-<text x="830" y="186"><tspan class="b pu">W</tspan>eb <tspan class="b pu">S</tspan>ervices <tspan class="b pu">D</tspan>escription <tspan class="b pu">L</tspan>anguage — a formal, machine-readable XML contract.</text>
-<g font-size="13.5">
-<rect x="830" y="206" width="170" height="64" rx="8" fill="#f4f0fb"/><text x="915" y="232" class="c b pu">types</text><text x="915" y="252" class="c g" font-size="12.5">XSD data schemas</text>
-<rect x="1012" y="206" width="170" height="64" rx="8" fill="#f4f0fb"/><text x="1097" y="232" class="c b pu">portType</text><text x="1097" y="252" class="c g" font-size="12.5">operations (in/out)</text>
-<rect x="1194" y="206" width="170" height="64" rx="8" fill="#f4f0fb"/><text x="1279" y="232" class="c b pu">binding</text><text x="1279" y="252" class="c g" font-size="12.5">protocol + encoding</text>
-<rect x="1376" y="206" width="174" height="64" rx="8" fill="#f4f0fb"/><text x="1463" y="232" class="c b pu">service</text><text x="1463" y="252" class="c g" font-size="12.5">endpoint address</text>
+<rect width="1600" height="1090" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a0804e" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">🧾 <tspan class="c4">SOAP</tspan>: XML Envelopes, WSDL Contracts &amp; WS-* (awareness only)</text>
+<text x="30" y="94" class="g" font-size="15">An older, protocol-heavy messaging standard, not an architectural style: strict XML envelopes, formal WSDL contracts, and WS-* extensions for enterprise guarantees.</text>
+<rect x="30" y="140" width="760" height="476" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="740" height="440" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="280" height="30" rx="6" fill="#a0804e"/><text x="190" y="147" class="c w">🧾 SOAP ENVELOPE ANATOMY</text>
+<g transform="translate(50,174)">
+<rect width="300" height="250" rx="10" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/>
+<text x="12" y="22" class="b c4 z3">soap:Envelope · root</text>
+<rect x="16" y="34" width="268" height="76" rx="8" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/>
+<text x="28" y="54" class="b c1 z3">soap:Header · optional</text>
+<g fill="#fff" stroke="#52708f" class="o" stroke-opacity=".5"><rect x="28" y="64" width="140" height="32" rx="5"/><rect x="174" y="64" width="100" height="32" rx="5"/></g>
+<g class="c m z3 c1"><text x="98" y="84">🔒 wsse:Security</text><text x="224" y="84">wsa:Action</text></g>
+<rect x="16" y="122" width="268" height="112" rx="8" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/>
+<text x="28" y="142" class="b gr z3">soap:Body · required</text>
+<rect x="28" y="152" width="244" height="30" rx="5" fill="#fff" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="150" y="171" class="c m gr z3">bank:GetBalance · AccountId=123</text>
+<rect x="28" y="190" width="244" height="30" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-dasharray="4 3" stroke-opacity=".5"/><text x="150" y="209" class="c m rd z3">soap:Fault (instead, on error)</text>
+<rect x="320" width="400" height="250" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<g class="m z3"><text x="332" y="22" class="c4 b">&lt;soap:Envelope xmlns:soap="…/envelope"&gt;</text>
+<text x="332" y="40" class="c1" xml:space="preserve">  &lt;soap:Header&gt;</text>
+<text x="332" y="58" class="c1" xml:space="preserve">    &lt;wsse:Security&gt;</text>
+<text x="332" y="76" class="c1" xml:space="preserve">      &lt;wsse:UsernameToken&gt;…&lt;/…&gt;</text>
+<text x="332" y="94" class="c1" xml:space="preserve">    &lt;/wsse:Security&gt;</text>
+<text x="332" y="112" class="c1" xml:space="preserve">  &lt;/soap:Header&gt;</text>
+<text x="332" y="130" class="gr" xml:space="preserve">  &lt;soap:Body&gt;</text>
+<text x="332" y="148" class="dk" xml:space="preserve">    &lt;bank:GetBalance&gt;</text>
+<text x="332" y="166" class="dk" xml:space="preserve">      &lt;bank:AccountId&gt;<tspan class="gr b">123</tspan>&lt;/bank:AccountId&gt;</text>
+<text x="332" y="184" class="dk" xml:space="preserve">    &lt;/bank:GetBalance&gt;</text>
+<text x="332" y="202" class="gr" xml:space="preserve">  &lt;/soap:Body&gt;</text>
+<text x="332" y="220" class="c4 b">&lt;/soap:Envelope&gt;</text></g>
+<text x="332" y="242" class="g z3">~420 B of XML to ask for one number</text>
+<text y="284" class="b dk z2">failures return HTTP 500 with a soap:Fault in the Body</text>
+<rect y="296" width="340" height="86" rx="8" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/>
+<g class="m z3"><text x="12" y="316" class="rd b">&lt;soap:Fault&gt;</text><text x="12" y="334" class="dk" xml:space="preserve">  &lt;faultcode&gt;<tspan class="rd b">soap:Client</tspan>&lt;/faultcode&gt;</text><text x="12" y="352" class="dk" xml:space="preserve">  &lt;faultstring&gt;No such account&lt;/faultstring&gt;</text><text x="12" y="370" class="rd b">&lt;/soap:Fault&gt;</text></g>
+<g fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"><rect x="380" y="296" width="166" height="40" rx="6"/><rect x="554" y="296" width="166" height="40" rx="6"/><rect x="380" y="342" width="166" height="40" rx="6"/><rect x="554" y="342" width="166" height="40" rx="6"/></g>
+<g class="z3"><text x="392" y="312" class="b rd m">👤 Client</text><text x="392" y="328" class="g">caller sent bad data</text>
+<text x="566" y="312" class="b rd m">🖥️ Server</text><text x="566" y="328" class="g">provider failed</text>
+<text x="392" y="358" class="b rd m">⚠️ VersionMismatch</text><text x="392" y="374" class="g">wrong envelope ns</text>
+<text x="566" y="358" class="b rd m">🚫 MustUnderstand</text><text x="566" y="374" class="g">header not handled</text></g>
+<text x="360" y="414" class="c c4 z1">strict XML only: verbose, but self-describing and validated against XSD schemas</text>
 </g>
-<text x="830" y="306" font-size="14.5">Tools generate client proxies from the WSDL — the same idea as gRPC's <tspan class="m" font-size="13.5">.proto</tspan> → stubs.</text>
-
-<!-- WS-* + transports -->
-<rect x="810" y="380" width="760" height="180" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="366" width="260" height="30" rx="6" fill="#2b8a87"/><text x="955" y="387" class="c w">WS-* &amp; TRANSPORTS</text>
-<text x="830" y="424" class="b dk" font-size="14.5">Enterprise extensions, standardised in the Header</text>
-<g font-size="13.5">
-<rect x="830" y="438" width="170" height="30" rx="15" fill="#eaf6f5"/><text x="915" y="458" class="c b te">WS-Security</text>
-<rect x="1010" y="438" width="200" height="30" rx="15" fill="#eaf6f5"/><text x="1110" y="458" class="c b te">WS-AtomicTransaction</text>
-<rect x="1220" y="438" width="200" height="30" rx="15" fill="#eaf6f5"/><text x="1320" y="458" class="c b te">WS-ReliableMessaging</text>
-<rect x="1430" y="438" width="120" height="30" rx="15" fill="#eaf6f5"/><text x="1490" y="458" class="c b te">WS-Policy</text>
+<rect x="810" y="140" width="760" height="476" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="166" width="740" height="440" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="126" width="310" height="30" rx="6" fill="#52708f"/><text x="985" y="147" class="c w">📜 WSDL CONTRACT &amp; TRANSPORTS</text>
+<g transform="translate(830,174)">
+<text y="10" class="b dk z2">WSDL: a machine-readable contract, also in XML</text>
+<rect y="24" width="330" height="34" rx="6" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/>
+<rect y="64" width="330" height="34" rx="6" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/>
+<rect y="104" width="330" height="34" rx="6" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/>
+<rect y="144" width="330" height="34" rx="6" fill="#f7f2ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/>
+<rect y="184" width="330" height="34" rx="6" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/>
+<g class="m b z3"><text x="12" y="46" class="c2">🧬 types</text><text x="12" y="86" class="c1">✉️ message</text><text x="12" y="126" class="c3">🔌 portType</text><text x="12" y="166" class="c4">🔗 binding</text><text x="12" y="206" class="gr">🌍 service</text></g>
+<g class="z3 g"><text x="100" y="46">XSD data types</text><text x="100" y="86">request / response parts</text><text x="100" y="126">ops: GetBalance, Transfer</text><text x="100" y="166">SOAP 1.1/1.2 · document/literal</text><text x="100" y="206">endpoint URL</text></g>
+<path d="M332 41H350M332 81H350M332 121H350M332 161H350M332 201H350M350 41V201" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<path d="M350 121H368" class="A g1"/>
+<rect x="370" y="96" width="150" height="50" rx="8" fill="#f7f2ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="445" y="117" class="c b c4 z3">⚙️ wsdl2java</text><text x="445" y="135" class="c g z3">svcutil · zeep</text>
+<path d="M522 121H548" class="A c41"/>
+<rect x="550" y="96" width="170" height="50" rx="8" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="635" y="117" class="c b gr z3">client proxy</text><text x="635" y="135" class="c g z3">typed classes + stubs</text>
+<rect x="370" y="160" width="350" height="34" rx="6" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/><text x="382" y="182" class="m dk z3">port.getBalance("123") → BalanceResp</text>
+<text x="370" y="214" class="g z3">nobody hand-writes the XML envelope</text>
+<text y="246" class="b dk z2">transport-agnostic · the same envelope rides on</text>
+<g fill="#f1f5f9" stroke="#64748b" class="o" stroke-opacity=".5"><rect y="258" width="170" height="40" rx="6"/><rect x="183" y="258" width="170" height="40" rx="6"/><rect x="366" y="258" width="170" height="40" rx="6"/><rect x="549" y="258" width="171" height="40" rx="6"/></g>
+<g class="z3"><text x="12" y="275" class="b dk">🌐 HTTP / HTTPS</text><text x="12" y="291" class="g">most common</text>
+<text x="195" y="275" class="b dk">✉️ SMTP</text><text x="195" y="291" class="g">async via email</text>
+<text x="378" y="275" class="b dk">📬 JMS / MQ</text><text x="378" y="291" class="g">enterprise queues</text>
+<text x="561" y="275" class="b dk">🔌 raw TCP</text><text x="561" y="291" class="g">custom bindings</text></g>
+<text y="326" class="b dk z3">how strictly is the contract enforced?</text><text x="720" y="326" class="e g z3">loose → strict</text>
+<rect y="336" width="720" height="8" rx="4" fill="#e2e8f0"/>
+<circle cx="100" cy="340" r="7" fill="#52708f"/><circle cx="300" cy="340" r="7" fill="#a06a7c"/><circle cx="480" cy="340" r="7" fill="#5b8a7a"/><circle cx="650" cy="340" r="8" fill="#a0804e"/>
+<g class="c z3"><text x="100" y="366" class="c1">REST · OpenAPI optional</text><text x="300" y="366" class="c5">GraphQL · SDL</text><text x="480" y="366" class="c3">gRPC · .proto</text><text x="650" y="366" class="c4 b">SOAP · WSDL + XSD</text></g>
+<text x="360" y="414" class="c c4 z1">contract-first: both sides are generated from the WSDL and agree on every element and type</text>
 </g>
-<text x="830" y="500" class="b dk" font-size="14.5">Transport-independent</text>
-<g font-size="13.5">
-<rect x="830" y="512" width="90" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="875" y="532" class="c m b">HTTP</text>
-<rect x="930" y="512" width="90" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="975" y="532" class="c m b">SMTP</text>
-<rect x="1030" y="512" width="90" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="1075" y="532" class="c m b">JMS</text>
-<rect x="1130" y="512" width="90" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/><text x="1175" y="532" class="c m b">TCP</text>
+<rect x="30" y="656" width="760" height="400" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="682" width="740" height="364" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="642" width="230" height="30" rx="6" fill="#76689a"/><text x="165" y="663" class="c w">🧩 WS-* EXTENSIONS</text>
+<g transform="translate(50,690)">
+<text y="10" class="b dk z2">specs stacked on the envelope</text>
+<rect y="26" width="163" height="50" rx="7" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/>
+<rect x="167" y="26" width="163" height="50" rx="7" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/>
+<rect y="80" width="163" height="50" rx="7" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/>
+<rect x="167" y="80" width="163" height="50" rx="7" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/>
+<g class="z3"><text x="10" y="46" class="b c2">🔒 WS-Security</text><text x="10" y="64" class="g">sign · encrypt</text>
+<text x="177" y="46" class="b c3">📨 WS-ReliableMsg</text><text x="177" y="64" class="g">exactly-once</text>
+<text x="10" y="100" class="b c1">🔁 WS-AtomicTxn</text><text x="10" y="118" class="g">2PC across services</text>
+<text x="177" y="100" class="b gr">📍 WS-Addressing</text><text x="177" y="118" class="g">reply-to · msg IDs</text></g>
+<rect y="136" width="330" height="32" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/><text x="165" y="157" class="c b c4 z3">SOAP envelope (XML)</text>
+<rect y="174" width="330" height="32" rx="6" fill="#f1f5f9" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><text x="165" y="195" class="c b sl z3">transport · HTTP · SMTP · JMS</text>
+<text x="370" y="10" class="b dk z3">message-level security survives intermediaries</text>
+<g class="c z3 b"><rect x="370" y="26" width="90" height="34" rx="6" fill="#f1f5f9" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><text x="415" y="47" class="dk">📤 sender</text>
+<rect x="500" y="26" width="100" height="34" rx="6" fill="#f7f2ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="550" y="47" class="c4">🔀 ESB</text>
+<rect x="630" y="26" width="90" height="34" rx="6" fill="#f1f5f9" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><text x="675" y="47" class="dk">📥 receiver</text></g>
+<path d="M415 62V160M550 62V160M675 62V160" fill="none" stroke-width="1" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-opacity=".5"/>
+<g class="z3 b"><text x="370" y="99" class="c1">TLS</text><text x="370" y="151" class="c2">WS-S</text></g>
+<rect x="415" y="84" width="125" height="22" rx="4" fill="#52708f" fill-opacity=".3"/><rect x="560" y="84" width="115" height="22" rx="4" fill="#52708f" fill-opacity=".3"/>
+<rect x="540" y="84" width="20" height="22" fill="#b65a5a" fill-opacity=".55"/>
+<g class="c z3 dk"><text x="477" y="99">🔒 hop 1</text><text x="617" y="99">🔒 hop 2</text></g>
+<text x="550" y="124" class="c rd z3">decrypted at the ESB → plaintext there</text>
+<rect x="415" y="136" width="260" height="22" rx="4" fill="#76689a" fill-opacity=".3"/><text x="545" y="151" class="c dk z3">✍️ signed + encrypted, end to end</text>
+<text x="545" y="180" class="c gr z3">ESB routes on headers, can't read or alter Body</text>
+<text y="236" class="b dk z2">the cost: a request grows layer by layer <tspan class="g" font-weight="400">(illustrative)</tspan></text>
+<g class="z3"><text y="256" class="dk">REST JSON body</text><text y="278" class="dk">SOAP envelope</text><text y="300" class="dk">+ WS-Security</text></g>
+<rect x="150" y="245" width="12" height="14" rx="3" fill="#52708f" fill-opacity=".6"/>
+<rect x="150" y="267" width="67" height="14" rx="3" fill="#a0804e" fill-opacity=".6"/>
+<rect x="150" y="289" width="480" height="14" rx="3" fill="#76689a" fill-opacity=".6"/>
+<g class="z3 b"><text x="170" y="256" class="c1">~60 B</text><text x="225" y="278" class="c4">~420 B</text><text x="638" y="300" class="c2">~3 KB</text></g>
+<text x="225" y="300" class="dk z3">signature, digest, X.509 cert, timestamps</text>
+<text x="360" y="336" class="c c4 z1">enterprise guarantees (security, transactions, reliability) paid for in size and complexity</text>
 </g>
-<text x="1240" y="532" class="g" font-size="13.5">Built-in security &amp; transactions — at a cost</text>
-
-<!-- ========== ROW 2 ========== -->
-<rect x="30" y="610" width="1540" height="290" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="596" width="220" height="30" rx="6" fill="#475569"/><text x="155" y="617" class="c w">WHERE IT'S STILL SEEN</text>
-<g font-size="14.5">
-<rect x="50" y="646" width="280" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><text x="66" y="676" class="b dk">Banking &amp; payments</text><text x="66" y="700" class="g" font-size="13.5">gateways, card networks,</text><text x="66" y="718" class="g" font-size="13.5">interbank integrations</text>
-<rect x="346" y="646" width="280" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><text x="362" y="676" class="b dk">Telecoms</text><text x="362" y="700" class="g" font-size="13.5">provisioning &amp; billing</text><text x="362" y="718" class="g" font-size="13.5">systems</text>
-<rect x="642" y="646" width="280" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><text x="658" y="676" class="b dk">Government</text><text x="658" y="700" class="g" font-size="13.5">tax, customs, healthcare</text><text x="658" y="718" class="g" font-size="13.5">exchanges</text>
-<rect x="50" y="746" width="280" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><text x="66" y="776" class="b dk">ERP / B2B</text><text x="66" y="800" class="g" font-size="13.5">SAP, Oracle, older</text><text x="66" y="818" class="g" font-size="13.5">partner ecosystems</text>
-<rect x="346" y="746" width="576" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><text x="362" y="776" class="b dk">Legacy enterprise integrations</text><text x="362" y="800" class="g" font-size="13.5">long-lived systems where contracts, auditability and</text><text x="362" y="818" class="g" font-size="13.5">WS-Security matter more than payload size</text>
+<rect x="810" y="656" width="760" height="400" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="682" width="740" height="364" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="642" width="350" height="30" rx="6" fill="#a06a7c"/><text x="1005" y="663" class="c w">🏛️ WHERE IT LIVES &amp; WHEN TO AVOID</text>
+<g transform="translate(830,690)">
+<text y="10" class="b dk z2">where SOAP is still running</text>
+<g fill="#f7f2ea" stroke="#a0804e" class="o" stroke-opacity=".5"><rect y="24" width="136" height="64" rx="8"/><rect x="146" y="24" width="136" height="64" rx="8"/><rect x="292" y="24" width="136" height="64" rx="8"/><rect x="438" y="24" width="136" height="64" rx="8"/><rect x="584" y="24" width="136" height="64" rx="8"/></g>
+<g class="c z3"><text x="68" y="48" class="b c4">🏦 Banking</text><text x="68" y="68" class="g">core systems</text>
+<text x="214" y="48" class="b c4">💳 Payments</text><text x="214" y="68" class="g">card gateways</text>
+<text x="360" y="48" class="b c4">📡 Telecom</text><text x="360" y="68" class="g">provisioning</text>
+<text x="506" y="48" class="b c4">🏛️ Government</text><text x="506" y="68" class="g">tax · customs</text>
+<text x="652" y="48" class="b c4">🏭 ERP / B2B</text><text x="652" y="68" class="g">SAP · partners</text></g>
+<text y="114" class="b dk z2">new project? pick by need</text>
+<g fill="#f1f5f9" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"><rect y="128" width="300" height="28" rx="6"/><rect y="160" width="300" height="28" rx="6"/><rect y="192" width="300" height="28" rx="6"/><rect y="224" width="300" height="28" rx="6"/></g>
+<g class="z3 dk"><text x="12" y="147">public / web / mobile / CRUD API</text><text x="12" y="179">low-latency internal microservices</text><text x="12" y="211">flexible, evolving UI aggregation</text><text x="12" y="243">partner mandates WSDL / WS-*</text></g>
+<path d="M302 142H338" class="A g1"/><path d="M302 174H338" class="A g1"/><path d="M302 206H338" class="A g1"/><path d="M302 238H338" class="A g1"/>
+<rect x="340" y="128" width="120" height="28" rx="6" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/>
+<rect x="340" y="160" width="120" height="28" rx="6" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/>
+<rect x="340" y="192" width="120" height="28" rx="6" fill="#f7eff2" stroke-width="1.3" stroke="#a06a7c" stroke-opacity=".5"/>
+<rect x="340" y="224" width="120" height="28" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/>
+<g class="c b z3"><text x="400" y="147" class="c1">🌐 REST</text><text x="400" y="179" class="c3">⚡ gRPC</text><text x="400" y="211" class="c5">🕸️ GraphQL</text><text x="400" y="243" class="c4">🧾 SOAP</text></g>
+<g class="z3 g"><text x="476" y="147">default for greenfield</text><text x="476" y="179">binary, streaming</text><text x="476" y="211">client-shaped queries</text><text x="476" y="243" class="c4">only when you must</text></g>
+<text y="272" class="b dk z3">wrap legacy SOAP behind a modern facade</text>
+<g class="c z3 b"><rect y="280" width="150" height="32" rx="6" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><text x="75" y="300" class="c1">📱 app · JSON</text>
+<rect x="260" y="280" width="200" height="32" rx="6" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="360" y="300" class="gr">🔁 adapter · JSON ↔ XML</text>
+<rect x="570" y="280" width="150" height="32" rx="6" fill="#f7f2ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="645" y="300" class="c4">🏦 legacy SOAP</text></g>
+<path d="M152 296H258" class="A g1"/><path d="M462 296H568" class="A g1"/>
+<text x="360" y="336" class="c c4 z1">awareness only: rarely chosen for greenfield microservices or modern web / mobile APIs</text>
 </g>
-<rect x="950" y="646" width="600" height="186" rx="10" fill="#fbefee"/>
-<text x="970" y="678" class="b rd" font-size="16">✗ Rarely chosen for new work</text>
-<text x="970" y="708" font-size="14.5">• Greenfield microservices → gRPC or REST</text>
-<text x="970" y="734" font-size="14.5">• Web / mobile APIs → REST or GraphQL</text>
-<text x="970" y="760" font-size="14.5">• Verbose XML, heavy tooling, slow parsing</text>
-<text x="970" y="800" class="g" font-size="14">You'll mostly <tspan class="b">consume</tspan> SOAP, not design it —</text>
-<text x="970" y="820" class="g" font-size="14">know how to read a WSDL and handle a Fault.</text>
-<text x="800" y="872" class="c g" font-size="14">Recognise it, integrate with it — don't start new systems on it</text>
-
-<text x="800" y="950" class="c dk" font-size="18" font-weight="600">“Strict XML envelopes, formal WSDL contracts — legacy enterprise's protocol.”</text>
 </svg>

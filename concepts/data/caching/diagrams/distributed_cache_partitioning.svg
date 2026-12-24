@@ -1,292 +1,183 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1810" width="1600" height="1810" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
-<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.h{font-weight:700;font-size:14px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.pu{fill:#7c5cbf}.or{fill:#b8741f}.tl{fill:#1f8a8a}.pk{fill:#b5487a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1330" width="1600" height="1330" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,monospace}.dk{fill:#334155}.g{fill:#64748b}.s1{fill:#5b8a7a}.s2{fill:#76689a}.s3{fill:#a0804e}.rd{fill:#b65a5a}.gr{fill:#4f8a62}.ok{fill:#2f6b47}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}</style>
 <defs>
-<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
-<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
-<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="a-pu" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
-<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
-<marker id="a-tl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f8a8a"/></marker>
-<marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
-<marker id="a-pk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5487a"/></marker>
-<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
-<linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#3b65c4"/><stop offset=".5" stop-color="#b5487a"/><stop offset="1" stop-color="#475569"/></linearGradient>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#3f9d6e"/><circle cx="11" cy="0" r="2.2" fill="#3f9d6e"/><circle cx="11" cy="15" r="2.2" fill="#3f9d6e"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
+<g id="chip"><rect x="-20" y="-14" width="40" height="28" rx="4" fill="#fff"/><rect x="-20" y="-14" width="40" height="28" rx="4" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1.6"/><path d="M-12 -14V-20M-4 -14V-20M4 -14V-20M12 -14V-20M-12 14V20M-4 14V20M4 14V20M12 14V20" stroke="currentColor" stroke-width="1.4"/><text y="4.5" class="c b" font-size="11" fill="currentColor">RAM</text></g>
 </defs>
-<rect width="1600" height="1810" fill="#f6f7fb"/>
+<rect width="1600" height="1330" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#5b8a7a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧩 Distributed Cache <tspan class="s1">Partitioning</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Which node owns a key, and how many keys move when the cluster grows or a node dies.</text>
 
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧩 🔀 Distributed Cache <tspan class="bl">Partitioning</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">When a dataset is too big for one cache server, split the keys across nodes so memory and read/write capacity scale together</text>
+<!-- ============ SECTION 1 · sage ============ -->
+<rect x="30" y="140" width="1540" height="380" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#5b8a7a"/><text x="240" y="147" class="c w">🧮 MOD-N VS THE HASH RING</text>
 
-<!-- ============ WHY PARTITION ============ -->
-<rect x="30" y="160" width="1540" height="122" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
-<rect x="50" y="146" width="300" height="30" rx="6" fill="#475569"/><text x="200" y="167" class="c w">🧩 ONE SERVER IS NOT ENOUGH</text>
-<rect x="60" y="190" width="210" height="76" rx="8" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.8"/>
-<text x="165" y="214" class="c b dk" font-size="13">🖥️ 1 cache node</text>
-<rect x="80" y="223" width="170" height="16" rx="4" fill="#c0504d"/><text x="165" y="235.5" class="c b" fill="#fff" font-size="10.5">RAM 100% 💥</text>
-<text x="165" y="257" class="c b rd" font-size="11.5">dataset &gt; one server</text>
-<line x1="282" y1="228" x2="375" y2="228" stroke="#1e293b" stroke-width="2.2" marker-end="url(#a-dk)"/><text x="328" y="219" class="c b dk" font-size="12">split keys</text>
-<g transform="translate(390,190)"><rect width="150" height="76" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="75" y="24" class="c b dk" font-size="13">🖥️ Node A</text><rect x="20" y="33" width="110" height="16" rx="4" fill="#fff" stroke="#3b65c4"/><rect x="20" y="33" width="50" height="16" rx="4" fill="#3b65c4"/><text x="75" y="67" class="c m bl" font-size="10.5">k1 k5 k9 …</text></g>
-<g transform="translate(560,190)"><rect width="150" height="76" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-width="1.8"/><text x="75" y="24" class="c b dk" font-size="13">🖥️ Node B</text><rect x="20" y="33" width="110" height="16" rx="4" fill="#fff" stroke="#2f855a"/><rect x="20" y="33" width="50" height="16" rx="4" fill="#2f855a"/><text x="75" y="67" class="c m gr" font-size="10.5">k2 k6 k10 …</text></g>
-<g transform="translate(730,190)"><rect width="150" height="76" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.8"/><text x="75" y="24" class="c b dk" font-size="13">🖥️ Node C</text><rect x="20" y="33" width="110" height="16" rx="4" fill="#fff" stroke="#b8741f"/><rect x="20" y="33" width="50" height="16" rx="4" fill="#b8741f"/><text x="75" y="67" class="c m or" font-size="10.5">k3 k7 k11 …</text></g>
-<g transform="translate(900,190)"><rect width="150" height="76" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.8"/><text x="75" y="24" class="c b dk" font-size="13">🖥️ Node D</text><rect x="20" y="33" width="110" height="16" rx="4" fill="#fff" stroke="#7c5cbf"/><rect x="20" y="33" width="50" height="16" rx="4" fill="#7c5cbf"/><text x="75" y="67" class="c m pu" font-size="10.5">k4 k8 k12 …</text></g>
-<text x="1085" y="204" class="b dk" font-size="14">📈 Scale out, not up</text>
-<text x="1085" y="226" class="b gr" font-size="12.5">✅ total RAM grows with every node</text>
-<text x="1085" y="246" class="b gr" font-size="12.5">✅ read/write capacity grows with it</text>
-<text x="1085" y="268" class="b or" font-size="12.5">❓ but which node owns each key? → partitioning</text>
-
-<!-- ============ 1 · CONSISTENT HASHING ============ -->
-<g transform="translate(30,320)">
-<rect width="1540" height="558" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H1526A14 14 0 0 1 1540 14V56H0Z" fill="#eef3fc"/>
-<rect width="1540" height="558" rx="14" fill="none" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#3b65c4"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">1</text>
-<text x="62" y="35" class="b dk" font-size="20">⭕ Consistent Hashing</text>
-<rect x="1290" y="16" width="230" height="24" rx="12" fill="#fff" stroke="#3b65c4"/><text x="1405" y="32.5" class="tag" fill="#3b65c4">RING · MINIMAL KEY MOVEMENT</text>
-<text x="20" y="82" class="dk" font-size="14">Instead of <tspan class="m b">hash(key) % N</tspan> (which reshuffles almost everything when a node is added or removed), put both nodes and keys on a circular hash ring.</text>
-
-<!-- panel a: modulo problem -->
-<g transform="translate(20,96)"><rect width="486" height="300" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="243" y="24" class="c b dk" font-size="12.5">❌ Naive: <tspan class="m">hash(key) % N</tspan></text>
-<text x="29" y="46" class="b dk" font-size="11.5">3 nodes · owner = hash % 3</text>
-<text x="29" y="140" class="b dk" font-size="11.5">add Node D · owner = hash % 4</text><text x="457" y="140" class="e b rd" font-size="11.5">red = moved</text>
-<text x="45" y="66" class="c m g" font-size="10.5">k0</text><rect x="29" y="75" width="32" height="34" rx="5" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="45" y="97" class="c b bl" font-size="14">A</text>
-<rect x="29" y="150" width="32" height="34" rx="5" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="45" y="172" class="c b bl" font-size="14">A</text>
-<text x="81" y="66" class="c m g" font-size="10.5">k1</text><rect x="65" y="75" width="32" height="34" rx="5" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="81" y="97" class="c b gr" font-size="14">B</text>
-<rect x="65" y="150" width="32" height="34" rx="5" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="81" y="172" class="c b gr" font-size="14">B</text>
-<text x="117" y="66" class="c m g" font-size="10.5">k2</text><rect x="101" y="75" width="32" height="34" rx="5" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="117" y="97" class="c b or" font-size="14">C</text>
-<rect x="101" y="150" width="32" height="34" rx="5" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="117" y="172" class="c b or" font-size="14">C</text>
-<text x="153" y="66" class="c m g" font-size="10.5">k3</text><rect x="137" y="75" width="32" height="34" rx="5" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="153" y="97" class="c b bl" font-size="14">A</text>
-<rect x="137" y="150" width="32" height="34" rx="5" fill="#f4f0fb" stroke="#c0504d" stroke-width="2.6"/><text x="153" y="172" class="c b pu" font-size="14">D</text>
-<text x="189" y="66" class="c m g" font-size="10.5">k4</text><rect x="173" y="75" width="32" height="34" rx="5" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="189" y="97" class="c b gr" font-size="14">B</text>
-<rect x="173" y="150" width="32" height="34" rx="5" fill="#eef3fc" stroke="#c0504d" stroke-width="2.6"/><text x="189" y="172" class="c b bl" font-size="14">A</text>
-<text x="225" y="66" class="c m g" font-size="10.5">k5</text><rect x="209" y="75" width="32" height="34" rx="5" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="225" y="97" class="c b or" font-size="14">C</text>
-<rect x="209" y="150" width="32" height="34" rx="5" fill="#eef7f1" stroke="#c0504d" stroke-width="2.6"/><text x="225" y="172" class="c b gr" font-size="14">B</text>
-<text x="261" y="66" class="c m g" font-size="10.5">k6</text><rect x="245" y="75" width="32" height="34" rx="5" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="261" y="97" class="c b bl" font-size="14">A</text>
-<rect x="245" y="150" width="32" height="34" rx="5" fill="#fdf4e8" stroke="#c0504d" stroke-width="2.6"/><text x="261" y="172" class="c b or" font-size="14">C</text>
-<text x="297" y="66" class="c m g" font-size="10.5">k7</text><rect x="281" y="75" width="32" height="34" rx="5" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="297" y="97" class="c b gr" font-size="14">B</text>
-<rect x="281" y="150" width="32" height="34" rx="5" fill="#f4f0fb" stroke="#c0504d" stroke-width="2.6"/><text x="297" y="172" class="c b pu" font-size="14">D</text>
-<text x="333" y="66" class="c m g" font-size="10.5">k8</text><rect x="317" y="75" width="32" height="34" rx="5" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="333" y="97" class="c b or" font-size="14">C</text>
-<rect x="317" y="150" width="32" height="34" rx="5" fill="#eef3fc" stroke="#c0504d" stroke-width="2.6"/><text x="333" y="172" class="c b bl" font-size="14">A</text>
-<text x="369" y="66" class="c m g" font-size="10.5">k9</text><rect x="353" y="75" width="32" height="34" rx="5" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="369" y="97" class="c b bl" font-size="14">A</text>
-<rect x="353" y="150" width="32" height="34" rx="5" fill="#eef7f1" stroke="#c0504d" stroke-width="2.6"/><text x="369" y="172" class="c b gr" font-size="14">B</text>
-<text x="405" y="66" class="c m g" font-size="10.5">k10</text><rect x="389" y="75" width="32" height="34" rx="5" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="405" y="97" class="c b gr" font-size="14">B</text>
-<rect x="389" y="150" width="32" height="34" rx="5" fill="#fdf4e8" stroke="#c0504d" stroke-width="2.6"/><text x="405" y="172" class="c b or" font-size="14">C</text>
-<text x="441" y="66" class="c m g" font-size="10.5">k11</text><rect x="425" y="75" width="32" height="34" rx="5" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="441" y="97" class="c b or" font-size="14">C</text>
-<rect x="425" y="150" width="32" height="34" rx="5" fill="#f4f0fb" stroke="#c0504d" stroke-width="2.6"/><text x="441" y="172" class="c b pu" font-size="14">D</text>
-<text x="243" y="212" class="c b rd" font-size="13.5">🔀 9 of 12 keys move (75%)</text>
-<text x="243" y="234" class="c dk" font-size="12">≈ N/(N+1) of all keys remap → mass cache misses 🌊</text>
-<text x="243" y="260" class="c b gr" font-size="12.5">⭕ consistent hashing: only ≈ 1/(N+1) ≈ 25% move</text>
-<text x="243" y="285" class="c g" font-size="11">✳️ key hashes shown as 0–11 for illustration</text>
+<!-- mod N -->
+<g transform="translate(50,170)">
+<rect width="490" height="330" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">➗ 1. hash mod N</text><text x="474" y="26" class="e g" font-size="12">grow 4 → 5 nodes</text>
+<rect x="10" y="42" width="470" height="278" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<g class="c b s1" font-size="12"><text x="60" y="66">key</text><text x="150" y="66">hash</text><text x="245" y="66">% 4</text><text x="340" y="66">% 5</text><text x="430" y="66">moved?</text></g>
+<line x1="24" y1="74" x2="466" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="c m" font-size="12">
+<text x="60" y="92" class="dk">k1</text><text x="150" y="92" class="g">3</text><text x="245" y="92" class="dk">n3</text><text x="340" y="92" class="dk">n3</text><text x="430" y="92" class="b gr">✓ stays</text>
+<text x="60" y="116" class="dk">k2</text><text x="150" y="116" class="g">8</text><text x="245" y="116" class="dk">n0</text><text x="340" y="116" class="dk">n3</text><text x="430" y="116" class="b rd">↻ moves</text>
+<text x="60" y="140" class="dk">k3</text><text x="150" y="140" class="g">13</text><text x="245" y="140" class="dk">n1</text><text x="340" y="140" class="dk">n3</text><text x="430" y="140" class="b rd">↻ moves</text>
+<text x="60" y="164" class="dk">k4</text><text x="150" y="164" class="g">17</text><text x="245" y="164" class="dk">n1</text><text x="340" y="164" class="dk">n2</text><text x="430" y="164" class="b rd">↻ moves</text>
+<text x="60" y="188" class="dk">k5</text><text x="150" y="188" class="g">22</text><text x="245" y="188" class="dk">n2</text><text x="340" y="188" class="dk">n2</text><text x="430" y="188" class="b gr">✓ stays</text>
+<text x="60" y="212" class="dk">k6</text><text x="150" y="212" class="g">26</text><text x="245" y="212" class="dk">n2</text><text x="340" y="212" class="dk">n1</text><text x="430" y="212" class="b rd">↻ moves</text>
+<text x="60" y="236" class="dk">k7</text><text x="150" y="236" class="g">31</text><text x="245" y="236" class="dk">n3</text><text x="340" y="236" class="dk">n1</text><text x="430" y="236" class="b rd">↻ moves</text>
+<text x="60" y="260" class="dk">k8</text><text x="150" y="260" class="g">35</text><text x="245" y="260" class="dk">n3</text><text x="340" y="260" class="dk">n0</text><text x="430" y="260" class="b rd">↻ moves</text></g>
+<text x="245" y="286" class="c g" font-size="12">node = hash(key) mod N</text>
+<text x="245" y="308" class="c b rd" font-size="13">❌ 6 of 8 keys move → mass misses</text>
 </g>
 
-<!-- panel b: the ring -->
-<g transform="translate(527,96)"><rect width="486" height="300" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="243" y="24" class="c b dk" font-size="12.5">⭕ The ring: walk clockwise to the owner</text>
-<circle cx="175" cy="162" r="95" fill="none" stroke="#cbd5e1" stroke-width="6"/>
-<path d="M85.7 194.5A95 95 0 0 1 113.9 89.2" fill="none" stroke="#b8741f" stroke-width="10" stroke-opacity=".4" stroke-linecap="round"/>
-<path d="M254.2 82.8A112 112 0 0 1 283.2 133" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a-sl)"/>
-<text x="175" y="156" class="c b dk" font-size="12">↻ clockwise</text>
-<text x="175" y="174" class="c m g" font-size="10.5">0 … 2³²−1</text>
-<!-- keys -->
-<circle cx="83.2" cy="137.4" r="5.5" fill="#b8741f"/><text x="95" y="141" class="m b or" font-size="10.5">k1</text>
-<circle cx="92.7" cy="114.5" r="5.5" fill="#b8741f"/><text x="104" y="118" class="m b or" font-size="10.5">k2</text>
-<circle cx="158.5" cy="68.4" r="5.5" fill="#475569"/><text x="158.5" y="56" class="c m b sl" font-size="10.5">k3</text>
-<circle cx="269.6" cy="170.3" r="5.5" fill="#475569"/><text x="279" y="174" class="m b sl" font-size="10.5">k4</text>
-<circle cx="142.5" cy="251.3" r="5.5" fill="#475569"/><text x="142.5" y="274" class="c m b sl" font-size="10.5">k5</text>
-<!-- nodes -->
-<circle cx="222.5" cy="79.7" r="13" fill="#3b65c4" stroke="#fff" stroke-width="2"/><text x="222.5" y="84.5" class="c b" fill="#fff" font-size="13">A</text><text x="240" y="70" class="b bl" font-size="11.5">Node A</text>
-<circle cx="222.5" cy="244.3" r="13" fill="#2f855a" stroke="#fff" stroke-width="2"/><text x="222.5" y="249" class="c b" fill="#fff" font-size="13">B</text><text x="240" y="264" class="b gr" font-size="11.5">Node B</text>
-<circle cx="85.7" cy="194.5" r="13" fill="#b8741f" stroke="#fff" stroke-width="2"/><text x="85.7" y="199.3" class="c b" fill="#fff" font-size="13">C</text><text x="66" y="218" class="e b or" font-size="11.5">Node C</text>
-<circle cx="113.9" cy="89.2" r="13" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="2" stroke-dasharray="4 2"/><text x="113.9" y="94" class="c b pu" font-size="13">D</text><text x="98" y="76" class="e b pu" font-size="11.5">➕ Node D</text>
-<!-- legend -->
-<text x="310" y="68" class="b dk" font-size="12">① hash nodes + keys</text><text x="326" y="85" class="dk" font-size="12">onto the same ring</text>
-<text x="310" y="110" class="b dk" font-size="12">② key → first node</text><text x="326" y="127" class="dk" font-size="12">clockwise from it</text>
-<text x="310" y="152" class="b or" font-size="12">③ D joins → only the</text><text x="326" y="169" class="or" font-size="12">C → D arc moves (A → D)</text>
-<text x="310" y="200" class="b rd" font-size="12">🔀 2 of 5 keys move</text>
-<text x="310" y="222" class="b gr" font-size="12">✅ keys on B and C arcs</text><text x="326" y="239" class="gr" font-size="12">never touched</text>
-<text x="310" y="270" class="g" font-size="11">✳️ positions illustrative</text>
+<!-- ring -->
+<g transform="translate(555,170)">
+<rect width="490" height="330" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">💍 2. Consistent-hash ring</text><text x="474" y="26" class="e g" font-size="12">0 … 2³² wraps around</text>
+<rect x="10" y="42" width="470" height="278" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<circle cx="245" cy="170" r="90" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<path d="M300 74.7A110 110 0 0 1 348.4 132.4" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="356" y="92" class="b g" font-size="11.5">clockwise</text>
+<g stroke-width="2" fill="#fff"><circle cx="245" cy="80" r="16" stroke="#5b8a7a"/><circle cx="322.9" cy="215" r="16" stroke="#76689a"/><circle cx="167.1" cy="215" r="16" stroke="#a0804e"/></g>
+<text x="245" y="85" class="c b s1" font-size="14">A</text><text x="322.9" y="220" class="c b s2" font-size="14">B</text><text x="167.1" y="220" class="c b s3" font-size="14">C</text>
+<circle cx="308.6" cy="106.4" r="5" fill="#76689a"/><text x="322" y="104" class="b m s2" font-size="11.5">k1 → B</text>
+<circle cx="333.6" cy="185.6" r="5" fill="#76689a"/><text x="346" y="182" class="b m s2" font-size="11.5">k4 → B</text>
+<circle cx="245" cy="260" r="5" fill="#a0804e"/><text x="245" y="280" class="c b m s3" font-size="11.5">k2 → C</text>
+<circle cx="160.4" cy="139.2" r="5" fill="#5b8a7a"/><text x="146" y="137" class="e b m s1" font-size="11.5">k3 → A</text>
+<text x="245" y="174" class="c g" font-size="11.5">nodes + keys</text><text x="245" y="190" class="c g" font-size="11.5">on one ring</text>
+<text x="245" y="308" class="c b ok" font-size="13">✅ key → first node clockwise</text>
 </g>
 
-<!-- panel c: vnodes -->
-<g transform="translate(1034,96)"><rect width="486" height="300" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="243" y="24" class="c b dk" font-size="12.5">🧬 Virtual nodes: many spots per server</text>
-<g fill="none" stroke-width="10" stroke-opacity=".45">
-<path d="M86.4 101.4A90 90 0 0 1 150 75" stroke="#3b65c4"/>
-<path d="M150 75A90 90 0 0 1 213.6 101.4" stroke="#1f8a8a"/>
-<path d="M213.6 101.4A90 90 0 0 1 240 165" stroke="#3b65c4"/>
-<path d="M240 165A90 90 0 0 1 213.6 228.6" stroke="#b5487a"/>
-<path d="M213.6 228.6A90 90 0 0 1 150 255" stroke="#3b65c4"/>
-<path d="M150 255A90 90 0 0 1 86.4 228.6" stroke="#1f8a8a"/>
-<path d="M86.4 228.6A90 90 0 0 1 60 165" stroke="#3b65c4"/>
-<path d="M60 165A90 90 0 0 1 86.4 101.4" stroke="#b5487a"/>
-</g>
-<g stroke="#fff" stroke-width="2">
-<circle cx="150" cy="75" r="11" fill="#3b65c4"/><circle cx="213.6" cy="101.4" r="11" fill="#1f8a8a"/><circle cx="240" cy="165" r="11" fill="#3b65c4"/><circle cx="213.6" cy="228.6" r="11" fill="#b5487a"/>
-<circle cx="150" cy="255" r="11" fill="#3b65c4"/><circle cx="86.4" cy="228.6" r="11" fill="#1f8a8a"/><circle cx="60" cy="165" r="11" fill="#3b65c4"/><circle cx="86.4" cy="101.4" r="11" fill="#b5487a"/>
-</g>
-<g class="c b" fill="#fff" font-size="10.5">
-<text x="150" y="79">S1</text><text x="213.6" y="105.4">S2</text><text x="240" y="169">S1</text><text x="213.6" y="232.6">S3</text>
-<text x="150" y="259">S1</text><text x="86.4" y="232.6">S2</text><text x="60" y="169">S1</text><text x="86.4" y="105.4">S3</text>
-</g>
-<text x="150" y="160" class="c b dk" font-size="12">8 vnodes</text><text x="150" y="177" class="c g" font-size="11">3 servers</text>
-<text x="275" y="62" class="b bl" font-size="12">🖥️ S1 · 64 GB → 4 vnodes</text>
-<text x="275" y="82" class="b tl" font-size="12">🖥️ S2 · 32 GB → 2 vnodes</text>
-<text x="275" y="102" class="b pk" font-size="12">🖥️ S3 · 32 GB → 2 vnodes</text>
-<text x="275" y="132" class="b dk" font-size="11.5">ring share ≈ RAM share</text>
-<rect x="275" y="140" width="95" height="22" rx="4" fill="#3b65c4"/><text x="322.5" y="155.5" class="c b" fill="#fff" font-size="11">50%</text>
-<rect x="371" y="140" width="47" height="22" rx="4" fill="#1f8a8a"/><text x="394.5" y="155.5" class="c b" fill="#fff" font-size="11">25%</text>
-<rect x="419" y="140" width="47" height="22" rx="4" fill="#b5487a"/><text x="442.5" y="155.5" class="c b" fill="#fff" font-size="11">25%</text>
-<text x="275" y="192" class="b gr" font-size="12">✅ evens out uneven arcs</text>
-<text x="275" y="214" class="b gr" font-size="12">✅ bigger server = bigger share</text>
-<text x="275" y="236" class="b gr" font-size="12">✅ a dead server’s keys spread</text><text x="291" y="253" class="gr" font-size="12">over many nodes, not one</text>
-<text x="275" y="280" class="g" font-size="11">✳️ real rings use many more vnodes</text>
+<!-- add node -->
+<g transform="translate(1060,170)">
+<rect width="490" height="330" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">➕ 3. Add node D</text><text x="474" y="26" class="e g" font-size="12">only one arc changes owner</text>
+<rect x="10" y="42" width="470" height="278" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<circle cx="245" cy="170" r="90" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<path d="M245 80A90 90 0 0 1 322.9 125" fill="none" stroke="#4f8a62" stroke-width="7" stroke-opacity=".35"/>
+<g stroke-width="2" fill="#fff"><circle cx="245" cy="80" r="16" stroke="#5b8a7a"/><circle cx="322.9" cy="215" r="16" stroke="#76689a"/><circle cx="167.1" cy="215" r="16" stroke="#a0804e"/></g>
+<circle cx="322.9" cy="125" r="16" fill="#eef5f0" stroke="#4f8a62" stroke-width="2"/>
+<text x="245" y="85" class="c b s1" font-size="14">A</text><text x="322.9" y="220" class="c b s2" font-size="14">B</text><text x="167.1" y="220" class="c b s3" font-size="14">C</text><text x="322.9" y="130" class="c b gr" font-size="14">D</text>
+<text x="346" y="118" class="b gr" font-size="12">🆕 joins</text>
+<circle cx="290" cy="92.1" r="5" fill="#4f8a62"/><text x="300" y="76" class="b m gr" font-size="11.5">k1: B → D</text>
+<circle cx="333.6" cy="185.6" r="5" fill="#76689a"/><text x="346" y="182" class="b m s2" font-size="11.5">k4 stays B</text>
+<circle cx="245" cy="260" r="5" fill="#a0804e"/><text x="245" y="280" class="c b m s3" font-size="11.5">k2 stays C</text>
+<circle cx="160.4" cy="139.2" r="5" fill="#5b8a7a"/><text x="146" y="137" class="e b m s1" font-size="11.5">k3 stays A</text>
+<text x="245" y="174" class="c g" font-size="11.5">only the A→D arc</text><text x="245" y="190" class="c g" font-size="11.5">moves (from B)</text>
+<text x="245" y="308" class="c b ok" font-size="13">✅ ~1/N of keys move, not 75%</text>
 </g>
 
-<text x="20" y="422" class="b dk" font-size="13">⚙️ How it works</text>
-<text x="152" y="422" class="t">Hash each node and key onto the ring → walk clockwise from the key to find its owner node → if a node joins or leaves, only the keys on that arc move.</text>
-<line x1="20" y1="431" x2="1520" y2="431" stroke="#e8edf3"/>
-<text x="20" y="449" class="b tl" font-size="13">🧬 Vnodes</text>
-<text x="152" y="449" class="t">Give each physical server multiple spots on the ring → keeps RAM and traffic balanced, especially when servers have different sizes.</text>
-<line x1="20" y1="458" x2="1520" y2="458" stroke="#e8edf3"/>
-<text x="20" y="476" class="b gr" font-size="13">✅ Pros</text>
-<text x="152" y="476" class="t">Much less key movement during scaling than modulo hashing; clean horizontal growth.</text>
-<line x1="20" y1="485" x2="1520" y2="485" stroke="#e8edf3"/>
-<text x="20" y="503" class="b rd" font-size="13">❌ Cons</text>
-<text x="152" y="503" class="t">Does not fix hot keys by itself: if traffic hits one key, its owner takes it all; neighbouring nodes can still feel pressure without replicas.</text>
-<line x1="20" y1="512" x2="1520" y2="512" stroke="#e8edf3"/>
-<text x="20" y="530" class="b or" font-size="13">⚠️ Watch-outs</text>
-<text x="152" y="530" class="t">When a node dies its clockwise neighbour takes the extra load (use replicas so misses do not spike), and every client needs the same ring config.</text>
+<!-- ============ SECTION 2 · violet ============ -->
+<rect x="30" y="560" width="1540" height="350" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="546" width="380" height="30" rx="6" fill="#76689a"/><text x="240" y="567" class="c w">🧬 VIRTUAL NODES &amp; FAILURE</text>
+
+<!-- vnodes -->
+<g transform="translate(50,590)">
+<rect width="735" height="300" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s2" font-size="14.5">🧬 4. Virtual nodes</text><text x="719" y="26" class="e g" font-size="12">many tokens per server</text>
+<rect x="10" y="42" width="715" height="248" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="180" y="64" class="c b dk" font-size="12">1 token / node</text><text x="550" y="64" class="c b dk" font-size="12">3 vnodes / node</text>
+<g fill="none" stroke-width="16" stroke-opacity=".55" transform="rotate(-90 180 150)"><circle cx="180" cy="150" r="70" stroke="#5b8a7a" stroke-dasharray="228.7 211.1"/><circle cx="180" cy="150" r="70" stroke="#76689a" stroke-dasharray="131.9 307.9" stroke-dashoffset="-228.7"/><circle cx="180" cy="150" r="70" stroke="#a0804e" stroke-dasharray="79.2 360.6" stroke-dashoffset="-360.6"/></g>
+<g fill="none" stroke-width="16" stroke-opacity=".55" transform="rotate(-90 550 150)"><circle cx="550" cy="150" r="70" stroke="#5b8a7a" stroke-dasharray="48.87 97.73"/><circle cx="550" cy="150" r="70" stroke="#76689a" stroke-dasharray="48.87 97.73" stroke-dashoffset="-48.87"/><circle cx="550" cy="150" r="70" stroke="#a0804e" stroke-dasharray="48.87 97.73" stroke-dashoffset="-97.73"/></g>
+<text x="180" y="155" class="c b rd" font-size="13">uneven</text><text x="550" y="155" class="c b gr" font-size="13">even</text>
+<line x1="290" y1="150" x2="440" y2="150" stroke="#76689a" stroke-width="1.4" stroke-opacity=".7" marker-end="url(#a-s2)"/>
+<text x="365" y="142" class="c b s2" font-size="12">+ vnodes</text>
+<text x="180" y="246" class="c b" font-size="12"><tspan class="s1">A 52%</tspan> · <tspan class="s2">B 30%</tspan> · <tspan class="s3">C 18%</tspan></text>
+<text x="550" y="246" class="c b" font-size="12"><tspan class="s1">A 34%</tspan> · <tspan class="s2">B 33%</tspan> · <tspan class="s3">C 33%</tspan></text>
+<text x="367" y="278" class="c b ok" font-size="13">✅ more tokens → even load · smoother rebalance</text>
 </g>
 
-<!-- ============ 2 · HASH SLOTS ============ -->
-<g transform="translate(30,918)">
-<rect width="755" height="472" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#e9f6f6"/>
-<rect width="755" height="472" rx="14" fill="none" stroke="#1f8a8a" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#1f8a8a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">2</text>
-<text x="62" y="35" class="b dk" font-size="20">🎰 Hash slots (fixed buckets)</text>
-<rect x="499" y="16" width="236" height="24" rx="12" fill="#fff" stroke="#1f8a8a"/><text x="617" y="32.5" class="tag" fill="#1f8a8a">16,384 SLOTS · REDIS CLUSTER</text>
-<text x="20" y="82" class="dk" font-size="14">Pre-split the keyspace into a fixed number of slots, then assign slot ranges to nodes.</text>
-<g transform="translate(20,96)"><rect width="715" height="230" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="357" y="24" class="c b dk m" font-size="12.5">slot = CRC16(key) mod 16384 → owner from the slot map</text>
-<text x="337" y="46" class="c b tl" font-size="11"><tspan class="m">user:42</tspan> → slot 9201 ✳️ → Node B</text>
-<path d="M332 50L342 50L337 58Z" fill="#1f8a8a"/>
-<text x="20" y="79" class="b dk" font-size="11.5">3 nodes</text>
-<rect x="90" y="60" width="200" height="28" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="190" y="78.5" class="c b bl m" font-size="11">A · 0–5460</text>
-<rect x="290" y="60" width="200" height="28" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="390" y="78.5" class="c b gr m" font-size="11">B · 5461–10922</text>
-<rect x="490" y="60" width="200" height="28" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="590" y="78.5" class="c b or m" font-size="11">C · 10923–16383</text>
-<g stroke="#7c5cbf" stroke-width="1.8" stroke-dasharray="5 3">
-<line x1="115" y1="90" x2="115" y2="131" marker-end="url(#a-pu)"/><line x1="315" y1="90" x2="315" y2="131" marker-end="url(#a-pu)"/><line x1="515" y1="90" x2="515" y2="131" marker-end="url(#a-pu)"/>
-</g>
-<text x="128" y="115" class="b pu" font-size="11">move</text><text x="328" y="115" class="b pu" font-size="11">move</text><text x="528" y="115" class="b pu" font-size="11">move</text>
-<text x="20" y="154" class="b dk" font-size="11.5">4 nodes</text>
-<rect x="90" y="135" width="50" height="28" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"/><text x="115" y="153.5" class="c b pu" font-size="11">D</text>
-<rect x="140" y="135" width="150" height="28" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="215" y="153.5" class="c b bl m" font-size="11">A · 1365–5460</text>
-<rect x="290" y="135" width="50" height="28" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"/><text x="315" y="153.5" class="c b pu" font-size="11">D</text>
-<rect x="340" y="135" width="150" height="28" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="415" y="153.5" class="c b gr m" font-size="11">B · 6827–10922</text>
-<rect x="490" y="135" width="50" height="28" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"/><text x="515" y="153.5" class="c b pu" font-size="11">D</text>
-<rect x="540" y="135" width="150" height="28" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="615" y="153.5" class="c b or m" font-size="11">C · 12288–16383</text>
-<text x="357" y="190" class="c b pu" font-size="12">➕ Node D joins → takes ~1365 slots from each node; keys in other slots stay put</text>
-<text x="357" y="212" class="c b tl" font-size="11.5">🧭 clients cache the slot → node map and follow MOVED / ASK redirects during migration</text>
-</g>
-<text x="20" y="352" class="b dk" font-size="13">⚙️ How it works</text>
-<text x="152" y="352" class="t">key → slot (hash mod slot count) → node that owns that slot range.</text>
-<line x1="20" y1="361" x2="735" y2="361" stroke="#e8edf3"/>
-<text x="20" y="379" class="b gr" font-size="13">✅ Pros</text>
-<text x="152" y="379" class="t">Resharding just moves known slot chunks instead of recalculating a ring.</text>
-<line x1="20" y1="388" x2="735" y2="388" stroke="#e8edf3"/>
-<text x="20" y="406" class="b rd" font-size="13">❌ Cons</text>
-<text x="152" y="406" class="t">Fixed slot count caps granularity; a hot slot or key still lands on one node.</text>
-<line x1="20" y1="415" x2="735" y2="415" stroke="#e8edf3"/>
-<text x="20" y="433" class="b or" font-size="13">⚠️ Watch-outs</text>
-<text x="152" y="433" class="t">Multi-key ops need all keys in one slot (hash tags like <tspan class="m">{user:42}</tspan>), and</text>
-<text x="152" y="450" class="t">clients must handle redirects while slots migrate.</text>
+<!-- crash -->
+<g transform="translate(815,590)">
+<rect width="735" height="300" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s2" font-size="14.5">💥 5. Node B crashes</text><text x="719" y="26" class="e g" font-size="12">its arc falls to the next node</text>
+<rect x="10" y="42" width="715" height="248" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<circle cx="200" cy="150" r="70" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<g stroke-width="2" fill="#fff"><circle cx="200" cy="80" r="16" stroke="#5b8a7a"/><circle cx="139.4" cy="185" r="16" stroke="#a0804e"/></g>
+<circle cx="260.6" cy="185" r="16" fill="#f8eeee" stroke="#b65a5a" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="200" y="85" class="c b s1" font-size="14">A</text><text x="139.4" y="190" class="c b s3" font-size="14">C</text><text x="260.6" y="190" class="c b rd" font-size="14">✕</text>
+<text x="284" y="178" class="b rd" font-size="12">B down</text>
+<path d="M252 202Q200 244 148 202" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-dasharray="5 4" stroke-opacity=".7" marker-end="url(#a-rd)"/>
+<text x="200" y="256" class="c b rd" font-size="12">B's keys → C</text>
+<line x1="350" y1="54" x2="350" y2="240" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="374" y="72" class="b g" font-size="12">load after B dies · 1 token / node</text>
+<text x="374" y="100" class="b s1" font-size="12">A</text><rect x="400" y="88" width="100" height="16" rx="3" fill="#5b8a7a" fill-opacity=".45"/><text x="510" y="100" class="b dk" font-size="12">33%</text>
+<text x="374" y="128" class="b s3" font-size="12">C</text><rect x="400" y="116" width="200" height="16" rx="3" fill="#b65a5a" fill-opacity=".45"/><text x="610" y="128" class="b rd" font-size="12">67% · 2× ⚠️</text>
+<rect x="374" y="152" width="336" height="76" rx="8" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="390" y="174" class="b s2" font-size="12">🛠️ fix</text>
+<text x="390" y="194" class="dk" font-size="12">🧬 vnodes: B's share splits across all</text>
+<text x="390" y="214" class="dk" font-size="12">🪞 replica on next node: no cold miss</text>
+<text x="367" y="278" class="c b ok" font-size="13">✅ survivors share the load · replicas serve at once</text>
 </g>
 
-<!-- ============ 3 · RANGE / DIRECTORY ============ -->
-<g transform="translate(815,918)">
-<rect width="755" height="472" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#f4f0fb"/>
-<rect width="755" height="472" rx="14" fill="none" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#7c5cbf"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">3</text>
-<text x="62" y="35" class="b dk" font-size="20">🗂️ Range / directory partitioning</text>
-<rect x="499" y="16" width="236" height="24" rx="12" fill="#fff" stroke="#7c5cbf"/><text x="617" y="32.5" class="tag" fill="#7c5cbf">PREFIX · RANGE · LOOKUP TABLE</text>
-<text x="20" y="82" class="dk" font-size="14">Route keys by prefix/range, or look up each key’s (or tenant’s) node in a directory.</text>
-<g transform="translate(20,96)"><rect width="715" height="230" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<line x1="357" y1="14" x2="357" y2="216" stroke="#e2e8f0" stroke-width="1.5"/>
-<text x="178" y="24" class="c b dk" font-size="12.5">📏 Range by prefix</text>
-<rect x="20" y="44" width="140" height="34" rx="17" fill="#fff" stroke="#3b65c4" stroke-width="1.5"/><text x="90" y="65.5" class="c m b bl" font-size="12">a … h</text>
-<line x1="163" y1="61" x2="215" y2="61" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/>
-<rect x="220" y="44" width="115" height="34" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="277.5" y="65.5" class="c b dk" font-size="12">🖥️ Node 1</text>
-<rect x="20" y="96" width="140" height="34" rx="17" fill="#fff" stroke="#2f855a" stroke-width="1.5"/><text x="90" y="117.5" class="c m b gr" font-size="12">i … p</text>
-<line x1="163" y1="113" x2="215" y2="113" stroke="#2f855a" stroke-width="2" marker-end="url(#a-gr)"/>
-<rect x="220" y="96" width="115" height="34" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/><text x="277.5" y="117.5" class="c b dk" font-size="12">🖥️ Node 2</text>
-<rect x="20" y="148" width="140" height="34" rx="17" fill="#fff" stroke="#b8741f" stroke-width="1.5"/><text x="90" y="169.5" class="c m b or" font-size="12">q … z</text>
-<line x1="163" y1="165" x2="215" y2="165" stroke="#b8741f" stroke-width="2" marker-end="url(#a-or)"/>
-<rect x="220" y="148" width="115" height="34" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="277.5" y="169.5" class="c b dk" font-size="12">🖥️ Node 3</text>
-<text x="178" y="210" class="c b gr" font-size="11.5">🔎 scan keys a … c → hits one node</text>
-<text x="536" y="24" class="c b dk" font-size="12.5">📖 Directory lookup</text>
-<rect x="380" y="48" width="90" height="42" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.8"/><text x="425" y="74" class="c b dk" font-size="13">⚙️ App</text>
-<rect x="510" y="38" width="185" height="92" rx="8" fill="#fff" stroke="#7c5cbf" stroke-width="1.8"/>
-<text x="602" y="56" class="c b pu" font-size="12">📖 lookup table</text>
-<line x1="520" y1="63" x2="685" y2="63" stroke="#e2e8f0"/>
-<text x="522" y="80" class="m dk" font-size="11">acme   → N4 ⭐ VIP</text>
-<text x="522" y="98" class="m dk" font-size="11">globex → N2</text>
-<text x="522" y="116" class="m dk" font-size="11">others → hash</text>
-<line x1="472" y1="60" x2="507" y2="60" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/><text x="489" y="53" class="c b bl" font-size="10.5">①</text>
-<line x1="507" y1="80" x2="472" y2="80" stroke="#475569" stroke-width="2" marker-end="url(#a-sl)"/><text x="489" y="97" class="c b sl" font-size="10.5">② N4</text>
-<line x1="425" y1="92" x2="425" y2="145" stroke="#2f855a" stroke-width="2" marker-end="url(#a-gr)"/><text x="433" y="122" class="b gr" font-size="10.5">③ read/write</text>
-<rect x="372" y="148" width="130" height="36" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.8"/><text x="437" y="171" class="c b pu" font-size="12">⭐ Node N4 (VIP)</text>
-<text x="518" y="162" class="b or" font-size="11.5">📌 pin VIP / noisy tenants</text>
-<text x="518" y="181" class="b rd" font-size="11.5">🐢 extra hop (cache the map)</text>
-<text x="536" y="210" class="c g" font-size="11">directory must be HA and kept in sync</text>
-</g>
-<text x="20" y="352" class="b dk" font-size="13">⚙️ How it works</text>
-<text x="152" y="352" class="t">Map a key prefix/range to a node, or ask a lookup table which node owns it.</text>
-<line x1="20" y1="361" x2="735" y2="361" stroke="#e8edf3"/>
-<text x="20" y="379" class="b gr" font-size="13">✅ Pros</text>
-<text x="152" y="379" class="t">Range queries stay on few nodes; VIP tenants can be pinned to their own nodes.</text>
-<line x1="20" y1="388" x2="735" y2="388" stroke="#e8edf3"/>
-<text x="20" y="406" class="b rd" font-size="13">❌ Cons</text>
-<text x="152" y="406" class="t">Extra metadata to manage, or an extra hop to the directory.</text>
-<line x1="20" y1="415" x2="735" y2="415" stroke="#e8edf3"/>
-<text x="20" y="433" class="b or" font-size="13">⚠️ Watch-outs</text>
-<text x="152" y="433" class="t">Sequential keys (timestamps, IDs) pile onto one hot range; the directory must be</text>
-<text x="152" y="450" class="t">highly available and cached by clients.</text>
+<!-- ============ SECTION 3 · ochre ============ -->
+<rect x="30" y="950" width="1540" height="350" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="936" width="400" height="30" rx="6" fill="#a0804e"/><text x="250" y="957" class="c w">🗂️ OTHER PLACEMENT SCHEMES</text>
+
+<!-- hash slots -->
+<g transform="translate(50,980)">
+<rect width="490" height="300" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s3" font-size="14.5">🎰 6. Hash slots</text><text x="474" y="26" class="e g" font-size="12">Redis Cluster</text>
+<rect x="10" y="42" width="470" height="248" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="245" y="66" class="c b m dk" font-size="12">slot = CRC16(key) mod 16384</text>
+<rect x="24" y="80" width="147" height="26" fill="#5b8a7a" fill-opacity=".3"/><rect x="171" y="80" width="147" height="26" fill="#76689a" fill-opacity=".3"/><rect x="318" y="80" width="148" height="26" fill="#a0804e" fill-opacity=".3"/>
+<rect x="141" y="80" width="30" height="26" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="80" y="98" class="c b s1" font-size="12">A</text><text x="244" y="98" class="c b s2" font-size="12">B</text><text x="392" y="98" class="c b s3" font-size="12">C</text>
+<g class="c g m" font-size="10.5"><text x="97" y="122">0–5460</text><text x="244" y="122">5461–10922</text><text x="392" y="122">10923–16383</text></g>
+<line x1="156" y1="108" x2="156" y2="142" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".7" marker-end="url(#a-gr)"/>
+<rect x="96" y="146" width="120" height="30" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".6"/>
+<text x="156" y="166" class="c b gr" font-size="12">🆕 node D</text>
+<text x="232" y="158" class="b m s3" font-size="11.5">MIGRATE 5000–5460</text><text x="232" y="174" class="g" font-size="11.5">A → D, slot by slot</text>
+<text x="24" y="204" class="b dk" font-size="12">🏷️ hash tags pin related keys:</text>
+<text x="24" y="224" class="m s3" font-size="11.5">{user:42}:cart · {user:42}:orders → 1 slot</text>
+<text x="245" y="252" class="c g" font-size="12">client caches the slot map · MOVED redirects</text>
+<text x="245" y="278" class="c b ok" font-size="13">✅ resharding = moving slot ranges</text>
 </g>
 
-<!-- ============ TRADE-OFF TABLE + QUICK PICK (side by side) ============ -->
-<rect x="30" y="1440" width="1150" height="260" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
-<rect x="50" y="1426" width="290" height="30" rx="6" fill="#475569"/><text x="195" y="1447" class="c w">⚖️ PARTITIONING TRADE-OFFS</text>
-<rect x="50" y="1470" width="1110" height="40" rx="8" fill="#475569"/>
-<text x="64" y="1495.5" class="w" font-size="13">Scheme</text>
-<text x="222" y="1495.5" class="w" font-size="13">Keys moved when scaling</text>
-<text x="446" y="1495.5" class="w" font-size="13">Load balance</text>
-<text x="646" y="1495.5" class="w" font-size="13">Routing metadata</text>
-<text x="852" y="1495.5" class="w" font-size="13">Range queries</text>
-<text x="962" y="1495.5" class="w" font-size="13">Best for</text>
-<rect x="50" y="1510" width="1110" height="42" fill="#fff" stroke="#e2e8f0"/><rect x="58" y="1518" width="150" height="26" rx="13" fill="#fdf0f0" stroke="#c0504d" stroke-width="1.4"/><text x="133" y="1535.5" class="c b m" fill="#c0504d" font-size="12.5">hash(key) % N</text>
-<text x="222" y="1536" class="t" style="font-size:12px">Almost all keys (≈ N/(N+1))</text><text x="446" y="1536" class="t" style="font-size:12px">Even, if keys hash uniformly</text><text x="646" y="1536" class="t" style="font-size:12px">None (just N)</text><text x="852" y="1536" class="t" style="font-size:12px">❌ No</text><text x="962" y="1536" class="t" style="font-size:12px">Fixed-size clusters</text>
-<rect x="50" y="1552" width="1110" height="42" fill="#f8fafc" stroke="#e2e8f0"/><rect x="58" y="1560" width="150" height="26" rx="13" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.4"/><text x="133" y="1577.5" class="c b" fill="#3b65c4" font-size="12.5">Consistent hashing</text>
-<text x="222" y="1578" class="t" style="font-size:12px">Only keys on the affected arc</text><text x="446" y="1578" class="t" style="font-size:12px">Good with vnodes</text><text x="646" y="1578" class="t" style="font-size:12px">Same ring config on every client</text><text x="852" y="1578" class="t" style="font-size:12px">❌ No</text><text x="962" y="1578" class="t" style="font-size:12px">Elastic clusters</text>
-<rect x="50" y="1594" width="1110" height="42" fill="#fff" stroke="#e2e8f0"/><rect x="58" y="1602" width="150" height="26" rx="13" fill="#e9f6f6" stroke="#1f8a8a" stroke-width="1.4"/><text x="133" y="1619.5" class="c b" fill="#1f8a8a" font-size="12.5">Hash slots</text>
-<text x="222" y="1620" class="t" style="font-size:12px">Only the reassigned slot chunks</text><text x="446" y="1620" class="t" style="font-size:12px">Good; rebalance by moving slots</text><text x="646" y="1620" class="t" style="font-size:12px">Slot → node map</text><text x="852" y="1620" class="t" style="font-size:12px">❌ No</text><text x="962" y="1620" class="t" style="font-size:12px">Planned, controlled resharding</text>
-<rect x="50" y="1636" width="1110" height="42" fill="#f8fafc" stroke="#e2e8f0"/><rect x="58" y="1644" width="150" height="26" rx="13" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.4"/><text x="133" y="1661.5" class="c b" fill="#7c5cbf" font-size="12.5">Range / directory</text>
-<text x="222" y="1662" class="t" style="font-size:12px">Split/move a range or edit an entry</text><text x="446" y="1662" class="t" style="font-size:12px">Hot-range risk; manual pinning</text><text x="646" y="1662" class="t" style="font-size:12px">Range map or lookup service</text><text x="852" y="1662" class="t" style="font-size:12px">✅ Yes</text><text x="962" y="1662" class="t" style="font-size:12px">Range scans, VIP tenants</text>
+<!-- range / directory -->
+<g transform="translate(555,980)">
+<rect width="490" height="300" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s3" font-size="14.5">📇 7. Range / directory</text><text x="474" y="26" class="e g" font-size="12">lookup table decides</text>
+<rect x="10" y="42" width="470" height="248" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="24" y="96" width="100" height="44" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="74" y="115" class="c b dk" font-size="12">📖 client</text><text x="74" y="131" class="c m g" font-size="11">GET mango</text>
+<rect x="150" y="56" width="180" height="128" rx="8" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".55"/>
+<text x="240" y="76" class="c b s3" font-size="12">🗂️ directory</text>
+<g class="m" font-size="11.5"><text x="166" y="100" class="g">a–f → node 1</text><text x="166" y="148" class="g">n–s → node 3</text><text x="166" y="172" class="g">t–z → node 4</text></g>
+<rect x="158" y="108" width="164" height="22" rx="4" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.1" stroke-opacity=".6"/>
+<text x="166" y="124" class="b m s3" font-size="11.5">g–m → node 2</text>
+<rect x="356" y="96" width="110" height="44" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".6"/>
+<text x="411" y="115" class="c b gr" font-size="12">⚡ node 2</text><text x="411" y="131" class="c g" font-size="11">owns g–m</text>
+<g stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"><line x1="126" y1="118" x2="146" y2="118"/><line x1="332" y1="118" x2="352" y2="118"/></g>
+<text x="245" y="214" class="c b rd" font-size="12">⚠️ sequential keys pile onto one range</text>
+<text x="245" y="236" class="c g" font-size="12">✂️ split hot ranges · directory must be HA</text>
+<text x="245" y="278" class="c b ok" font-size="13">✅ move any range anywhere · range scans</text>
+</g>
 
-<rect x="1200" y="1440" width="370" height="260" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
-<rect x="1220" y="1426" width="147" height="30" rx="6" fill="#475569"/><text x="1293" y="1447" class="c w">🧭 QUICK PICK</text>
-<rect x="1220" y="1468" width="330" height="50" rx="10" fill="#eef3fc"/><rect x="1220" y="1468" width="6" height="50" rx="3" fill="#3b65c4"/>
-<text x="1238" y="1488" class="dk" font-size="13.5">🔁 Nodes come and go often</text><text x="1238" y="1508" class="b" fill="#3b65c4" font-size="14">→ Consistent hashing + vnodes</text>
-<rect x="1220" y="1526" width="330" height="50" rx="10" fill="#e9f6f6"/><rect x="1220" y="1526" width="6" height="50" rx="3" fill="#1f8a8a"/>
-<text x="1238" y="1546" class="dk" font-size="13.5">🎰 Planned resharding, Redis Cluster</text><text x="1238" y="1566" class="b" fill="#1f8a8a" font-size="14">→ Hash slots</text>
-<rect x="1220" y="1584" width="330" height="50" rx="10" fill="#f4f0fb"/><rect x="1220" y="1584" width="6" height="50" rx="3" fill="#7c5cbf"/>
-<text x="1238" y="1604" class="dk" font-size="13.5">🔎 Range scans or VIP tenants</text><text x="1238" y="1624" class="b" fill="#7c5cbf" font-size="14">→ Range / directory</text>
-<rect x="1220" y="1642" width="330" height="50" rx="10" fill="#fdf0f0"/><rect x="1220" y="1642" width="6" height="50" rx="3" fill="#c0504d"/>
-<text x="1238" y="1662" class="dk" font-size="13.5">🚫 Cluster size ever changes</text><text x="1238" y="1682" class="b" fill="#c0504d" font-size="14">→ Avoid hash(key) % N</text>
-
-<text x="50" y="1738" class="g" font-size="13">✳️ Key hashes, ring positions, slot numbers and vnode counts are illustrative.</text>
-<text x="800" y="1782" class="c g" font-size="17" font-style="italic">“Scale by moving the fewest keys, and pick the routing map you can afford to keep in sync.”</text>
+<!-- replicas -->
+<g transform="translate(1060,980)">
+<rect width="490" height="300" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s3" font-size="14.5">🪞 8. Replica placement</text><text x="474" y="26" class="e g" font-size="12">copy lives in another AZ</text>
+<rect x="10" y="42" width="470" height="248" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<g fill="#fff" stroke="#64748b" stroke-width="1.2" stroke-opacity=".45"><rect x="24" y="58" width="138" height="132" rx="8"/><rect x="176" y="58" width="138" height="132" rx="8"/><rect x="328" y="58" width="138" height="132" rx="8"/></g>
+<g class="c b g" font-size="12"><text x="93" y="76">☁️ AZ a</text><text x="245" y="76">☁️ AZ b</text><text x="397" y="76">☁️ AZ c</text></g>
+<g fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".6"><rect x="38" y="86" width="110" height="24" rx="5"/><rect x="190" y="86" width="110" height="24" rx="5"/><rect x="342" y="86" width="110" height="24" rx="5"/></g>
+<g fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-dasharray="4 3" stroke-opacity=".6"><rect x="38" y="136" width="110" height="24" rx="5"/><rect x="190" y="136" width="110" height="24" rx="5"/><rect x="342" y="136" width="110" height="24" rx="5"/></g>
+<g class="c b" font-size="11.5"><text x="93" y="102" class="s3">P1 primary</text><text x="245" y="102" class="s3">P2 primary</text><text x="397" y="102" class="s3">P3 primary</text><text x="93" y="152" class="g">R3 replica</text><text x="245" y="152" class="g">R1 replica</text><text x="397" y="152" class="g">R2 replica</text></g>
+<g stroke="#a0804e" stroke-width="1.3" stroke-opacity=".7" marker-end="url(#a-s3)" fill="none"><line x1="148" y1="104" x2="200" y2="133"/><line x1="300" y1="104" x2="352" y2="133"/><path d="M452 98H472V204H93V164"/></g>
+<text x="245" y="222" class="c g" font-size="11">async replication → next AZ</text>
+<text x="245" y="242" class="c b rd" font-size="12">⚠️ split brain: promote with an epoch</text>
+<text x="245" y="260" class="c g" font-size="12">fencing token · only the newest primary writes</text>
+<text x="245" y="278" class="c b ok" font-size="13">✅ lose one AZ → every shard still has a copy</text>
+</g>
 </svg>

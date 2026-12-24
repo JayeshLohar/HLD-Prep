@@ -1,124 +1,140 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1370" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1070" width="1600" height="1070" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.z1{font-size:13px}.z2{font-size:12px}.z3{font-size:12px}.z5{font-size:12px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.gr1{stroke:#4f8a62;marker-end:url(#a-gr)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.s1{fill:#76689a}.s11{stroke:#76689a;marker-end:url(#a-s1)}.s2{fill:#a0804e}.s21{stroke:#a0804e;marker-end:url(#a-s2)}.s3{fill:#52708f}.s31{stroke:#52708f;marker-end:url(#a-s3)}.s4{fill:#5b8a7a}.s41{stroke:#5b8a7a;marker-end:url(#a-s4)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
-<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
-<g id="sg"><rect width="60" height="70" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><g fill="#fff" stroke="#2f855a" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g></g>
-<g id="dbp"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#7c5cbf" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#7c5cbf" stroke-opacity=".5" stroke-width="1.5"/></g>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
 </defs>
-<rect width="1600" height="1370" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#7c5cbf"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🪝 <tspan class="pu">Webhooks</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">User-defined HTTP callbacks: the provider calls you when something happens</text>
-
-<!-- ========== HOW IT WORKS ========== -->
-<rect x="30" y="140" width="1540" height="330" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="220" height="30" rx="6" fill="#7c5cbf"/><text x="155" y="147" class="c w">🪝 HOW IT WORKS</text>
-<text x="50" y="186"><tspan class="b pu">User-defined HTTP callbacks</tspan> (reverse APIs): the provider pushes an event payload (<tspan class="m" font-size="13.5">POST</tspan> + JSON) to your registered URL.</text>
-<rect x="60" y="230" width="200" height="150" rx="12" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6" stroke-width="1.5"/>
-<use href="#sb" transform="translate(133,246) scale(.9)"/>
-<text x="160" y="340" class="c b" font-size="14">Provider</text><text x="160" y="360" class="c g" font-size="12.5">e.g., payments API</text>
-<rect x="640" y="230" width="220" height="150" rx="12" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".6" stroke-width="1.5"/>
-<use href="#sg" transform="translate(723,246) scale(.9)"/>
-<text x="750" y="340" class="c b" font-size="14">Your endpoint</text><text x="750" y="360" class="c m" font-size="12.5">/webhooks</text>
-<path d="M636 254H266" stroke="#64748b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ad)"/>
-<text x="450" y="246" class="c" font-size="13">1️⃣ register URL + subscribe to events</text>
-<path d="M264 304H634" stroke="#2f855a" stroke-width="3" marker-end="url(#ak)"/>
-<text x="450" y="294" class="c b gr" font-size="13.5">3️⃣ POST event (JSON)</text>
-<path d="M636 354H266" stroke="#64748b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ad)"/>
-<text x="450" y="346" class="c" font-size="13">4️⃣ 2xx ACK</text>
-<rect x="60" y="392" width="200" height="30" rx="15" fill="#fdf4e8"/><text x="160" y="412" class="c b or" font-size="13">2️⃣ 💳 payment.succeeded</text>
-<text x="290" y="412" class="g" font-size="13">… or order.shipped, etc.</text>
-<text x="60" y="450" class="b" font-size="14">🔄 Reverse API: instead of you polling “anything new?”, the provider calls you.</text>
-<rect x="920" y="200" width="630" height="250" rx="10" fill="#1e293b"/>
-<g class="m" font-size="13.5" fill="#e2e8f0"><text x="940" y="230"><tspan fill="#a9c1f0">POST /webhooks HTTP/1.1</tspan></text><text x="940" y="256">Content-Type: application/json</text><text x="940" y="282">X-Signature: t=1718000000,v1=5f2c…</text><text x="940" y="320">{</text><text x="940" y="346">  "event_id": "evt_123",</text><text x="940" y="372">  "type": "payment.succeeded",</text><text x="940" y="398">  "data": { "amount": 4200 }</text><text x="940" y="424">}</text></g>
-<text x="1540" y="424" class="e" font-size="12" fill="#94a3b8">illustrative payload</text>
-
-<!-- ========== RETRIES ========== -->
-<rect x="30" y="520" width="760" height="330" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="506" width="380" height="30" rx="6" fill="#b8741f"/><text x="235" y="527" class="c w">🔁 AT-LEAST-ONCE DELIVERY + RETRIES</text>
-<text x="50" y="566">Providers retry failed deliveries (<tspan class="m" font-size="13.5">5xx</tspan>, timeouts, connection errors)</text>
-<text x="50" y="588">with <tspan class="b or">exponential backoff</tspan>.</text>
-<path d="M70 680H770" stroke="#64748b" stroke-width="1.5"/>
-<g fill="#c0504d"><circle cx="90" cy="680" r="8"/><circle cx="190" cy="680" r="8"/><circle cx="360" cy="680" r="8"/></g><circle cx="700" cy="680" r="8" fill="#2f855a"/>
-<g class="c b" font-size="13"><text x="90" y="656" class="rd">❌ 500</text><text x="190" y="656" class="rd">⏱️ timeout</text><text x="360" y="656" class="rd">❌ conn error</text><text x="700" y="656" class="gr">✅ 200</text></g>
-<g class="c g" font-size="12"><text x="90" y="728">attempt 1</text><text x="190" y="728">attempt 2</text><text x="360" y="728">attempt 3</text><text x="700" y="728">attempt 4</text></g>
-<g stroke="#b8741f" stroke-width="1.5" fill="none"><path d="M98 690V696H182V690"/><path d="M198 690V696H352V690"/><path d="M368 690V696H692V690"/></g>
-<g class="c or" font-size="12"><text x="140" y="710">wait 1 min</text><text x="275" y="710">wait 5 min</text><text x="530" y="710">wait 30 min</text></g>
-<text x="770" y="620" class="e g" font-size="12">illustrative schedule</text>
-<rect x="50" y="750" width="720" height="80" rx="10" fill="#fdf4e8"/>
-<text x="70" y="780" font-size="14">⚠️ <tspan class="b">Duplicates happen:</tspan> work done but the 2xx was lost / timed out → provider re-sends</text>
-<text x="70" y="808" font-size="14">🚫 <tspan class="b">Repeated failures</tspan> → provider disables the endpoint and 🔔 alerts</text>
-
-<!-- ========== IDEMPOTENT CONSUMER ========== -->
-<rect x="810" y="520" width="760" height="330" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="506" width="270" height="30" rx="6" fill="#7c5cbf"/><text x="960" y="527" class="c w">🧩 IDEMPOTENT CONSUMER</text>
-<text x="830" y="566">Process events <tspan class="b pu">idempotently</tspan>: dedupe by <tspan class="m" font-size="13.5">event_id</tspan>, so a retry has no extra effect.</text>
-<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="840" y="604" width="170" height="34" rx="8"/><rect x="840" y="660" width="170" height="34" rx="8"/></g>
-<g font-size="13"><text x="852" y="626">📨 <tspan class="m">evt_123</tspan> #1</text><text x="852" y="682">📨 <tspan class="m">evt_123</tspan> #2 <tspan class="g">(retry)</tspan></text></g>
-<g stroke="#64748b" stroke-width="1.6"><path d="M1012 621L1060 646" marker-end="url(#ad)"/><path d="M1012 677L1060 656" marker-end="url(#ad)"/></g>
-<path d="M1065 650L1135 610L1205 650L1135 690Z" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".7" stroke-width="1.5"/>
-<text x="1135" y="647" class="c b" font-size="13">seen</text><text x="1135" y="663" class="c m" font-size="12">event_id?</text>
-<path d="M1135 692V716" stroke="#7c5cbf" stroke-width="1.5" stroke-dasharray="4 3"/>
-<use href="#dbp" transform="translate(1117,718) scale(.6)"/>
-<text x="1135" y="786" class="c b pu" font-size="12.5">processed IDs</text><text x="1135" y="804" class="c g" font-size="12">e.g., unique key on event_id</text>
-<path d="M1207 645L1246 622" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
-<path d="M1207 655L1246 708" stroke="#64748b" stroke-width="2" marker-end="url(#ad)"/>
-<text x="1222" y="626" class="b gr" font-size="12">no</text><text x="1232" y="690" class="b g" font-size="12">yes</text>
-<rect x="1250" y="596" width="300" height="50" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
-<text x="1400" y="626" class="c b gr" font-size="14">✅ Process once + record ID</text>
-<rect x="1250" y="690" width="300" height="50" rx="10" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<text x="1400" y="720" class="c b" font-size="14">♻️ Skip → still return 2xx</text>
-
-<!-- ========== SIGNATURE ========== -->
-<rect x="30" y="900" width="760" height="370" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="886" width="290" height="30" rx="6" fill="#c0504d"/><text x="190" y="907" class="c w">🔐 SIGNATURE VERIFICATION</text>
-<text x="50" y="946">Verify an <tspan class="b rd">HMAC</tspan> over timestamp + raw payload with a shared secret; reject stale ones.</text>
-<rect x="50" y="966" width="330" height="64" rx="8" fill="#1e293b"/>
-<g class="m" font-size="13" fill="#e2e8f0"><text x="66" y="992">X-Signature: v1=5f2c…</text><text x="66" y="1016">X-Timestamp: 1718000000</text></g>
-<g fill="#fbefee"><rect x="400" y="966" width="170" height="64" rx="10"/><rect x="590" y="966" width="180" height="64" rx="10"/></g>
-<g class="c" font-size="13.5"><text x="485" y="994" class="b">🔑 shared secret</text><text x="485" y="1014" class="g" font-size="12">never sent on the wire</text><text x="680" y="994" class="b">📄 raw body</text><text x="680" y="1014" class="g" font-size="12">bytes before JSON parse</text></g>
-<path d="M400 1032V1056" stroke="#64748b" stroke-width="1.6" marker-end="url(#ad)"/>
-<rect x="50" y="1060" width="720" height="44" rx="10" fill="#fbefee" stroke="#c0504d" stroke-opacity=".6" stroke-width="1.5"/>
-<text x="410" y="1088" class="c m b rd" font-size="13.5">expected = HMAC_SHA256(secret, timestamp + "." + raw_body)</text>
-<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="50" y="1124" width="330" height="44" rx="8"/><rect x="50" y="1184" width="330" height="44" rx="8"/></g>
-<g class="c b" font-size="13.5"><text x="215" y="1151">✍️ signature matches? (constant-time)</text><text x="215" y="1211">🕰️ timestamp fresh? (e.g., ≤ 5 min)</text></g>
-<g stroke="#64748b" stroke-width="1.6"><path d="M215 1106V1120" marker-end="url(#ad)"/><path d="M215 1170V1180" marker-end="url(#ad)"/></g>
-<g stroke="#c0504d" stroke-width="2"><path d="M382 1146H416" marker-end="url(#ar)"/><path d="M382 1206H416" marker-end="url(#ar)"/></g>
-<g class="b rd" font-size="12"><text x="388" y="1140">no</text><text x="388" y="1200">no</text></g>
-<g fill="#fbefee"><rect x="420" y="1124" width="350" height="44" rx="8"/><rect x="420" y="1184" width="350" height="44" rx="8"/></g>
-<g class="b rd" font-size="13.5"><text x="436" y="1151">❌ reject 401 · spoofed sender</text><text x="436" y="1211">❌ reject · replay attack</text></g>
-<text x="215" y="1254" class="c b gr" font-size="13.5">✅ both pass → accept</text>
-
-<!-- ========== FAST ACK ========== -->
-<rect x="810" y="900" width="760" height="370" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="886" width="330" height="30" rx="6" fill="#2f855a"/><text x="990" y="907" class="c w">⚡ FAST ACK + ASYNC PROCESSING</text>
-<text x="830" y="946">Return <tspan class="b gr">2xx quickly</tspan> after validation / enqueueing; do heavy work asynchronously.</text>
-<rect x="830" y="990" width="110" height="56" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6" stroke-width="1.5"/><text x="885" y="1023" class="c b" font-size="14">Provider</text>
-<path d="M942 1004H986" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/><text x="964" y="996" class="c" font-size="12">POST</text>
-<path d="M988 1036H944" stroke="#2f855a" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ak)"/>
-<text x="965" y="1072" class="c b gr" font-size="12.5">✅ 2xx fast</text>
-<rect x="990" y="980" width="170" height="76" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
-<text x="1075" y="1004" class="c b" font-size="14">Endpoint</text><text x="1075" y="1026" class="c" font-size="12.5">1. verify signature</text><text x="1075" y="1044" class="c" font-size="12.5">2. enqueue</text>
-<path d="M1162 1018H1196" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="1200" y="998" width="140" height="40" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.5"/>
-<g fill="#e6def5" stroke="#7c5cbf" stroke-opacity=".5"><rect x="1210" y="1005" width="22" height="26" rx="3"/><rect x="1236" y="1005" width="22" height="26" rx="3"/><rect x="1262" y="1005" width="22" height="26" rx="3"/></g>
-<text x="1270" y="1060" class="c b pu" font-size="12.5">queue</text>
-<path d="M1342 1018H1386" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
-<use href="#sg" transform="translate(1392,996) scale(.6)"/>
-<text x="1410" y="1060" class="c b" font-size="12.5">worker</text><text x="1410" y="1078" class="c g" font-size="12">heavy work, later</text>
-<rect x="830" y="1110" width="720" height="130" rx="10" fill="#fbefee"/>
-<text x="850" y="1140" class="b rd" font-size="14">❌ Anti-pattern: heavy work inside the webhook request</text>
-<g class="b" font-size="13"><rect x="850" y="1158" width="120" height="32" rx="8" fill="#fff"/><text x="910" y="1179" class="c">slow handler</text>
-<rect x="1010" y="1158" width="150" height="32" rx="8" fill="#fff"/><text x="1085" y="1179" class="c">provider timeout</text>
-<rect x="1200" y="1158" width="100" height="32" rx="8" fill="#fff"/><text x="1250" y="1179" class="c">🔁 retry</text>
-<rect x="1340" y="1158" width="190" height="32" rx="8" fill="#fff"/><text x="1435" y="1179" class="c rd">♻️ duplicate processing</text></g>
-<g stroke="#c0504d" stroke-width="1.8"><path d="M972 1174H1006" marker-end="url(#ar)"/><path d="M1162 1174H1196" marker-end="url(#ar)"/><path d="M1302 1174H1336" marker-end="url(#ar)"/></g>
-<text x="850" y="1222" class="g" font-size="13">Even work that finished looks failed to the provider, so it re-sends.</text>
-
-<text x="800" y="1330" class="c dk" font-size="18" font-weight="600">“Verify the signature, ACK fast, process async, and dedupe by event_id, because delivery is at-least-once.”</text>
+<rect width="1600" height="1070" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a06a7c" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">🪝 <tspan class="c5">Webhooks</tspan>: Push Delivery, Retries, Signatures &amp; Fast ACK</text>
+<text x="30" y="94" class="g" font-size="15">User-defined HTTP callbacks (a reverse API): when an event happens, the provider POSTs a JSON payload to the URL you registered.</text>
+<rect x="30" y="140" width="760" height="440" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="740" height="404" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="280" height="30" rx="6" fill="#76689a"/><text x="190" y="147" class="c w">📨 HOW A DELIVERY WORKS</text>
+<g transform="translate(50,174)">
+<text y="10" class="b dk z2">the provider calls you when something happens</text>
+<rect y="30" width="160" height="60" rx="8" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".5"/><text x="80" y="55" class="c b c5 z3">💳 provider</text><text x="80" y="75" class="c g z5">Stripe · GitHub</text>
+<rect x="560" y="30" width="160" height="60" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/><text x="640" y="55" class="c b gr z3">🛒 your endpoint</text><text x="640" y="75" class="c m g z5">/webhooks/payments</text>
+<path d="M162 48H558" class="A c11"/><path d="M558 72H162" class="A gr1 d"/>
+<g class="c z5"><text x="360" y="42" class="c1 b">2. POST event JSON</text><text x="360" y="88" class="gr b">3. 2xx ACK within ~10 s</text></g>
+<text y="114" class="c4 z3">1. ⚡ event: payment.succeeded</text>
+<text x="720" y="114" class="e c2 z3">0. registered once: URL + events + secret</text>
+<text y="148" class="b dk z3">the delivery on the wire</text>
+<rect y="156" width="350" height="118" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<g class="m z3 dk"><text x="12" y="176" class="c1 b">POST /webhooks/payments HTTP/1.1</text>
+<text x="12" y="193">Host: shop.example.com</text>
+<text x="12" y="210">Content-Type: application/json</text>
+<text x="12" y="227"><tspan class="c5 b">X-Event-Id:</tspan> evt_1Nq8</text>
+<text x="12" y="244"><tspan class="c5 b">X-Signature:</tspan> t=1766397900,</text>
+<text x="12" y="261" xml:space="preserve">             v1=5257a869e7ec…</text></g>
+<rect x="370" y="156" width="350" height="214" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<g class="m z3 dk"><text x="382" y="176">{</text>
+<text x="382" y="193" xml:space="preserve">  "id": "<tspan class="c5 b">evt_1Nq8</tspan>",</text>
+<text x="382" y="210" xml:space="preserve">  "type": "<tspan class="c4 b">payment.succeeded</tspan>",</text>
+<text x="382" y="227" xml:space="preserve">  "created": 1766397900,</text>
+<text x="382" y="244" xml:space="preserve">  "data": {</text>
+<text x="382" y="261" xml:space="preserve">    "payment_id": "pay_42",</text>
+<text x="382" y="278" xml:space="preserve">    "amount": 5000,</text>
+<text x="382" y="295" xml:space="preserve">    "currency": "USD"</text>
+<text x="382" y="312" xml:space="preserve">  }</text>
+<text x="382" y="329">}</text>
+<text x="382" y="356" class="g">// HMAC is over these exact bytes</text></g>
+</g>
+<rect x="810" y="140" width="760" height="440" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="166" width="740" height="404" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="126" width="360" height="30" rx="6" fill="#a0804e"/><text x="1010" y="147" class="c w">🔁 AT-LEAST-ONCE DELIVERY &amp; RETRIES</text>
+<g transform="translate(830,174)">
+<text y="10" class="b dk z2">failed deliveries are retried with exponential backoff</text>
+<path d="M0 80H720" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<g fill="#a0804e" fill-opacity=".18"><rect x="26" y="72" width="48" height="16"/><rect x="86" y="72" width="88" height="16"/><rect x="186" y="72" width="168" height="16"/><rect x="366" y="72" width="268" height="16"/></g>
+<g class="c z5 c4"><text x="50" y="84">1 m</text><text x="130" y="84">5 m</text><text x="270" y="84">30 m</text><text x="500" y="84">2 h</text></g>
+<g fill="#b65a5a"><circle cx="20" cy="80" r="6"/><circle cx="80" cy="80" r="6"/><circle cx="180" cy="80" r="6"/><circle cx="360" cy="80" r="6"/></g><circle cx="640" cy="80" r="7" fill="#4f8a62"/>
+<g class="c z5"><text x="20" y="62" class="rd b">timeout</text><text x="80" y="62" class="rd b">503</text><text x="180" y="62" class="rd b">500</text><text x="360" y="62" class="rd b">conn refused</text><text x="640" y="62" class="gr b">200 ✓</text>
+<text x="20" y="104" class="g">#1 · 0</text><text x="80" y="104" class="g">#2</text><text x="180" y="104" class="g">#3</text><text x="360" y="104" class="g">#4</text><text x="640" y="104" class="g">#5 · +2.6 h</text></g>
+<text y="40" class="g z5">5xx · timeouts · connection errors → retry</text><text x="720" y="40" class="e g z5">4xx (except 429) → usually not retried</text>
+<text y="130" class="rd z3">⛔ still failing after ~3 days → endpoint disabled and the owner is emailed</text>
+<text y="160" class="b dk z3">why the same event can arrive twice</text>
+<rect y="170" width="170" height="50" rx="7" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/>
+<rect x="185" y="170" width="170" height="50" rx="7" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/>
+<rect x="370" y="170" width="170" height="50" rx="7" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/>
+<rect x="555" y="170" width="165" height="50" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/>
+<g class="c z5"><text x="85" y="190" class="b c1 z3">📨 delivery #1</text><text x="85" y="208" class="g">evt_1Nq8 processed ✓</text>
+<text x="270" y="190" class="b rd z3">⏱ ACK lost</text><text x="270" y="208" class="g">network drop</text>
+<text x="455" y="190" class="b c1 z3">📨 delivery #2</text><text x="455" y="208" class="g">same evt_1Nq8 again</text>
+<text x="637" y="190" class="b gr z3">🛡️ dedupe</text><text x="637" y="208" class="g">seen → 200, skip</text></g>
+<path d="M171 195H183" class="A g1"/><path d="M356 195H368" class="A g1"/><path d="M541 195H553" class="A g1"/>
+<text y="246" class="b dk z3">idempotent consumer · dedupe by event_id</text>
+<rect y="256" width="440" height="134" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<g class="m z3 dk"><text x="12" y="274" class="c1 b">BEGIN;</text>
+<text x="12" y="290" xml:space="preserve">  INSERT INTO processed_events (event_id)</text>
+<text x="12" y="306" xml:space="preserve">  VALUES ('<tspan class="c5 b">evt_1Nq8</tspan>')</text>
+<text x="12" y="322" xml:space="preserve">  ON CONFLICT (event_id) DO NOTHING;</text>
+<text x="12" y="338" class="g" xml:space="preserve">  -- 0 rows inserted → duplicate, return 200</text>
+<text x="12" y="354" xml:space="preserve">  UPDATE orders SET status = 'paid' …;</text>
+<text x="12" y="370" class="c1 b">COMMIT;</text></g>
+<g class="z5"><text x="460" y="266" class="b c1 z3">🔀 out-of-order</text><text x="460" y="282" class="g">refunded may beat succeeded</text><text x="460" y="297" class="gr">→ check created / version, or re-fetch</text>
+<text x="460" y="322" class="b c2 z3">📦 thin events</text><text x="460" y="338" class="g">send ids; consumer GETs fresh state</text>
+<text x="460" y="362" class="b c4 z3">🔁 replay</text><text x="460" y="378" class="g">redeliver from the provider dashboard</text></g>
+</g>
+<rect x="30" y="620" width="760" height="410" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="646" width="740" height="374" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="606" width="290" height="30" rx="6" fill="#52708f"/><text x="195" y="627" class="c w">🔏 SIGNATURE VERIFICATION</text>
+<g transform="translate(50,644)">
+<text y="10" class="b dk z2">prove the call came from the provider and isn't a replay</text>
+<g stroke-width="1.2"><rect y="26" width="136" height="58" rx="7" fill="#f1f5f9" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><rect x="146" y="26" width="136" height="58" rx="7" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><rect x="292" y="26" width="136" height="58" rx="7" fill="#f7f2ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><rect x="438" y="26" width="136" height="58" rx="7" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><rect x="584" y="26" width="136" height="58" rx="7" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/></g>
+<g class="c z5"><text x="68" y="48" class="b sl z3">1. 📥 raw body</text><text x="68" y="68" class="g">exact bytes</text>
+<text x="214" y="48" class="b c1 z3">2. 🏷️ parse header</text><text x="214" y="68" class="m g">t=… , v1=…</text>
+<text x="360" y="48" class="b c4 z3">3. ⏰ check t</text><text x="360" y="68" class="m g">|now − t| ≤ 300 s</text>
+<text x="506" y="48" class="b c2 z3">4. 🔑 HMAC-SHA256</text><text x="506" y="68" class="m g">secret, t.body</text>
+<text x="652" y="48" class="b gr z3">5. ⚖️ compare</text><text x="652" y="68" class="g">constant-time</text></g>
+<path d="M137 55H145" class="A g1"/><path d="M283 55H291" class="A g1"/><path d="M429 55H437" class="A g1"/><path d="M575 55H583" class="A g1"/>
+<text y="106" class="rd z3">✗ mismatch or stale t → 401, drop it</text><text x="720" y="106" class="e gr z3">✓ match → enqueue and 2xx</text>
+<rect y="124" width="430" height="196" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<g class="m z3 dk"><text x="12" y="144"><tspan class="c2 b">def</tspan> verify(req, secret):</text>
+<text x="12" y="161" xml:space="preserve">    raw = req.body_bytes()   <tspan class="g"># not re-parsed</tspan></text>
+<text x="12" y="178" xml:space="preserve">    t, sig = parse(req.headers["X-Signature"])</text>
+<text x="12" y="195" xml:space="preserve">    <tspan class="c2 b">if</tspan> abs(now() - int(t)) &gt; 300:</text>
+<text x="12" y="212" xml:space="preserve">        <tspan class="c2 b">return</tspan> 401          <tspan class="g"># replay window</tspan></text>
+<text x="12" y="229" xml:space="preserve">    msg = f"{t}.".encode() + raw</text>
+<text x="12" y="246" xml:space="preserve">    mac = hmac.new(secret, msg,</text>
+<text x="12" y="263" xml:space="preserve">                   sha256).hexdigest()</text>
+<text x="12" y="280" xml:space="preserve">    <tspan class="c2 b">if not</tspan> hmac.compare_digest(mac, sig):</text>
+<text x="12" y="297" xml:space="preserve">        <tspan class="c2 b">return</tspan> 401</text>
+<text x="12" y="314" xml:space="preserve">    <tspan class="c2 b">return</tspan> OK</text></g>
+<rect x="450" y="124" width="270" height="58" rx="7" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/>
+<rect x="450" y="190" width="270" height="58" rx="7" fill="#f7f2ea" stroke="#a0804e" class="o" stroke-opacity=".5"/>
+<rect x="450" y="256" width="270" height="64" rx="7" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/>
+<g class="z5"><text x="462" y="142" class="b rd z3">🕵️ spoofing</text><text x="462" y="158" class="g">anyone can POST to a public URL</text><text x="462" y="173" class="gr">→ HMAC with a shared secret</text>
+<text x="462" y="208" class="b c4 z3">🔁 replay</text><text x="462" y="224" class="g">attacker resends a captured call</text><text x="462" y="239" class="gr">→ timestamp is signed too</text>
+<text x="462" y="274" class="b c2 z3">🧩 re-serialised body</text><text x="462" y="290" class="g">parse → stringify changes the bytes</text><text x="462" y="305" class="gr">→ always verify the raw body</text></g>
+<text y="344" class="g z3">🔄 rotating secrets: accept signatures from the old and new secret during a rollover window</text>
+</g>
+<rect x="810" y="620" width="760" height="410" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="646" width="740" height="374" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="606" width="330" height="30" rx="6" fill="#5b8a7a"/><text x="995" y="627" class="c w">⚡ FAST ACK + ASYNC PROCESSING</text>
+<g transform="translate(830,644)">
+<text y="10" class="b dk z2">provider timeouts are short, so do the heavy work after the 2xx</text>
+<text y="36" class="b rd z3">❌ slow inline handler</text>
+<text y="60" class="g z5">handler</text>
+<rect x="110" y="48" width="480" height="18" rx="3" fill="#b65a5a" fill-opacity=".4"/><text x="350" y="61" class="c dk z5 b">verify + DB + ERP call + email · 12 s</text>
+<path d="M510 40V74" fill="none" stroke="#b65a5a" stroke-width="1.3" stroke-dasharray="4 3" stroke-opacity=".5"/><text x="514" y="38" class="rd z5 b">provider timeout 10 s</text>
+<text x="110" y="86" class="rd z5">→ provider counts it as failed and retries, so the 12 s of work runs twice</text>
+<text y="112" class="b gr z3">✅ fast ACK</text>
+<text y="136" class="g z5">endpoint</text><text y="164" class="g z5">worker</text>
+<rect x="110" y="124" width="10" height="18" rx="2" fill="#4f8a62" fill-opacity=".55"/><text x="128" y="137" class="gr z5 b">verify + enqueue · 40 ms → 200 OK ✓</text>
+<rect x="124" y="152" width="480" height="18" rx="3" fill="#5b8a7a" fill-opacity=".25" stroke-width="1.3" stroke="#5b8a7a" stroke-dasharray="4 3" stroke-opacity=".5"/><text x="364" y="165" class="c c3 z5 b">DB + ERP + email · 12 s, off the request path</text>
+<path d="M110 184H710" fill="none" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/>
+<g class="c z5 g"><text x="110" y="198">0 s</text><text x="310" y="198">5 s</text><text x="510" y="198">10 s</text><text x="710" y="198">15 s</text></g>
+<g class="c b z3"><rect y="210" width="120" height="44" rx="7" fill="#f7eff2" stroke-width="1.3" stroke="#a06a7c" stroke-opacity=".5"/><text x="60" y="237" class="c5">💳 provider</text>
+<rect x="150" y="210" width="170" height="44" rx="7" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="235" y="228" class="gr">🛒 endpoint</text><text x="235" y="245" class="g z5" font-weight="400">verify · enqueue</text>
+<rect x="350" y="210" width="120" height="44" rx="7" fill="#f7f2ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="410" y="237" class="c4">📬 queue</text>
+<rect x="500" y="210" width="110" height="44" rx="7" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="555" y="237" class="c3">⚙️ worker</text>
+<rect x="636" y="210" width="84" height="44" rx="7" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="678" y="237" class="rd">☠️ DLQ</text></g>
+<path d="M122 232H148" class="A g1"/><path d="M322 232H348" class="A g1"/><path d="M472 232H498" class="A g1"/><path d="M612 232H634" class="A rd1"/>
+<rect y="268" width="400" height="106" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<g class="m z3 dk"><text x="12" y="288" class="g">@app.post("/webhooks/payments")</text>
+<text x="12" y="305"><tspan class="c2 b">def</tspan> receive(req):</text>
+<text x="12" y="322" xml:space="preserve">    event = verify(req, SECRET)  <tspan class="g"># 401 if bad</tspan></text>
+<text x="12" y="339" xml:space="preserve">    queue.send(event)            <tspan class="g"># durable first</tspan></text>
+<text x="12" y="356" xml:space="preserve">    <tspan class="c2 b">return</tspan> Response(status=200)  <tspan class="g"># ~40 ms</tspan></text></g>
+<g class="z5"><text x="420" y="282" class="b dk z3">ops checklist</text><text x="420" y="300" class="dk">📊 alert on non-2xx rate and latency</text><text x="420" y="318" class="dk">🔁 replay from DLQ or provider dashboard</text><text x="420" y="336" class="dk">↩️ 4xx = don't retry · 5xx = retry</text><text x="420" y="354" class="dk">🔐 HTTPS only · secret in a vault</text><text x="420" y="372" class="dk">🌐 optional: allow-list provider IPs</text></g>
+</g>
 </svg>

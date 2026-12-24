@@ -1,130 +1,155 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 940" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.d{fill:#475569}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.A{fill:none;stroke-width:1.4}.g1{stroke:#64748b;marker-end:url(#a-g)}.gr1{stroke:#4f8a62;marker-end:url(#a-gr)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#5b8a7a}.s21{stroke:#5b8a7a;marker-end:url(#a-s2)}.s3{fill:#76689a}.s31{stroke:#76689a;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
-<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
-<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b8a87"/></marker>
-<g id="db"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#3b65c4" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#3b65c4" stroke-opacity=".5" stroke-width="1.5"/></g>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#3f9d6e"/><circle cx="11" cy="0" r="2.2" fill="#3f9d6e"/><circle cx="11" cy="15" r="2.2" fill="#3f9d6e"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
 </defs>
-<rect width="1600" height="940" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🏊 🔌 Connection Pooling: <tspan class="bl">a few warm connections</tspan>, many callers</text>
-<text x="30" y="94" class="g" font-size="15.5">Databases are bad at thousands of raw OS threads and per-connection memory; a pool reuses a bounded set of warm connections across workers.</text>
-
-<!-- ========== HOW A POOL WORKS ========== -->
-<rect x="30" y="140" width="760" height="350" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="240" height="30" rx="6" fill="#3b65c4"/><text x="165" y="147" class="c w">🔁 HOW A POOL WORKS</text>
-<text x="50" y="186" font-size="14.5">Workers <tspan class="b bl">borrow</tspan> a warm connection, use it, and <tspan class="b bl">give it back</tspan>: nobody opens their own.</text>
-<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="50" y="222" width="130" height="44" rx="8"/><rect x="50" y="280" width="130" height="44" rx="8"/><rect x="50" y="338" width="130" height="44" rx="8"/></g>
-<g class="b" font-size="13"><text x="64" y="242">🧩 app pod 1</text><text x="64" y="300">🧩 app pod 2</text><text x="64" y="358">🧩 app pod 3</text></g>
-<g class="g" font-size="11"><text x="64" y="258">workers</text><text x="64" y="316">workers</text><text x="64" y="374">waiting…</text></g>
-<text x="205" y="206" class="c g" font-size="11.5">⇄ borrow / return</text>
-<g stroke="#3b65c4" stroke-width="1.8"><path d="M184 246L226 262" marker-start="url(#ab)" marker-end="url(#ab)"/><path d="M184 302L226 306" marker-start="url(#ab)" marker-end="url(#ab)"/></g>
-<path d="M184 360L240 366" stroke="#b8741f" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ao)"/>
-<rect x="230" y="212" width="300" height="200" rx="12" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".7" stroke-width="1.5"/>
-<text x="246" y="234" class="b bl" font-size="13.5">🏊 Connection pool · max 6</text>
-<g fill="#3b65c4"><rect x="246" y="246" width="82" height="34" rx="6"/><rect x="340" y="246" width="82" height="34" rx="6"/><rect x="246" y="288" width="82" height="34" rx="6"/></g>
-<g fill="#fff" stroke="#3b65c4" stroke-width="1.2"><rect x="434" y="246" width="82" height="34" rx="6"/><rect x="340" y="288" width="82" height="34" rx="6"/><rect x="434" y="288" width="82" height="34" rx="6"/></g>
-<g class="c m b" font-size="11.5" fill="#fff"><text x="287" y="268">c1 busy</text><text x="381" y="268">c2 busy</text><text x="287" y="310">c4 busy</text></g>
-<g class="c m b bl" font-size="11.5"><text x="475" y="268">c3 idle</text><text x="381" y="310">c5 idle</text><text x="475" y="310">c6 idle</text></g>
-<text x="246" y="346" class="g" font-size="11.5">⏳ wait queue (bounded)</text>
-<g fill="#fdf4e8" stroke="#b8741f" stroke-width="1.2"><rect x="246" y="354" width="28" height="24" rx="4"/><rect x="278" y="354" width="28" height="24" rx="4"/><rect x="310" y="354" width="28" height="24" rx="4"/></g>
-<rect x="342" y="354" width="28" height="24" rx="4" fill="#fff" stroke="#b8741f" stroke-dasharray="3 3"/>
-<g class="c" font-size="12"><text x="260" y="371">👤</text><text x="292" y="371">👤</text><text x="324" y="371">👤</text></g>
-<g class="rd" font-size="11.5"><text x="382" y="364">full or too slow →</text><text x="382" y="380" class="b">❌ fail fast (timeout)</text></g>
-<text x="246" y="400" class="g" font-size="11.5">♻️ recycled on error or at max lifetime</text>
-<text x="584" y="256" class="c g" font-size="12">♨️ warm, reused</text>
-<g stroke="#3b65c4" stroke-width="2"><path d="M534 268H632" marker-start="url(#ab)" marker-end="url(#ab)"/><path d="M534 304H632" marker-start="url(#ab)" marker-end="url(#ab)"/></g>
-<text x="584" y="326" class="c g" font-size="11.5">≤ 6 connections</text>
-<use href="#db" transform="translate(640,248) scale(1.3)"/>
-<text x="679" y="362" class="c b" font-size="13">🗄️ Database</text>
-<g class="c g" font-size="11.5"><text x="679" y="380">bounded threads</text><text x="679" y="396">and memory</text></g>
-<g font-size="13.5"><text x="50" y="444">⚙️ <tspan class="b">How it works:</tspan> pods borrow a connection → run the query → return it (or recycle it on</text><text x="50" y="466">error / max lifetime) → excess callers wait in a bounded queue or fail fast.</text></g>
-
-<!-- ========== WHY POOL AT ALL ========== -->
-<rect x="810" y="140" width="760" height="350" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="126" width="230" height="30" rx="6" fill="#b8741f"/><text x="940" y="147" class="c w">🧨 WHY POOL AT ALL?</text>
-<rect x="830" y="166" width="350" height="246" rx="10" fill="#fbefee"/>
-<text x="846" y="190" class="b rd" font-size="14">❌ One connection per caller</text>
-<text x="850" y="272" font-size="26">👥</text><text x="846" y="296" class="g" font-size="12">2,000 callers</text>
-<g stroke="#c0504d" stroke-width="1.3" stroke-opacity=".75"><path d="M930 212L1052 254M930 228L1052 259M930 244L1052 263M930 260L1052 268M930 276L1052 272M930 292L1052 277M930 308L1052 281M930 324L1052 286"/></g>
-<rect x="1056" y="226" width="110" height="96" rx="10" fill="#fff" stroke="#c0504d" stroke-width="2"/>
-<text x="1111" y="254" class="c b" font-size="14">🗄️ DB</text><text x="1111" y="280" class="c m b rd" font-size="15">2,000</text><text x="1111" y="300" class="c g" font-size="11">threads + buffers</text>
-<text x="846" y="354" class="b" font-size="12">🧠 RAM / CPU</text>
-<rect x="940" y="341" width="226" height="18" rx="4" fill="#e2e8f0"/><rect x="940" y="341" width="215" height="18" rx="4" fill="#c0504d"/>
-<text x="950" y="355" class="b" fill="#fff" font-size="11.5">🔥 ~95%</text>
-<text x="846" y="392" class="g" font-size="12">🌀 context-switch and buffer-cache thrash</text>
-<rect x="1200" y="166" width="350" height="246" rx="10" fill="#eef7f1"/>
-<text x="1216" y="190" class="b gr" font-size="14">✅ Bounded pool in front</text>
-<text x="1220" y="272" font-size="26">👥</text><text x="1216" y="296" class="g" font-size="12">2,000 callers</text>
-<g stroke="#2f855a" stroke-width="1.3" stroke-opacity=".75"><path d="M1290 224L1336 262M1290 248L1336 266M1290 272L1336 270M1290 296L1336 274M1290 320L1336 278"/></g>
-<rect x="1340" y="236" width="74" height="72" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/>
-<text x="1377" y="260" class="c" font-size="18">🏊</text><text x="1377" y="279" class="c b" font-size="12">pool</text><text x="1377" y="297" class="c m b bl" font-size="12">20</text>
-<text x="1377" y="326" class="c g" font-size="11">⏳ rest wait</text>
-<g stroke="#2f855a" stroke-width="2"><path d="M1416 262H1452M1416 272H1452M1416 282H1452"/></g>
-<rect x="1454" y="226" width="86" height="96" rx="10" fill="#fff" stroke="#2f855a" stroke-width="2"/>
-<text x="1497" y="254" class="c b" font-size="14">🗄️ DB</text><text x="1497" y="280" class="c m b gr" font-size="15">20</text><text x="1497" y="300" class="c g" font-size="11">connections</text>
-<text x="1216" y="354" class="b" font-size="12">🧠 RAM / CPU</text>
-<rect x="1310" y="341" width="226" height="18" rx="4" fill="#e2e8f0"/><rect x="1310" y="341" width="80" height="18" rx="4" fill="#2f855a"/>
-<text x="1320" y="355" class="b" fill="#fff" font-size="11.5">✅ ~35%</text>
-<text x="1216" y="392" class="g" font-size="12">♨️ warm connections, no handshake per request</text>
-<g font-size="13.5"><text x="830" y="444">Raw OS threads and per-connection memory allocations are what hurt the DB; the pool caps</text><text x="830" y="466">them and queues the rest. <tspan class="g" font-size="12">(numbers illustrative)</tspan></text></g>
-
-<!-- ========== SIZING ========== -->
-<rect x="30" y="540" width="500" height="300" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="526" width="270" height="30" rx="6" fill="#2b8a87"/><text x="180" y="547" class="c w">📏 SIZING RULE OF THUMB</text>
-<g font-size="14"><text x="50" y="584">Keep pools <tspan class="b tl">modest</tspan>: often closer to <tspan class="b tl">CPU cores</tspan></text><text x="50" y="604"><tspan class="b tl">and disk spindles</tspan> than to raw pod counts.</text></g>
-<rect x="155" y="626" width="42" height="160" fill="#eef7f1"/>
-<path d="M70 626V786H296" stroke="#94a3b8" stroke-width="1.5" fill="none"/>
-<text x="76" y="638" class="g" font-size="11">📈 throughput</text>
-<path d="M74 776C112 700 140 640 175 636S245 700 292 752" stroke="#2b8a87" stroke-width="2.5" fill="none"/>
-<g class="c" font-size="11"><text x="105" y="772" class="or">⏳ too small</text><text x="255" y="772" class="rd">🔥 too big</text><text x="176" y="802" class="b gr">✅ sweet spot</text></g>
-<text x="296" y="818" class="e g" font-size="11">pool size →</text>
-<rect x="316" y="622" width="194" height="80" rx="10" fill="#fbefee"/>
-<text x="330" y="644" class="b rd" font-size="13">❌ Sized by pod count</text>
-<g font-size="12"><text x="330" y="664">50 pods × 20 workers</text><text x="330" y="684">= 1,000 connections 🔥</text></g>
-<rect x="316" y="712" width="194" height="80" rx="10" fill="#eef7f1"/>
-<text x="330" y="734" class="b gr" font-size="13">✅ Sized by the DB</text>
-<g font-size="12"><text x="330" y="754">≈ CPU cores + spindles</text><text x="330" y="774">extra callers queue</text></g>
-<text x="510" y="818" class="e g" font-size="11">numbers illustrative</text>
-
-<!-- ========== TRANSACTION vs SESSION ========== -->
-<rect x="550" y="540" width="500" height="300" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="565" y="526" width="380" height="30" rx="6" fill="#7c5cbf"/><text x="755" y="547" class="c w">🔀 TRANSACTION vs SESSION POOLING</text>
-<rect x="566" y="566" width="226" height="176" rx="10" fill="#e8f5f4"/>
-<rect x="808" y="566" width="226" height="176" rx="10" fill="#f4f0fb"/>
-<text x="578" y="588" class="b tl" font-size="13.5">🔒 Session pooling</text>
-<text x="820" y="588" class="b pu" font-size="13.5">🔀 Transaction pooling</text>
-<g fill="#fff" stroke="#cbd5e1"><rect x="576" y="600" width="72" height="22" rx="6"/><rect x="576" y="628" width="72" height="22" rx="6"/><rect x="576" y="656" width="72" height="22" rx="6"/><rect x="818" y="600" width="72" height="22" rx="6"/><rect x="818" y="628" width="72" height="22" rx="6"/><rect x="818" y="656" width="72" height="22" rx="6"/></g>
-<g class="c" font-size="11.5"><text x="612" y="615">👤 A</text><text x="612" y="643">👤 B</text><text x="612" y="671">👤 C</text><text x="854" y="615">👤 A</text><text x="854" y="643">👤 B</text><text x="854" y="671">👤 C</text></g>
-<g fill="#fff" stroke="#2b8a87" stroke-width="1.2"><rect x="710" y="600" width="72" height="22" rx="6"/><rect x="710" y="628" width="72" height="22" rx="6"/><rect x="710" y="656" width="72" height="22" rx="6"/></g>
-<g class="c tl" font-size="11.5"><text x="746" y="615">🔌 c1</text><text x="746" y="643">🔌 c2</text><text x="746" y="671">🔌 c3</text></g>
-<g stroke="#2b8a87" stroke-width="1.6"><path d="M650 611H706" marker-end="url(#at)"/><path d="M650 639H706" marker-end="url(#at)"/><path d="M650 667H706" marker-end="url(#at)"/></g>
-<g fill="#fff" stroke="#7c5cbf" stroke-width="1.2"><rect x="952" y="600" width="72" height="22" rx="6"/><rect x="952" y="646" width="72" height="22" rx="6"/></g>
-<g class="c pu" font-size="11.5"><text x="988" y="615">🔌 c1</text><text x="988" y="661">🔌 c2</text></g>
-<g stroke="#7c5cbf" stroke-width="1.6"><path d="M892 611H948" marker-end="url(#ap)"/><path d="M892 639L948 654" marker-end="url(#ap)"/><path d="M892 667L948 618" stroke-dasharray="4 3" marker-end="url(#ap)"/></g>
-<g font-size="11.5"><text x="578" y="702">1 client ↔ 1 connection</text><text x="578" y="718">for the whole session</text><text x="578" y="734">✅ just works · ❌ least reuse</text>
-<text x="820" y="702">connection returns after</text><text x="820" y="718">each txn <tspan class="g">(e.g. PgBouncer)</tspan></text><text x="820" y="734">✅ best reuse · ⚠️ needs care</text></g>
-<rect x="566" y="754" width="468" height="70" rx="10" fill="#fdf4e8"/>
-<text x="580" y="774" font-size="13">⚠️ <tspan class="b or">Needs care in transaction mode</tspan> (session-scoped):</text>
-<g fill="#fff" stroke="#b8741f" stroke-opacity=".7"><rect x="580" y="784" width="170" height="26" rx="13"/><rect x="758" y="784" width="120" height="26" rx="13"/><rect x="886" y="784" width="138" height="26" rx="13"/></g>
-<g class="c b" font-size="11.5"><text x="665" y="802">📝 prepared statements</text><text x="818" y="802">🗂️ temp tables</text><text x="955" y="802">🔐 advisory locks</text></g>
-
-<!-- ========== PROS / CONS / WATCH-OUTS ========== -->
-<rect x="1070" y="540" width="500" height="300" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="1085" y="526" width="330" height="30" rx="6" fill="#475569"/><text x="1250" y="547" class="c w">⚖️ PROS · CONS · WATCH-OUTS</text>
-<rect x="1086" y="566" width="468" height="70" rx="10" fill="#eef7f1"/>
-<text x="1102" y="586" class="b gr" font-size="13.5">✅ Pros</text>
-<g font-size="13"><text x="1102" y="606">🛡️ Protects DB memory / CPU during traffic spikes</text><text x="1102" y="625">🤝 Cuts connection handshake overhead</text></g>
-<rect x="1086" y="646" width="468" height="70" rx="10" fill="#fbefee"/>
-<text x="1102" y="666" class="b rd" font-size="13.5">❌ Cons</text>
-<g font-size="13"><text x="1102" y="686">↪️ Adds a hop</text><text x="1102" y="705">🕳️ Can hide connection leaks if timeouts are missing</text></g>
-<rect x="1086" y="726" width="468" height="98" rx="10" fill="#fdf4e8"/>
-<text x="1102" y="746" class="b or" font-size="13.5">⚠️ Watch-outs</text>
-<g font-size="12.5"><text x="1102" y="766">⏱️ Set connection acquisition timeouts</text><text x="1102" y="786">🔎 Turn on leak detection</text><text x="1102" y="806">📊 Separate read / write pools so reporting can't starve checkout</text></g>
-
-<text x="800" y="900" class="c dk" font-size="18" font-weight="600">“Borrow, use, give it back: a few warm connections can serve thousands of callers, as long as nobody forgets to return one.”</text>
+<rect width="1600" height="1000" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🏊 Connection <tspan class="s1">Pooling</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Each raw DB connection costs a process + memory. A pool reuses a small, bounded set of warm connections.</text>
+<!-- ============ RAW vs POOL ============ -->
+<rect x="30" y="140" width="1540" height="440" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="360" height="30" rx="6" fill="#52708f"/><text x="230" y="147" class="c w">🔌 RAW CONNECTIONS vs A POOL</text>
+<!-- Without a pool -->
+<g transform="translate(50,170)">
+<rect width="735" height="390" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="340" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1" font-size="16">❌ Without a pool</text><text x="719" y="24" class="e g" font-size="12">every request opens its own connection</text>
+<use href="#srv" x="44" y="84" color="#475569"/><text x="76" y="89" class="b dk" font-size="12.5">pod 1 · 50 req</text>
+<use href="#srv" x="44" y="146" color="#475569"/><text x="76" y="151" class="b dk" font-size="12.5">pod 2 · 50 req</text>
+<use href="#srv" x="44" y="208" color="#475569"/><text x="76" y="213" class="b dk" font-size="12.5">pod 3 · 50 req</text>
+<use href="#srv" x="44" y="270" color="#475569"/><text x="76" y="275" class="b dk" font-size="12.5">… pod 40</text>
+<g stroke="#b65a5a" stroke-width="1.4" fill="none" stroke-opacity=".5">
+<path d="M196 78L468 92M196 85L468 108M196 92L468 124"/>
+<path d="M196 140L468 140M196 147L468 156M196 154L468 172"/>
+<path d="M196 202L468 188M196 209L468 204M196 216L468 220"/>
+<path d="M196 264L468 236M196 271L468 252M196 278L468 268"/>
+</g>
+<rect x="470" y="56" width="245" height="250" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<use href="#db" x="510" y="98" color="#b65a5a"/>
+<text x="546" y="92" class="b rd" font-size="13">🛢️ primary DB</text><text x="546" y="110" class="dk" font-size="12">1 process / conn</text><text x="546" y="126" class="dk" font-size="12">~10 MB each</text>
+<text x="484" y="174" class="b dk" font-size="12">🧠 memory</text>
+<rect x="590" y="162" width="110" height="16" rx="3" fill="#b65a5a" fill-opacity=".55"/>
+<text x="484" y="206" class="b dk" font-size="12">⚙️ CPU</text>
+<rect x="590" y="194" width="110" height="16" rx="3" fill="#fff" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".5"/><rect x="590" y="194" width="102" height="16" rx="3" fill="#b65a5a" fill-opacity=".55"/>
+<text x="592" y="234" class="c g" font-size="12">🌀 context-switch thrash</text>
+<rect x="484" y="252" width="217" height="36" rx="7" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="592" y="275" class="c b" fill="#b65a5a" font-size="12.5" style="fill:#b65a5a">💥 too many connections</text>
+<text x="20" y="326" class="b rd" font-size="12.5">🤝 2,000 TCP + TLS + auth handshakes (~5–20 ms each)</text>
+<rect x="20" y="340" width="695" height="34" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="367" y="362" class="c m b dk" font-size="12.5" xml:space="preserve">40 pods × 50 req = 2,000 conns  ≫  max_connections = 500</text>
+</g>
+<!-- With a pool -->
+<g transform="translate(815,170)">
+<rect width="735" height="390" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="340" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1" font-size="16">✅ With a pool</text><text x="719" y="24" class="e g" font-size="12">borrow → query → return</text>
+<g class="b dk" font-size="12.5">
+<rect x="20" y="66" width="120" height="32" rx="7" fill="#fff" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="80" y="87" class="c">👥 request</text>
+<rect x="20" y="110" width="120" height="32" rx="7" fill="#fff" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="80" y="131" class="c">👥 request</text>
+<rect x="20" y="154" width="120" height="32" rx="7" fill="#fff" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="80" y="175" class="c">👥 request</text>
+<rect x="20" y="198" width="120" height="32" rx="7" fill="#fff" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="80" y="219" class="c">👥 request</text>
+</g>
+<path d="M142 82L176 112" class="A gr1"/><path d="M142 126L176 132" class="A gr1"/><path d="M142 170L176 152" class="A gr1"/><path d="M142 214L176 172" class="A gr1"/>
+<rect x="180" y="52" width="300" height="200" rx="10" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-dasharray="6 4" stroke-opacity=".5"/>
+<text x="330" y="74" class="c b gr" font-size="12.5">🏊 pool · max 10 warm conns</text>
+<g class="c m b" font-size="12">
+<rect x="196" y="88" width="50" height="34" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="221" y="109" fill="#52708f" style="fill:#52708f">busy</text>
+<rect x="252" y="88" width="50" height="34" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="277" y="109" fill="#52708f" style="fill:#52708f">busy</text>
+<rect x="308" y="88" width="50" height="34" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="333" y="109" fill="#52708f" style="fill:#52708f">busy</text>
+<rect x="364" y="88" width="50" height="34" rx="6" fill="#fff" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="389" y="109" class="gr">idle</text>
+<rect x="420" y="88" width="50" height="34" rx="6" fill="#fff" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="445" y="109" class="gr">idle</text>
+</g>
+<text x="330" y="142" class="c g" font-size="12">…5 more · reused, no re-handshake</text>
+<rect x="196" y="154" width="268" height="34" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="206" y="176" class="b s1" font-size="12">⏳ wait queue</text>
+<g fill="#52708f" fill-opacity=".55"><rect x="318" y="163" width="16" height="16" rx="3"/><rect x="338" y="163" width="16" height="16" rx="3"/><rect x="358" y="163" width="16" height="16" rx="3"/></g>
+<text x="384" y="176" class="g" font-size="12">bounded</text>
+<text x="330" y="210" class="c b rd" font-size="12">⏱️ wait &gt; 2 s → ❌ fail fast (503)</text>
+<text x="330" y="234" class="c g" font-size="12">♻️ broken / old conn → replaced</text>
+<path d="M482 152H546" class="A gr1"/><text x="514" y="144" class="c b gr" font-size="12">10 conns</text>
+<rect x="550" y="52" width="165" height="200" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<use href="#db" x="632" y="98" color="#4f8a62"/>
+<text x="632" y="150" class="c b gr" font-size="13">🛢️ primary DB</text>
+<text x="562" y="182" class="b dk" font-size="12">🧠 mem</text>
+<rect x="630" y="171" width="72" height="14" rx="3" fill="#fff" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/><rect x="630" y="171" width="24" height="14" rx="3" fill="#4f8a62" fill-opacity=".55"/>
+<text x="632" y="214" class="c gr b" font-size="12">😌 calm</text><text x="632" y="232" class="c g" font-size="12">cache stays hot</text>
+<text x="20" y="296" class="b dk" font-size="12.5">🔁 lifecycle</text>
+<g class="c b" font-size="12">
+<rect x="130" y="278" width="110" height="28" rx="14" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="185" y="297" class="s1">1. borrow</text>
+<path d="M242 292H266" class="A g1"/>
+<rect x="270" y="278" width="130" height="28" rx="14" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="335" y="297" class="s1">2. run query</text>
+<path d="M402 292H426" class="A g1"/>
+<rect x="430" y="278" width="110" height="28" rx="14" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="485" y="297" class="gr">3. return</text>
+<path d="M542 292H566" class="A g1"/>
+<rect x="570" y="278" width="145" height="28" rx="14" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="642" y="297" class="sl">4. recycle ♻️</text>
+</g>
+<path d="M485 308V324H185V310" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<text x="335" y="320" class="c g" font-size="11.5" fill="#475569">next request reuses it</text>
+<text x="367" y="362" class="c b" fill="#2f6b47" font-size="13" style="fill:#2f6b47">✅ 10 warm connections serve every request · 🛢️ DB stays calm</text>
+</g>
+<!-- ============ SESSION vs TRANSACTION ============ -->
+<rect x="30" y="620" width="760" height="340" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="646" width="740" height="304" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="606" width="410" height="30" rx="6" fill="#5b8a7a"/><text x="255" y="627" class="c w">🔀 SESSION vs TRANSACTION POOLING</text>
+<text x="50" y="668" class="b s2" font-size="13">🔒 Session mode</text><text x="210" y="668" class="g" font-size="12">client keeps one server conn until it disconnects</text>
+<text x="50" y="702" class="m b dk" font-size="12">🔌 server conn</text>
+<rect x="180" y="690" width="580" height="20" rx="4" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".5"/>
+<g class="c b" font-size="11"><rect x="190" y="692" width="70" height="16" rx="3" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="225" y="704" fill="#5b8a7a" style="fill:#5b8a7a">A</text><rect x="370" y="692" width="50" height="16" rx="3" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="395" y="704" fill="#5b8a7a" style="fill:#5b8a7a">A</text><rect x="600" y="692" width="80" height="16" rx="3" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="640" y="704" fill="#5b8a7a" style="fill:#5b8a7a">A</text></g>
+<text x="470" y="730" class="c g" font-size="12">client A owns it the whole time · idle gaps block others</text>
+<text x="50" y="766" class="b s2" font-size="13">🔀 Transaction mode</text><text x="230" y="766" class="g" font-size="12">lent per txn (PgBouncer pool_mode=transaction)</text>
+<text x="50" y="800" class="m b dk" font-size="12">🔌 server conn</text>
+<rect x="180" y="788" width="580" height="20" rx="4" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".5"/>
+<g class="c b" font-size="11">
+<rect x="190" y="790" width="60" height="16" rx="3" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="220" y="802" fill="#5b8a7a" style="fill:#5b8a7a">A</text>
+<rect x="256" y="790" width="80" height="16" rx="3" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="296" y="802" fill="#a0804e" style="fill:#a0804e">B</text>
+<rect x="342" y="790" width="50" height="16" rx="3" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="367" y="802" fill="#76689a" style="fill:#76689a">C</text>
+<rect x="398" y="790" width="40" height="16" rx="3" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="418" y="802" fill="#5b8a7a" style="fill:#5b8a7a">A</text>
+<rect x="444" y="790" width="90" height="16" rx="3" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="489" y="802" fill="#52708f" style="fill:#52708f">D</text>
+<rect x="540" y="790" width="60" height="16" rx="3" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="570" y="802" fill="#a0804e" style="fill:#a0804e">B</text>
+<rect x="606" y="790" width="70" height="16" rx="3" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="641" y="802" fill="#76689a" style="fill:#76689a">C</text>
+</g>
+<text x="470" y="828" class="c b gr" font-size="12.5">✅ 1,000 clients share ~20 server connections</text>
+<rect x="50" y="844" width="720" height="98" rx="8" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="64" y="866" class="b s2" font-size="12.5">⚠️ session state breaks in transaction mode</text>
+<g class="b dk" font-size="12">
+<rect x="64" y="878" width="140" height="28" rx="6" fill="#fff" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".5"/><text x="134" y="897" class="c">📝 PREPARE</text>
+<rect x="214" y="878" width="210" height="28" rx="6" fill="#fff" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".5"/><text x="319" y="897" class="c">🗂️ TEMP TABLE · SET</text>
+<rect x="434" y="878" width="250" height="28" rx="6" fill="#fff" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".5"/><text x="559" y="897" class="c">📡 advisory lock · LISTEN</text>
+</g>
+<text x="64" y="930" class="g" font-size="12">must outlive COMMIT →</text>
+<rect x="244" y="914" width="230" height="24" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="359" y="931" class="c b" fill="#5b8a7a" font-size="12" style="fill:#5b8a7a">🔒 route to session pool</text>
+<!-- ============ SIZING ============ -->
+<rect x="810" y="620" width="760" height="340" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="646" width="740" height="304" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="606" width="320" height="30" rx="6" fill="#76689a"/><text x="990" y="627" class="c w">📏 SIZING &amp; GUARDRAILS</text>
+<rect x="830" y="652" width="345" height="100" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="845" y="674" class="b s3" font-size="12.5">🧮 rule of thumb per DB</text>
+<text x="1002" y="704" class="c m b s3" font-size="15">cores × 2 + spindles</text>
+<text x="845" y="728" class="dk" font-size="12">8-core box → ~16–20 active</text>
+<text x="845" y="744" class="g" font-size="12">more conns ≠ more throughput</text>
+<rect x="1190" y="652" width="360" height="100" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1205" y="674" class="b s3" font-size="12.5">💰 budget across pods</text>
+<text x="1205" y="700" class="m dk" font-size="12">pods × pool ≤ max_conn − headroom</text>
+<text x="1205" y="722" class="m b dk" font-size="12" xml:space="preserve">20 × 10 = 200  ≤  500 − 50 ✅</text>
+<text x="1205" y="744" class="g" font-size="12">📈 60 pods → 600 ❌ add a pooler</text>
+<text x="830" y="784" class="b dk" font-size="12.5">🧵 separate pools so reports can't starve checkout</text>
+<g class="c b" font-size="12">
+<rect x="830" y="796" width="180" height="32" rx="7" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="920" y="817" class="s3">🛒 API · write pool</text>
+<path d="M1012 812H1036" class="A s31"/>
+<rect x="1040" y="796" width="125" height="32" rx="7" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="1102" y="817" fill="#76689a" style="fill:#76689a">🛢️ primary</text>
+<rect x="1190" y="796" width="215" height="32" rx="7" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="1297" y="817" class="s3">📊 reports · read pool</text>
+<path d="M1407 812H1421" class="A s31"/>
+<rect x="1425" y="796" width="125" height="32" rx="7" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="1487" y="817" fill="#76689a" style="fill:#76689a">🛢️ replica</text>
+</g>
+<g class="c" font-size="12">
+<rect x="830" y="848" width="230" height="34" rx="7" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="945" y="870" class="m b dk">⏱️ acquire timeout 2s</text>
+<rect x="1075" y="848" width="230" height="34" rx="7" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="1190" y="870" class="m b dk">🔍 leak detect 30s</text>
+<rect x="1320" y="848" width="230" height="34" rx="7" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="1435" y="870" class="m b dk">♻️ maxLifetime 30m</text>
+<text x="945" y="904" class="g">fail fast, no pile-up</text>
+<text x="1190" y="904" class="g">trace unreturned borrows</text>
+<text x="1435" y="904" class="g">recycle before LB kills it</text>
+</g>
 </svg>

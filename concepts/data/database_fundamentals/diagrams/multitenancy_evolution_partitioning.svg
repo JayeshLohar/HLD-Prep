@@ -1,91 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 860" width="1600" height="860" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.z1{font-size:13px}.z2{font-size:12px}.z3{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.d{stroke-dasharray:5 4}.s1{fill:#5b8a7a}.s11{stroke:#5b8a7a;marker-end:url(#a-s1)}.s2{fill:#76689a}.s21{stroke:#76689a;marker-end:url(#a-s2)}.s3{fill:#a0804e}.s31{stroke:#a0804e;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
 </defs>
-<rect width="1600" height="1000" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#7c5cbf"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧰 Multi-tenancy, Evolution &amp; Partitioning: <tspan class="pu">schemas that age well</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">Real schemas rarely stay static once multiple customers, regions, and years of data pile up.</text>
-
-<!-- ========== MULTI-TENANCY ========== -->
-<rect x="30" y="140" width="1540" height="296" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="290" height="30" rx="6" fill="#7c5cbf"/><text x="190" y="147" class="c w">🏘️ MULTI-TENANCY MODELS</text>
-<text x="350" y="165" class="g" font-size="12.5">How tenants share (or don't share) infrastructure decides isolation, cost and blast radius.</text>
-<rect x="46" y="172" width="490" height="252" rx="10" fill="#eef3fc"/><rect x="555" y="172" width="490" height="252" rx="10" fill="#eef7f1"/><rect x="1064" y="172" width="490" height="252" rx="10" fill="#fdf4e8"/>
-<g class="b" font-size="14"><text x="58" y="196" class="bl">🏰 Silo</text><text x="567" y="196" class="gr">🏊 Pool</text><text x="1076" y="196" class="or">🌉 Bridge</text></g>
-<g font-size="12"><text x="58" y="214">Separate database per tenant</text><text x="567" y="214">Shared tables with <tspan class="m" font-size="11">tenant_id</tspan> + RLS / scoping</text><text x="1076" y="214">Middle ground for enterprise tiers</text></g>
-<!-- silo diagram -->
-<g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="58" y="228" width="140" height="22" rx="6"/><rect x="214" y="228" width="140" height="22" rx="6"/><rect x="370" y="228" width="140" height="22" rx="6"/></g>
-<g class="c b" font-size="11"><text x="128" y="243">🏢 Acme</text><text x="284" y="243">🏢 Globex</text><text x="440" y="243">🏢 Initech</text></g>
-<g stroke="#3b65c4" stroke-width="1.4"><path d="M128 250V272M284 250V272M440 250V272"/></g>
-<g fill="#dbe5f8" stroke="#3b65c4" stroke-opacity=".6"><rect x="78" y="272" width="100" height="22" rx="11"/><rect x="234" y="272" width="100" height="22" rx="11"/><rect x="390" y="272" width="100" height="22" rx="11"/></g>
-<g class="c m bl" font-size="10.5"><text x="128" y="287">acme_db</text><text x="284" y="287">globex_db</text><text x="440" y="287">initech_db</text></g>
-<text x="58" y="314" class="g" font-size="10.5">one DB (or cluster) per tenant: own backups, keys, region</text>
-<!-- pool diagram -->
-<rect x="567" y="227" width="200" height="16" rx="3" fill="#e2e8f0" fill-opacity=".8"/>
-<g fill="#e9e1f7"><rect x="567" y="247" width="200" height="16" rx="3"/><rect x="567" y="279" width="200" height="16" rx="3"/></g>
-<g class="m" font-size="10.5"><text x="574" y="239" class="b">tenant_id │ order_id</text><text x="574" y="259"><tspan class="b pu">acme</tspan>      │ 101</text><text x="574" y="275">globex    │ 101</text><text x="574" y="291"><tspan class="b pu">acme</tspan>      │ 102</text></g>
-<g class="m" font-size="9.5"><text x="786" y="239">CREATE POLICY tenant_rls</text><text x="786" y="253">  ON orders USING (</text><text x="786" y="267">  tenant_id = current_setting(</text><text x="786" y="281">    'app.tenant_id'));</text></g>
-<text x="567" y="314" class="g" font-size="10.5">one schema for all; every query is scoped to one tenant</text>
-<!-- bridge diagram -->
-<g fill="#fff" stroke="#b8741f" stroke-opacity=".6"><rect x="1076" y="228" width="40" height="22" rx="6"/><rect x="1122" y="228" width="40" height="22" rx="6"/><rect x="1168" y="228" width="40" height="22" rx="6"/><rect x="1330" y="228" width="190" height="22" rx="6"/></g>
-<g class="c b" font-size="10.5"><text x="1096" y="243">t1</text><text x="1142" y="243">t2</text><text x="1188" y="243">t3</text><text x="1425" y="243">🏢 Acme (enterprise)</text></g>
-<g stroke="#b8741f" stroke-width="1.4"><path d="M1096 250L1130 272M1142 250V272M1188 250L1154 272M1425 250V272"/></g>
-<g fill="#fae6cc" stroke="#b8741f" stroke-opacity=".6"><rect x="1082" y="272" width="120" height="22" rx="11"/><rect x="1365" y="272" width="120" height="22" rx="11"/></g>
-<g class="c m or" font-size="10.5"><text x="1142" y="287">pooled_db</text><text x="1425" y="287">acme_db</text></g>
-<path d="M1262 226V298" stroke="#b8741f" stroke-opacity=".4" stroke-dasharray="4 3"/>
-<text x="1076" y="314" class="g" font-size="10.5">free / SMB tiers pooled · enterprise gets its own DB or schema</text>
-<!-- metrics -->
-<g font-size="11" class="g"><text x="58" y="338">Isolation</text><text x="58" y="356">Cost per tenant</text><text x="58" y="374">Ops effort</text><text x="567" y="338">Isolation</text><text x="567" y="356">Cost per tenant</text><text x="567" y="374">Ops effort</text><text x="1076" y="338">Isolation</text><text x="1076" y="356">Cost per tenant</text><text x="1076" y="374">Ops effort</text></g>
-<g font-size="12" letter-spacing="2"><text x="170" y="338" class="bl">●●●●●</text><text x="170" y="356" class="rd">●●●●●</text><text x="170" y="374" class="rd">●●●●○</text>
-<text x="679" y="338" class="rd">●●○○○</text><text x="679" y="356" class="gr">●○○○○</text><text x="679" y="374" class="gr">●○○○○</text>
-<text x="1188" y="338" class="or">●●●●○</text><text x="1188" y="356" class="or">●●●○○</text><text x="1188" y="374" class="or">●●●○○</text></g>
-<g font-size="11"><text x="58" y="398">✅ strongest isolation; per-tenant restore and data residency</text><text x="58" y="414">❌ highest cost: N databases to migrate, monitor and pay for</text>
-<text x="567" y="398">✅ cheapest and simplest to run at scale</text><text x="567" y="414">⚠️ <tspan class="b">noisy neighbors</tspan>: rate-limit and monitor per <tspan class="m" font-size="10.5">tenant_id</tspan></text>
-<text x="1076" y="398">✅ isolation only where contracts demand it</text><text x="1076" y="414">❌ two routing and migration paths to maintain</text></g>
-
-<!-- ========== SCHEMA EVOLUTION ========== -->
-<rect x="30" y="486" width="760" height="420" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="472" width="400" height="30" rx="6" fill="#2f855a"/><text x="245" y="493" class="c w">🔄 SCHEMA EVOLUTION: EXPAND → CONTRACT</text>
-<text x="46" y="526" font-size="13">Change live schemas in backward-compatible steps: <tspan class="b gr">old and new code work at every point</tspan>.</text>
-<path d="M74 571V791" stroke="#cbd5e1" stroke-width="2"/>
-<g fill="#f8fafc" stroke="#e2e8f0"><rect x="46" y="540" width="728" height="62" rx="8"/><rect x="46" y="610" width="728" height="62" rx="8"/><rect x="46" y="680" width="728" height="62" rx="8"/><rect x="46" y="750" width="728" height="62" rx="8"/></g>
-<circle cx="74" cy="571" r="14" fill="#3b65c4"/><circle cx="74" cy="641" r="14" fill="#b8741f"/><circle cx="74" cy="711" r="14" fill="#b8741f"/><circle cx="74" cy="781" r="14" fill="#c0504d"/>
-<g class="c b" fill="#fff" font-size="13"><text x="74" y="576">1</text><text x="74" y="646">2</text><text x="74" y="716">3</text><text x="74" y="786">4</text></g>
-<rect x="664" y="550" width="98" height="20" rx="10" fill="#3b65c4"/><rect x="664" y="620" width="98" height="20" rx="10" fill="#b8741f"/><rect x="664" y="690" width="98" height="20" rx="10" fill="#b8741f"/><rect x="664" y="760" width="98" height="20" rx="10" fill="#c0504d"/>
-<g class="c b" fill="#fff" font-size="10" letter-spacing=".6"><text x="713" y="564">EXPAND</text><text x="713" y="634">MIGRATE</text><text x="713" y="704">MIGRATE</text><text x="713" y="774">CONTRACT</text></g>
-<g class="b" font-size="12.5"><text x="100" y="562">Add nullable / defaulted columns</text><text x="100" y="632">Backfill in batches</text><text x="100" y="702">Dual-write / dual-read if renaming</text><text x="100" y="772">Drop old columns only after consumers move</text></g>
-<g font-size="11.5" class="g"><text x="100" y="579">Cheap and non-blocking on modern engines; old code simply ignores it.</text><text x="100" y="649">Small chunks with pauses: no long locks, no replication-lag spikes.</text><text x="100" y="719">Write both columns; read the new one, falling back to the old.</text><text x="100" y="789">Every service, BI report, ETL job and CDC consumer is on the new column.</text></g>
-<g class="m" font-size="10.5"><text x="100" y="595">ALTER TABLE users ADD COLUMN full_name TEXT;</text><text x="100" y="665">UPDATE users SET full_name = name WHERE id BETWEEN :a AND :b;</text><text x="100" y="735">write: name + full_name · read: COALESCE(full_name, name)</text><text x="100" y="805">ALTER TABLE users DROP COLUMN name;</text></g>
-<rect x="46" y="824" width="728" height="66" rx="8" fill="#fdf4e8"/>
-<g font-size="12"><text x="58" y="844" class="b or">⚠️ Never all in one deploy</text><text x="58" y="862">A rename, type change or new NOT NULL in a single migration breaks the old code still</text><text x="58" y="879">running during a rolling deploy. Ship each step separately, each one safe to roll back. ✳️</text></g>
-
-<!-- ========== PARTITIONING & INDEXING ========== -->
-<rect x="810" y="486" width="760" height="420" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="472" width="380" height="30" rx="6" fill="#2b8a87"/><text x="1015" y="493" class="c w">🧱 PARTITIONING &amp; INDEXING HYGIENE</text>
-<text x="826" y="526" font-size="13">Keep big append / time tables <tspan class="b tl">cheap to scan, prune and expire</tspan> as data piles up.</text>
-<g class="b" font-size="12.5"><text x="826" y="552">📅 Range by time → cheap retention</text><text x="1200" y="552">🏢 By tenant key → pruned scans</text></g>
-<rect x="826" y="566" width="80" height="34" rx="4" fill="#fbefee" stroke="#c0504d" stroke-dasharray="3 2"/>
-<g fill="#e8f5f4" stroke="#2b8a87" stroke-opacity=".6"><rect x="912" y="566" width="80" height="34" rx="4"/><rect x="998" y="566" width="80" height="34" rx="4"/><rect x="1084" y="566" width="80" height="34" rx="4"/></g>
-<g class="c m" font-size="10"><text x="866" y="587" class="rd">2025-01</text><text x="952" y="587">2025-02</text><text x="1038" y="587">2025-03</text><text x="1124" y="587" class="b tl">2025-04</text></g>
-<g class="c b" font-size="10"><text x="866" y="616" class="rd">✂️ DROP</text><text x="1124" y="616" class="tl">← new rows</text></g>
-<g font-size="11"><text x="826" y="638">Retention = drop the oldest partition,</text><text x="826" y="654">not a <tspan class="m" font-size="10.5">DELETE</tspan> of millions of rows.</text></g>
-<rect x="1200" y="566" width="112" height="34" rx="4" fill="#2b8a87"/>
-<g fill="#f1f5f9" stroke="#cbd5e1"><rect x="1321" y="566" width="112" height="34" rx="4"/><rect x="1442" y="566" width="112" height="34" rx="4"/></g>
-<g class="c m" font-size="10.5"><text x="1256" y="587" class="b" fill="#fff">p_acme</text><text x="1377" y="587" class="g">p_globex</text><text x="1498" y="587" class="g">p_other</text></g>
-<g class="c" font-size="10"><text x="1256" y="616" class="b tl">✅ scanned</text><text x="1377" y="616" class="g">skipped</text><text x="1498" y="616" class="g">skipped</text></g>
-<g font-size="11"><text x="1200" y="638" class="m" font-size="10.5">WHERE tenant_id = 'acme'</text><text x="1200" y="654">touches one partition only.</text></g>
-<text x="826" y="688" class="b" font-size="12.5">🔍 Pair <tspan class="m" font-size="11.5">tenant_id</tspan> with composite indexes</text>
-<rect x="826" y="698" width="728" height="40" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
-<g class="m" font-size="10.5"><text x="838" y="714">CREATE INDEX orders_tenant_created</text><text x="838" y="730">  ON orders (<tspan class="b tl">tenant_id</tspan>, created_at DESC);</text></g>
-<rect x="826" y="746" width="358" height="54" rx="8" fill="#eef7f1"/><rect x="1196" y="746" width="358" height="54" rx="8" fill="#fbefee"/>
-<g class="m" font-size="10"><text x="838" y="766">WHERE tenant_id = ? AND created_at &gt; ?</text><text x="1208" y="766">INDEX (created_at) only</text></g>
-<g font-size="11"><text x="838" y="788">✅ seeks straight to one tenant's slice</text><text x="1208" y="788">❌ reads every tenant's rows, then filters</text></g>
-<rect x="826" y="810" width="728" height="80" rx="8" fill="#fdf4e8"/>
-<g font-size="11.5"><text x="838" y="830" class="b or">⚠️ Hygiene checklist ✳️</text><text x="838" y="848">• filter on the partition key in queries (Postgres also needs it in PK / unique keys), or nothing prunes</text><text x="838" y="865">• pre-create future partitions on a schedule; avoid thousands of tiny ones</text><text x="838" y="882">• keep <tspan class="m" font-size="10.5">tenant_id</tspan> first in composite indexes, unique keys and FKs</text></g>
-
-<text x="800" y="955" class="c dk" font-size="18" font-weight="600">“Pick the tenancy model per tier, evolve schemas in reversible steps, and partition so old data is a DROP, not a DELETE.”</text>
+<rect width="1600" height="860" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#5b8a7a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">🏢 <tspan class="s1">Multi-tenancy</tspan>, <tspan class="s2">Schema Evolution</tspan> &amp; <tspan class="s3">Partitioning</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Schemas rarely stay static once customers, regions and years of data pile up: pick a tenancy model, change schemas safely, and keep big tables prunable.</text>
+<rect x="30" y="140" width="1540" height="350" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="300" height="30" rx="6" fill="#5b8a7a"/><text x="200" y="147" class="c w">🏢 MULTI-TENANCY MODELS</text>
+<g transform="translate(50,170)">
+<rect width="490" height="300" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="250" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🏰 Silo</text><text x="474" y="24" class="e g z2">a database per tenant</text>
+<g class="c z5">
+<rect x="25" y="50" width="120" height="28" rx="6" fill="#fff" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="85" y="69" class="b s1">🏢 tenant A</text>
+<rect x="185" y="50" width="120" height="28" rx="6" fill="#fff" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="245" y="69" class="b s1">🏢 tenant B</text>
+<rect x="345" y="50" width="120" height="28" rx="6" fill="#fff" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="405" y="69" class="b s1">🏢 tenant C</text>
+<rect x="25" y="110" width="120" height="44" rx="8" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="85" y="128" class="b s1">🛢️ db_a</text><text x="85" y="146" class="g">own backup</text>
+<rect x="185" y="110" width="120" height="44" rx="8" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="245" y="128" class="b s1">🛢️ db_b</text><text x="245" y="146" class="g">own region (EU)</text>
+<rect x="345" y="110" width="120" height="44" rx="8" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="405" y="128" class="b s1">🛢️ db_c</text><text x="405" y="146" class="g">own version</text>
+</g>
+<path d="M85 80V108" class="A g1"/><path d="M245 80V108" class="A g1"/><path d="M405 80V108" class="A g1"/>
+<g class="z5">
+</g>
+</g>
+<g transform="translate(555,170)">
+<rect width="490" height="300" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="250" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🏊 Pool</text><text x="474" y="24" class="e g z2">shared tables · tenant_id + RLS</text>
+<g class="c z5">
+<rect x="40" y="48" width="110" height="22" rx="5" fill="#fff" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="95" y="63" class="b s1">🏢 tenant A</text>
+<rect x="180" y="48" width="110" height="22" rx="5" fill="#fff" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="235" y="63" class="b s1">🏢 tenant B</text>
+<rect x="320" y="48" width="110" height="22" rx="5" fill="#fff" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="375" y="63" class="b s1">🏢 tenant C</text>
+</g>
+<path d="M95 72V94" class="A s11"/><path d="M235 72V94" class="A s11"/><path d="M375 72V94" class="A s11"/>
+<rect x="20" y="96" width="450" height="102" rx="6" fill="none" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/>
+<rect x="20" y="96" width="450" height="22" rx="6" fill="#f1f5f9"/>
+<rect x="20" y="118" width="110" height="20" fill="#5b8a7a" fill-opacity=".15"/><rect x="20" y="138" width="110" height="20" fill="#5b8a7a" fill-opacity=".15"/><rect x="20" y="158" width="110" height="20" fill="#5b8a7a" fill-opacity=".15"/><rect x="20" y="178" width="110" height="20" fill="#5b8a7a" fill-opacity=".15"/>
+<path d="M20 118H470M20 138H470M20 158H470M20 178H470M130 96V198M230 96V198M320 96V198" fill="none" stroke-width="1" stroke="#e2e8f0" stroke-opacity=".5"/>
+<g class="m z5">
+<text x="28" y="111" class="b s1">tenant_id</text><text x="138" y="111" class="b sl">id</text><text x="238" y="111" class="b sl">total</text><text x="328" y="111" class="b sl">created_at</text>
+<text x="28" y="132" class="s1 b">A</text><text x="138" y="132" class="dk">1</text><text x="238" y="132" class="dk">$40</text><text x="328" y="132" class="dk">05-01</text>
+<text x="28" y="152" class="s1 b">B</text><text x="138" y="152" class="dk">2</text><text x="238" y="152" class="dk">$15</text><text x="328" y="152" class="dk">05-01</text>
+<text x="28" y="172" class="s1 b">A</text><text x="138" y="172" class="dk">3</text><text x="238" y="172" class="dk">$22</text><text x="328" y="172" class="dk">05-02</text>
+<text x="28" y="192" class="s1 b">C</text><text x="138" y="192" class="dk">4</text><text x="238" y="192" class="dk">$90</text><text x="328" y="192" class="dk">05-02</text>
+</g>
+<rect x="20" y="206" width="450" height="56" rx="6" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<text x="30" y="222" class="m dk z5">ALTER TABLE orders ENABLE ROW LEVEL SECURITY;</text>
+<text x="30" y="237" class="m dk z5">CREATE POLICY tenant_isolation ON orders</text>
+<text x="30" y="252" class="m dk z5" xml:space="preserve">  USING (tenant_id = current_setting('app.tenant_id')::uuid);</text>
+<text x="20" y="282" class="s1 z5">🔊 noisy neighbour: C's export slows A, B</text>
+</g>
+<g transform="translate(1060,170)">
+<rect width="490" height="300" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="250" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🌉 Bridge</text><text x="474" y="24" class="e g z2">pooled + dedicated by tier</text>
+<rect x="95" y="48" width="300" height="32" rx="6" fill="#f1f5f9" stroke="#64748b" class="o" stroke-opacity=".5"/><text x="245" y="68" class="c b sl z5">🧭 tenant catalog: tenant → database</text>
+<path d="M180 82L130 108" class="A g1"/><path d="M310 82L370 108" class="A g1"/>
+<rect x="20" y="110" width="250" height="72" rx="8" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/>
+<text x="145" y="128" class="c b s1 z5">🛢️ pooled DB · free / standard</text>
+<g class="c b z5">
+<rect x="30" y="138" width="52" height="22" rx="4" fill="#fff" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="56" y="153" class="s1">A</text>
+<rect x="88" y="138" width="52" height="22" rx="4" fill="#fff" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="114" y="153" class="s1">B</text>
+<rect x="146" y="138" width="52" height="22" rx="4" fill="#fff" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/><text x="172" y="153" class="s1">C</text>
+<rect x="204" y="138" width="56" height="22" rx="4" fill="#fff" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><text x="232" y="153" class="sl">D …</text>
+</g>
+<text x="145" y="176" class="c g z5">tenant_id + RLS</text>
+<rect x="300" y="110" width="170" height="72" rx="8" fill="#eef5f2" stroke-width="1.3" stroke="#5b8a7a" stroke-opacity=".5"/>
+<g class="c z5"><text x="385" y="130" class="b s1">🛢️ acme_db</text><text x="385" y="150" class="dk">enterprise tier</text><text x="385" y="168" class="g">own CPU · SLA · keys</text></g>
+<path d="M232 186C262 208 330 208 360 186" class="A s11 d"/><text x="296" y="216" class="c s1 z5">move a tenant out as it grows</text>
+<rect x="20" y="226" width="450" height="46" rx="6" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<text x="32" y="244" class="b dk z5">🗂️ variant: a schema per tenant in one DB</text>
+<text x="32" y="262" class="m dk z5">tenant_a.orders · tenant_b.orders · search_path per request</text>
+</g>
+<g transform="translate(0,-90)">
+<rect x="30" y="620" width="760" height="290" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="646" width="740" height="254" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="606" width="380" height="30" rx="6" fill="#76689a"/><text x="240" y="627" class="c w">🔁 EXPAND → CONTRACT · rename email</text>
+<g class="z5">
+<rect x="50" y="652" width="132" height="152" rx="8" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/>
+<text x="60" y="670" class="b s2">1. expand</text>
+<text x="60" y="690" class="m dk">ADD COLUMN</text><text x="60" y="704" class="m dk">email_addr NULL</text>
+<rect x="60" y="716" width="112" height="20" rx="4" fill="#fff" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><text x="116" y="730" class="c m sl">email ✓</text>
+<rect x="60" y="742" width="112" height="20" rx="4" fill="#fff" stroke-width="1.3" stroke="#76689a" stroke-dasharray="3 3" stroke-opacity=".5"/><text x="116" y="756" class="c m s2">email_addr ∅</text>
+<text x="60" y="790" class="g">old app ok</text>
+<rect x="196" y="652" width="132" height="152" rx="8" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/>
+<text x="206" y="670" class="b s2">2. dual-write</text>
+<text x="206" y="690" class="m dk">app writes</text><text x="206" y="704" class="m dk">both columns</text>
+<rect x="206" y="716" width="112" height="20" rx="4" fill="#fff" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><text x="262" y="730" class="c m sl">email ✓</text>
+<rect x="206" y="742" width="112" height="20" rx="4" fill="#fff" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="262" y="756" class="c m s2">email_addr ½</text>
+<text x="206" y="790" class="g">new rows filled</text>
+<rect x="342" y="652" width="132" height="152" rx="8" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/>
+<text x="352" y="670" class="b s2">3. backfill</text>
+<text x="352" y="690" class="m dk">UPDATE in</text><text x="352" y="704" class="m dk">batches of 5k</text>
+<rect x="352" y="716" width="112" height="20" rx="4" fill="#fff" stroke-width="1.3" stroke="#64748b" stroke-opacity=".5"/><text x="408" y="730" class="c m sl">email ✓</text>
+<rect x="352" y="742" width="112" height="20" rx="4" fill="#fff" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="408" y="756" class="c m s2">email_addr ✓</text>
+<text x="352" y="790" class="g">no long locks</text>
+<rect x="488" y="652" width="132" height="152" rx="8" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/>
+<text x="498" y="670" class="b s2">4. switch reads</text>
+<text x="498" y="690" class="m dk">read email_addr</text><text x="498" y="704" class="m dk">compare, then</text>
+<rect x="498" y="716" width="112" height="20" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="554" y="730" class="c m g">email (idle)</text>
+<rect x="498" y="742" width="112" height="20" rx="4" fill="#fff" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="554" y="756" class="c m s2">email_addr ✓</text>
+<text x="498" y="790" class="g">stop old writes</text>
+<rect x="634" y="652" width="132" height="152" rx="8" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/>
+<text x="644" y="670" class="b gr">5. contract</text>
+<text x="644" y="690" class="m dk">DROP COLUMN</text><text x="644" y="704" class="m dk">email</text>
+<rect x="644" y="716" width="112" height="20" rx="4" fill="#fff" stroke-width="1.3" stroke="#b65a5a" stroke-dasharray="3 3" stroke-opacity=".5"/><text x="700" y="730" class="c m rd">email ✗</text>
+<rect x="644" y="742" width="112" height="20" rx="4" fill="#fff" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="700" y="756" class="c m gr">email_addr ✓</text>
+<text x="644" y="790" class="g">after consumers</text>
+</g>
+<path d="M50 820H764" class="A g1"/>
+<text x="50" y="840" class="g z5">deploy 1 → 5 · each step is safe to pause or roll back</text>
+<rect x="810" y="620" width="760" height="290" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="646" width="740" height="254" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="606" width="380" height="30" rx="6" fill="#a0804e"/><text x="1020" y="627" class="c w">🗂️ PARTITIONING · INDEX HYGIENE</text>
+<rect x="830" y="650" width="720" height="26" rx="6" fill="#f7f2ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="1190" y="667" class="c b s3 z5">orders · PARTITION BY RANGE (created_at) · one partition per month</text>
+<path d="M884 676V694M1006 676V694M1128 676V694M1250 676V694M1372 676V694M1494 676V694" fill="none" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".6"/>
+<g class="c z5">
+<rect x="830" y="694" width="108" height="44" rx="6" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-dasharray="4 3" stroke-opacity=".5"/><text x="884" y="712" class="m b rd">2025_01</text><text x="884" y="729" class="rd">DROP ✗</text>
+<rect x="952" y="694" width="108" height="44" rx="6" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="1006" y="712" class="m b sl">2025_02</text><text x="1006" y="729" class="g">skipped</text>
+<rect x="1074" y="694" width="108" height="44" rx="6" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="1128" y="712" class="m b sl">2025_03</text><text x="1128" y="729" class="g">skipped</text>
+<rect x="1196" y="694" width="108" height="44" rx="6" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="1250" y="712" class="m b sl">2025_04</text><text x="1250" y="729" class="g">skipped</text>
+<rect x="1318" y="694" width="108" height="44" rx="6" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="1372" y="712" class="m b sl">2025_05</text><text x="1372" y="729" class="g">skipped</text>
+<rect x="1440" y="694" width="108" height="44" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/><text x="1494" y="712" class="m b gr">2025_06</text><text x="1494" y="729" class="gr">✓ scanned</text>
+</g>
+<text x="830" y="758" class="m gr z5" xml:space="preserve">WHERE created_at &gt;= '2025-06-01'  → reads 1 of 6 partitions (pruning)</text>
+<text x="830" y="776" class="m rd z5" xml:space="preserve">DETACH PARTITION orders_2025_01; DROP TABLE orders_2025_01;  → instant, no DELETE, no vacuum</text>
+<text x="830" y="804" class="b dk z3">🏢 lead indexes with tenant_id</text>
+<g class="z5">
+<text x="830" y="822" class="m rd b">INDEX (created_at)</text>
+<g fill-opacity=".45"><rect x="830" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="850" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="870" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="890" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="910" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="930" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="950" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="970" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="990" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="1010" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="1030" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="1050" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="1070" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="1090" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="1110" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="1130" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/><rect x="1150" y="830" width="20" height="16" fill="#a0804e" fill-opacity=".55"/></g>
+<rect x="830" y="830" width="340" height="16" fill="none" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/>
+<text x="830" y="864" class="rd">❌ tenant A's rows are scattered across the range</text>
+<text x="1210" y="822" class="m gr b">INDEX (tenant_id, created_at)</text>
+<rect x="1210" y="830" width="120" height="16" fill="#a0804e" fill-opacity=".45"/><rect x="1330" y="830" width="110" height="16" fill="#a0804e" fill-opacity=".25"/><rect x="1440" y="830" width="110" height="16" fill="#a0804e" fill-opacity=".25"/>
+<rect x="1210" y="830" width="120" height="16" fill="none" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><rect x="1210" y="830" width="340" height="16" fill="none" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/>
+<text x="1270" y="842" class="c b s3">tenant A</text><text x="1385" y="842" class="c s3">B</text><text x="1495" y="842" class="c s3">C</text>
+<text x="1210" y="864" class="gr">✅ tenant A = one contiguous slice</text>
+</g>
+<text x="830" y="892" class="dk z3">📐 range by time → cheap retention · hash / list by tenant → spread load</text>
+</g>
 </svg>

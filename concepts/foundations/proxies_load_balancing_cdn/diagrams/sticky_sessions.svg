@@ -1,128 +1,183 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1424" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.tl{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1830" width="1600" height="1830" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
-<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2b8a87"/></marker>
-<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
-<g id="dbt"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#e8f5f4" stroke="#2b8a87" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#2b8a87" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#2b8a87" stroke-opacity=".5" stroke-width="1.5"/></g>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-c1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-c4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-c2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-c3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
 </defs>
-<rect width="1600" height="1424" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#b8741f"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">📌 🍪 Sticky Sessions (<tspan class="or">Session Affinity</tspan>): same client → <tspan class="bl">same backend</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">Pin a client or session to one backend instance: how the client is tracked, when it helps, and what it costs.</text>
-
-<!-- ========== HOW IT WORKS ========== -->
-<rect x="30" y="140" width="760" height="440" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="300" height="30" rx="6" fill="#3b65c4"/><text x="195" y="147" class="c w">📌 HOW STICKY ROUTING WORKS</text>
-<text x="50" y="186">Routes requests from the <tspan class="b bl">same client or session</tspan> to the <tspan class="b bl">same backend instance</tspan></text>
-<text x="50" y="208">for a configured duration.</text>
-<rect x="50" y="230" width="120" height="36" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="240" y="230" width="120" height="36" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/>
-<g class="c b" font-size="13.5"><text x="110" y="253">💻 Client</text><text x="300" y="253">Load balancer</text></g>
-<use href="#sb" transform="translate(484,226) scale(.55)"/><use href="#sb" transform="translate(664,226) scale(.55)"/>
-<g class="b" font-size="13.5"><text x="524" y="251">Server A</text><text x="704" y="251">Server B</text></g>
-<path d="M110 272V500M300 272V500M500 272V500M680 272V500" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
-<g stroke="#3b65c4" stroke-width="2"><path d="M112 300H296" marker-end="url(#ab)"/><path d="M302 326H496" marker-end="url(#ab)"/><path d="M112 418H296" marker-end="url(#ab)"/></g>
-<path d="M302 444H496" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/>
-<g stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"><path d="M498 352H304" marker-end="url(#ad)"/><path d="M298 378H114" marker-end="url(#ad)"/></g>
-<g class="c" font-size="12"><text x="205" y="292">1️⃣ first request (no cookie)</text><text x="400" y="318">pick A (normal LB algorithm)</text><text x="400" y="344" class="g">response</text>
-<text x="205" y="370" class="bl">↩ <tspan class="m">Set-Cookie: srv=A</tspan></text><text x="205" y="410">2️⃣ next request + <tspan class="m bl">srv=A</tspan></text><text x="400" y="436" class="b bl">📌 same target: A</text></g>
-<rect x="60" y="462" width="690" height="30" rx="6" fill="#eef3fc"/>
-<text x="405" y="482" class="c" font-size="13">3️⃣ ⏳ every later request → <tspan class="b bl">A</tspan>, until the configured duration (TTL) expires</text>
-<g font-size="13.5"><text x="50" y="530">⚙️ <tspan class="b">How it works:</tspan> the LB or application tracks the client (cookie, header / token, or</text><text x="50" y="552">hash such as client IP) → directs later requests from that session to the same target server.</text></g>
-
-<!-- ========== TRACKING ========== -->
-<rect x="810" y="140" width="760" height="440" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="126" width="300" height="30" rx="6" fill="#2b8a87"/><text x="975" y="147" class="c w">🔑 HOW THE CLIENT IS TRACKED</text>
-<text x="830" y="186">The load balancer or application keys each request on one of these, then reuses the target:</text>
-<g fill="#e8f5f4"><rect x="830" y="204" width="720" height="80" rx="10"/><rect x="830" y="296" width="720" height="80" rx="10"/><rect x="830" y="388" width="720" height="80" rx="10"/></g>
-<g class="b" font-size="14"><text x="850" y="238">🍪 Cookie</text><text x="850" y="330">🏷️ Header / token</text><text x="850" y="422">#️⃣ Hash</text></g>
-<g class="g" font-size="12"><text x="850" y="258">LB cookie or session cookie</text><text x="850" y="350">a header or token on each request</text><text x="850" y="442">e.g. hash of the client IP</text></g>
-<g fill="#fff" stroke="#2b8a87" stroke-width="1.2"><rect x="1070" y="228" width="250" height="32" rx="6"/><rect x="1070" y="320" width="250" height="32" rx="6"/><rect x="1070" y="412" width="250" height="32" rx="6"/></g>
-<g class="m" font-size="12.5"><text x="1084" y="249">Cookie: srv=A</text><text x="1084" y="341">X-Session-Id: 7f3a…</text><text x="1084" y="433">hash(203.0.113.7) % 3 → A</text></g>
-<g stroke="#2b8a87" stroke-width="2"><path d="M1324 244H1392" marker-end="url(#at)"/><path d="M1324 336H1392" marker-end="url(#at)"/><path d="M1324 428H1392" marker-end="url(#at)"/></g>
-<use href="#sb" transform="translate(1400,225) scale(.55)"/><use href="#sb" transform="translate(1400,317) scale(.55)"/><use href="#sb" transform="translate(1400,409) scale(.55)"/>
-<g class="b" font-size="13"><text x="1442" y="242">Server A</text><text x="1442" y="334">Server A</text><text x="1442" y="426">Server A</text></g>
-<g class="g" font-size="11.5"><text x="1442" y="260">same target</text><text x="1442" y="352">same target</text><text x="1442" y="444">same target</text></g>
-<text x="830" y="510" class="b tl" font-size="13.5">🔁 Same key → same target server, for the configured duration</text>
-<text x="830" y="532" class="g" font-size="12">Cookie name, header and IP values are illustrative</text>
-
-<!-- ========== WATCH-OUTS ========== -->
-<rect x="30" y="630" width="760" height="420" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="616" width="200" height="30" rx="6" fill="#c0504d"/><text x="145" y="637" class="c w">⚠️ WATCH-OUTS</text>
-<text x="50" y="676" class="b rd" font-size="14">⚖️ Load skew</text>
-<text x="50" y="698" font-size="13.5">Heavy traffic hitting one node, or shared NAT IPs clustering many users onto one node.</text>
-<rect x="50" y="720" width="190" height="64" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="50" y="800" width="190" height="40" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<text x="145" y="742" class="c b" font-size="13">🏢 Office behind NAT</text><text x="145" y="766" class="c" font-size="12">👤👤👤👤👤 → one IP</text>
-<text x="145" y="825" class="c" font-size="12">👤 👤 other users</text>
-<rect x="290" y="745" width="110" height="70" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/>
-<text x="345" y="773" class="c b" font-size="13.5">LB</text><text x="345" y="793" class="c g" font-size="12">#️⃣ IP hash</text>
-<g stroke="#c0504d" stroke-width="4"><path d="M242 752L284 767" marker-end="url(#ar)"/><path d="M402 765L462 741" marker-end="url(#ar)"/></g>
-<g stroke="#3b65c4" stroke-width="1.6"><path d="M242 820L286 800" marker-end="url(#ab)"/><path d="M402 780L464 791" marker-end="url(#ab)"/><path d="M402 795L464 842" marker-end="url(#ab)"/></g>
-<use href="#sb" transform="translate(470,718) scale(.55)"/><use href="#sb" transform="translate(470,772) scale(.55)"/><use href="#sb" transform="translate(470,826) scale(.55)"/>
-<g class="b" font-size="13"><text x="510" y="742" class="rd">A</text><text x="510" y="796">B</text><text x="510" y="850">C</text></g>
-<g fill="#f1f5f9"><rect x="540" y="727" width="220" height="20" rx="4"/><rect x="540" y="781" width="220" height="20" rx="4"/><rect x="540" y="835" width="220" height="20" rx="4"/></g>
-<rect x="540" y="727" width="132" height="20" rx="4" fill="#c0504d"/><rect x="540" y="781" width="55" height="20" rx="4" fill="#3b65c4"/><rect x="540" y="835" width="33" height="20" rx="4" fill="#3b65c4"/>
-<g class="b" font-size="12"><text x="552" y="741" fill="#fff">🔥 60%</text><text x="601" y="795">25%</text><text x="579" y="849">15%</text></g>
-<text x="650" y="874" class="c g" font-size="11">traffic share · illustrative</text>
-<text x="50" y="912" class="b rd" font-size="14">💥 Failover disruption</text>
-<text x="50" y="934" font-size="13.5">If the pinned instance crashes or scales down, sessions pinned to it are disrupted.</text>
-<rect x="50" y="952" width="350" height="30" fill="#2f855a"/><rect x="400" y="952" width="40" height="30" fill="#c0504d"/><rect x="440" y="952" width="330" height="30" fill="#b8741f"/>
-<g class="c b" font-size="12" fill="#fff"><text x="225" y="972">📌 every request → A (state in A's memory)</text><text x="420" y="972" font-size="14">💥</text><text x="605" y="972">🔁 now → B: local state &amp; warm cache lost</text></g>
-<text x="420" y="1004" class="c b rd" font-size="12">A crashes / scales down</text>
-<text x="500" y="1004" class="g" font-size="12">e.g. logged out, cold cache (illustrative)</text>
-
-<!-- ========== BEST FOR / RULE OF THUMB ========== -->
-<rect x="810" y="630" width="760" height="420" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="616" width="330" height="30" rx="6" fill="#2f855a"/><text x="990" y="637" class="c w">✅ BEST FOR · 🧭 RULE OF THUMB</text>
-<text x="830" y="676" class="b gr" font-size="14">✅ Best for</text>
-<g fill="#eef7f1"><rect x="830" y="692" width="230" height="84" rx="10"/><rect x="1075" y="692" width="230" height="84" rx="10"/><rect x="1320" y="692" width="230" height="84" rx="10"/></g>
-<g class="c b" font-size="13.5"><text x="945" y="716">🧠 Local in-memory</text><text x="945" y="734">session state</text><text x="1190" y="716">🔥 Warm local</text><text x="1190" y="734">caches</text><text x="1435" y="716">🔗 Node-bound</text><text x="1435" y="734">connections</text></g>
-<g class="c g" font-size="12"><text x="945" y="758">state lives on one node</text><text x="1190" y="758">repeat hits stay on-node</text><text x="1435" y="758">e.g. long-lived sockets</text></g>
-<text x="830" y="812" class="b tl" font-size="14">🧭 Rule of thumb</text>
-<text x="830" y="834" font-size="13.5">Prefer <tspan class="b tl">stateless backends</tspan> with <tspan class="b tl">shared stores</tspan> (such as Redis or a database) when possible.</text>
-<rect x="830" y="905" width="100" height="40" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/><text x="880" y="930" class="c b" font-size="13">💻 Client</text>
-<path d="M932 925H966" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="970" y="895" width="110" height="60" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/>
-<text x="1025" y="920" class="c b" font-size="13.5">LB</text><text x="1025" y="940" class="c g" font-size="12">any node ✅</text>
-<g stroke="#2f855a" stroke-width="1.6"><path d="M1082 915L1134 881" marker-end="url(#ak)"/><path d="M1082 925L1134 929" marker-end="url(#ak)"/><path d="M1082 935L1134 977" marker-end="url(#ak)"/></g>
-<use href="#sb" transform="translate(1140,860) scale(.55)"/><use href="#sb" transform="translate(1140,910) scale(.55)"/><use href="#sb" transform="translate(1140,960) scale(.55)"/>
-<g class="b gr" font-size="13"><text x="1180" y="884">A</text><text x="1180" y="934">B</text><text x="1180" y="984">C</text></g>
-<g stroke="#2b8a87" stroke-width="1.6"><path d="M1200 879L1336 900" marker-start="url(#at)" marker-end="url(#at)"/><path d="M1200 929L1336 912" marker-start="url(#at)" marker-end="url(#at)"/><path d="M1200 979L1336 924" marker-start="url(#at)" marker-end="url(#at)"/></g>
-<rect x="1340" y="866" width="190" height="96" rx="10" fill="#e8f5f4" stroke="#2b8a87" stroke-width="1.5" stroke-dasharray="5 4"/>
-<text x="1435" y="858" class="c b tl" font-size="12.5">shared store</text>
-<use href="#dbt" transform="translate(1360,878) scale(.7)"/><use href="#dbt" transform="translate(1468,878) scale(.7)"/>
-<g class="c b" font-size="12"><text x="1381" y="946">Redis</text><text x="1489" y="946">Database</text></g><text x="1435" y="906" class="c g" font-size="12">or</text>
-<text x="1190" y="1022" class="c gr" font-size="13">✅ any node serves any request · a crashed node loses no session state</text>
-
-<!-- ========== AT A GLANCE ========== -->
-<rect x="30" y="1100" width="1540" height="224" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="1086" width="200" height="30" rx="6" fill="#475569"/><text x="145" y="1107" class="c w">⚖️ AT A GLANCE</text>
-<rect x="50" y="1136" width="740" height="34" rx="6" fill="#f1f5f9"/><rect x="810" y="1136" width="740" height="34" rx="6" fill="#f1f5f9"/>
-<g class="b dk" font-size="13.5"><text x="62" y="1158">Aspect</text><text x="180" y="1158" class="or">📌 Sticky sessions</text><text x="500" y="1158" class="tl">🧭 Stateless + shared store</text><text x="822" y="1158">Aspect</text><text x="940" y="1158" class="or">📌 Sticky sessions</text><text x="1260" y="1158" class="tl">🧭 Stateless + shared store</text></g>
-<path d="M50 1218H790M50 1262H790M810 1218H1550M810 1262H1550" stroke="#e2e8f0" stroke-width="1.2"/>
-<path d="M172 1174V1306M492 1174V1306M932 1174V1306M1252 1174V1306" stroke="#f1f5f9" stroke-width="1.2"/>
-<g class="b" font-size="13"><text x="62" y="1201">Routing</text><text x="62" y="1245">Client tracking</text><text x="62" y="1289">Session state</text><text x="822" y="1201">Load spread</text><text x="822" y="1245">Node failure</text><text x="822" y="1289">Best for</text></g>
-<g font-size="12.5">
-<text x="180" y="1192">same client / session → same server,</text><text x="180" y="1208">for a configured duration</text>
-<text x="500" y="1201">any request → any healthy server</text>
-<text x="180" y="1236">LB / session cookie, header or token,</text><text x="180" y="1252">or hash (e.g. client IP)</text>
-<text x="500" y="1245">not needed</text>
-<text x="180" y="1280">local, in the pinned node's</text><text x="180" y="1296">memory or cache</text>
-<text x="500" y="1280">shared store, such as Redis</text><text x="500" y="1296">or a database</text>
-<text x="940" y="1192">⚠️ load skew: hot node, shared NAT</text><text x="940" y="1208">IPs clustering many users</text>
-<text x="1260" y="1201">✅ even spread across nodes</text>
-<text x="940" y="1236">⚠️ pinned sessions disrupted</text><text x="940" y="1252">on crash / scale-down</text>
-<text x="1260" y="1236">✅ another node picks up</text><text x="1260" y="1252">from the store</text>
-<text x="940" y="1280">local session state, warm caches,</text><text x="940" y="1296">node-bound connections</text>
-<text x="1260" y="1280">the default when possible</text><text x="1260" y="1296">(rule of thumb)</text>
+<rect width="1600" height="1830" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#76689a" fill-opacity=".55"/>
+<text x="48" y="60" fill="#334155" font-size="30" font-weight="700">📌 <tspan fill="#76689a">Sticky Sessions · </tspan>Session Affinity</text>
+<text x="30" y="94" fill="#64748b" font-size="15.5">Keep one client on the same backend for a set window, so its in-memory session or warm cache is still there next time.</text>
+<rect x="30" y="140" width="1540" height="480" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="1520" height="444" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="420" height="30" rx="6" fill="#52708f"/>
+<text x="260" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🍪 HOW IT WORKS · COOKIE AFFINITY</text>
+<text x="50" y="196" fill="#64748b" font-size="11.5">👤 user u42 logs in, adds 3 items, opens the cart · the LB pins u42 to app-2</text>
+<rect x="70" y="214" width="120" height="36" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="130" y="237" fill="#52708f" font-size="12.5" font-weight="600" text-anchor="middle">👤 u42 browser</text>
+<rect x="395" y="214" width="150" height="36" rx="6" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="470" y="237" fill="#76689a" font-size="12.5" font-weight="600" text-anchor="middle">⚖️ load balancer</text>
+<rect x="800" y="214" width="100" height="36" rx="6" fill="#ecf3f1" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="850" y="237" fill="#5b8a7a" font-size="12.5" font-weight="600" text-anchor="middle">🖥️ app-2</text>
+<line x1="130" y1="260" x2="130" y2="600" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<line x1="470" y1="260" x2="470" y2="600" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<line x1="850" y1="260" x2="850" y2="600" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<line x1="130" y1="296" x2="470" y2="296" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="300" y="290" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">1. POST /login · no cookie</text>
+<line x1="470" y1="336" x2="850" y2="336" stroke="#76689a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c2)"/>
+<text x="660" y="330" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">2. no cookie → round robin → app-2</text>
+<line x1="850" y1="410" x2="470" y2="410" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-c3)"/>
+<text x="660" y="404" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">3. 200 OK</text>
+<line x1="470" y1="450" x2="130" y2="450" stroke="#76689a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-c2)"/>
+<text x="300" y="444" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">4. 200 · Set-Cookie: SRV=app-2</text>
+<line x1="130" y1="510" x2="470" y2="510" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="300" y="504" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">5. GET /cart · Cookie: SRV=app-2</text>
+<line x1="470" y1="548" x2="850" y2="548" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="660" y="542" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">6. cookie → same server app-2</text>
+<line x1="850" y1="590" x2="130" y2="590" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-gr)"/>
+<text x="490" y="584" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">7. cart: 3 items ✅</text>
+<rect x="862" y="350" width="170" height="48" rx="6" fill="#ecf3f1" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="874" y="370" fill="#5b8a7a" font-size="11" font-weight="600">💾 session u42 in RAM</text>
+<text x="874" y="388" fill="#64748b" font-size="11">cart: 3 items</text>
+<text x="250" y="468" fill="#64748b" font-size="11" text-anchor="middle">Max-Age=3600 · inserted by the LB</text>
+<text x="1080" y="206" fill="#64748b" font-size="12" font-weight="600">🧠 WHAT EACH SERVER HOLDS IN MEMORY</text>
+<use href="#srv" transform="translate(1110,252) scale(0.6)" color="#5b8a7a"/>
+<rect x="1150" y="226" width="400" height="56" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1166" y="249" fill="#334155" font-size="12" font-weight="600">🖥️ app-1</text>
+<text x="1166" y="269" fill="#64748b" font-size="11">sessions: u17, u88</text>
+<use href="#srv" transform="translate(1110,322) scale(0.6)" color="#76689a"/>
+<rect x="1150" y="296" width="400" height="56" rx="8" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1166" y="319" fill="#76689a" font-size="12" font-weight="600">🖥️ app-2</text>
+<text x="1166" y="339" fill="#64748b" font-size="11">u42 logged in · cart: 3 items</text>
+<use href="#srv" transform="translate(1110,392) scale(0.6)" color="#5b8a7a"/>
+<rect x="1150" y="366" width="400" height="56" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1166" y="389" fill="#334155" font-size="12" font-weight="600">🖥️ app-3</text>
+<text x="1166" y="409" fill="#64748b" font-size="11">sessions: u05, u63</text>
+<rect x="1080" y="450" width="470" height="60" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1096" y="474" fill="#b65a5a" font-size="12" font-weight="600">❌ without affinity</text>
+<text x="1096" y="494" fill="#334155" font-size="11">step 5 could land on app-1 → no session u42 → looks logged out</text>
+<rect x="1080" y="528" width="74" height="26" rx="13" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1117" y="545" fill="#475569" font-size="11" font-weight="600" text-anchor="middle">🍪 AWSALB</text>
+<rect x="1162" y="528" width="140" height="26" rx="13" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1232" y="545" fill="#475569" font-size="11" font-weight="600" text-anchor="middle">SERVERID (HAProxy)</text>
+<rect x="1310" y="528" width="114" height="26" rx="13" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1367" y="545" fill="#475569" font-size="11" font-weight="600" text-anchor="middle">srv_id (Nginx)</text>
+<rect x="30" y="660" width="1540" height="250" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="686" width="1520" height="214" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="646" width="320" height="30" rx="6" fill="#76689a"/>
+<text x="210" y="667" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🔑 WAYS TO PIN A CLIENT</text>
+<rect x="50" y="706" width="280" height="100" rx="10" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="66" y="734" fill="#76689a" font-size="12.5" font-weight="600">🍪 LB-inserted cookie</text>
+<text x="66" y="760" fill="#334155" font-size="11.5">Set-Cookie: SRV=app-2</text>
+<rect x="350" y="706" width="280" height="100" rx="10" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="366" y="734" fill="#52708f" font-size="12.5" font-weight="600">🔐 App session cookie</text>
+<text x="366" y="760" fill="#334155" font-size="11.5">JSESSIONID → server</text>
+<rect x="650" y="706" width="280" height="100" rx="10" fill="#ecf3f1" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="666" y="734" fill="#5b8a7a" font-size="12.5" font-weight="600">🎫 Header / token</text>
+<text x="666" y="760" fill="#334155" font-size="11.5">hash(user-id) or JWT sub</text>
+<rect x="950" y="706" width="280" height="100" rx="10" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="966" y="734" fill="#a0804e" font-size="12.5" font-weight="600">🌐 Source IP hash</text>
+<text x="966" y="760" fill="#334155" font-size="11.5">hash(IP) % N · NAT skews</text>
+<rect x="1250" y="706" width="280" height="100" rx="10" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1266" y="734" fill="#4f8a62" font-size="12.5" font-weight="600">🎡 Consistent hash</text>
+<text x="1266" y="760" fill="#334155" font-size="11.5">ring on user id · ~1/N move</text>
+<text x="50" y="846" fill="#64748b" font-size="11.5">💡 all need an L7 LB except source-IP hash, which an L4 LB can do too</text>
+<rect x="50" y="862" width="206" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="153" y="879" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ clients must keep cookies</text>
+<rect x="264" y="862" width="259" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="393.5" y="879" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ every client must send the header</text>
+<rect x="30" y="950" width="760" height="400" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="976" width="740" height="364" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="936" width="320" height="30" rx="6" fill="#a0804e"/>
+<text x="210" y="957" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">⚖️ PROBLEM 1 · LOAD SKEW</text>
+<text x="50" y="1004" fill="#64748b" font-size="11.5">pins ignore load · one office NAT IP = 2,000 users → IP hash → app-1</text>
+<text x="70" y="1110" fill="#334155" font-size="30" text-anchor="middle">👥</text>
+<text x="70" y="1136" fill="#64748b" font-size="11" text-anchor="middle">2,000 users</text>
+<line x1="100" y1="1100" x2="160" y2="1100" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<rect x="166" y="1076" width="110" height="52" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="221" y="1098" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">🏢 office NAT</text>
+<text x="221" y="1116" fill="#64748b" font-size="10.5" text-anchor="middle">198.51.100.7</text>
+<line x1="278" y1="1102" x2="318" y2="1102" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<rect x="322" y="1080" width="84" height="44" rx="8" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="364" y="1107" fill="#76689a" font-size="11" font-weight="600" text-anchor="middle">#️⃣ IP hash</text>
+<text x="430" y="1048" fill="#b65a5a" font-size="11.5" font-weight="600">app-1</text>
+<rect x="486" y="1030" width="230" height="26" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="726" y="1048" fill="#b65a5a" font-size="11.5" font-weight="600"></text>
+<text x="430" y="1088" fill="#5b8a7a" font-size="11.5" font-weight="600">app-2</text>
+<rect x="486" y="1070" width="53" height="26" rx="4" fill="#ecf3f1" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="549" y="1088" fill="#334155" font-size="11.5">600 · CPU 25%</text>
+<text x="430" y="1128" fill="#5b8a7a" font-size="11.5" font-weight="600">app-3</text>
+<rect x="486" y="1110" width="57" height="26" rx="4" fill="#ecf3f1" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="553" y="1128" fill="#334155" font-size="11.5">650 · CPU 27%</text>
+<text x="496" y="1048" fill="#b65a5a" font-size="11.5" font-weight="600">2,600 sessions · CPU 92%</text>
+<rect x="50" y="1180" width="233" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="166.5" y="1197" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ heavy users skew the same way</text>
+<rect x="291" y="1180" width="253" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="417.5" y="1197" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ new app-4 gets only new sessions</text>
+<rect x="50" y="1214" width="470" height="26" rx="13" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="285" y="1231" fill="#475569" font-size="11" font-weight="600" text-anchor="middle">💡 least-connections can't help: a pinned request skips the algorithm</text>
+<rect x="50" y="1248" width="319" height="26" rx="13" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="209.5" y="1265" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ cookie over IP hash · keep the window short</text>
+<rect x="810" y="950" width="760" height="400" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="976" width="740" height="364" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="936" width="340" height="30" rx="6" fill="#5b8a7a"/>
+<text x="1000" y="957" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">💥 PROBLEM 2 · FAILOVER DROPS</text>
+<text x="830" y="1004" fill="#64748b" font-size="11.5">app-2 crashes or is scaled in: its RAM, and u42's session, are gone</text>
+<text x="870" y="1130" fill="#334155" font-size="28" text-anchor="middle">👤</text>
+<text x="870" y="1156" fill="#64748b" font-size="11" text-anchor="middle">u42</text>
+<line x1="900" y1="1118" x2="1000" y2="1118" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="950" y="1110" fill="#52708f" font-size="11" text-anchor="middle">SRV=app-2</text>
+<rect x="1004" y="1094" width="100" height="46" rx="8" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1054" y="1122" fill="#76689a" font-size="12" font-weight="600" text-anchor="middle">⚖️ LB</text>
+<line x1="1106" y1="1104" x2="1240" y2="1050" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-rd)"/>
+<rect x="1244" y="1020" width="300" height="60" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75" stroke-dasharray="5 4"/>
+<text x="1260" y="1044" fill="#b65a5a" font-size="12" font-weight="600">❌ app-2 · dead</text>
+<text x="1260" y="1066" fill="#64748b" font-size="11">session u42 lost</text>
+<line x1="1106" y1="1130" x2="1240" y2="1190" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c4)"/>
+<rect x="1244" y="1160" width="300" height="60" rx="8" fill="#ecf3f1" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1260" y="1184" fill="#5b8a7a" font-size="12" font-weight="600">🖥️ app-3 · picked instead</text>
+<text x="1260" y="1206" fill="#b65a5a" font-size="11" font-weight="600">no session u42 → 401</text>
+<rect x="830" y="1250" width="286" height="26" rx="13" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="973" y="1267" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">❌ logged out, cart empty, form data lost</text>
+<rect x="830" y="1284" width="312" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="986" y="1301" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ every deploy restarts servers → same drop</text>
+<rect x="830" y="1318" width="457" height="26" rx="13" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1058.5" y="1335" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ connection draining: stop new pins to app-2, let old ones finish</text>
+<g transform="translate(0,-20)">
+<rect x="30" y="1410" width="1540" height="400" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1436" width="1520" height="364" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1396" width="640" height="30" rx="6" fill="#a06a7c"/>
+<text x="370" y="1417" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">✅ BETTER · STATELESS SERVERS + SHARED SESSION STORE</text>
+<text x="50" y="1466" fill="#64748b" font-size="11.5">keep servers stateless, put sessions in Redis or a DB: any server can answer any request</text>
+<text x="80" y="1620" fill="#334155" font-size="30" text-anchor="middle">👤</text>
+<text x="80" y="1646" fill="#64748b" font-size="11" text-anchor="middle">u42</text>
+<line x1="104" y1="1612" x2="230" y2="1612" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="166" y="1604" fill="#52708f" font-size="11" text-anchor="middle">Cookie: sid=9f3a</text>
+<rect x="236" y="1584" width="130" height="56" rx="10" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="301" y="1608" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">⚖️ round robin</text>
+<text x="301" y="1626" fill="#64748b" font-size="11" text-anchor="middle">no pins</text>
+<use href="#srv" transform="translate(560,1540) scale(0.7)" color="#5b8a7a"/>
+<text x="600" y="1544" fill="#5b8a7a" font-size="12" font-weight="600">🖥️ app-1</text>
+<line x1="368" y1="1612" x2="520" y2="1540" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<use href="#srv" transform="translate(560,1620) scale(0.7)" color="#b65a5a"/>
+<text x="600" y="1624" fill="#b65a5a" font-size="12" font-weight="600">🖥️ app-2 · dead</text>
+<line x1="368" y1="1612" x2="520" y2="1620" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-rd)"/>
+<use href="#srv" transform="translate(560,1700) scale(0.7)" color="#5b8a7a"/>
+<text x="600" y="1704" fill="#5b8a7a" font-size="12" font-weight="600">🖥️ app-3</text>
+<line x1="368" y1="1612" x2="520" y2="1700" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<use href="#db" transform="translate(900,1612) scale(0.9)" color="#b65a5a"/>
+<text x="900" y="1654" fill="#b65a5a" font-size="12" font-weight="600" text-anchor="middle">⚡ Redis</text>
+<line x1="700" y1="1544" x2="860" y2="1596" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="790" y="1530" fill="#64748b" font-size="11" text-anchor="middle">GET session:9f3a</text>
+<line x1="700" y1="1700" x2="860" y2="1632" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="760" y="1722" fill="#64748b" font-size="11" text-anchor="middle">session:9f3a → u42, cart 3</text>
+<text x="980" y="1540" fill="#64748b" font-size="12" font-weight="600">🎁 WHAT YOU GET</text>
+<rect x="980" y="1556" width="570" height="30" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="994" y="1576" fill="#4f8a62" font-size="11" font-weight="600">✅ app-2 dies → app-3 reads u42 from Redis: user notices nothing</text>
+<rect x="980" y="1596" width="570" height="30" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="994" y="1616" fill="#4f8a62" font-size="11" font-weight="600">✅ least connections / P2C work again: no skew</text>
+<rect x="980" y="1636" width="570" height="30" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="994" y="1656" fill="#4f8a62" font-size="11" font-weight="600">✅ scale out + deploy any time: new servers help at once</text>
+<rect x="980" y="1676" width="570" height="30" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="994" y="1696" fill="#a0804e" font-size="11" font-weight="600">⚠️ ~1 ms Redis read per request · Redis must be replicated</text>
+<rect x="980" y="1726" width="352" height="26" rx="13" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1156" y="1743" fill="#52708f" font-size="11" font-weight="600" text-anchor="middle">🎫 or keep state in the client: signed cookie / JWT</text>
+<text x="980" y="1776" fill="#64748b" font-size="11">📌 keep stickiness only for WebSockets, warm local caches, legacy apps</text>
 </g>
-
-<text x="800" y="1384" class="c dk" font-size="18" font-weight="600">“Stickiness keeps a session warm on one node, but that node becomes a hotspot and a single point of session loss: go stateless when you can.”</text>
 </svg>

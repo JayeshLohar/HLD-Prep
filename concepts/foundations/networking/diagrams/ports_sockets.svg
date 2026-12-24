@@ -1,102 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1158" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1380" width="1600" height="1380" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.wt{fill:#fff}.lt{fill:#e2e8f0}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#5b8a7a}.s21{stroke:#5b8a7a;marker-end:url(#a-s2)}.s3{fill:#76689a}.s31{stroke:#76689a;marker-end:url(#a-s3)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
+<g id="pc"><rect x="-20" y="-17" width="40" height="27" rx="3" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-26 13H26L22 18H-22Z" fill="currentColor"/></g>
+<g id="cache"><rect x="-22" y="-20" width="44" height="40" rx="8" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M3 -13L-8 3H0L-3 13L8 -3H0Z" fill="currentColor"/></g>
+<g id="queue"><rect x="-30" y="-14" width="60" height="28" rx="6" fill="#fff" stroke="currentColor" stroke-width="2"/><rect x="-23" y="-8" width="11" height="16" rx="2" fill="currentColor"/><rect x="-7" y="-8" width="11" height="16" rx="2" fill="currentColor" fill-opacity=".65"/><rect x="9" y="-8" width="11" height="16" rx="2" fill="currentColor" fill-opacity=".35"/></g>
+<g id="x"><circle r="9" fill="#b65a5a" stroke="#fff" stroke-width="1.5"/><path d="M-3.8 -3.8L3.8 3.8M3.8 -3.8L-3.8 3.8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></g>
 </defs>
-<rect width="1600" height="1158" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#7c5cbf"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔌 🧦 <tspan class="pu">Ports</tspan> &amp; <tspan class="bl">Sockets</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">IP finds the host · the port finds the process · the 5-tuple finds the connection</text>
-
-<!-- ========== PORTS ========== -->
-<rect x="30" y="140" width="1100" height="276" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="300" height="30" rx="6" fill="#7c5cbf"/><text x="195" y="147" class="c w">🔌 PORTS (16-BIT, 0–65535)</text>
-<text x="50" y="184">Logical endpoints on a host that <tspan class="b pu">multiplex traffic to specific processes / services</tspan> (IP → host, port → process).</text>
-<g stroke-opacity=".55" stroke-width="1.5">
-<rect x="50" y="200" width="360" height="40" fill="#fbefee" stroke="#c0504d"/>
-<rect x="410" y="200" width="380" height="40" fill="#eef3fc" stroke="#3b65c4"/>
-<rect x="790" y="200" width="320" height="40" fill="#eef7f1" stroke="#2f855a"/>
-</g>
-<g class="c b"><text x="230" y="226" class="rd">Well-known / System</text><text x="600" y="226" class="bl">Registered</text><text x="950" y="226" class="gr">Ephemeral / Dynamic</text></g>
-<g class="m g" font-size="12.5"><text x="50" y="260">0</text><text x="410" y="260" class="c">1024</text><text x="790" y="260" class="c">49152</text><text x="1110" y="260" class="e">65535</text></g>
-<g class="c m b" font-size="13"><text x="230" y="260" class="rd">0–1023</text><text x="600" y="260" class="bl">1024–49151</text><text x="950" y="260" class="gr">49152–65535 (or OS range)</text></g>
-<g class="c" font-size="14"><text x="230" y="286">Standard protocols</text><text x="600" y="286">Common app / datastore defaults</text><text x="950" y="286">Short-lived client ports for outbound</text></g>
-<g class="c m" font-size="13">
-<g fill="#fff" stroke="#c0504d" stroke-opacity=".55"><rect x="62" y="302" width="78" height="28" rx="14"/><rect x="148" y="302" width="94" height="28" rx="14"/><rect x="250" y="302" width="70" height="28" rx="14"/><rect x="328" y="302" width="70" height="28" rx="14"/></g>
-<g class="rd"><text x="101" y="321">80 HTTP</text><text x="195" y="321">443 HTTPS</text><text x="285" y="321">22 SSH</text><text x="363" y="321">53 DNS</text></g>
-<g fill="#fff" stroke="#3b65c4" stroke-opacity=".55"><rect x="419" y="302" width="142" height="28" rx="14"/><rect x="569" y="302" width="102" height="28" rx="14"/><rect x="679" y="302" width="102" height="28" rx="14"/></g>
-<g class="bl"><text x="490" y="321">5432 PostgreSQL</text><text x="620" y="321">6379 Redis</text><text x="730" y="321">9092 Kafka</text></g>
-<rect x="810" y="302" width="280" height="28" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55"/><text x="950" y="321" class="gr">e.g. your laptop → :51234 → :443</text>
-</g>
-<text x="580" y="370" class="c b dk">IANA ephemeral range = 65535 − 49152 + 1 = <tspan class="pu">16,384 ports</tspan></text>
-<text x="580" y="394" class="c g" font-size="12.5">bar not to scale · Linux defaults to its own range (often 32768–60999)</text>
-
-<!-- ========== SOCKETS ========== -->
-<rect x="30" y="466" width="1100" height="294" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="452" width="290" height="30" rx="6" fill="#3b65c4"/><text x="190" y="473" class="c w">🧦 SOCKETS &amp; THE 5-TUPLE</text>
-<text x="50" y="508"><tspan class="b bl">Socket</tspan> = one end of a network communication channel, uniquely identified in TCP/IP by a <tspan class="b">5-tuple</tspan>:</text>
-<g stroke-opacity=".6" stroke-width="1.5">
-<rect x="60" y="522" width="170" height="56" rx="8" fill="#f4f0fb" stroke="#7c5cbf"/>
-<g fill="#fdf4e8" stroke="#b8741f"><rect x="242" y="522" width="170" height="56" rx="8"/><rect x="424" y="522" width="170" height="56" rx="8"/></g>
-<g fill="#eef3fc" stroke="#3b65c4"><rect x="606" y="522" width="170" height="56" rx="8"/><rect x="788" y="522" width="170" height="56" rx="8"/></g>
-</g>
-<g class="c"><g class="b"><text x="145" y="545" class="pu">Protocol</text><text x="327" y="545" class="or">Source IP</text><text x="509" y="545" class="or">Source Port</text><text x="691" y="545" class="bl">Destination IP</text><text x="873" y="545" class="bl">Dest Port</text></g>
-<g class="m" font-size="14"><text x="145" y="567">TCP</text><text x="327" y="567">10.0.1.5</text><text x="509" y="567">51000</text><text x="691" y="567">10.0.2.11</text><text x="873" y="567">443</text></g></g>
-<text x="978" y="545" class="g" font-size="13.5">change any one</text><text x="978" y="567" class="g" font-size="13.5">→ a different socket</text>
-<!-- clients -> listening socket -->
-<g stroke="#b8741f" stroke-opacity=".6" fill="#fdf4e8" stroke-width="1.5"><rect x="60" y="604" width="220" height="36" rx="6"/><rect x="60" y="648" width="220" height="36" rx="6"/><rect x="60" y="692" width="220" height="36" rx="6"/></g>
-<g class="c m" font-size="14"><text x="170" y="627">10.0.1.5 : 51000</text><text x="170" y="671">10.0.1.5 : 51001</text><text x="170" y="715">10.0.1.9 : 51000</text></g>
-<g stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"><path d="M282 622L384 652"/><path d="M282 666H384"/><path d="M282 710L384 680"/></g>
-<rect x="390" y="616" width="270" height="100" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="2"/>
-<use href="#sb" transform="translate(406,646) scale(.55)"/>
-<text x="550" y="658" class="c b bl">listening socket</text><text x="550" y="684" class="c m" font-size="14">TCP 10.0.2.11 : 443</text>
-<text x="680" y="616">Server socket binds</text>
-<text x="680" y="638" class="m b">(Protocol, Local IP, Service Port)</text>
-<text x="680" y="660">and accepts connections distinguished by the client's</text>
-<text x="680" y="682"><tspan class="m b">(Source IP, Source Port)</tspan> →</text>
-<text x="680" y="704" class="b bl">3 clients = 3 separate sockets</text>
-<text x="1110" y="742" class="e g" font-size="12.5">illustrative IPs / ports</text>
-
-<!-- ========== HLD BOTTLENECKS (right column) ========== -->
-<rect x="1150" y="140" width="420" height="620" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1165" y="126" width="310" height="30" rx="6" fill="#c0504d"/><text x="1320" y="147" class="c w">🚧 HLD BOTTLENECKS TO WATCH</text>
-<rect x="1170" y="166" width="380" height="294" rx="12" fill="#fbefee"/>
-<text x="1190" y="196" class="b rd" font-size="16">🔢 Ephemeral port exhaustion</text>
-<text x="1190" y="222">Too many outbound connections from one</text>
-<text x="1190" y="244">client / NAT IP to the same</text>
-<text x="1190" y="266"><tspan class="m">(Dest IP, Dest Port)</tspan> runs out of</text>
-<text x="1190" y="288">source ports.</text>
-<text x="1190" y="320" class="m" font-size="14.5">16,384 ports ÷ 60 s TIME_WAIT</text>
-<text x="1190" y="342" class="m" font-size="14.5">≈ <tspan class="b rd">273 new conn/s</tspan></text>
-<text x="1190" y="374" class="b gr">✅ Reuse via pooling / keep-alive,</text>
-<text x="1216" y="396" class="b gr">or add client / NAT IPs</text>
-<text x="1190" y="424" class="g" font-size="12.5">math illustrative: real range &amp; TIME_WAIT</text>
-<text x="1190" y="442" class="g" font-size="12.5">depend on the OS</text>
-<rect x="1170" y="476" width="380" height="264" rx="12" fill="#fdf4e8"/>
-<text x="1190" y="512" class="b or" font-size="16">📂 File descriptor / connection limits</text>
-<text x="1190" y="538">Each open socket consumes an OS file</text>
-<text x="1190" y="560">descriptor + kernel memory.</text>
-<text x="1190" y="596" class="m" font-size="14.5">"Too many open files"</text>
-<text x="1190" y="618" class="m" font-size="14.5">= you hit ulimit</text>
-<text x="1190" y="654" class="b gr">✅ Tune ulimit / kernel limits,</text>
-<text x="1216" y="676" class="b gr">cap pool sizes</text>
-<text x="1216" y="698" class="g" font-size="13.5">to protect downstream services</text>
-
-<g transform="translate(0,-272)">
-<!-- ========== CHEAT SHEET ========== -->
-<rect x="30" y="1082" width="1540" height="244" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1068" width="250" height="30" rx="6" fill="#7c5cbf"/><text x="170" y="1089" class="c w">PORT vs SOCKET vs IP</text>
-<rect x="50" y="1108" width="1500" height="40" rx="6" fill="#f4f0fb"/>
-<g class="b dk"><text x="70" y="1134">Term</text><text x="290" y="1134">Identifies</text><text x="640" y="1134">Example</text><text x="1180" y="1134">Analogy</text></g>
-<path d="M50 1194H1550M50 1240H1550M270 1108V1286M620 1108V1286M1160 1108V1286" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="70" y="1177" class="b gr">IP address</text><text x="290" y="1177">the host / interface</text><text x="640" y="1177" class="m" font-size="14.5">10.0.2.11</text><text x="1180" y="1177">🏢 building address</text>
-<text x="70" y="1223" class="b pu">Port</text><text x="290" y="1223">the process / service</text><text x="640" y="1223" class="m" font-size="14.5">:443</text><text x="1180" y="1223">🚪 apartment number</text>
-<text x="70" y="1269" class="b bl">Socket</text><text x="290" y="1269">one connection end (5-tuple)</text><text x="640" y="1269" class="m" font-size="14.5">TCP 10.0.1.5:51000 → 10.0.2.11:443</text><text x="1180" y="1269">📞 one specific phone call</text>
-<text x="1550" y="1308" class="e g" font-size="12.5">illustrative IPs / ports · analogy added for memory</text>
-</g>
-
-<text x="800" y="1118" class="c dk" font-size="18" font-weight="600">“One port, many sockets: every connection is its own 5-tuple.”</text>
+<rect width="1600" height="1380" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#5b8a7a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔌 Ports <tspan class="c3">and Sockets</tspan></text>
+<text x="30" y="94" class="g" font-size="15">IP finds the host · the port finds the process · the 5-tuple makes every connection unique</text>
+<!-- ============ PORTS ============ -->
+<rect x="30" y="140" width="1540" height="400" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="1520" height="364" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#52708f"/><text x="240" y="147" class="c w">🔢 PORTS · 16 BITS · 0 – 65,535</text>
+<text x="1550" y="174" class="e g" font-size="12">TCP and UDP each have their own 0–65,535</text>
+<rect x="50" y="184" width="280" height="40" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><rect x="334" y="184" width="840" height="40" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="1178" y="184" width="372" height="40" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c b wt" font-size="14"><text x="190" y="209" style="fill:#76689a">🏛️ well-known · 0-1023</text><text x="754" y="209" style="fill:#52708f">📇 registered · 1024-49151</text><text x="1364" y="209" style="fill:#a0804e">⏳ ephemeral · 49152-65535</text></g>
+<g class="c g" font-size="12"><text x="190" y="244">1,024 ports · root to bind on Linux</text><text x="754" y="244">48,128 ports · app and datastore defaults</text><text x="1364" y="244">16,384 ports · OS picks for outgoing calls</text></g>
+<g class="m b" font-size="13"><text x="66" y="272" class="c2">22 SSH · 53 DNS</text><text x="66" y="292" class="c2">80 HTTP · 443 HTTPS</text><text x="350" y="272" class="c1">5432 PostgreSQL · 3306 MySQL · 6379 Redis</text><text x="350" y="292" class="c1">9092 Kafka · 8080 app servers · 27017 MongoDB</text><text x="1194" y="272" class="c4">client side: 10.10.11.5:51734</text><text x="1194" y="292" class="g" font-weight="400">Linux default: 32768-60999</text></g>
+<text x="50" y="334" class="b dk" font-size="12.5">🏠 ONE HOST, ONE IP, MANY SERVICES · THE PORT PICKS THE PROCESS</text>
+<rect x="400" y="350" width="1150" height="170" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="416" y="373" class="m b dk" font-size="13">🖥️ host 10.10.11.5</text>
+<text x="1534" y="373" class="e b c4" font-size="12">🔒 one listener per IP:port · 2nd bind → "address already in use"</text>
+<line x1="126" y1="434" x2="388" y2="434" stroke="#5b8a7a" stroke-width="1.4" marker-end="url(#a-c3)" stroke-opacity=".65"/>
+<use href="#pc" transform="translate(100,434) scale(.8)" color="#475569"/>
+<text x="100" y="466" class="c b g" font-size="12">💻 client</text>
+<text x="258" y="424" class="c m b dk" font-size="12">dst 10.10.11.5:5432</text>
+<rect x="392" y="384" width="16" height="110" rx="4" fill="#475569" fill-opacity=".55"/>
+<text x="384" y="494" class="e b dk" font-size="12">📡 NIC</text>
+<g class="c b wt" font-size="13"><rect x="460" y="396" width="80" height="24" rx="12" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="500" y="413" style="fill:#76689a">:443</text><rect x="680" y="396" width="80" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="720" y="413" style="fill:#52708f">:5432</text><rect x="900" y="396" width="80" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="940" y="413" style="fill:#52708f">:6379</text><rect x="1120" y="396" width="80" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="1160" y="413" style="fill:#52708f">:9092</text><rect x="1340" y="396" width="80" height="24" rx="12" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="1380" y="413" style="fill:#76689a">:22</text></g>
+<path d="M410 434Q560 434 700 424" stroke="#5b8a7a" stroke-width="1.4" fill="none" marker-end="url(#a-c3)" stroke-opacity=".65"/>
+<use href="#srv" transform="translate(500,460) scale(.6)" color="#76689a"/>
+<use href="#db" transform="translate(720,462) scale(.7)" color="#52708f"/>
+<use href="#cache" transform="translate(940,460) scale(.8)" color="#52708f"/>
+<use href="#queue" transform="translate(1160,460) scale(.8)" color="#52708f"/>
+<use href="#srv" transform="translate(1380,460) scale(.6)" color="#76689a"/>
+<g class="c b" font-size="12.5"><text x="500" y="502" class="c2">🌐 nginx</text><text x="720" y="502" class="c1">🛢️ postgres</text><text x="940" y="502" class="c1">⚡ redis</text><text x="1160" y="502" class="c1">📨 kafka</text><text x="1380" y="502" class="c2">🔑 sshd</text></g>
+<!-- ============ SOCKETS ============ -->
+<rect x="30" y="590" width="1540" height="400" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="616" width="1520" height="364" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="576" width="380" height="30" rx="6" fill="#5b8a7a"/><text x="240" y="597" class="c w">🧷 SOCKETS · THE 5-TUPLE</text>
+<rect x="50" y="620" width="1500" height="50" rx="10" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="800" y="651" class="c b dk" font-size="16">socket = ( <tspan class="c2">protocol</tspan>, <tspan class="c1">source IP</tspan>, <tspan class="c4">source port</tspan>, <tspan class="c3">destination IP</tspan>, <tspan class="gr">destination port</tspan> ) <tspan class="g" font-size="13">· change any one = a different connection</tspan></text>
+<text x="50" y="704" class="b dk" font-size="12.5">🔀 ONE LISTENING SOCKET, MANY CONNECTED SOCKETS</text>
+<use href="#pc" transform="translate(100,744) scale(.75)" color="#52708f"/>
+<use href="#pc" transform="translate(100,824) scale(.75)" color="#52708f"/>
+<use href="#pc" transform="translate(100,904) scale(.75)" color="#a0804e"/>
+<g class="m b" font-size="13"><text x="134" y="740" class="c1">198.51.100.7:51000</text><text x="134" y="820" class="c1">198.51.100.7:51001</text><text x="134" y="900" class="c4">203.0.113.9:51000</text></g>
+<g class="g" font-size="12"><text x="134" y="759">💻 client A, tab 1</text><text x="134" y="839">💻 client A, tab 2 · new port</text><text x="134" y="919">💻 client B · same port, other IP</text></g>
+<g stroke="#52708f" stroke-width="1.3" fill="none" stroke-opacity=".5"><path d="M370 744L626 806" marker-end="url(#a-dk)"/><path d="M370 824H626" marker-end="url(#a-dk)"/><path d="M370 904L626 838" marker-end="url(#a-dk)"/></g>
+<rect x="640" y="760" width="210" height="120" rx="10" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<use href="#srv" transform="translate(745,798) scale(.6)" color="#76689a"/>
+<text x="745" y="842" class="c m b c2" font-size="13">10.10.11.5:443</text><text x="745" y="862" class="c b dk" font-size="12">👂 LISTEN · accept()</text>
+<rect x="880" y="700" width="670" height="196" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="896" y="724" class="m b wt" font-size="12.5" style="fill:#334155">$ ss -tan '( sport = :443 )'</text>
+<g class="m lt" font-size="12.5"><text x="896" y="750" style="fill:#334155">State</text><text x="976" y="750" style="fill:#334155">Local</text><text x="1166" y="750" style="fill:#334155">Peer</text>
+<text x="896" y="772" fill="#d6d1e3" style="fill:#76689a">LISTEN</text><text x="976" y="772" fill="#d6d1e3" style="fill:#76689a">10.10.11.5:443</text><text x="1166" y="772" fill="#d6d1e3" style="fill:#76689a">0.0.0.0:*</text>
+<text x="896" y="794" style="fill:#334155">ESTAB</text><text x="976" y="794" style="fill:#334155">10.10.11.5:443</text><text x="1166" y="794" style="fill:#334155">198.51.100.7:51000</text>
+<text x="896" y="816" style="fill:#334155">ESTAB</text><text x="976" y="816" style="fill:#334155">10.10.11.5:443</text><text x="1166" y="816" style="fill:#334155">198.51.100.7:51001</text>
+<text x="896" y="838" style="fill:#334155">ESTAB</text><text x="976" y="838" style="fill:#334155">10.10.11.5:443</text><text x="1166" y="838" style="fill:#334155">203.0.113.9:51000</text></g>
+<text x="896" y="870" class="m" fill="#cbd5e1" font-size="12" style="fill:#64748b">📄 4 sockets, 4 file descriptors, one server port 443</text>
+<text x="880" y="926" class="b dk" font-size="12.5">🔁 each accept() → a new socket, told apart by client IP + port</text>
+<rect x="50" y="940" width="800" height="32" rx="7" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="450" y="961" class="c b wt" font-size="13" style="fill:#3f6b5e">✅ one :443 holds many connections · each is its own 5-tuple</text>
+<!-- ============ BOTTLENECKS ============ -->
+<rect x="30" y="1040" width="1540" height="300" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1066" width="1520" height="264" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1026" width="300" height="30" rx="6" fill="#76689a"/><text x="200" y="1047" class="c w">🚧 BOTTLENECKS</text>
+<line x1="800" y1="1070" x2="800" y2="1324" stroke="#cbd5e1" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="50" y="1084" class="b rd" font-size="13">🔥 EPHEMERAL PORT EXHAUSTION · one client IP → one dest IP:port</text>
+<line x1="126" y1="1150" x2="370" y2="1150" stroke="#b65a5a" stroke-width="1.4" marker-end="url(#a-rd)" stroke-opacity=".65"/>
+<use href="#srv" transform="translate(100,1150) scale(.6)" color="#5b8a7a"/>
+<use href="#db" transform="translate(400,1152) scale(.75)" color="#52708f"/>
+<text x="100" y="1186" class="c b c3" font-size="12">🖥️ app</text><text x="100" y="1202" class="c m c3" font-size="12">10.10.11.5</text>
+<text x="400" y="1186" class="c b c1" font-size="12">🛢️ DB</text><text x="400" y="1202" class="c m c1" font-size="12">10.10.21.8:5432</text>
+<text x="248" y="1140" class="c m b rd" font-size="12">🔁 new connection per query</text>
+<rect x="480" y="1114" width="290" height="72" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="m" font-size="12.5"><text x="492" y="1136" class="dk">1,000 conn/s × 60 s TIME_WAIT</text><text x="492" y="1156" class="rd b">= 60,000 ports needed</text><text x="492" y="1176" class="dk">vs 16,384 available</text></g>
+<use href="#x" x="770" y="1114"/>
+<text x="50" y="1228" class="m b rd" font-size="12">❌ connect(): EADDRNOTAVAIL "Cannot assign requested address"</text>
+<rect x="50" y="1244" width="470" height="56" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="64" y="1266" class="b gr" font-size="12.5">🛠️ fix: ♻️ connection pool / HTTP keep-alive</text>
+<text x="64" y="1287" class="dk" font-size="12">➕ widen ip_local_port_range · more source/NAT IPs</text>
+<line x1="522" y1="1272" x2="548" y2="1272" stroke="#4f8a62" stroke-width="1.4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<rect x="552" y="1254" width="218" height="36" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="661" y="1277" class="c b wt" font-size="13" style="fill:#2f6b47">✅ ports stay free</text>
+<text x="50" y="1322" class="g" font-size="12">📡 same limit hits NAT gateways: private hosts share the public IP's ports</text>
+<text x="830" y="1084" class="b c4" font-size="13">📄 FILE DESCRIPTORS + CONNECTION LIMITS</text>
+<rect x="830" y="1102" width="120" height="38" rx="8" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="890" y="1126" class="c b c3" font-size="12.5">🔌 1 socket</text>
+<rect x="976" y="1102" width="196" height="38" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="1074" y="1126" class="c b c4" font-size="12.5">📄 1 fd + kernel buf</text>
+<rect x="1198" y="1102" width="176" height="38" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="1286" y="1126" class="c m b c4" font-size="12.5">🚧 ulimit -n 1,024</text>
+<rect x="1400" y="1102" width="150" height="38" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="1475" y="1126" class="c b wt" font-size="13" style="fill:#b65a5a">❌ EMFILE</text>
+<g stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"><line x1="952" y1="1121" x2="972" y2="1121" marker-end="url(#a-c4)"/><line x1="1174" y1="1121" x2="1194" y2="1121" marker-end="url(#a-c4)"/><line x1="1376" y1="1121" x2="1396" y2="1121" marker-end="url(#a-rd)"/></g>
+<text x="1475" y="1158" class="c m rd" font-size="12">"Too many open files"</text>
+<text x="830" y="1180" class="b dk" font-size="12.5">🧮 POOLS ADD UP DOWNSTREAM</text>
+<g class="c b wt" font-size="12"><rect x="830" y="1198" width="62" height="28" rx="5" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="861" y="1217" style="fill:#3f6b5e">📦 pod</text><rect x="898" y="1198" width="62" height="28" rx="5" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="929" y="1217" style="fill:#3f6b5e">📦 pod</text><rect x="966" y="1198" width="62" height="28" rx="5" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><text x="997" y="1217" style="fill:#3f6b5e">📦 pod</text></g>
+<text x="1034" y="1218" class="b g" font-size="13">… × 50</text>
+<line x1="1092" y1="1212" x2="1186" y2="1212" stroke="#b65a5a" stroke-width="1.4" marker-end="url(#a-rd)" stroke-opacity=".65"/>
+<text x="1139" y="1203" class="c m b dk" font-size="12">× pool 20</text>
+<use href="#db" transform="translate(1218,1214) scale(.7)" color="#b65a5a"/>
+<rect x="1256" y="1188" width="294" height="50" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="m" font-size="12.5"><text x="1268" y="1208" class="rd b">50 × 20 = 1,000 connections</text><text x="1268" y="1227" class="dk">vs Postgres max_connections 500</text></g>
+<rect x="830" y="1256" width="470" height="56" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="844" y="1278" class="b gr" font-size="12.5">🛠️ fix: 🧮 pool size = DB limit ÷ pods</text>
+<text x="844" y="1299" class="dk" font-size="12">🔀 PgBouncer / RDS Proxy · raise ulimit -n (65,536)</text>
+<line x1="1302" y1="1284" x2="1328" y2="1284" stroke="#4f8a62" stroke-width="1.4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<rect x="1332" y="1266" width="218" height="36" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="1441" y="1289" class="c b wt" font-size="13" style="fill:#2f6b47">✅ DB under limit</text>
 </svg>

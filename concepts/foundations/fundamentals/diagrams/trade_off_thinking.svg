@@ -1,170 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1480" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 780" width="1600" height="780" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.t{fill:#fff;font-weight:700;font-size:9px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.z3{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke:#94a3b8;stroke-width:1.4;marker-end:url(#a)}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#76689a}.s21{stroke:#76689a;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.s4{fill:#a0804e}.s41{stroke:#a0804e;marker-end:url(#a-s4)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
-<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
+<g id="pc"><rect x="-20" y="-17" width="40" height="27" rx="3" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-26 13H26L22 18H-22Z" fill="currentColor"/></g>
+<g id="cache"><rect x="-22" y="-20" width="44" height="40" rx="8" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M3 -13L-8 3H0L-3 13L8 -3H0Z" fill="currentColor"/></g>
+<g id="x"><circle r="9" fill="#b65a5a" stroke="#fff" stroke-width="1.5"/><path d="M-3.8 -3.8L3.8 3.8M3.8 -3.8L-3.8 3.8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></g>
+<g id="ok"><circle r="9" fill="#4f8a62" stroke="#fff" stroke-width="1.5"/><path d="M-4.5 .5L-1.5 3.5L4.5 -3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
 </defs>
-<rect width="1600" height="1480" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#7c5cbf"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">⚖️ 🤔 Trade-off Thinking</text>
-<text x="30" y="94" class="g" font-size="15.5">Gain · Give up · Under what condition. Every design choice buys something and costs something; strong answers say both.</text>
-
-<g transform="translate(0,-200)">
-<!-- ========== ROW 2: CAP / PACELC ========== -->
-<rect x="30" y="340" width="1540" height="360" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="326" width="520" height="30" rx="6" fill="#3b65c4"/><text x="305" y="347" class="c w">⚖️ CONSISTENCY vs AVAILABILITY (CAP / PACELC)</text>
-<text x="50" y="392" class="b dk" font-size="14.5">When a network partition splits nodes, choose:</text>
-<rect x="50" y="408" width="660" height="76" rx="10" fill="#eef3fc"/>
-<text x="66" y="436" class="b bl" font-size="15">🔒 CP: Consistency first</text>
-<text x="66" y="460" font-size="13.5">Reject / block some operations to avoid stale or conflicting reads.</text>
-<rect x="50" y="496" width="660" height="76" rx="10" fill="#eef7f1"/>
-<text x="66" y="524" class="b gr" font-size="15">🌐 AP: Availability first</text>
-<text x="66" y="548" font-size="13.5">Serve available replicas, even if responses may be stale or require conflict resolution.</text>
-<rect x="50" y="584" width="660" height="76" rx="10" fill="#f4f0fb"/>
-<text x="66" y="612" class="b pu" font-size="15">📐 PACELC = CAP + the normal case</text>
-<text x="66" y="636" font-size="13.5">if <tspan class="b">P</tspan>artition → choose <tspan class="b">A</tspan> or <tspan class="b">C</tspan>  ·  <tspan class="b">E</tspan>lse (normal) → choose <tspan class="b">L</tspan>atency or <tspan class="b">C</tspan>onsistency</text>
-
-<rect x="730" y="366" width="820" height="318" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="750" y="392" class="b dk" font-size="13.5">SEE THE DIFFERENCE: DURING A PARTITION</text>
-<text x="844" y="418" class="c b bl" font-size="14">Node A</text>
-<text x="1280" y="418" class="c b bl" font-size="14">Node B</text>
-<use href="#sb" transform="translate(820,426) scale(.8)"/>
-<use href="#sb" transform="translate(1256,426) scale(.8)"/>
-<line x1="870" y1="454" x2="1254" y2="454" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4"/>
-<polyline points="1062,406 1052,428 1072,450 1052,472 1072,494 1062,512" fill="none" stroke="#c0504d" stroke-opacity=".85" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="1062" y="532" class="c b rd" font-size="12.5">⚡ partition</text>
-<rect x="769" y="494" width="150" height="26" rx="13" fill="#fff" stroke="#3b65c4" stroke-opacity=".5"/><text x="844" y="512" class="c" font-size="12.5">💰 $100 (v2, new)</text>
-<rect x="1205" y="494" width="150" height="26" rx="13" fill="#fff" stroke="#3b65c4" stroke-opacity=".5"/><text x="1280" y="512" class="c" font-size="12.5">💰 $80 (v1, old)</text>
-<text x="1280" y="540" class="c g" font-size="12">👤 a reader asks B</text>
-<rect x="750" y="556" width="570" height="38" rx="10" fill="#eef3fc"/>
-<text x="766" y="580" class="b bl" font-size="14">🔒 CP → B refuses: ❌ error / timeout, never stale</text>
-<rect x="750" y="602" width="570" height="38" rx="10" fill="#eef7f1"/>
-<text x="766" y="626" class="b gr" font-size="14">🌐 AP → B answers: ✅ $80 (stale), reconcile later</text>
-<text x="1340" y="580" class="b bl" font-size="14">🏦 🎟️ lean CP</text>
-<text x="1340" y="626" class="b gr" font-size="14">📰 👁️ often AP</text>
-<text x="1534" y="668" class="e g" font-size="12">illustrative values</text>
-
-<!-- ========== ROW 3 ========== -->
-<!-- Latency vs consistency -->
-<rect x="30" y="750" width="760" height="470" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="736" width="310" height="30" rx="6" fill="#b8741f"/><text x="200" y="757" class="c w">⏱️ LATENCY vs CONSISTENCY</text>
-<text x="770" y="780" class="e b or" font-size="14">Stronger consistency = more waiting</text>
-<text x="50" y="818" font-size="14.5">Linearizable / strong consistency often requires:</text>
-<g font-size="13" class="c or">
-<rect x="50" y="832" width="156" height="30" rx="15" fill="#fdf4e8"/><text x="128" y="852">🔁 sync replication</text>
-<rect x="214" y="832" width="164" height="30" rx="15" fill="#fdf4e8"/><text x="296" y="852">🔐 distributed locks</text>
-<rect x="386" y="832" width="196" height="30" rx="15" fill="#fdf4e8"/><text x="484" y="852">🗳️ quorum reads / writes</text>
+<rect width="1600" height="780" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#76689a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">⚖️ Trade-Off <tspan class="c2">Thinking</tspan></text>
+<text x="30" y="94" class="g" font-size="15">A strong answer names what you gain, what you give up, and under which failure or load condition. These three trade-offs come up in almost every design.</text>
+<rect x="30" y="140" width="500" height="420" rx="14" fill="#fff" stroke="#52708f" stroke-opacity=".5" stroke-width="1.5"/><rect x="40" y="166" width="480" height="384" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="330" height="30" rx="6" fill="#52708f"/><text x="215" y="147" class="c w">🔌 CONSISTENCY vs AVAILABILITY</text>
+<rect x="50" y="196" width="180" height="104" rx="10" fill="#f8fafc" stroke-width="1.2" stroke="#94a3b8" stroke-dasharray="5 4" stroke-opacity=".5"/>
+<rect x="330" y="196" width="180" height="104" rx="10" fill="#f8fafc" stroke-width="1.2" stroke="#94a3b8" stroke-dasharray="5 4" stroke-opacity=".5"/>
+<path d="M92 250H118M468 250H442" class="A"/>
+<path d="M162 250H262M298 250H398" stroke="#76689a" stroke-width="1.3" stroke-dasharray="5 4" stroke-opacity=".5"/>
+<path d="M272 230L288 242L272 254L288 266" fill="none" stroke="#b65a5a" stroke-width="1.3" stroke-linejoin="round" stroke-opacity=".5"/>
+<text x="78" y="258.64" text-anchor="middle" font-size="24">👤</text>
+<use href="#db" transform="translate(140,250) scale(.9)" color="#76689a"/>
+<use href="#db" transform="translate(420,250) scale(.9)" color="#76689a"/>
+<text x="482" y="258.64" text-anchor="middle" font-size="24">👤</text>
+<text x="280" y="222" class="c b rd z5">network partition</text>
+<g class="c z5 b"><text x="140" y="292" class="c2">node A · majority</text><text x="420" y="292" class="c2">node B · minority</text></g>
+<rect x="50" y="316" width="220" height="170" rx="10" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/>
+<text x="62" y="340" class="b c2 z3">🔒 CP · stay correct</text>
+<path d="M92 376H128" class="A"/>
+<text x="80" y="382.48" text-anchor="middle" font-size="18">👤</text>
+<use href="#db" transform="translate(148,376) scale(.55)" color="#76689a"/><use href="#x" x="162" y="364"/>
+<text x="176" y="380" class="b rd z5">503 minority</text>
+<g class="z5"><text x="62" y="412" class="dk">minority side blocks writes</text><text x="62" y="428" class="dk">until the partition heals</text><text x="62" y="454" class="b c2">use: balances, seat booking</text><text x="62" y="472" class="g">cost: errors while split</text></g>
+<rect x="290" y="316" width="220" height="170" rx="10" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/>
+<text x="302" y="340" class="b gr z3">🌐 AP · stay up</text>
+<path d="M346 376H384" class="A" stroke-dasharray="4 3" style="marker-start:url(#a)"/>
+<use href="#db" transform="translate(330,376) scale(.55)" color="#4f8a62"/><use href="#ok" x="344" y="364"/>
+<use href="#db" transform="translate(400,376) scale(.55)" color="#4f8a62"/><use href="#ok" x="414" y="364"/>
+<text x="426" y="380" class="b c4 z5">merge later</text>
+<g class="z5"><text x="302" y="412" class="dk">both sides accept writes</text><text x="302" y="428" class="dk">reconcile after it heals</text><text x="302" y="454" class="b gr">use: feeds, carts, counts</text><text x="302" y="472" class="g">cost: stale reads, conflicts</text></g>
+<rect x="550" y="140" width="500" height="420" rx="14" fill="#fff" stroke="#76689a" stroke-opacity=".5" stroke-width="1.5"/><rect x="560" y="166" width="480" height="384" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="570" y="126" width="300" height="30" rx="6" fill="#76689a"/><text x="720" y="147" class="c w">⏱️ LATENCY vs CONSISTENCY</text>
+<path d="M613 250H668M710 244L796 222M710 256L796 278" class="A"/>
+<use href="#pc" transform="translate(590,250) scale(.8)" color="#64748b"/>
+<use href="#db" transform="translate(690,250) scale(.8)" color="#52708f"/>
+<use href="#db" transform="translate(815,218) scale(.7)" color="#76689a"/>
+<use href="#db" transform="translate(815,282) scale(.7)" color="#76689a"/>
+<g class="z5 b"><text x="640" y="242" class="c g">write</text><text x="752" y="254" class="c c4">70 ms RTT</text><text x="690" y="292" class="c c1">leader · region 1</text><text x="836" y="222" class="c2">replica · region 2</text><text x="836" y="286" class="c2">replica · region 3</text></g>
+<text x="570" y="330" class="b dk z5">WRITE LATENCY · REPLICAS 70 MS AWAY</text>
+<g class="z3">
+<text x="570" y="354" class="dk">sync / quorum</text><rect x="680" y="344" width="10" height="13" fill="#52708f" fill-opacity=".55"/><rect x="690" y="344" width="140" height="13" fill="#b65a5a" fill-opacity=".55"/><text x="838" y="354" class="m b rd">75 ms · replica has it</text>
+<text x="570" y="378" class="dk">async</text><rect x="680" y="368" width="10" height="13" fill="#4f8a62" fill-opacity=".55"/><text x="698" y="378" class="m b gr">5 ms · replica 70 ms behind</text>
 </g>
-<text x="50" y="890" class="b or" font-size="14.5">→ adds round-trip latency</text>
-<text x="50" y="922" font-size="14.5">Relaxing to eventual consistency, or reading from a local / cached</text>
-<text x="50" y="944" font-size="14.5">replica → <tspan class="b gr">lowers latency</tspan></text>
-<rect x="50" y="962" width="720" height="238" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="66" y="988" class="b dk" font-size="13.5">SEE THE DIFFERENCE: ONE WRITE / READ</text>
-<text x="66" y="1022" class="b bl" font-size="14">🔒 Strong</text>
-<text x="66" y="1040" class="g" font-size="12">quorum / sync</text>
-<rect x="200" y="1006" width="110" height="30" fill="#3b65c4" fill-opacity=".9"/>
-<rect x="310" y="1006" width="110" height="30" fill="#3b65c4" fill-opacity=".65"/>
-<rect x="420" y="1006" width="110" height="30" fill="#3b65c4" fill-opacity=".9"/>
-<rect x="530" y="1006" width="110" height="30" fill="#3b65c4" fill-opacity=".65"/>
-<g class="c g" font-size="11.5"><text x="255" y="1054">to leader</text><text x="365" y="1054">to replicas</text><text x="475" y="1054">acks back</text><text x="585" y="1054">reply</text></g>
-<text x="664" y="1028" class="c" font-size="20">🐢</text>
-<text x="66" y="1096" class="b gr" font-size="14">🌐 Eventual</text>
-<text x="66" y="1114" class="g" font-size="12">local replica</text>
-<rect x="200" y="1080" width="110" height="30" fill="#2f855a" fill-opacity=".85"/>
-<text x="255" y="1100" class="c b" fill="#fff" font-size="12">local read</text>
-<text x="322" y="1100" class="b gr" font-size="13.5">✅ done ⚡</text>
-<line x1="200" y1="1150" x2="700" y2="1150" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#ag)"/>
-<text x="200" y="1172" class="g" font-size="12">not to scale</text>
-<text x="700" y="1172" class="e g" font-size="12">time →</text>
-
-<!-- Cost vs performance -->
-<rect x="810" y="750" width="760" height="470" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="736" width="270" height="30" rx="6" fill="#2b8a87"/><text x="960" y="757" class="c w">💰 COST vs PERFORMANCE</text>
-<text x="1550" y="780" class="e b te" font-size="14">Lower p99 / more throughput = bigger bill</text>
-<text x="830" y="818" class="b dk" font-size="14.5">Usually raises spend:</text>
-<g font-size="13" class="c te">
-<rect x="830" y="832" width="224" height="30" rx="15" fill="#eaf6f5"/><text x="942" y="852">🖥️ bigger / more instances</text>
-<rect x="1062" y="832" width="170" height="30" rx="15" fill="#eaf6f5"/><text x="1147" y="852">💽 provisioned IOPS</text>
-<rect x="1240" y="832" width="186" height="30" rx="15" fill="#eaf6f5"/><text x="1333" y="852">⚡ low-latency caches</text>
-<rect x="830" y="870" width="300" height="30" rx="15" fill="#eaf6f5"/><text x="980" y="890">🌍 multi-AZ / multi-region replication</text>
+<g class="z3">
 </g>
-<rect x="830" y="914" width="720" height="102" rx="10" fill="#eef7f1"/>
-<text x="846" y="938" class="b gr" font-size="13.5">✅ HLD APPROACH: match tiering to business impact</text>
-<text x="846" y="962" font-size="13.5">💰 <tspan class="b">Spend</tspan> on hot paths &amp; critical SLAs</text>
-<text x="846" y="986" font-size="13.5">🪙 <tspan class="b">Cheaper</tspan> storage / compute or batch / async paths</text>
-<text x="870" y="1004" class="g" font-size="13">for cold data &amp; non-critical background work</text>
-<rect x="830" y="1028" width="720" height="172" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="846" y="1054" class="b dk" font-size="13.5">SEE THE DIFFERENCE: SPEND BY TIER</text>
-<text x="846" y="1087" class="b rd" font-size="13.5">🔥 Hot path</text>
-<rect x="960" y="1068" width="220" height="28" rx="6" fill="#c0504d" fill-opacity=".8"/><text x="1070" y="1087" class="c b m" fill="#fff" font-size="13">$$$</text>
-<text x="1196" y="1087" font-size="12"><tspan class="g">e.g.</tspan> checkout, login → caches, multi-AZ, IOPS</text>
-<text x="846" y="1121" class="b or" font-size="13.5">🌤️ Warm</text>
-<rect x="960" y="1102" width="146" height="28" rx="6" fill="#b8741f" fill-opacity=".75"/><text x="1033" y="1121" class="c b m" fill="#fff" font-size="13">$$</text>
-<text x="1196" y="1121" font-size="12"><tspan class="g">e.g.</tspan> product pages → standard instances</text>
-<text x="846" y="1155" class="b bl" font-size="13.5">🧊 Cold</text>
-<rect x="960" y="1136" width="74" height="28" rx="6" fill="#3b65c4" fill-opacity=".7"/><text x="997" y="1155" class="c b m" fill="#fff" font-size="13">$</text>
-<text x="1196" y="1155" font-size="12"><tspan class="g">e.g.</tspan> reports, archives → cheap storage, batch / async</text>
-<text x="1190" y="1188" class="c b te" font-size="13.5">Spend where the SLA hurts; save where it doesn't.</text>
+<text x="570" y="420" class="b dk z5">FIX · READ YOUR OWN WRITES</text>
+<g class="c b z5"><rect x="570" y="436" width="120" height="44" rx="8" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="630" y="462" class="c1">✍️ user writes</text>
+<rect x="725" y="436" width="120" height="44" rx="8" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/><text x="785" y="462" class="c2">🛢️ leader acks</text>
+<rect x="880" y="436" width="140" height="44" rx="8" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="950" y="462" class="gr">📖 read: leader</text></g>
+<path d="M692 458H723M847 458H878" class="A"/>
+<rect x="1070" y="140" width="500" height="420" rx="14" fill="#fff" stroke="#5b8a7a" stroke-opacity=".5" stroke-width="1.5"/><rect x="1080" y="166" width="480" height="384" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="1090" y="126" width="280" height="30" rx="6" fill="#5b8a7a"/><text x="1230" y="147" class="c w">💸 COST vs PERFORMANCE</text>
+<text x="1090" y="182" class="g z5">p99 latency (ms)</text>
+<path d="M1110 200V360H1530" fill="none" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/>
+<g class="e g z5"><text x="1104" y="208">400</text><text x="1104" y="364">0</text></g>
+<g class="c g z5"><text x="1110" y="376">$0</text><text x="1241" y="376">$5K</text><text x="1372" y="376">$10K</text><text x="1504" y="376">$15K</text><text x="1320" y="392">monthly cost</text></g>
+<path d="M1136 200L1162.5 328L1241 344L1504 350" fill="none" stroke="#a0804e" stroke-width="1.3" stroke-linejoin="round" stroke-opacity=".5"/>
+<path d="M1504 344V316" stroke-width="1.2" stroke="#94a3b8" stroke-dasharray="3 3" stroke-opacity=".5"/>
+<circle cx="1136" cy="200" r="5" fill="#b65a5a"/><circle cx="1162.5" cy="328" r="5" fill="#a0804e"/><circle cx="1241" cy="344" r="5" fill="#4f8a62"/><circle cx="1504" cy="350" r="5" fill="#4f8a62"/>
+<g class="z5 b"><text x="1146" y="206" class="rd">1 node, no cache · $1K · 400 ms</text><text x="1172" y="322" class="c4">+ Redis · $2K · 80 ms</text><text x="1250" y="334" class="gr">+ replicas, IOPS · $5K · 40 ms</text><text x="1530" y="298" class="e gr">multi-region</text><text x="1530" y="312" class="e gr">$15K · 25 ms</text></g>
+<text x="1090" y="416" class="c4 z3">⚠️ 7.5× spend ($2K → $15K) buys 80 → 25 ms</text>
+<text x="1090" y="440" class="b dk z5">MATCH SPEND TO BUSINESS IMPACT</text>
+<rect x="1090" y="448" width="460" height="44" rx="8" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/>
+<use href="#cache" transform="translate(1114,470) scale(.6)" color="#b65a5a"/>
+<text x="1136" y="466" class="b rd z3">🔥 hot path: checkout, login</text>
+<text x="1136" y="483" class="g z5">cache, multi-AZ, provisioned IOPS</text>
+<rect x="1090" y="500" width="460" height="44" rx="8" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/>
+<use href="#db" transform="translate(1114,522) scale(.6)" color="#52708f"/>
+<text x="1136" y="518" class="b c1 z3">🧊 cold path: reports, batch jobs</text>
+<text x="1136" y="535" class="g z5">object storage, spot, async queues</text>
+<rect x="30" y="600" width="1540" height="150" rx="14" fill="#fff" stroke="#a0804e" stroke-opacity=".5" stroke-width="1.5"/><rect x="40" y="626" width="1520" height="114" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="586" width="300" height="30" rx="6" fill="#a0804e"/><text x="200" y="607" class="c w">🗣️ HOW TO STATE IT</text>
+<g stroke-width="1.3">
+<rect x="50" y="640" width="270" height="90" rx="10" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/>
+<rect x="350" y="640" width="290" height="90" rx="10" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/>
+<rect x="670" y="640" width="290" height="90" rx="10" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/>
+<rect x="990" y="640" width="290" height="90" rx="10" fill="#f7f2ea" stroke="#a0804e" class="o" stroke-opacity=".5"/>
+<rect x="1310" y="640" width="240" height="90" rx="10" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/>
 </g>
-
-<!-- ========== ROW 3: Formula · Table · Say it ========== -->
-<!-- Formula -->
-<rect x="30" y="1070" width="310" height="320" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="1056" width="150" height="30" rx="6" fill="#475569"/><text x="120" y="1077" class="c w">THE FORMULA</text>
-<text x="50" y="1112" class="b dk" font-size="14.5">Strong HLD answers explicitly state:</text>
-<rect x="50" y="1126" width="270" height="60" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".4"/>
-<text x="185" y="1151" class="c b gr" font-size="16">✅ What you GAIN</text><text x="185" y="1173" class="c g" font-size="14">the benefit you buy</text>
-<text x="185" y="1209" class="c g" font-size="24">+</text>
-<rect x="50" y="1216" width="270" height="60" rx="10" fill="#fbefee" stroke="#c0504d" stroke-opacity=".4"/>
-<text x="185" y="1241" class="c b rd" font-size="16">❌ What you GIVE UP</text><text x="185" y="1263" class="c g" font-size="14">the price you pay</text>
-<text x="185" y="1299" class="c g" font-size="24">+</text>
-<rect x="50" y="1306" width="270" height="60" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".4"/>
-<text x="185" y="1331" class="c b or" font-size="16">⚡ Under what CONDITION</text><text x="185" y="1353" class="c g" font-size="14">the failure or load where it matters</text>
-
-<!-- Table -->
-<rect x="360" y="1070" width="840" height="320" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="375" y="1056" width="190" height="30" rx="6" fill="#475569"/><text x="470" y="1077" class="c w">TRADE-OFF TABLE</text>
-<rect x="380" y="1102" width="800" height="36" rx="6" fill="#f1f5f9"/>
-<g class="b" font-size="14"><text x="396" y="1126" class="dk">Pair (A vs B)</text><text x="521" y="1126" class="gr">✅ Favor A → gives</text><text x="681" y="1126" class="rd">❌ A: cost / risk</text><text x="851" y="1126" class="gr">✅ Favor B → gives</text><text x="996" y="1126" class="rd">❌ B: cost / risk</text></g>
-<g stroke="#e2e8f0"><line x1="380" y1="1214" x2="1180" y2="1214"/><line x1="380" y1="1294" x2="1180" y2="1294"/></g>
-<g font-size="13.5">
-<text x="396" y="1168" class="b bl">A: Consistency</text><text x="396" y="1188" class="b pu">B: Availability</text>
-<text x="521" y="1168">Predictable,</text><text x="521" y="1188">non-conflicting state</text>
-<text x="681" y="1168">Unavailable / errors</text><text x="681" y="1188">during partitions</text>
-<text x="851" y="1168">High uptime &amp;</text><text x="851" y="1188">responsiveness</text>
-<text x="996" y="1168">Stale reads, write</text><text x="996" y="1188">conflicts, merge logic</text>
-
-<text x="396" y="1248" class="b bl">A: Consistency</text><text x="396" y="1268" class="b pu">B: Low latency</text>
-<text x="521" y="1248">Fresh / coordinated</text><text x="521" y="1268">reads &amp; writes</text>
-<text x="681" y="1248">Extra round trips,</text><text x="681" y="1268">lock / quorum wait</text>
-<text x="851" y="1248">Fast responses,</text><text x="851" y="1268">higher read scale</text>
-<text x="996" y="1248">Eventual staleness,</text><text x="996" y="1268">race-condition care</text>
-
-<text x="396" y="1328" class="b bl">A: Performance</text><text x="396" y="1348" class="b pu">B: Low cost</text>
-<text x="521" y="1328">Fast p99, high</text><text x="521" y="1348">headroom, low lag</text>
-<text x="681" y="1328">Higher compute, memory</text><text x="681" y="1348">&amp; network bill</text>
-<text x="851" y="1328">Lower infra spend</text><text x="851" y="1348">&amp; unit cost</text>
-<text x="996" y="1328">Slower tail latency,</text><text x="996" y="1348">tighter capacity limits</text>
-</g>
-
-<!-- Say it like this -->
-<rect x="1220" y="1070" width="350" height="320" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1235" y="1056" width="230" height="30" rx="6" fill="#7c5cbf"/><text x="1350" y="1077" class="c w">🎤 SAY IT LIKE THIS</text>
-<rect x="1240" y="1098" width="310" height="124" rx="10" fill="#f4f0fb"/>
-<g class="c dk" font-size="16.5" font-style="italic">
-<text x="1395" y="1128">“I'd choose X because it gives</text>
-<text x="1395" y="1152"><tspan class="b gr">___ (gain)</tspan>; the cost is</text>
-<text x="1395" y="1176"><tspan class="b rd">___ (give up)</tspan>; it bites when</text>
-<text x="1395" y="1200"><tspan class="b or">___ (failure / load)</tspan>.”</text>
-</g>
-<text x="1240" y="1250" class="b dk" font-size="14.5">e.g. Seat booking → CP</text>
-<g font-size="13.5">
-<rect x="1240" y="1262" width="310" height="30" rx="15" fill="#eef7f1"/><text x="1395" y="1282" class="c gr">✅ no double-booking</text>
-<rect x="1240" y="1300" width="310" height="30" rx="15" fill="#fbefee"/><text x="1395" y="1320" class="c rd">❌ cost: errors during a partition</text>
-<rect x="1240" y="1338" width="310" height="30" rx="15" fill="#fdf4e8"/><text x="1395" y="1358" class="c or">⚡ bites when a network link drops</text>
-</g>
-
-<text x="800" y="1440" class="c dk" font-size="18" font-weight="600">“No free lunch: name the gain, the price, and when it bites.”</text>
+<path d="M321 685H349M641 685H669M961 685H989M1281 685H1309" class="A"/>
+<g class="z3 b"><text x="66" y="666" class="gr">1. ✅ CHOOSE</text><text x="366" y="666" class="c1">2. 🧠 BECAUSE</text><text x="686" y="666" class="rd">3. 🙏 GIVE UP</text><text x="1006" y="666" class="c4">4. ⏳ WHEN</text><text x="1326" y="666" class="c2">5. 🛡️ MITIGATE</text></g>
+<g class="z3 dk"><text x="66" y="692">async replication</text><text x="66" y="710">for the feed</text>
+<text x="366" y="692">p99 &lt; 100 ms matters more</text><text x="366" y="710">than instant freshness</text>
+<text x="686" y="692">read-after-write</text><text x="686" y="710">consistency</text>
+<text x="1006" y="692">a user posts, then refreshes</text><text x="1006" y="710">within about 1 s</text>
+<text x="1326" y="692">serve own posts</text><text x="1326" y="710">from the leader</text></g>
 </svg>

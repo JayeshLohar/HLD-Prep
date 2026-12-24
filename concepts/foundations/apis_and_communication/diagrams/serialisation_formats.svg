@@ -1,93 +1,306 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1380" width="1600" height="1380" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#76689a}.s21{stroke:#76689a;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.s4{fill:#a06a7c}.s41{stroke:#a06a7c;marker-end:url(#a-s4)}.s5{fill:#a0804e}.s51{stroke:#a0804e;marker-end:url(#a-s5)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
+<marker id="a-c2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
 </defs>
-<rect width="1600" height="1020" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">📦 🔤 Serialisation Formats</text>
-<text x="30" y="94" class="g" font-size="15.5">JSON, XML, Protobuf, Avro, Thrift, MessagePack: text vs binary, and how each one finds its fields</text>
-
-<!-- ========== SAME RECORD ========== -->
-<rect x="30" y="140" width="905" height="440" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="350" height="30" rx="6" fill="#3b65c4"/><text x="220" y="147" class="c w">👀 ONE RECORD, SIX ENCODINGS</text>
-<text x="50" y="186">The same record on the wire: <tspan class="m b" font-size="14">{ id: 42, name: "Ada", active: true }</tspan></text>
-<rect x="50" y="200" width="865" height="32" rx="6" fill="#f1f5f9"/>
-<g class="b dk" font-size="13.5"><text x="66" y="221">Format</text><text x="210" y="221">On the wire</text><text x="750" y="221">Bytes (this record)</text></g>
-<path d="M50 286H915M50 340H915M50 394H915M50 448H915M50 502H915" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="b" font-size="14.5"><text x="66" y="262" class="pu">🏷️ XML</text><text x="66" y="316" class="bl">📝 JSON</text><text x="66" y="370" class="te">📦 MessagePack</text><text x="66" y="424" class="or">🧩 Protobuf</text><text x="66" y="478" class="rd">🔧 Thrift</text><text x="66" y="532" class="gr">🗂️ Avro</text></g>
-<g class="m" font-size="13"><text x="210" y="258">&lt;user&gt;&lt;id&gt;42&lt;/id&gt;&lt;name&gt;Ada&lt;/name&gt;&lt;active&gt;true&lt;/active&gt;&lt;/user&gt;</text>
-<text x="210" y="312">{"id":42,"name":"Ada","active":true}</text>
-<text x="210" y="366">83 A2 <tspan class="te b">69 64</tspan> 2A A4 <tspan class="te b">6E 61 6D 65</tspan> A3 41 64 61 A6 <tspan class="te b">61 63 74 69 76 65</tspan> C3</text>
-<text x="210" y="420"><tspan class="or b">08</tspan> 2A  │  <tspan class="or b">12</tspan> 03 41 64 61  │  <tspan class="or b">18</tspan> 01</text>
-<text x="210" y="474"><tspan class="rd b">15</tspan> 54  │  <tspan class="rd b">18</tspan> 03 41 64 61  │  <tspan class="rd b">11</tspan>  │  00</text>
-<text x="210" y="528">54  │  06 41 64 61  │  01</text></g>
-<g class="g" font-size="12.5"><text x="210" y="277">text markup · every tag name written twice</text>
-<text x="210" y="331">text · field names repeated in every record</text>
-<text x="210" y="385">binary JSON model · field names ("id", "name", "active") still on the wire</text>
-<text x="210" y="439">tag 1 = 42 · tag 2, len 3, "Ada" · tag 3 = true · no names on the wire</text>
-<text x="210" y="493">TCompactProtocol · field-id + type headers · 00 = stop</text>
-<text x="210" y="547">values only, in schema order · the reader needs the writer schema</text></g>
-<rect x="750" y="246" width="134" height="18" rx="4" fill="#7c5cbf" fill-opacity=".7"/>
-<rect x="750" y="300" width="79" height="18" rx="4" fill="#3b65c4" fill-opacity=".7"/>
-<rect x="750" y="354" width="48" height="18" rx="4" fill="#2b8a87" fill-opacity=".7"/>
-<rect x="750" y="408" width="20" height="18" rx="4" fill="#b8741f" fill-opacity=".7"/>
-<rect x="750" y="462" width="20" height="18" rx="4" fill="#c0504d" fill-opacity=".7"/>
-<rect x="750" y="516" width="13" height="18" rx="4" fill="#2f855a" fill-opacity=".7"/>
-<g class="b" font-size="13.5"><text x="892" y="260">61</text><text x="837" y="314">36</text><text x="806" y="368">22</text><text x="778" y="422">9</text><text x="778" y="476">9</text><text x="771" y="530">6</text></g>
-<text x="915" y="570" class="e g" font-size="12">bytes computed for this tiny example; real ratios vary with data</text>
-
-<!-- ========== TABLE ========== -->
-<rect x="965" y="140" width="605" height="440" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="980" y="126" width="220" height="30" rx="6" fill="#475569"/><text x="1090" y="147" class="c w">⚖️ AT A GLANCE</text>
-<rect x="985" y="168" width="565" height="48" rx="6" fill="#f1f5f9"/>
-<g class="b dk" font-size="14"><text x="1001" y="189">Format</text><text x="1130" y="189">Wire style</text><text x="1330" y="189">Schema / IDL</text></g>
-<text x="1130" y="207" class="g" font-size="12.5">Key strength &amp; typical use</text>
-<path d="M985 276H1550M985 336H1550M985 396H1550M985 456H1550M985 516H1550" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="b" font-size="14"><text x="1001" y="240" class="bl">📝 JSON</text><text x="1001" y="300" class="pu">🏷️ XML</text><text x="1001" y="360" class="or">🧩 Protobuf</text><text x="1001" y="420" class="gr">🗂️ Avro</text><text x="1001" y="480" class="rd">🔧 Thrift</text><text x="1001" y="540" class="te">📦 MessagePack</text></g>
-<g font-size="14"><text x="1130" y="240">Text</text><text x="1130" y="300">Text (markup)</text><text x="1130" y="360">Binary (tagged fields)</text><text x="1130" y="420">Binary (schema-resolved)</text><text x="1130" y="480">Binary / Compact</text><text x="1130" y="540">Binary (JSON-like)</text>
-<text x="1330" y="240">Optional (JSON Schema)</text><text x="1330" y="300">Optional (XSD / DTD)</text><text x="1330" y="360">Required (<tspan class="m" font-size="13">.proto</tspan>)</text><text x="1330" y="420">Required (Avro JSON schema)</text><text x="1330" y="480">Required (<tspan class="m" font-size="13">.thrift</tspan>)</text><text x="1330" y="540">None (schemaless)</text></g>
-<g class="g" font-size="13"><text x="1130" y="262">Universal readability, web / public APIs, simple debugging</text><text x="1130" y="322">Strict document / enterprise contracts (SOAP, legacy B2B)</text><text x="1130" y="382">Low-latency RPC (gRPC), compact payloads, strong typing</text><text x="1130" y="442">Compact records + schema evolution in data / lake pipelines</text><text x="1130" y="502">Multi-language RPC &amp; serialization with selectable protocols</text><text x="1130" y="562">Drop-in compact binary alternative to JSON payloads</text></g>
-
-<!-- ========== BY NAME ========== -->
-<rect x="30" y="630" width="486" height="290" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="616" width="380" height="30" rx="6" fill="#3b65c4"/><text x="235" y="637" class="c w">🏷️ FIELDS BY NAME · SCHEMALESS</text>
-<text x="50" y="676" class="b" font-size="14">JSON · XML · MessagePack</text>
-<rect x="50" y="690" width="446" height="104" rx="8" fill="#f7f9fe"/>
-<g class="m" font-size="13"><text x="64" y="716">{"<tspan class="bl b">id</tspan>":1,"<tspan class="bl b">name</tspan>":"Ada","<tspan class="bl b">active</tspan>":true}</text><text x="64" y="744">{"<tspan class="bl b">id</tspan>":2,"<tspan class="bl b">name</tspan>":"Lin","<tspan class="bl b">active</tspan>":false}</text><text x="64" y="772">{"<tspan class="bl b">id</tspan>":3,"<tspan class="bl b">name</tspan>":"Sam","<tspan class="bl b">active</tspan>":true}</text></g>
-<text x="50" y="822" font-size="14">Names repeat in <tspan class="b">every record</tspan>: verbose, but self-describing.</text>
-<g font-size="14"><text x="50" y="852">✅ Readable, easy to debug, flexible</text><text x="50" y="876">❌ Bigger payloads, no enforced types</text></g>
-<text x="50" y="904" class="g" font-size="12.5">Schema optional: JSON Schema, XSD / DTD</text>
-
-<!-- ========== BY TAG ========== -->
-<rect x="557" y="630" width="486" height="290" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="572" y="616" width="380" height="30" rx="6" fill="#b8741f"/><text x="762" y="637" class="c w">🔢 FIELDS BY TAG · SCHEMA-FIRST</text>
-<text x="577" y="676" class="b" font-size="14">Protobuf · Thrift</text>
-<rect x="577" y="690" width="230" height="104" rx="8" fill="#1e293b"/>
-<g class="m" font-size="12.5" fill="#e2e8f0"><text x="591" y="712">message User {</text><text x="591" y="732">  int32  id     = <tspan fill="#f2c98f">1</tspan>;</text><text x="591" y="752">  string name   = <tspan fill="#f2c98f">2</tspan>;</text><text x="591" y="772">  bool   active = <tspan fill="#f2c98f">3</tspan>;</text><text x="591" y="788">}</text></g>
-<rect x="840" y="700" width="180" height="34" rx="8" fill="#fdf4e8"/><text x="930" y="722" class="c m" font-size="13"><tspan class="or b">12</tspan> 03 41 64 61</text>
-<path d="M930 736V758" stroke="#b8741f" stroke-width="2" marker-end="url(#ao)"/>
-<rect x="840" y="762" width="180" height="32" rx="8" fill="#fdf4e8"/><text x="930" y="783" class="c b or" font-size="13">tag 2 → name = "Ada"</text>
-<text x="577" y="822" font-size="14">Numeric tags replace names; code is generated per language.</text>
-<g font-size="14"><text x="577" y="852">✅ Compact, fast parsing, strong typing</text><text x="577" y="876">⚠️ Tags are the contract: never reuse one</text></g>
-<text x="577" y="904" class="g" font-size="12.5">Thrift: same idea, .thrift IDL + selectable protocols</text>
-
-<!-- ========== BY SCHEMA ========== -->
-<rect x="1084" y="630" width="486" height="290" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1099" y="616" width="380" height="30" rx="6" fill="#2f855a"/><text x="1289" y="637" class="c w">📐 FIELDS BY SCHEMA · RESOLVED</text>
-<text x="1104" y="676" class="b" font-size="14">Avro</text>
-<g fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5" stroke-width="1.2"><rect x="1104" y="690" width="190" height="30" rx="7"/><rect x="1104" y="728" width="190" height="30" rx="7"/><rect x="1104" y="766" width="190" height="30" rx="7"/></g>
-<text x="1199" y="710" class="c m" font-size="12.5">54 06 41 64 61 01</text>
-<g class="c" font-size="12.5"><text x="1199" y="748">writer schema <tspan class="g">(registry ID)</tspan></text><text x="1199" y="786">reader schema</text></g>
-<g stroke="#2f855a" stroke-width="1.8"><path d="M1296 705L1346 730" marker-end="url(#ak)"/><path d="M1296 743H1346" marker-end="url(#ak)"/><path d="M1296 781L1346 756" marker-end="url(#ak)"/></g>
-<rect x="1350" y="700" width="200" height="86" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/>
-<text x="1450" y="724" class="c b gr" font-size="13.5">🔗 resolve</text><text x="1450" y="746" class="c" font-size="12.5">match fields, fill defaults</text><text x="1450" y="770" class="c m" font-size="12">{42, "Ada", true}</text>
-<text x="1104" y="822" font-size="14">No names or tags per record: the schema pairs them.</text>
-<g font-size="14"><text x="1104" y="852">✅ Smallest records, built for evolution</text><text x="1104" y="876">⚠️ Must ship / look up the writer schema</text></g>
-<text x="1104" y="904" class="g" font-size="12.5">binary or JSON encoding · data lakes &amp; event pipelines</text>
-
-<text x="800" y="980" class="c dk" font-size="18" font-weight="600">“Text for humans and the open web; binary with a schema when size, speed, and evolution matter.”</text>
+<rect width="1600" height="1380" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" fill="#334155" font-size="30" font-weight="700">🧬 Serialisation Formats: <tspan fill="#52708f">JSON</tspan>, <tspan fill="#a0804e">XML</tspan>, <tspan fill="#76689a">Protobuf</tspan>, <tspan fill="#5b8a7a">Avro</tspan>, Thrift &amp; <tspan fill="#a06a7c">MessagePack</tspan></text>
+<text x="30" y="94" fill="#64748b" font-size="15.5">The same record, { id: 150, name: "Ana", active: true }, encoded six ways: text vs binary, schemaless vs schema-first, names vs tags vs nothing on the wire.</text>
+<rect x="30" y="140" width="770" height="430" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="750" height="394" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#52708f"/>
+<text x="240.0" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">📝 TEXT FORMATS · JSON &amp; XML</text>
+<text x="50" y="176" fill="#334155" font-size="11.5" font-weight="600">every field name travels with every record</text>
+<text x="50" y="198" fill="#52708f" font-size="11.5" font-weight="600">JSON</text>
+<text x="420" y="198" fill="#a0804e" font-size="11.5" font-weight="600">XML</text>
+<rect x="50" y="206" width="340" height="94" rx="6" fill="#f1f5f9" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="62" y="223" fill="#334155" font-size="10.5">{</text>
+<text x="62" y="239" fill="#334155" font-size="10.5" style="white-space:pre">  "id": 150,</text>
+<text x="62" y="255" fill="#334155" font-size="10.5" style="white-space:pre">  "name": "Ana",</text>
+<text x="62" y="271" fill="#334155" font-size="10.5" style="white-space:pre">  "active": true</text>
+<text x="62" y="287" fill="#334155" font-size="10.5">}</text>
+<rect x="420" y="206" width="350" height="94" rx="6" fill="#f1f5f9" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="432" y="223" fill="#334155" font-size="10.5">&lt;user&gt;</text>
+<text x="432" y="239" fill="#334155" font-size="10.5" style="white-space:pre">  &lt;id&gt;150&lt;/id&gt;</text>
+<text x="432" y="255" fill="#334155" font-size="10.5" style="white-space:pre">  &lt;name&gt;Ana&lt;/name&gt;</text>
+<text x="432" y="271" fill="#334155" font-size="10.5" style="white-space:pre">  &lt;active&gt;true&lt;/active&gt;</text>
+<text x="432" y="287" fill="#334155" font-size="10.5">&lt;/user&gt;</text>
+<text x="50" y="332" fill="#334155" font-size="11.5" font-weight="600">📏 on the wire (minified)</text>
+<rect x="50" y="340" width="720" height="58" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="62" y="364" fill="#334155" font-size="10.5">{"id":150,"name":"Ana","active":true}</text>
+<rect x="700" y="349" width="58" height="22" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="729.0" y="363.675" fill="#52708f" font-size="10.5" font-weight="600" text-anchor="middle">37 B</text>
+<text x="62" y="388" fill="#334155" font-size="10.5">&lt;user&gt;&lt;id&gt;150&lt;/id&gt;&lt;name&gt;Ana&lt;/name&gt;&lt;active&gt;true&lt;/active&gt;&lt;/user&gt;</text>
+<rect x="700" y="373" width="58" height="22" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="729.0" y="387.675" fill="#a0804e" font-size="10.5" font-weight="600" text-anchor="middle">62 B</text>
+<text x="50" y="426" fill="#334155" font-size="11.5" font-weight="600">🔍 where the bytes go</text>
+<text x="50" y="452" fill="#52708f" font-size="10.5" font-weight="600">JSON</text>
+<rect x="100" y="438" width="108" height="20" rx="3" fill="#a06a7c" fill-opacity="0.55"/>
+<text x="154" y="452" fill="#a06a7c" font-size="10" text-anchor="middle">18 B names</text>
+<rect x="208" y="438" width="114" height="20" rx="3" fill="#475569" fill-opacity="0.35"/>
+<text x="265" y="452" fill="#64748b" font-size="10" text-anchor="middle">19 B values</text>
+<text x="50" y="480" fill="#a0804e" font-size="10.5" font-weight="600">XML</text>
+<rect x="100" y="466" width="312" height="20" rx="3" fill="#a0804e" fill-opacity="0.55"/>
+<text x="256" y="480" fill="#a0804e" font-size="10" text-anchor="middle">52 B of open / close tags</text>
+<rect x="412" y="466" width="60" height="20" rx="3" fill="#475569" fill-opacity="0.35"/>
+<text x="442" y="480" fill="#64748b" font-size="10" text-anchor="middle">10 B</text>
+<text x="50" y="512" fill="#b65a5a" font-size="10.5">⚠️ JSON numbers are doubles: int64 above 2^53 loses precision → send as strings</text>
+<text x="410.0" y="542.0" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">easy to read, debug and curl · verbose and weakly typed</text>
+<rect x="830" y="140" width="740" height="430" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="840" y="166" width="720" height="394" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="850" y="126" width="400" height="30" rx="6" fill="#76689a"/>
+<text x="1050.0" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🏷️ PROTOBUF · TAGGED BINARY</text>
+<text x="850" y="176" fill="#334155" font-size="11.5" font-weight="600">schema-first: numeric field tags on the wire, never names</text>
+<rect x="850" y="186" width="230" height="110" rx="6" fill="#f1f5f9" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="862" y="203" fill="#334155" font-size="10.5">syntax = "proto3";</text>
+<text x="862" y="219" fill="#334155" font-size="10.5">message User {</text>
+<text x="862" y="235" fill="#334155" font-size="10.5" style="white-space:pre">  int32  id     = 1;</text>
+<text x="862" y="251" fill="#334155" font-size="10.5" style="white-space:pre">  string name   = 2;</text>
+<text x="862" y="267" fill="#334155" font-size="10.5" style="white-space:pre">  bool   active = 3;</text>
+<text x="862" y="283" fill="#334155" font-size="10.5">}</text>
+<line x1="1084" y1="230" x2="1112" y2="230" stroke="#76689a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c2)"/>
+<rect x="1114" y="210" width="110" height="40" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1169.0" y="234.2" fill="#76689a" font-size="12" font-weight="600" text-anchor="middle">⚙️ protoc</text>
+<line x1="1228" y1="230" x2="1256" y2="230" stroke="#76689a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c2)"/>
+<rect x="1258" y="206" width="290" height="48" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1403.0" y="227.0" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">🧰 typed classes + stubs</text>
+<text x="1403.0" y="242.0" fill="#64748b" font-size="10.5" text-anchor="middle">Go · Java · Python · TS · C++</text>
+<text x="850" y="316" fill="#334155" font-size="11.5" font-weight="600">📦 10 bytes on the wire</text>
+<rect x="850" y="326" width="42" height="32" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="871.0" y="346.025" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">08</text>
+<rect x="896" y="326" width="42" height="32" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="917.0" y="346.025" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">96</text>
+<rect x="942" y="326" width="42" height="32" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="963.0" y="346.025" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">01</text>
+<rect x="988" y="326" width="42" height="32" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1009.0" y="346.025" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">12</text>
+<rect x="1034" y="326" width="42" height="32" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1055.0" y="346.025" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">03</text>
+<rect x="1080" y="326" width="42" height="32" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1101.0" y="346.025" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">41</text>
+<rect x="1126" y="326" width="42" height="32" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1147.0" y="346.025" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">6E</text>
+<rect x="1172" y="326" width="42" height="32" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1193.0" y="346.025" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">61</text>
+<rect x="1218" y="326" width="42" height="32" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1239.0" y="346.025" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">18</text>
+<rect x="1264" y="326" width="42" height="32" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1285.0" y="346.025" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">01</text>
+<text x="916" y="380" fill="#64748b" font-size="10.5" text-anchor="middle">field 1 · 150</text>
+<text x="1118" y="380" fill="#64748b" font-size="10.5" text-anchor="middle">field 2 · "Ana"</text>
+<text x="1264" y="380" fill="#64748b" font-size="10.5" text-anchor="middle">field 3 · true</text>
+<rect x="1330" y="324" width="220" height="36" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1440.0" y="339.0" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ 10 B vs 37 B JSON</text>
+<text x="1440.0" y="354.0" fill="#64748b" font-size="10.5" text-anchor="middle">−73%</text>
+<text x="1330" y="382" fill="#76689a" font-size="10">purple = key byte</text>
+<rect x="850" y="402" width="700" height="110" rx="6" fill="#f1f5f9" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="862" y="419" fill="#334155" font-size="10.5" style="white-space:pre">08     → key: (field 1 &lt;&lt; 3) | wire type 0 (varint)</text>
+<text x="862" y="435" fill="#334155" font-size="10.5" style="white-space:pre">96 01  → varint: 0x16 + (0x01 &lt;&lt; 7) = 150</text>
+<text x="862" y="451" fill="#334155" font-size="10.5" style="white-space:pre">12     → key: (field 2 &lt;&lt; 3) | wire type 2 (length-delimited)</text>
+<text x="862" y="467" fill="#334155" font-size="10.5" style="white-space:pre">03     → length = 3 bytes</text>
+<text x="862" y="483" fill="#334155" font-size="10.5">41 6E 61 → UTF-8 "Ana"</text>
+<text x="862" y="499" fill="#334155" font-size="10.5" style="white-space:pre">18 01  → key: (field 3 &lt;&lt; 3) | 0, then varint 1 = true</text>
+<text x="1200.0" y="542.0" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">compact and fast to parse · identity is the tag number: never reuse one</text>
+<rect x="30" y="610" width="770" height="440" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="636" width="750" height="404" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="596" width="340" height="30" rx="6" fill="#5b8a7a"/>
+<text x="220.0" y="617" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🪶 AVRO · SCHEMA-RESOLVED</text>
+<text x="50" y="646" fill="#334155" font-size="11.5" font-weight="600">no names and no tags: the reader needs the writer's schema</text>
+<rect x="50" y="656" width="350" height="110" rx="6" fill="#f1f5f9" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="62" y="673" fill="#334155" font-size="10.5">{"type": "record", "name": "User",</text>
+<text x="62" y="689" fill="#334155" font-size="10.5" style="white-space:pre">  "fields": [</text>
+<text x="62" y="705" fill="#334155" font-size="10.5" style="white-space:pre">   {"name": "id",     "type": "long"},</text>
+<text x="62" y="721" fill="#334155" font-size="10.5" style="white-space:pre">   {"name": "name",   "type": "string"},</text>
+<text x="62" y="737" fill="#334155" font-size="10.5" style="white-space:pre">   {"name": "active", "type": "boolean"}</text>
+<text x="62" y="753" fill="#334155" font-size="10.5" style="white-space:pre">  ]}</text>
+<text x="430" y="670" fill="#334155" font-size="11.5" font-weight="600">📦 7 bytes on the wire</text>
+<rect x="430" y="680" width="40" height="32" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="450.0" y="700.025" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">AC</text>
+<rect x="474" y="680" width="40" height="32" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="494.0" y="700.025" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">02</text>
+<rect x="518" y="680" width="40" height="32" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="538.0" y="700.025" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">06</text>
+<rect x="562" y="680" width="40" height="32" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="582.0" y="700.025" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">41</text>
+<rect x="606" y="680" width="40" height="32" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="626.0" y="700.025" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">6E</text>
+<rect x="650" y="680" width="40" height="32" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="670.0" y="700.025" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">61</text>
+<rect x="694" y="680" width="40" height="32" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="714.0" y="700.025" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">01</text>
+<text x="450" y="734" fill="#64748b" font-size="10.5" text-anchor="middle">id</text>
+<text x="546" y="734" fill="#64748b" font-size="10.5" text-anchor="middle">name</text>
+<text x="646" y="734" fill="#64748b" font-size="10.5" text-anchor="middle">active</text>
+<rect x="430" y="748" width="340" height="94" rx="6" fill="#f1f5f9" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="442" y="765" fill="#334155" font-size="10.5">AC 02 → zigzag 300 → 150</text>
+<text x="442" y="781" fill="#334155" font-size="10.5" style="white-space:pre">06    → zigzag 6 → length 3</text>
+<text x="442" y="797" fill="#334155" font-size="10.5">41 6E 61 → "Ana"</text>
+<text x="442" y="813" fill="#334155" font-size="10.5" style="white-space:pre">01    → true</text>
+<text x="442" y="829" fill="#334155" font-size="10.5">fields read in schema order</text>
+<text x="50" y="856" fill="#334155" font-size="11.5" font-weight="600">🗃️ how the reader gets the writer schema (Kafka + registry)</text>
+<rect x="50" y="870" width="60" height="50" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="80.0" y="892.0" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">00</text>
+<text x="80.0" y="907.0" fill="#64748b" font-size="10.5" text-anchor="middle">magic</text>
+<rect x="120" y="870" width="150" height="50" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="195.0" y="892.0" fill="#76689a" font-size="11" font-weight="600" text-anchor="middle">00 00 00 2A</text>
+<text x="195.0" y="907.0" fill="#64748b" font-size="10.5" text-anchor="middle">schema id = 42</text>
+<rect x="280" y="870" width="200" height="50" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="380.0" y="892.0" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">AC 02 06 41 6E 61 01</text>
+<text x="380.0" y="907.0" fill="#64748b" font-size="10.5" text-anchor="middle">Avro body · 7 B</text>
+<line x1="484" y1="895" x2="520" y2="895" stroke="#76689a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c2)"/>
+<rect x="522" y="866" width="248" height="58" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="646.0" y="892.0" fill="#76689a" font-size="11" font-weight="600" text-anchor="middle">🗄️ schema registry</text>
+<text x="646.0" y="907.0" fill="#64748b" font-size="10.5" text-anchor="middle">id 42 → User v3 · cached</text>
+<rect x="50" y="950" width="250" height="34" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="175.0" y="970.5" fill="#52708f" font-size="10" font-weight="600" text-anchor="middle">📁 OCF: schema once in the file header</text>
+<rect x="310" y="950" width="250" height="34" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="435.0" y="970.5" fill="#5b8a7a" font-size="10" font-weight="600" text-anchor="middle">🔁 match by name · defaults fill gaps</text>
+<rect x="570" y="950" width="200" height="34" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="670.0" y="970.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">🌊 Kafka · Hadoop · Spark · BQ</text>
+<text x="410.0" y="1016.0" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">smallest payloads: the schema travels separately (registry id or file header)</text>
+<rect x="830" y="610" width="740" height="440" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/><rect x="840" y="636" width="720" height="404" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="850" y="596" width="320" height="30" rx="6" fill="#a06a7c"/>
+<text x="1010.0" y="617" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">📦 THRIFT &amp; MESSAGEPACK</text>
+<text x="850" y="646" fill="#334155" font-size="11.5" font-weight="600">Thrift: IDL + pluggable protocol · MessagePack: binary JSON, no schema</text>
+<rect x="850" y="656" width="200" height="94" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="862" y="673" fill="#334155" font-size="10.5">struct User {</text>
+<text x="862" y="689" fill="#334155" font-size="10.5" style="white-space:pre">  1: i32    id,</text>
+<text x="862" y="705" fill="#334155" font-size="10.5" style="white-space:pre">  2: string name,</text>
+<text x="862" y="721" fill="#334155" font-size="10.5" style="white-space:pre">  3: bool   active</text>
+<text x="862" y="737" fill="#334155" font-size="10.5">}</text>
+<text x="1076" y="670" fill="#334155" font-size="11.5" font-weight="600">TCompactProtocol · 10 bytes</text>
+<rect x="1076" y="680" width="36" height="32" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1094.0" y="699.85" fill="#76689a" font-size="11" font-weight="600" text-anchor="middle">15</text>
+<rect x="1115" y="680" width="36" height="32" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1133.0" y="699.85" fill="#52708f" font-size="11" font-weight="600" text-anchor="middle">AC</text>
+<rect x="1154" y="680" width="36" height="32" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1172.0" y="699.85" fill="#52708f" font-size="11" font-weight="600" text-anchor="middle">02</text>
+<rect x="1193" y="680" width="36" height="32" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1211.0" y="699.85" fill="#76689a" font-size="11" font-weight="600" text-anchor="middle">18</text>
+<rect x="1232" y="680" width="36" height="32" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1250.0" y="699.85" fill="#5b8a7a" font-size="11" font-weight="600" text-anchor="middle">03</text>
+<rect x="1271" y="680" width="36" height="32" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1289.0" y="699.85" fill="#5b8a7a" font-size="11" font-weight="600" text-anchor="middle">41</text>
+<rect x="1310" y="680" width="36" height="32" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1328.0" y="699.85" fill="#5b8a7a" font-size="11" font-weight="600" text-anchor="middle">6E</text>
+<rect x="1349" y="680" width="36" height="32" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1367.0" y="699.85" fill="#5b8a7a" font-size="11" font-weight="600" text-anchor="middle">61</text>
+<rect x="1388" y="680" width="36" height="32" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1406.0" y="699.85" fill="#76689a" font-size="11" font-weight="600" text-anchor="middle">11</text>
+<rect x="1427" y="680" width="36" height="32" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1445.0" y="699.85" fill="#475569" font-size="11" font-weight="600" text-anchor="middle">00</text>
+<text x="1094" y="732" fill="#64748b" font-size="10" text-anchor="middle">f1</text>
+<text x="1288" y="732" fill="#64748b" font-size="10" text-anchor="middle">f2</text>
+<text x="1406" y="732" fill="#64748b" font-size="10" text-anchor="middle">f3</text>
+<text x="1445" y="744" fill="#64748b" font-size="10" text-anchor="middle">stop</text>
+<rect x="1076" y="756" width="226" height="24" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1189.0" y="771.5" fill="#475569" font-size="10" font-weight="600" text-anchor="middle">TBinaryProtocol · fixed width · 22 B</text>
+<rect x="1310" y="756" width="240" height="24" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1430.0" y="771.5" fill="#76689a" font-size="10" font-weight="600" text-anchor="middle">TCompactProtocol · varints · 10 B</text>
+<rect x="850" y="796" width="700" height="94" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="862" y="813" fill="#334155" font-size="10.5" style="white-space:pre">15       → field Δ1, type i32</text>
+<text x="862" y="829" fill="#334155" font-size="10.5" style="white-space:pre">AC 02    → zigzag varint → 150</text>
+<text x="862" y="845" fill="#334155" font-size="10.5">18 03 41 6E 61 → field Δ1, binary, len 3, "Ana"</text>
+<text x="862" y="861" fill="#334155" font-size="10.5" style="white-space:pre">11       → field Δ1, BOOL_TRUE (value in the type)</text>
+<text x="862" y="877" fill="#334155" font-size="10.5" style="white-space:pre">00       → STOP</text>
+<text x="850" y="912" fill="#334155" font-size="11.5" font-weight="600">🧳 MessagePack · 23 bytes · field names still on the wire</text>
+<rect x="850" y="922" width="28" height="30" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="864.0" y="940.5" fill="#475569" font-size="10" font-weight="600" text-anchor="middle">83</text>
+<rect x="880" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="894.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">A2</text>
+<rect x="910" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="924.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">69</text>
+<rect x="940" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="954.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">64</text>
+<rect x="970" y="922" width="28" height="30" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="984.0" y="940.5" fill="#52708f" font-size="10" font-weight="600" text-anchor="middle">CC</text>
+<rect x="1000" y="922" width="28" height="30" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1014.0" y="940.5" fill="#52708f" font-size="10" font-weight="600" text-anchor="middle">96</text>
+<rect x="1030" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1044.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">A4</text>
+<rect x="1060" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1074.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">6E</text>
+<rect x="1090" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1104.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">61</text>
+<rect x="1120" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1134.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">6D</text>
+<rect x="1150" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1164.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">65</text>
+<rect x="1180" y="922" width="28" height="30" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1194.0" y="940.5" fill="#5b8a7a" font-size="10" font-weight="600" text-anchor="middle">A3</text>
+<rect x="1210" y="922" width="28" height="30" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1224.0" y="940.5" fill="#5b8a7a" font-size="10" font-weight="600" text-anchor="middle">41</text>
+<rect x="1240" y="922" width="28" height="30" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1254.0" y="940.5" fill="#5b8a7a" font-size="10" font-weight="600" text-anchor="middle">6E</text>
+<rect x="1270" y="922" width="28" height="30" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1284.0" y="940.5" fill="#5b8a7a" font-size="10" font-weight="600" text-anchor="middle">61</text>
+<rect x="1300" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1314.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">A6</text>
+<rect x="1330" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1344.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">61</text>
+<rect x="1360" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1374.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">63</text>
+<rect x="1390" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1404.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">74</text>
+<rect x="1420" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1434.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">69</text>
+<rect x="1450" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1464.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">76</text>
+<rect x="1480" y="922" width="28" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1494.0" y="940.5" fill="#a06a7c" font-size="10" font-weight="600" text-anchor="middle">65</text>
+<rect x="1510" y="922" width="28" height="30" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1524.0" y="940.5" fill="#4f8a62" font-size="10" font-weight="600" text-anchor="middle">C3</text>
+<text x="864" y="968" fill="#64748b" font-size="10" text-anchor="middle">map(3)</text>
+<text x="924" y="968" fill="#64748b" font-size="10" text-anchor="middle">"id"</text>
+<text x="999.0" y="968" fill="#64748b" font-size="10" text-anchor="middle">150</text>
+<text x="1104" y="968" fill="#64748b" font-size="10" text-anchor="middle">"name"</text>
+<text x="1239.0" y="968" fill="#64748b" font-size="10" text-anchor="middle">"Ana"</text>
+<text x="1404" y="968" fill="#64748b" font-size="10" text-anchor="middle">"active"</text>
+<text x="1524" y="968" fill="#64748b" font-size="10" text-anchor="middle">true</text>
+<text x="1200.0" y="1016.0" fill="#a06a7c" font-size="11.5" font-weight="600" text-anchor="middle">Thrift ≈ Protobuf (tags + IDL + RPC) · MessagePack ≈ compact, schemaless JSON</text>
+<rect x="30" y="1090" width="1540" height="250" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1116" width="1520" height="214" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1076" width="380" height="30" rx="6" fill="#a0804e"/>
+<text x="240.0" y="1097" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">📊 SIZE &amp; FORMAT COMPARISON</text>
+<text x="50" y="1126" fill="#334155" font-size="11.5" font-weight="600">same record · bytes on the wire</text>
+<text x="50" y="1156" fill="#a0804e" font-size="11" font-weight="600">XML</text>
+<rect x="210" y="1142" width="341.0" height="18" rx="3" fill="#a0804e" fill-opacity="0.55"/>
+<text x="559.0" y="1156" fill="#a0804e" font-size="11" font-weight="600">62 B</text>
+<text x="50" y="1184" fill="#52708f" font-size="11" font-weight="600">JSON</text>
+<rect x="210" y="1170" width="203.5" height="18" rx="3" fill="#52708f" fill-opacity="0.55"/>
+<text x="421.5" y="1184" fill="#52708f" font-size="11" font-weight="600">37 B</text>
+<text x="50" y="1212" fill="#a06a7c" font-size="11" font-weight="600">MessagePack</text>
+<rect x="210" y="1198" width="126.5" height="18" rx="3" fill="#a06a7c" fill-opacity="0.55"/>
+<text x="344.5" y="1212" fill="#a06a7c" font-size="11" font-weight="600">23 B</text>
+<text x="50" y="1240" fill="#475569" font-size="11" font-weight="600">Thrift compact</text>
+<rect x="210" y="1226" width="55.0" height="18" rx="3" fill="#475569" fill-opacity="0.55"/>
+<text x="273.0" y="1240" fill="#475569" font-size="11" font-weight="600">10 B</text>
+<text x="50" y="1268" fill="#76689a" font-size="11" font-weight="600">Protobuf</text>
+<rect x="210" y="1254" width="55.0" height="18" rx="3" fill="#76689a" fill-opacity="0.55"/>
+<text x="273.0" y="1268" fill="#76689a" font-size="11" font-weight="600">10 B</text>
+<text x="50" y="1296" fill="#5b8a7a" font-size="11" font-weight="600">Avro</text>
+<rect x="210" y="1282" width="38.5" height="18" rx="3" fill="#5b8a7a" fill-opacity="0.55"/>
+<text x="256.5" y="1296" fill="#5b8a7a" font-size="11" font-weight="600">7 B</text>
+<text x="50" y="1320" fill="#64748b" font-size="10.5">tiny records: names and framing dominate · gzip narrows the gap on large payloads</text>
+<rect x="640" y="1130" width="290" height="86" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="652" y="1154" fill="#52708f" font-size="12.5" font-weight="600">JSON</text>
+<text x="652" y="1178" fill="#334155" font-size="10.5">🔌 text · quoted names</text>
+<text x="652" y="1198" fill="#64748b" font-size="10.5">📜 schema optional (JSON Schema)</text>
+<rect x="945" y="1130" width="290" height="86" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="957" y="1154" fill="#a0804e" font-size="12.5" font-weight="600">XML</text>
+<text x="957" y="1178" fill="#334155" font-size="10.5">🔌 text markup · open + close tags</text>
+<text x="957" y="1198" fill="#64748b" font-size="10.5">📜 schema optional (XSD / DTD)</text>
+<rect x="1250" y="1130" width="290" height="86" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1262" y="1154" fill="#76689a" font-size="12.5" font-weight="600">Protobuf</text>
+<text x="1262" y="1178" fill="#334155" font-size="10.5">🔌 binary · tag + wire type</text>
+<text x="1262" y="1198" fill="#64748b" font-size="10.5">📜 schema required (.proto)</text>
+<rect x="640" y="1230" width="290" height="86" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="652" y="1254" fill="#5b8a7a" font-size="12.5" font-weight="600">Avro</text>
+<text x="652" y="1278" fill="#334155" font-size="10.5">🔌 binary · nothing: schema order</text>
+<text x="652" y="1298" fill="#64748b" font-size="10.5">📜 schema required (Avro JSON)</text>
+<rect x="945" y="1230" width="290" height="86" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="957" y="1254" fill="#475569" font-size="12.5" font-weight="600">Thrift</text>
+<text x="957" y="1278" fill="#334155" font-size="10.5">🔌 binary · field-id delta + type</text>
+<text x="957" y="1298" fill="#64748b" font-size="10.5">📜 schema required (.thrift)</text>
+<rect x="1250" y="1230" width="290" height="86" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1262" y="1254" fill="#a06a7c" font-size="12.5" font-weight="600">MessagePack</text>
+<text x="1262" y="1278" fill="#334155" font-size="10.5">🔌 binary · length-prefixed names</text>
+<text x="1262" y="1298" fill="#64748b" font-size="10.5">📜 none (schemaless)</text>
 </svg>

@@ -1,162 +1,227 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1500" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1880" width="1600" height="1880" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#5b8a7a}.s21{stroke:#5b8a7a;marker-end:url(#a-s2)}.s3{fill:#76689a}.s31{stroke:#76689a;marker-end:url(#a-s3)}.s4{fill:#a0804e}.s41{stroke:#a0804e;marker-end:url(#a-s4)}.s5{fill:#52708f}.s51{stroke:#52708f;marker-end:url(#a-s5)}.s6{fill:#5b8a7a}.s61{stroke:#5b8a7a;marker-end:url(#a-s6)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
-<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
 </defs>
-<rect width="1600" height="1500" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🤝 📦 <tspan class="bl">TCP</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">Reliable, ordered byte stream · handshake · teardown · flow &amp; congestion control</text>
-
-<g transform="translate(0,-150)">
-<!-- ========== HANDSHAKE / TEARDOWN ========== -->
-<rect x="30" y="290" width="1540" height="390" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="276" width="400" height="30" rx="6" fill="#475569"/><text x="245" y="297" class="c w">🤝 OPEN (3-WAY) vs 👋 CLOSE (4-WAY)</text>
-<path d="M800 316V660" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
-<!-- actors -->
-<g stroke-width="1.5" stroke-opacity=".6"><rect x="50" y="322" width="150" height="44" rx="8" fill="#eef3fc" stroke="#3b65c4"/><rect x="310" y="322" width="150" height="44" rx="8" fill="#eef3fc" stroke="#3b65c4"/>
-<rect x="845" y="322" width="150" height="44" rx="8" fill="#fdf4e8" stroke="#b8741f"/><rect x="1105" y="322" width="150" height="44" rx="8" fill="#fdf4e8" stroke="#b8741f"/></g>
-<use href="#sb" transform="translate(326,328) scale(.45)"/><use href="#sb" transform="translate(1121,328) scale(.45)"/>
-<g class="c b"><text x="125" y="350" class="bl">💻 Client</text><text x="401" y="350" class="bl">Server</text><text x="920" y="350" class="or">💻 Initiator</text><text x="1196" y="350" class="or">Peer</text></g>
-<g stroke="#cbd5e1" stroke-width="2"><path d="M125 366V580M385 366V580M920 366V660M1180 366V660"/></g>
-<!-- 3-way -->
-<path d="M125 392L381 432" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/>
-<text x="255" y="397" class="c b m bl" font-size="13.5">1️⃣ SYN  seq=x</text>
-<path d="M385 456L129 496" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
-<text x="255" y="457" class="c b m gr" font-size="13.5">2️⃣ SYN-ACK  seq=y, ack=x+1</text>
-<path d="M125 520L381 560" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/>
-<text x="255" y="521" class="c b m bl" font-size="13.5">3️⃣ ACK  ack=y+1 (+ data)</text>
-<path d="M113 392H105V496H113" fill="none" stroke="#c0504d" stroke-width="2"/>
-<text x="99" y="449" class="e b rd" font-size="13">1 RTT</text>
-<text x="255" y="610" class="c b gr">✅ ESTABLISHED: data can piggyback on step 3️⃣</text>
-<rect x="480" y="322" width="300" height="244" rx="10" fill="#fdf4e8"/>
-<text x="498" y="350" class="b or">⚠️ HLD / scale implication</text>
-<text x="498" y="376">High short-lived connection churn</text>
-<text x="498" y="398">adds handshake latency (<tspan class="b">+1 RTT</tspan></text>
-<text x="498" y="420"><tspan class="b">before the first data byte</tspan>) and can</text>
-<text x="498" y="442">pressure the server <tspan class="m">SYN</tspan> backlog or</text>
-<text x="498" y="464">ephemeral ports.</text>
-<text x="498" y="500" class="b gr">✅ Use keep-alive +</text>
-<text x="524" y="522" class="b gr">connection pooling</text>
-<text x="524" y="546" class="g" font-size="13.5">open once, reuse for many requests</text>
-<!-- 4-way -->
-<path d="M920 392L1176 430" stroke="#b8741f" stroke-width="2.5" marker-end="url(#ao)"/>
-<text x="1050" y="394" class="c b m or" font-size="13.5">1️⃣ FIN (I'm done sending)</text>
-<path d="M1180 452L924 490" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
-<text x="1050" y="459" class="c b m gr" font-size="13.5">2️⃣ ACK</text>
-<text x="1050" y="508" class="c g" font-size="13">peer may still send data here</text>
-<path d="M1180 520L924 558" stroke="#b8741f" stroke-width="2.5" marker-end="url(#ao)"/>
-<text x="1050" y="522" class="c b m or" font-size="13.5">3️⃣ FIN (peer done too)</text>
-<path d="M920 584L1176 622" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
-<text x="1050" y="591" class="c b m gr" font-size="13.5">4️⃣ ACK</text>
-<g class="m g" font-size="12"><text x="910" y="410" class="e">FIN_WAIT_1</text><text x="910" y="500" class="e">FIN_WAIT_2</text><text x="910" y="608" class="e b rd">TIME_WAIT</text>
-<text x="1190" y="472">CLOSE_WAIT</text><text x="1190" y="536">LAST_ACK</text><text x="1190" y="640">CLOSED</text></g>
-<rect x="1280" y="322" width="270" height="254" rx="10" fill="#fbefee"/>
-<text x="1296" y="348" class="b rd">⏳ TIME_WAIT ≈ 2 × MSL</text>
-<text x="1296" y="372" class="g" font-size="13.5">so stray packets from the old</text>
-<text x="1296" y="390" class="g" font-size="13.5">connection can't collide with</text>
-<text x="1296" y="408" class="g" font-size="13.5">a new one</text>
-<text x="1296" y="438"><tspan class="b rd">⚠️</tspan> Churn of short client/proxy</text>
-<text x="1296" y="460">connections piles up TIME_WAIT</text>
-<text x="1296" y="482">sockets</text>
-<text x="1296" y="512" class="b gr">✅ Prefer persistent</text>
-<text x="1296" y="534" class="b gr">connections / pools between</text>
-<text x="1296" y="556" class="b gr">services</text>
-
-<g transform="translate(0,-144)">
-<!-- ========== FLOW vs CONGESTION ========== -->
-<rect x="30" y="874" width="1540" height="352" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="860" width="440" height="30" rx="6" fill="#7c5cbf"/><text x="265" y="881" class="c w">SEE THE DIFFERENCE: FLOW vs CONGESTION</text>
-<path d="M800 900V1206" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
-<!-- flow -->
-<text x="50" y="916" class="b bl" font-size="16">🛡️ Flow control: protects the RECEIVER</text>
-<rect x="60" y="950" width="160" height="60" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.5"/><text x="140" y="985" class="c b bl">⚡ fast sender</text>
-<path d="M222 980H420" stroke="#3b65c4" stroke-width="3" marker-end="url(#ab)"/>
-<text x="320" y="970" class="c g" font-size="13">data</text>
-<text x="580" y="944" class="c b dk" font-size="14">🐢 slow receiver's buffer</text>
-<rect x="426" y="954" width="310" height="52" rx="6" fill="#fff" stroke="#475569" stroke-opacity=".6" stroke-width="1.5"/>
-<rect x="428" y="956" width="210" height="48" fill="#dbe5f8"/><rect x="638" y="956" width="96" height="48" fill="#eef7f1"/>
-<text x="533" y="985" class="c" font-size="14">filled</text><text x="686" y="985" class="c b gr" font-size="14">rwnd</text>
-<text x="580" y="1030" class="c g" font-size="13">rwnd = free buffer space (sent in TCP header)</text>
-<text x="60" y="1070">Stops a fast sender from overwhelming a slow receiver's buffer.</text>
-<text x="60" y="1100"><tspan class="b rd">rwnd = 0</tspan> → sender <tspan class="b">pauses</tspan> and sends periodic <tspan class="b">window probes</tspan></text>
-<text x="60" y="1122">until buffer space frees up.</text>
-<!-- congestion -->
-<text x="830" y="916" class="b pu" font-size="16">🌐 Congestion control: protects the NETWORK</text>
-<g stroke="#64748b" stroke-width="1.5" marker-end="url(#ag)"><path d="M860 1090H1530"/><path d="M860 1090V940"/></g>
-<text x="868" y="944" class="b dk" font-size="13">cwnd</text><text x="1530" y="1108" class="e g" font-size="13">time →</text>
-<path d="M860 1084.5 C920 1082.3 965 1068 995 1024 L1160 991 L1160 1038.3 L1340 1007.5 L1340 1084.5 C1377.5 1083.4 1400 1073.5 1415 1046 L1520 1029.5" fill="none" stroke="#7c5cbf" stroke-width="3"/>
-<g class="c" font-size="14"><text x="1160" y="984">❌</text><text x="1340" y="1000">❌</text></g>
-<g class="pu b" font-size="12.5"><text x="1010" y="1077">← slow start (×2 / RTT)</text><text x="1000" y="958">congestion avoidance (+linear)</text></g>
-<text x="1169" y="1058" class="rd" font-size="12.5">3 dup ACKs: halve</text>
-<text x="1331" y="1080" class="e rd" font-size="12.5">timeout → reset</text>
-<text x="1190" y="1140" class="c b dk">effective send window = <tspan class="m">min(cwnd, rwnd)</tspan></text>
-<text x="830" y="1170"><tspan class="b rd">⚠️</tspan> Loss on lossy / congested links shrinks cwnd → throughput drops &amp; latency spikes</text>
-<text x="830" y="1192" class="b">even when server CPU is idle.</text>
-<text x="1550" y="1192" class="e g" font-size="12.5">shape illustrative</text>
-</g>
-</g>
-
-<g transform="translate(0,-144)">
-<!-- ========== WHAT IT IS (bottom row, left) ========== -->
-<rect x="30" y="1126" width="340" height="410" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1112" width="320" height="30" rx="6" fill="#3b65c4"/><text x="205" y="1133" class="c w" style="font-size:14px">📦 CONNECTION-ORIENTED &amp; RELIABLE</text>
-<text x="50" y="1168">Establishes a <tspan class="b bl">stateful connection</tspan>,</text>
-<text x="50" y="1190">guarantees <tspan class="b bl">ordered, lossless</tspan> delivery</text>
-<text x="50" y="1212">via <tspan class="b">sequence numbers + ACKs</tspan>.</text>
-<text x="50" y="1246">It's a byte stream, so message framing</text>
-<text x="50" y="1268">is handled at the application layer:</text>
-<g class="c m bl" font-size="13">
-<g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".55"><rect x="50" y="1284" width="70" height="26" rx="13"/><rect x="128" y="1284" width="70" height="26" rx="13"/><rect x="206" y="1284" width="112" height="26" rx="13"/><rect x="50" y="1318" width="74" height="26" rx="13"/><rect x="132" y="1318" width="74" height="26" rx="13"/></g>
-<text x="85" y="1302">HTTP</text><text x="163" y="1302">gRPC</text><text x="262" y="1302">PostgreSQL</text><text x="87" y="1336">Redis</text><text x="169" y="1336">Kafka</text>
-</g>
-
-<!-- ========== RETRANSMISSION (bottom row, middle) ========== -->
-<rect x="390" y="1126" width="540" height="410" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="405" y="1112" width="230" height="30" rx="6" fill="#c0504d"/><text x="520" y="1133" class="c w">🔁 RETRANSMISSION</text>
-<text x="410" y="1168" class="b rd" font-size="16">⏰ Retransmission Timeout (RTO)</text>
-<text x="410" y="1192">No ACK before the timer fires → resend;</text>
-<text x="410" y="1214">repeated loss → exponential backoff</text>
-<g stroke-opacity=".6" stroke-width="1.5"><g fill="#fbefee" stroke="#c0504d"><rect x="410" y="1228" width="54" height="28" rx="4"/><rect x="472" y="1228" width="108" height="28" rx="4"/><rect x="588" y="1228" width="216" height="28" rx="4"/></g>
-<rect x="812" y="1228" width="84" height="28" rx="4" fill="#eef7f1" stroke="#2f855a"/></g>
-<g class="c" font-size="13"><text x="437" y="1247" class="rd">RTO</text><text x="526" y="1247" class="rd">2 × RTO</text><text x="696" y="1247" class="rd">4 × RTO</text><text x="854" y="1247" class="b gr">✅ ACK</text></g>
-<text x="410" y="1276" class="g" font-size="13">each repeat waits twice as long (illustrative)</text>
-<path d="M410 1290H910" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
-<text x="410" y="1314" class="b or" font-size="16">⚡ Fast Retransmit (3 duplicate ACKs, before the timer)</text>
-<text x="410" y="1347" class="g" font-size="13">sent:</text>
-<g stroke-opacity=".6" stroke-width="1.5"><g fill="#eef3fc" stroke="#3b65c4"><rect x="456" y="1328" width="42" height="28" rx="4"/><rect x="506" y="1328" width="42" height="28" rx="4"/><rect x="606" y="1328" width="42" height="28" rx="4"/><rect x="656" y="1328" width="42" height="28" rx="4"/><rect x="706" y="1328" width="42" height="28" rx="4"/></g>
-<rect x="556" y="1328" width="42" height="28" rx="4" fill="#fbefee" stroke="#c0504d" stroke-dasharray="3 2"/></g>
-<g class="c m" font-size="13"><text x="477" y="1347">1</text><text x="527" y="1347">2</text><text x="577" y="1347" class="rd b">3❌</text><text x="627" y="1347">4</text><text x="677" y="1347">5</text><text x="727" y="1347">6</text></g>
-<text x="760" y="1347" class="rd" font-size="13">segment 3 lost</text>
-<text x="410" y="1387" class="g" font-size="13">acks:</text>
-<g stroke-opacity=".6" stroke-width="1.5"><rect x="456" y="1368" width="64" height="28" rx="4" fill="#eef7f1" stroke="#2f855a"/>
-<g fill="#fdf4e8" stroke="#b8741f"><rect x="526" y="1368" width="64" height="28" rx="4"/><rect x="596" y="1368" width="64" height="28" rx="4"/><rect x="666" y="1368" width="64" height="28" rx="4"/></g></g>
-<g class="c m" font-size="13"><text x="488" y="1387">ACK 3</text><text x="558" y="1387">ACK 3</text><text x="628" y="1387">ACK 3</text><text x="698" y="1387">ACK 3</text></g>
-<path d="M736 1382H776" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
-<rect x="782" y="1368" width="128" height="28" rx="14" fill="#2f855a"/><text x="846" y="1387" class="c b" fill="#fff" font-size="14">🔁 resend 3</text>
-<g class="c g" font-size="12"><text x="488" y="1412">after 2</text><text x="558" y="1412">dup 1</text><text x="628" y="1412">dup 2</text><text x="698" y="1412">dup 3</text></g>
-<text x="410" y="1444" class="b rd">⚠️ Retries at the TCP layer can add tens to hundreds</text>
-<text x="436" y="1466" class="b rd">of ms of tail latency</text>
-<text x="410" y="1494" class="b gr">✅ Combine with app-level timeouts, circuit breakers,</text>
-<text x="436" y="1516" class="b gr">and idempotency on higher-level retries</text>
-
-<!-- ========== CHEAT SHEET (bottom row, right) ========== -->
-<rect x="950" y="1126" width="620" height="410" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="965" y="1112" width="200" height="30" rx="6" fill="#3b65c4"/><text x="1065" y="1133" class="c w">TCP CHEAT SHEET</text>
-<rect x="970" y="1146" width="580" height="40" rx="6" fill="#eef3fc"/>
-<g class="b dk"><text x="984" y="1172">Mechanism</text><text x="1116" y="1172">What it does</text><text x="1236" y="1172">Key signal</text><text x="1396" y="1172">HLD move</text></g>
-<path d="M970 1252H1550M970 1318H1550M970 1384H1550M970 1450H1550M1100 1146V1516M1220 1146V1516M1380 1146V1516" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="b"><text x="984" y="1214" class="bl">3-way</text><text x="984" y="1234" class="bl">handshake</text><text x="984" y="1280" class="or">4-way</text><text x="984" y="1300" class="or">termination</text><text x="984" y="1356" class="bl">Flow control</text><text x="984" y="1412" class="pu">Congestion</text><text x="984" y="1432" class="pu">control</text><text x="984" y="1488" class="rd">Retransmission</text></g>
-<g><text x="1116" y="1214">sets up the</text><text x="1116" y="1234">connection</text><text x="1116" y="1280">closes each</text><text x="1116" y="1300">direction</text><text x="1116" y="1346">protects the</text><text x="1116" y="1366">receiver</text><text x="1116" y="1412">protects the</text><text x="1116" y="1432">network</text><text x="1116" y="1478">recovers lost</text><text x="1116" y="1498">segments</text></g>
-<g class="m" font-size="14"><text x="1236" y="1214">SYN → SYN-ACK</text><text x="1236" y="1234">→ ACK</text><text x="1236" y="1280">FIN / ACK ×2,</text><text x="1236" y="1300">TIME_WAIT</text><text x="1236" y="1356">rwnd (0 = pause)</text><text x="1236" y="1412">cwnd,</text><text x="1236" y="1432">min(cwnd, rwnd)</text><text x="1236" y="1488">RTO, 3 dup ACKs</text></g>
-<g><text x="1396" y="1214">keep-alive +</text><text x="1396" y="1234">connection pools</text><text x="1396" y="1280">persistent</text><text x="1396" y="1300">connections</text><text x="1396" y="1346">watch slow</text><text x="1396" y="1366">consumers</text><text x="1396" y="1412">watch packet loss,</text><text x="1396" y="1432">not just CPU</text><text x="1396" y="1478">timeouts, breakers,</text><text x="1396" y="1498">idempotency</text></g>
-</g>
-
-<text x="800" y="1456" class="c dk" font-size="18" font-weight="600">“TCP buys reliability with round trips: reuse connections, budget for the tail.”</text>
+<rect width="1600" height="1880" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" fill="#334155" font-size="30" font-weight="700">🔗 <tspan fill="#52708f">TCP · </tspan>Reliable, Ordered Byte Stream</text>
+<text x="30" y="94" fill="#64748b" font-size="15.5">Handshake first, then numbered bytes + ACKs; two windows protect receiver and network. RTT = 50 ms.</text>
+<rect x="30" y="140" width="760" height="400" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="740" height="364" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="320" height="30" rx="6" fill="#52708f"/>
+<text x="210.0" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🤝 3-WAY HANDSHAKE · SETUP</text>
+<text x="54" y="178" fill="#52708f" font-size="13" font-weight="600">🔗 connection setup</text>
+<rect x="125.0" y="196" width="110" height="36" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="180" y="219" fill="#52708f" font-size="12.5" font-weight="600" text-anchor="middle">💻 client</text>
+<rect x="615.0" y="196" width="110" height="36" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="670" y="219" fill="#5b8a7a" font-size="12.5" font-weight="600" text-anchor="middle">🖥️ server</text>
+<line x1="180" y1="236" x2="180" y2="490" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<line x1="670" y1="236" x2="670" y2="490" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<line x1="180" y1="270" x2="670" y2="270" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="425.0" y="264" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">1. SYN · seq = 1000</text>
+<line x1="670" y1="320" x2="180" y2="320" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-c3)"/>
+<text x="425.0" y="314" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">2. SYN-ACK · seq = 5000 · ack = 1001</text>
+<line x1="180" y1="370" x2="670" y2="370" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="425.0" y="364" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">3. ACK · ack = 5001</text>
+<line x1="180" y1="420" x2="670" y2="420" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="425.0" y="414" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">GET /orders · first data byte</text>
+<text x="170" y="274" fill="#52708f" font-size="11" font-weight="600" text-anchor="end">SYN_SENT</text>
+<text x="680" y="254" fill="#64748b" font-size="11" font-weight="600">LISTEN</text>
+<text x="680" y="274" fill="#5b8a7a" font-size="11" font-weight="600">SYN_RCVD</text>
+<text x="170" y="324" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="end">ESTABLISHED</text>
+<text x="680" y="374" fill="#4f8a62" font-size="11" font-weight="600">ESTABLISHED</text>
+<rect x="50" y="440" width="127" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="113.5" y="457.0" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⏱️ 1 RTT = 50 ms</text>
+<rect x="185" y="440" width="233" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="301.5" y="457.0" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ new conn per request = +50 ms</text>
+<rect x="50" y="474" width="167" height="26" rx="13" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="133.5" y="491.0" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">🔁 keep-alive + pooling</text>
+<text x="50" y="512" fill="#64748b" font-size="11">🛡️ SYN flood defence: SYN cookies (no state until the final ACK)</text>
+<rect x="810" y="140" width="760" height="400" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="166" width="740" height="364" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="126" width="320" height="30" rx="6" fill="#5b8a7a"/>
+<text x="990.0" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">👋 4-WAY TEARDOWN · CLOSE</text>
+<text x="834" y="178" fill="#76689a" font-size="13" font-weight="600">🔚 connection close</text>
+<rect x="905.0" y="196" width="110" height="36" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="960" y="219" fill="#52708f" font-size="12.5" font-weight="600" text-anchor="middle">💻 initiator</text>
+<rect x="1395.0" y="196" width="110" height="36" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1450" y="219" fill="#5b8a7a" font-size="12.5" font-weight="600" text-anchor="middle">🖥️ peer</text>
+<line x1="960" y1="236" x2="960" y2="490" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<line x1="1450" y1="236" x2="1450" y2="490" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<line x1="960" y1="270" x2="1450" y2="270" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="1205.0" y="264" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">1. FIN · "I'm done sending"</text>
+<line x1="1450" y1="318" x2="960" y2="318" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-c3)"/>
+<text x="1205.0" y="312" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">2. ACK</text>
+<line x1="1450" y1="366" x2="960" y2="366" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c3)"/>
+<text x="1205.0" y="360" fill="#5b8a7a" font-size="11.5" font-weight="600" text-anchor="middle">3. FIN · "me too"</text>
+<line x1="960" y1="414" x2="1450" y2="414" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="1205.0" y="408" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">4. ACK</text>
+<text x="950" y="274" fill="#52708f" font-size="11" font-weight="600" text-anchor="end">FIN_WAIT_1</text>
+<text x="1460" y="274" fill="#5b8a7a" font-size="11" font-weight="600">CLOSE_WAIT</text>
+<text x="950" y="322" fill="#52708f" font-size="11" font-weight="600" text-anchor="end">FIN_WAIT_2</text>
+<text x="1460" y="370" fill="#5b8a7a" font-size="11" font-weight="600">LAST_ACK</text>
+<text x="950" y="370" fill="#a0804e" font-size="11" font-weight="600" text-anchor="end">TIME_WAIT</text>
+<text x="1460" y="418" fill="#64748b" font-size="11" font-weight="600">CLOSED</text>
+<text x="1215" y="340" fill="#64748b" font-size="11" text-anchor="middle">peer may still send data</text>
+<rect x="830" y="432" width="299" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="979.5" y="449.0" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⏳ TIME_WAIT: waits 2 × MSL (60 s on Linux)</text>
+<rect x="830" y="466" width="253" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="956.5" y="483.0" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ 1k conn/s × 60 s = 60k TIME_WAIT</text>
+<rect x="1150" y="466" width="200" height="26" rx="13" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1250.0" y="483.0" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">🐛 CLOSE_WAIT pile-up = leak</text>
+<text x="830" y="514" fill="#64748b" font-size="11">🚨 RST aborts instead: no TIME_WAIT, in-flight data lost</text>
+<rect x="30" y="580" width="1540" height="240" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="566" width="470" height="30" rx="6" fill="#76689a"/>
+<text x="285.0" y="587" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🚰 FLOW CONTROL · rwnd protects the receiver</text>
+<use href="#srv" transform="translate(90,690) scale(0.8)" color="#5b8a7a"/>
+<text x="90" y="654" fill="#334155" font-size="12" font-weight="600" text-anchor="middle">📤 sender</text>
+<line x1="125" y1="680" x2="250" y2="680" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="188" y="672" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">data</text>
+<rect x="260" y="630" width="640" height="140" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="270" y="672" width="620" height="90" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="278" y="654" fill="#64748b" font-size="12" font-weight="600">📥 receiver buffer · 64 KB</text>
+<rect x="280" y="670" width="380" height="56" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="470" y="694" fill="#5b8a7a" font-size="12.5" font-weight="600" text-anchor="middle">🧠 48 KB unread</text>
+<text x="470" y="712" fill="#64748b" font-size="11" text-anchor="middle">app is slow to read()</text>
+<rect x="660" y="670" width="140" height="56" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="730" y="694" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">🆓 16 KB free</text>
+<text x="730" y="712" fill="#64748b" font-size="11" text-anchor="middle">= rwnd</text>
+<line x1="820" y1="698" x2="960" y2="698" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="935" y="690" fill="#64748b" font-size="11" text-anchor="middle">read()</text>
+<use href="#srv" transform="translate(1000,698) scale(0.8)" color="#52708f"/>
+<text x="1000" y="740" fill="#334155" font-size="12" font-weight="600" text-anchor="middle">🖥️ app</text>
+<path d="M270 770V790H110V716" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-gr)"/>
+<text x="480" y="786" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">ACK · window = 16 KB</text>
+<text x="280" y="746" fill="#64748b" font-size="12.5"></text>
+<rect x="1080" y="610" width="460" height="70" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1100" y="636" fill="#a0804e" font-size="12.5" font-weight="600">🛑 rwnd = 0 · zero window</text>
+<text x="1100" y="658" fill="#64748b" font-size="11.5">sender pauses, sends window probes</text>
+<rect x="1080" y="696" width="460" height="70" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1100" y="722" fill="#52708f" font-size="12.5" font-weight="600">📈 throughput ≈ window ÷ RTT</text>
+<text x="1100" y="744" fill="#64748b" font-size="11.5">64 KB ÷ 50 ms ≈ 1.3 MB/s</text>
+<text x="1080" y="794" fill="#4f8a62" font-size="11.5" font-weight="600">→ in flight ≤ 16 KB unacknowledged</text>
+<rect x="30" y="860" width="1540" height="420" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="886" width="1520" height="384" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="846" width="520" height="30" rx="6" fill="#a0804e"/>
+<text x="310.0" y="867" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🚦 CONGESTION CONTROL · cwnd protects the network</text>
+<line x1="130" y1="1230" x2="880" y2="1230" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/>
+<line x1="130" y1="1230" x2="130" y2="966" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/>
+<text x="130" y="1248" fill="#64748b" font-size="11" text-anchor="middle">0</text>
+<text x="250" y="1248" fill="#64748b" font-size="11" text-anchor="middle">2</text>
+<text x="370" y="1248" fill="#64748b" font-size="11" text-anchor="middle">4</text>
+<text x="490" y="1248" fill="#64748b" font-size="11" text-anchor="middle">6</text>
+<text x="610" y="1248" fill="#64748b" font-size="11" text-anchor="middle">8</text>
+<text x="730" y="1248" fill="#64748b" font-size="11" text-anchor="middle">10</text>
+<text x="850" y="1248" fill="#64748b" font-size="11" text-anchor="middle">12</text>
+<text x="122" y="1222" fill="#64748b" font-size="11" text-anchor="end">1</text>
+<text x="122" y="1114" fill="#64748b" font-size="11" text-anchor="end">10</text>
+<text x="122" y="1042" fill="#64748b" font-size="11" text-anchor="end">16</text>
+<text x="122" y="994" fill="#64748b" font-size="11" text-anchor="end">20</text>
+<text x="490" y="1270" fill="#64748b" font-size="11.5" font-weight="600" text-anchor="middle">time (round trips)</text>
+<text x="52" y="1070" fill="#64748b" font-size="11.5" font-weight="600">cwnd</text>
+<line x1="130" y1="1038" x2="610" y2="1038" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="5 4"/>
+<text x="138" y="1032" fill="#b65a5a" font-size="11" font-weight="600">ssthresh = 16</text>
+<path d="M130 1218 L190 1206 L250 1182 L310 1134 L370 1038" fill="none" stroke="#52708f" stroke-width="1.3" stroke-opacity=".65"/>
+<path d="M370 1038 L430 1026 L490 1014 L550 1002 L610 990" fill="none" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".65"/>
+<line x1="610" y1="990" x2="610" y2="1110" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<line x1="610" y1="1110" x2="850" y2="1110" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="5 4"/>
+<path d="M610 1110 L670 1098 L730 1086 L790 1074 L850 1062" fill="none" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".65"/>
+<text x="618" y="992" fill="#b65a5a" font-size="11.5" font-weight="600">💥 3 dup ACKs at 20 = loss</text>
+<text x="618" y="1132" fill="#b65a5a" font-size="11">new ssthresh = 10 · fast recovery +1/RTT</text>
+<text x="150" y="1080.0" fill="#52708f" font-size="11.5" font-weight="600">🚀 slow start</text>
+<text x="150" y="1096.0" fill="#64748b" font-size="11">doubles every RTT</text>
+<text x="400" y="984" fill="#4f8a62" font-size="11.5" font-weight="600">🐢 congestion avoidance +1/RTT</text>
+<rect x="1000" y="920" width="520" height="38" rx="7" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1018" y="944" fill="#52708f" font-size="12" font-weight="600">🚀 slow start: grow fast until ssthresh</text>
+<rect x="1000" y="970" width="520" height="38" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1018" y="994" fill="#4f8a62" font-size="12" font-weight="600">🐢 avoidance: +1 per RTT</text>
+<rect x="1000" y="1020" width="520" height="38" rx="7" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1018" y="1044" fill="#b65a5a" font-size="12" font-weight="600">❌ 3 dup ACKs → cwnd halves</text>
+<rect x="1000" y="1070" width="520" height="38" rx="7" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1018" y="1094" fill="#a0804e" font-size="12" font-weight="600">⏰ timeout (RTO) → cwnd back to 1</text>
+<rect x="1000" y="1130" width="520" height="38" rx="7" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1018" y="1154" fill="#334155" font-size="12" font-weight="600">📏 sends at most min(cwnd, rwnd)</text>
+<text x="1000" y="1198" fill="#64748b" font-size="11.5">algorithms: Reno · CUBIC (Linux default) · BBR</text>
+<text x="1000" y="1224" fill="#64748b" font-size="11.5">♨️ warm reused connection = large cwnd, fast from byte one</text>
+<rect x="30" y="1320" width="760" height="520" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1346" width="740" height="484" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1306" width="360" height="30" rx="6" fill="#52708f"/>
+<text x="230.0" y="1327" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">⚡ FAST RETRANSMIT · no waiting</text>
+<text x="54" y="1370" fill="#a0804e" font-size="12.5" font-weight="600">Segment 2 is lost; later segments trigger repeated "ACK 2"</text>
+<rect x="95.0" y="1390" width="110" height="36" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="150" y="1413" fill="#52708f" font-size="12.5" font-weight="600" text-anchor="middle">💻 sender</text>
+<rect x="625.0" y="1390" width="110" height="36" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="680" y="1413" fill="#5b8a7a" font-size="12.5" font-weight="600" text-anchor="middle">🖥️ receiver</text>
+<line x1="150" y1="1442" x2="150" y2="1790" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<line x1="680" y1="1442" x2="680" y2="1790" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<line x1="150" y1="1472" x2="680" y2="1472" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="415.0" y="1466" fill="#52708f" font-size="11.5" text-anchor="middle">seg 1</text>
+<line x1="680" y1="1502" x2="150" y2="1502" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-c3)"/>
+<text x="415.0" y="1496" fill="#5b8a7a" font-size="11.5" text-anchor="middle">ACK 2</text>
+<line x1="150" y1="1532" x2="430" y2="1532" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-rd)"/>
+<text x="450" y="1536" fill="#b65a5a" font-size="12" font-weight="600">❌ lost</text>
+<text x="290.0" y="1526" fill="#b65a5a" font-size="11.5" text-anchor="middle">seg 2</text>
+<line x1="150" y1="1562" x2="680" y2="1562" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="415.0" y="1556" fill="#52708f" font-size="11.5" text-anchor="middle">seg 3</text>
+<line x1="680" y1="1592" x2="150" y2="1592" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-c4)"/>
+<text x="415.0" y="1586" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">ACK 2 · dup 1</text>
+<line x1="150" y1="1622" x2="680" y2="1622" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="415.0" y="1616" fill="#52708f" font-size="11.5" text-anchor="middle">seg 4</text>
+<line x1="680" y1="1652" x2="150" y2="1652" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-c4)"/>
+<text x="415.0" y="1646" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">ACK 2 · dup 2</text>
+<line x1="150" y1="1682" x2="680" y2="1682" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="415.0" y="1676" fill="#52708f" font-size="11.5" text-anchor="middle">seg 5</text>
+<line x1="680" y1="1712" x2="150" y2="1712" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-c4)"/>
+<text x="415.0" y="1706" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">ACK 2 · dup 3</text>
+<line x1="150" y1="1742" x2="680" y2="1742" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="415.0" y="1736" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">resend seg 2 · right away</text>
+<line x1="680" y1="1772" x2="150" y2="1772" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-gr)"/>
+<text x="415.0" y="1766" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">ACK 6 · all caught up</text>
+<line x1="44" y1="1590" x2="44" y2="1710" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="52" y="1640" fill="#a0804e" font-size="11" font-weight="600">3 dup ACKs</text>
+<text x="52" y="1656" fill="#a0804e" font-size="11">= loss</text>
+<text x="50" y="1812" fill="#64748b" font-size="11">⏳ seg 3-5 wait in the buffer until seg 2 arrives (head-of-line)</text>
+<rect x="810" y="1320" width="760" height="520" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="1346" width="740" height="484" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="1306" width="330" height="30" rx="6" fill="#5b8a7a"/>
+<text x="995.0" y="1327" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">⏰ TIMEOUT (RTO) · no ACK at all</text>
+<text x="834" y="1370" fill="#b65a5a" font-size="12.5" font-weight="600">No answer at all: wait for the retransmit timer</text>
+<rect x="840" y="1420" width="50" height="32" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="865" y="1441" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">send</text>
+<rect x="890" y="1420" width="150" height="32" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="965" y="1441" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">⏳ RTO 200 ms</text>
+<rect x="1040" y="1420" width="60" height="32" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1070" y="1441" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">retry</text>
+<rect x="1100" y="1420" width="300" height="32" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1250" y="1441" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">⏳ backoff: wait 400 ms</text>
+<rect x="1400" y="1420" width="60" height="32" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1430" y="1441" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">retry</text>
+<text x="1480" y="1441" fill="#a0804e" font-size="11.5" font-weight="600">→ 800 ms…</text>
+<text x="840" y="1478" fill="#64748b" font-size="11">0</text>
+<text x="1070" y="1478" fill="#64748b" font-size="11" text-anchor="middle">200 ms</text>
+<text x="1430" y="1478" fill="#64748b" font-size="11" text-anchor="middle">600 ms</text>
+<rect x="830" y="1510" width="200" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="930.0" y="1527.0" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">🐢 hidden tail latency (p99)</text>
+<rect x="1038" y="1510" width="226" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1151.0" y="1527.0" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">🔁 app retries: backoff + jitter</text>
+<rect x="830" y="1546" width="253" height="26" rx="13" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="956.5" y="1563.0" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">🔑 idempotency keys: no double apply</text>
+<text x="830" y="1608" fill="#64748b" font-size="11.5" font-weight="600">RECOVERY</text>
+<text x="1010" y="1608" fill="#64748b" font-size="11.5" font-weight="600">TRIGGER</text>
+<text x="1210" y="1608" fill="#64748b" font-size="11.5" font-weight="600">EXTRA DELAY</text>
+<text x="1410" y="1608" fill="#64748b" font-size="11.5" font-weight="600">cwnd AFTER</text>
+<line x1="830" y1="1616" x2="1550" y2="1616" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5"/>
+<text x="830" y="1636" fill="#4f8a62" font-size="12" font-weight="600">⚡ Fast retransmit</text>
+<text x="1010" y="1636" fill="#334155" font-size="12">3 dup ACKs</text>
+<text x="1210" y="1636" fill="#334155" font-size="12">≈ 1 RTT (50 ms)</text>
+<text x="1410" y="1636" fill="#334155" font-size="12">halved</text>
+<line x1="830" y1="1662" x2="1550" y2="1662" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5"/>
+<text x="830" y="1682" fill="#b65a5a" font-size="12" font-weight="600">⏰ Timeout (RTO)</text>
+<text x="1010" y="1682" fill="#334155" font-size="12">no ACK at all</text>
+<text x="1210" y="1682" fill="#334155" font-size="12">≥ 200 ms, doubling</text>
+<text x="1410" y="1682" fill="#334155" font-size="12">reset to 1</text>
+<rect x="830" y="1740" width="720" height="28" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1190.0" y="1758.5" fill="#475569" font-size="12" font-weight="600" text-anchor="middle">📌 TCP guarantees delivery; the app decides how long to wait</text>
 </svg>

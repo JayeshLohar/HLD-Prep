@@ -1,98 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 910" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.d{fill:#475569}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 880" width="1600" height="880" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.z1{font-size:13px}.z2{font-size:12px}.z3{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.s1{fill:#76689a}.s11{stroke:#76689a;marker-end:url(#a-s1)}.s2{fill:#a06a7c}.s21{stroke:#a06a7c;marker-end:url(#a-s2)}.s3{fill:#52708f}.s31{stroke:#52708f;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
 </defs>
-<rect width="1600" height="910" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#c0504d"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🚦 Lock Contention, Timeouts &amp; <tspan class="or">Write Amplification</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">Fast reads still degrade if writers block readers, long transactions hold locks for minutes, or background maintenance multiplies disk I/O.</text>
-
-<!-- ========== TIMEOUTS ========== -->
-<rect x="30" y="140" width="500" height="420" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="290" height="30" rx="6" fill="#3b65c4"/><text x="190" y="147" class="c w">⏱️ TIMEOUTS &amp; GUARDRAILS</text>
-<g font-size="13.5"><text x="50" y="180"><tspan class="b bl">Fail fast</tspan> instead of letting queues pile up,</text><text x="50" y="198">and keep transactions <tspan class="b bl">short</tspan>.</text></g>
-<g fill="#eef3fc"><rect x="46" y="212" width="468" height="40" rx="8"/><rect x="46" y="258" width="468" height="40" rx="8"/><rect x="46" y="304" width="468" height="40" rx="8"/></g>
-<g class="m b bl" font-size="11.5"><text x="58" y="229">statement_timeout</text><text x="58" y="275">lock_timeout</text><text x="58" y="321">idle_in_transaction_session_timeout</text></g>
-<g class="e m g" font-size="11"><text x="502" y="229">e.g. 30s</text><text x="502" y="275">e.g. 5s</text><text x="502" y="321">e.g. 60s</text></g>
-<g font-size="11.5"><text x="58" y="245">query runs too long → cancel it</text><text x="58" y="291">waited too long for a lock → give up</text><text x="58" y="337">transaction left open, doing nothing → end it</text></g>
-<text x="50" y="364" class="b" font-size="12">🎛️ Set per role or workload:</text>
-<text x="50" y="382" class="m g" font-size="11">ALTER ROLE reporting SET statement_timeout = '5min';</text>
-<text x="50" y="406" class="b rd" font-size="12">❌ Lock held across an external call</text>
-<rect x="46" y="412" width="96" height="20" rx="4" fill="#3b65c4"/><rect x="144" y="412" width="250" height="20" rx="4" fill="#b8741f"/><rect x="396" y="412" width="70" height="20" rx="4" fill="#3b65c4"/>
-<g class="c b" fill="#fff" font-size="10.5"><text x="94" y="426">BEGIN · UPDATE</text><text x="269" y="426">🌐 HTTP / LLM call ⏳ 3 s</text><text x="431" y="426">COMMIT</text></g>
-<path d="M46 438V442H466V438" stroke="#c0504d" stroke-width="1.8" fill="none"/>
-<text x="256" y="455" class="c rd" font-size="11">🔒 row lock held the whole time</text>
-<text x="50" y="476" class="b gr" font-size="12">✅ Do external work first, then a short transaction</text>
-<rect x="46" y="482" width="250" height="20" rx="4" fill="#b8741f"/><rect x="300" y="482" width="96" height="20" rx="4" fill="#3b65c4"/><rect x="398" y="482" width="70" height="20" rx="4" fill="#3b65c4"/>
-<g class="c b" fill="#fff" font-size="10.5"><text x="171" y="496">🌐 HTTP / LLM call ⏳ 3 s</text><text x="348" y="496">BEGIN · UPDATE</text><text x="433" y="496">COMMIT</text></g>
-<path d="M300 508V512H468V508" stroke="#2f855a" stroke-width="1.8" fill="none"/>
-<text x="384" y="525" class="c gr" font-size="11">🔒 held for ms</text>
-<text x="50" y="548" class="g" font-size="11.5">🚫 No locks across HTTP calls, LLM / API round trips or user prompts</text>
-
-<!-- ========== LOCK CONTENTION ========== -->
-<rect x="550" y="140" width="500" height="420" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="565" y="126" width="220" height="30" rx="6" fill="#c0504d"/><text x="675" y="147" class="c w">🔒 LOCK CONTENTION</text>
-<g font-size="13.5"><text x="570" y="180">Row locks and DDL metadata locks <tspan class="b rd">stall</tspan></text><text x="570" y="198">dependent reads and migrations.</text></g>
-<rect x="566" y="212" width="468" height="40" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6"/>
-<text x="578" y="229" class="b" font-size="12.5">🅰️ txn A: <tspan class="m" font-size="11.5">SELECT … FOR UPDATE</tspan></text>
-<text x="578" y="245" class="g" font-size="11.5">holds 🔒 row 42, then sits idle (e.g. waiting on an API)</text>
-<g stroke="#c0504d" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ar)"><path d="M676 276V256"/><path d="M918 276V256"/><path d="M918 340V324"/></g>
-<g class="rd" font-size="10.5"><text x="682" y="270">waits</text><text x="924" y="270">waits</text></g>
-<g fill="#fbefee" stroke="#c0504d" stroke-opacity=".5"><rect x="566" y="276" width="220" height="44" rx="8"/><rect x="802" y="276" width="232" height="44" rx="8"/></g>
-<g class="b" font-size="12"><text x="578" y="294">🅱️ UPDATE row 42</text><text x="814" y="294">🛠️ ALTER TABLE (migration)</text></g>
-<g class="g" font-size="11"><text x="578" y="311">⏳ waits for A to commit</text><text x="814" y="311">⏳ wants <tspan class="m">ACCESS EXCLUSIVE</tspan></text></g>
-<rect x="802" y="340" width="232" height="40" rx="8" fill="#c0504d"/>
-<text x="814" y="357" class="b" fill="#fff" font-size="12">📖📖📖 new SELECTs queue</text>
-<text x="814" y="373" fill="#fff" font-size="11">behind the DDL → reads stall</text>
-<g font-size="11.5"><text x="578" y="352" class="b">🌲 A blocking tree:</text><text x="578" y="370" class="g">one idle txn stalls everyone</text></g>
-<text x="570" y="404" class="b" font-size="13">🧰 Fixes</text>
-<g fill="#f8fafc" stroke="#e2e8f0"><rect x="566" y="412" width="468" height="40" rx="8"/><rect x="566" y="458" width="468" height="40" rx="8"/><rect x="566" y="504" width="468" height="40" rx="8"/></g>
-<g class="b" font-size="12"><text x="578" y="429">🔁 Same lock-acquisition order in every service</text><text x="578" y="475" class="m" font-size="11.5">FOR UPDATE SKIP LOCKED</text><text x="578" y="521" class="m" font-size="11.5">FOR UPDATE NOWAIT</text></g>
-<g class="g" font-size="11.5"><text x="578" y="445">always accounts → orders, so no A ⇄ B deadlock cycle</text><text x="578" y="491">queue-like workers take the next free row, no waiting</text><text x="578" y="537">callers that should fail immediately get an error</text></g>
-
-<!-- ========== WRITE AMPLIFICATION ========== -->
-<rect x="1070" y="140" width="500" height="420" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1085" y="126" width="270" height="30" rx="6" fill="#b8741f"/><text x="1220" y="147" class="c w">💾 WRITE AMPLIFICATION</text>
-<g font-size="13.5"><text x="1090" y="180">One logical write can rewrite <tspan class="b or">many more</tspan></text><text x="1090" y="198">bytes than the payload.</text></g>
-<rect x="1086" y="212" width="230" height="30" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6"/>
-<text x="1098" y="232" class="b gr" font-size="12.5">📝 UPDATE 1 row ≈ 100 B</text>
-<text x="1554" y="232" class="e g" font-size="11">bar = bytes written (illustrative)</text>
-<g font-size="12"><text x="1090" y="258">📦 logical payload</text><text x="1090" y="286">📄 heap page / new MVCC version</text><text x="1090" y="314">📜 WAL / redo log</text><text x="1090" y="342">🗂️ each secondary index</text><text x="1090" y="370">✂️ B-tree page split</text><text x="1090" y="398">🧹 dead tuple → vacuum rewrite</text><text x="1090" y="426">🪜 LSM compaction levels</text></g>
-<rect x="1320" y="246" width="12" height="16" rx="3" fill="#2f855a"/>
-<g fill="#b8741f"><rect x="1320" y="274" width="70" height="16" rx="3"/><rect x="1320" y="302" width="90" height="16" rx="3"/><rect x="1320" y="330" width="150" height="16" rx="3"/><rect x="1320" y="358" width="110" height="16" rx="3"/><rect x="1320" y="386" width="80" height="16" rx="3"/></g>
-<rect x="1320" y="414" width="220" height="16" rx="3" fill="#7c5cbf"/>
-<g class="g" font-size="10.5"><text x="1478" y="343">× N indexes</text><text x="1438" y="371">when full</text><text x="1408" y="399">later</text></g>
-<text x="1330" y="426" fill="#fff" class="b" font-size="10.5">LSM engines: rewritten per level</text>
-<rect x="1086" y="446" width="468" height="44" rx="8" fill="#fdf4e8"/>
-<text x="1100" y="465" class="b or" font-size="12.5">Σ physical bytes ≫ logical payload</text>
-<text x="1100" y="482" font-size="11.5">every extra secondary index adds work to every single write</text>
-<g class="g" font-size="11.5"><text x="1090" y="516">B-tree + MVCC (e.g. PostgreSQL): splits, WAL, dead tuples, vacuum</text><text x="1090" y="534">LSM (e.g. RocksDB, Cassandra): data rewritten at each compaction ✳️</text></g>
-
-<!-- ========== PROS / CONS ========== -->
-<rect x="30" y="610" width="500" height="200" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="596" width="200" height="30" rx="6" fill="#475569"/><text x="145" y="617" class="c w">⚖️ PROS · CONS</text>
-<rect x="46" y="634" width="468" height="66" rx="10" fill="#eef7f1"/>
-<text x="62" y="654" class="b gr" font-size="13.5">✅ Pros</text>
-<g font-size="12.5"><text x="62" y="674">🛡️ Prevents one slow query, leaked transaction, or index-heavy</text><text x="62" y="692">backfill from cascading into a full outage.</text></g>
-<rect x="46" y="708" width="468" height="88" rx="10" fill="#fbefee"/>
-<text x="62" y="728" class="b rd" font-size="13.5">❌ Cons</text>
-<g font-size="12.5"><text x="62" y="748">🔁 Tighter timeouts can surface retries on legitimately heavy</text><text x="62" y="766">exports or reports if they aren't routed to read replicas or</text><text x="62" y="784">analytical warehouses.</text></g>
-
-<!-- ========== WATCH-OUTS ========== -->
-<rect x="550" y="610" width="1020" height="200" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="565" y="596" width="190" height="30" rx="6" fill="#b8741f"/><text x="660" y="617" class="c w">⚠️ WATCH-OUTS</text>
-<g fill="#fdf4e8"><rect x="566" y="634" width="318" height="162" rx="10"/><rect x="900" y="634" width="318" height="162" rx="10"/><rect x="1234" y="634" width="320" height="162" rx="10"/></g>
-<g class="b" font-size="13"><text x="580" y="656">📊 Monitor contention</text><text x="914" y="656">🐢 Batch &amp; pace writes</text><text x="1248" y="656">🧩 Online DDL &amp; lean indexes</text></g>
-<g font-size="12"><text x="580" y="678">Watch blocking trees, lock-wait queues</text><text x="580" y="696">and deadlocks alongside slow-query logs.</text>
-<text x="914" y="678">Prefer batched updates with pacing /</text><text x="914" y="696">sleep intervals over one giant</text><text x="914" y="714">single-statement mutation.</text>
-<text x="1248" y="678">Expand-contract DDL: add nullable or</text><text x="1248" y="694">defaulted columns safely, backfill in</text><text x="1248" y="710">chunks, validate constraints separately.</text><text x="1248" y="726">Audit unused secondary indexes on</text><text x="1248" y="742">write-heavy tables.</text></g>
-<g fill="#fff" stroke="#b8741f" stroke-opacity=".5"><rect x="580" y="748" width="290" height="36" rx="8"/><rect x="914" y="748" width="290" height="36" rx="8"/></g>
-<g class="m" font-size="11"><text x="592" y="770">SELECT pg_blocking_pids(pid) ✳️</text><text x="926" y="764">UPDATE … WHERE id BETWEEN :a AND :b</text><text x="926" y="779" class="g">sleep(200ms); repeat ✳️</text></g>
-<g fill="#fff" stroke-width="1.2"><rect x="1248" y="762" width="92" height="24" rx="12" stroke="#2f855a"/><rect x="1348" y="762" width="96" height="24" rx="12" stroke="#3b65c4"/><rect x="1452" y="762" width="92" height="24" rx="12" stroke="#7c5cbf"/></g>
-<g class="c b" font-size="11"><text x="1294" y="778" class="gr">① expand</text><text x="1396" y="778" class="bl">② backfill</text><text x="1498" y="778" class="pu">③ contract</text></g>
-
-<text x="800" y="870" class="c dk" font-size="18" font-weight="600">“Keep transactions short, fail fast on locks, and remember every index you add is paid for on every write.”</text>
+<rect width="1600" height="880" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#76689a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">🔒 Locks, Timeouts <tspan class="s1">&amp; Write Amplification</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Fast reads still degrade when writers block readers, long transactions hold locks for minutes, or every logical write turns into many physical writes.</text>
+<rect x="30" y="140" width="1540" height="455" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="300" height="30" rx="6" fill="#76689a"/><text x="200" y="147" class="c w">⛓️ HOW LOCKS PILE UP</text>
+<g transform="translate(50,170)">
+<rect width="735" height="405" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="355" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🚧 DDL lock queue</text><text x="719" y="24" class="e g z2">one ALTER can freeze a table</text>
+<text x="20" y="62" class="b dk z5">time →</text>
+<path d="M70 58H715" fill="none" stroke-width="1.2" stroke="#94a3b8" stroke-dasharray="3 3" stroke-opacity=".5"/>
+<g class="z5">
+<text x="20" y="92" class="b dk">👤 T1</text>
+<rect x="70" y="78" width="620" height="22" rx="4" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/><text x="80" y="93" class="m dk">long SELECT / report · holds ACCESS SHARE for 10 min</text>
+<text x="20" y="128" class="b dk">👤 T2</text>
+<rect x="110" y="114" width="26" height="22" rx="4" fill="#b65a5a" fill-opacity=".55"/>
+<rect x="136" y="114" width="554" height="22" rx="4" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-dasharray="4 3" stroke-opacity=".5"/><text x="146" y="129" class="m rd">ALTER TABLE … wants ACCESS EXCLUSIVE · waiting</text>
+<text x="20" y="164" class="b dk">👤 T3</text>
+<rect x="170" y="150" width="520" height="22" rx="4" fill="#f1f5f9" stroke="#64748b" class="o" stroke-dasharray="4 3" stroke-opacity=".5"/><text x="180" y="165" class="m sl">SELECT · queued behind T2 ❗</text>
+<text x="20" y="200" class="b dk">👥 T4…</text>
+<rect x="230" y="186" width="460" height="22" rx="4" fill="#f1f5f9" stroke="#64748b" class="o" stroke-dasharray="4 3" stroke-opacity=".5"/><text x="240" y="201" class="m sl">every read and write on the table · queued</text>
+</g>
+<path d="M123 138V148" class="A rd1"/>
+<text x="20" y="234" class="rd z3">❌ the waiting ALTER blocks everyone behind it</text>
+<rect x="20" y="266" width="695" height="72" rx="8" fill="#f1f5f9" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<text x="34" y="290" class="b gr z3">🛠️ safe DDL</text>
+<text x="34" y="310" class="m dk z5" xml:space="preserve">SET lock_timeout = '3s';  ALTER TABLE …;   -- give up fast, retry with backoff</text>
+<text x="34" y="328" class="m dk z5" xml:space="preserve">CREATE INDEX CONCURRENTLY …  ·  nullable column → batch backfill</text>
+<text x="20" y="352" class="b dk z3">🔁 expand → migrate → contract</text>
+<g class="c z5">
+<rect x="20" y="368" width="130" height="24" rx="12" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/><text x="85" y="384" class="b s1">🆕 add new col</text>
+<path d="M152 380H176" class="A g1"/>
+<rect x="178" y="368" width="200" height="24" rx="12" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/><text x="278" y="384" class="b s1">✍️ dual write + backfill</text>
+<path d="M380 380H404" class="A g1"/>
+<rect x="406" y="368" width="150" height="24" rx="12" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/><text x="481" y="384" class="b s1">🔀 switch reads</text>
+<path d="M558 380H582" class="A g1"/>
+<rect x="584" y="368" width="120" height="24" rx="12" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="644" y="384" class="b gr">🗑️ drop old</text>
+</g>
+</g>
+<g transform="translate(815,170)">
+<rect width="735" height="405" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="355" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">💀 Row locks &amp; deadlocks</text><text x="719" y="24" class="e g z2">opposite order = cycle</text>
+<g class="c z5">
+<rect x="40" y="56" width="120" height="34" rx="6" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="100" y="72" class="b s1">🧾 Tx A</text><text x="100" y="85" class="g">transfer 1 → 2</text>
+<rect x="40" y="166" width="120" height="34" rx="6" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="100" y="182" class="b s1">🧾 Tx B</text><text x="100" y="195" class="g">transfer 2 → 1</text>
+<rect x="290" y="56" width="130" height="34" rx="6" fill="#fff" stroke="#64748b" class="o" stroke-opacity=".5"/><text x="355" y="72" class="b dk">🔒 row id=1</text><text x="355" y="85" class="g">held by A</text>
+<rect x="290" y="166" width="130" height="34" rx="6" fill="#fff" stroke="#64748b" class="o" stroke-opacity=".5"/><text x="355" y="182" class="b dk">🔒 row id=2</text><text x="355" y="195" class="g">held by B</text>
+</g>
+<path d="M162 73H288" fill="none" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="225" y="66" class="c s1 z5">1. locked</text>
+<path d="M162 183H288" fill="none" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="225" y="176" class="c s1 z5">2. locked</text>
+<path d="M150 92L300 164" class="A rd1 d"/><text x="200" y="112" class="rd z5">3. A waits for 2</text>
+<path d="M150 164L300 92" class="A rd1 d"/><text x="200" y="152" class="rd z5">4. B waits for 1</text>
+<rect x="440" y="96" width="275" height="70" rx="8" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/>
+<text x="452" y="116" class="b rd z3">💥 deadlock detected</text>
+<text x="452" y="136" class="dk z5">aborts one victim</text>
+<text x="452" y="154" class="g z5">client retries the whole tx</text>
+<rect x="20" y="214" width="695" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<text x="34" y="231" class="b gr z5">🛠️ consistent order everywhere</text>
+<text x="34" y="247" class="m dk z5" xml:space="preserve">SELECT … WHERE id IN (1,2) ORDER BY id FOR UPDATE   -- always lock lowest id first</text>
+<text x="20" y="278" class="b dk z3">🧑‍🏭 queue workers: don't wait on each other</text>
+<g class="c m z5">
+<rect x="20" y="290" width="60" height="22" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="50" y="305" fill="#76689a" style="fill:#76689a">job 1</text>
+<rect x="84" y="290" width="60" height="22" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="114" y="305" fill="#76689a" style="fill:#76689a">job 2</text>
+<rect x="148" y="290" width="60" height="22" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="178" y="305" fill="#2f6b47" style="fill:#2f6b47">job 3</text>
+<rect x="212" y="290" width="60" height="22" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="242" y="305" class="g">job 4</text>
+<text x="50" y="328" class="s1">w1</text><text x="114" y="328" class="s1">w2</text><text x="178" y="328" class="gr">w3</text>
+</g>
+<text x="290" y="298" class="m dk z5">SELECT … FOR UPDATE SKIP LOCKED LIMIT 1</text>
+<text x="290" y="314" class="g z5">each worker grabs the next free row, no blocking</text>
+<text x="290" y="336" class="m dk z5">… FOR UPDATE NOWAIT</text><text x="440" y="336" class="g z5">→ error now instead of waiting</text>
+</g>
+<g transform="translate(0,-35)">
+<rect x="30" y="650" width="760" height="205" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="676" width="740" height="169" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="636" width="300" height="30" rx="6" fill="#a06a7c"/><text x="200" y="657" class="c w">⏱️ TIMEOUTS &amp; GUARDRAILS</text>
+<text x="50" y="690" class="b dk z3">one request's life · each timeout cuts a different stall</text>
+<g class="c z5">
+<rect x="50" y="702" width="140" height="44" rx="6" fill="#f7eff2" stroke="#a06a7c" class="o" stroke-opacity=".5"/><text x="120" y="720" class="b s2">⏳ wait for pool</text><text x="120" y="736" class="m dk">connectionTimeout</text>
+<path d="M192 724H206" class="A g1"/>
+<rect x="208" y="702" width="140" height="44" rx="6" fill="#f7eff2" stroke="#a06a7c" class="o" stroke-opacity=".5"/><text x="278" y="720" class="b s2">🔒 wait for lock</text><text x="278" y="736" class="m dk">lock_timeout</text>
+<path d="M350 724H364" class="A g1"/>
+<rect x="366" y="702" width="140" height="44" rx="6" fill="#f7eff2" stroke="#a06a7c" class="o" stroke-opacity=".5"/><text x="436" y="720" class="b s2">▶️ run statement</text><text x="436" y="736" class="m dk">statement_timeout</text>
+<path d="M508 724H522" class="A g1"/>
+<rect x="524" y="702" width="266" height="44" rx="6" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/><text x="647" y="720" class="b rd">💤 idle with tx open</text><text x="647" y="736" class="m dk">idle_in_tx_session_timeout</text>
+</g>
+<rect x="50" y="762" width="720" height="70" rx="8" fill="#f1f5f9" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<g class="m z5">
+<text x="64" y="782" class="dk" xml:space="preserve">ALTER ROLE api      SET statement_timeout = '2s';  SET lock_timeout = '1s';</text>
+<text x="64" y="800" class="dk" xml:space="preserve">ALTER ROLE reports  SET statement_timeout = '5min';  -- on a replica</text>
+<text x="64" y="818" class="dk" xml:space="preserve">ALTER ROLE migrate  SET lock_timeout = '3s';</text>
+</g>
+<rect x="810" y="650" width="760" height="205" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="676" width="740" height="169" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="636" width="300" height="30" rx="6" fill="#52708f"/><text x="980" y="657" class="c w">💽 WRITE AMPLIFICATION</text>
+<text x="830" y="690" class="b dk z3">1 logical UPDATE of 100 bytes → many physical writes</text>
+<rect x="830" y="702" width="130" height="40" rx="6" fill="#f1f5f9" stroke="#64748b" class="o" stroke-opacity=".5"/><text x="895" y="720" class="c b sl z5">📝 UPDATE 1 row</text><text x="895" y="735" class="c m g z5">100 B payload</text>
+<path d="M962 722H1008" class="A g1"/>
+<g class="z5">
+<rect x="1010" y="702" width="94" height="40" rx="4" fill="#fff" stroke="#64748b" class="o" stroke-opacity=".5"/><text x="1057" y="720" class="c b dk">📄 new tuple</text><text x="1057" y="735" class="c g">8 KB page</text>
+<rect x="1110" y="702" width="94" height="40" rx="4" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="1157" y="720" class="c b s3">🪵 WAL</text><text x="1157" y="735" class="c g">+ page image</text>
+<rect x="1210" y="702" width="110" height="40" rx="4" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="1265" y="720" class="c b s3">🗂️ 3 indexes</text><text x="1265" y="735" class="c g">new entries</text>
+<rect x="1326" y="702" width="100" height="40" rx="4" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/><text x="1376" y="720" class="c b rd">🪦 dead tuple</text><text x="1376" y="735" class="c g">vacuum later</text>
+<rect x="1432" y="702" width="118" height="40" rx="4" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="1491" y="720" class="c b s3">✂️ page split</text><text x="1491" y="735" class="c g">random keys</text>
+</g>
+<text x="830" y="764" class="rd z5">≈ 30–60 KB written for 100 B changed · replicas and backups multiply it again</text>
+<rect x="830" y="776" width="350" height="62" rx="8" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/>
+<text x="845" y="796" class="b s3 z3">🐘 B-tree / MVCC (Postgres)</text>
+<text x="845" y="816" class="dk z5">HOT update: skips indexes</text>
+<rect x="1200" y="776" width="350" height="62" rx="8" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/>
+<text x="1215" y="796" class="b s3 z3">🪜 LSM tree (RocksDB, Cassandra)</text>
+<text x="1215" y="816" class="dk z5">appends + compaction rewrites</text>
+<text x="1215" y="834" class="dk z5">10–30× amplification</text>
+</g>
 </svg>

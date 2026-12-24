@@ -1,215 +1,147 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1284" width="1600" height="1284" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
-<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.or{fill:#b8741f}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.lb{font-size:11.5px;font-weight:700;letter-spacing:.6px}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1300" width="1600" height="1300" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,monospace}.dk{fill:#334155}.g{fill:#64748b}.s1{fill:#a06a7c}.s2{fill:#52708f}.rd{fill:#b65a5a}.gr{fill:#4f8a62}.ok{fill:#2f6b47}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}</style>
 <defs>
-<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
-<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
-<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
-<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#3f9d6e"/><circle cx="11" cy="0" r="2.2" fill="#3f9d6e"/><circle cx="11" cy="15" r="2.2" fill="#3f9d6e"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
+<g id="chip"><rect x="-20" y="-14" width="40" height="28" rx="4" fill="#fff"/><rect x="-20" y="-14" width="40" height="28" rx="4" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1.6"/><path d="M-12 -14V-20M-4 -14V-20M4 -14V-20M12 -14V-20M-12 14V20M-4 14V20M4 14V20M12 14V20" stroke="currentColor" stroke-width="1.4"/><text y="4.5" class="c b" font-size="11" fill="currentColor">RAM</text></g>
 </defs>
-<rect width="1600" height="1284" fill="#f6f7fb"/>
+<rect width="1600" height="1300" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a06a7c" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔥 Cache <tspan class="s1">Warming</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Load the hot keys before traffic arrives, so the first requests hit instead of miss.</text>
 
-<!-- ============ HEADER ============ -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔥 ⚡ Cache <tspan class="or">Warming</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">Preload keys into the cache before traffic arrives so cold starts do not hit the database</text>
-<text x="30" y="124" class="sl" font-size="14">Pre-populating hot keys → <tspan class="b">smoother p99 latency during cutovers</tspan> · <tspan class="b">fewer connection pool spikes</tspan> · <tspan class="b">faster recovery after evictions</tspan></text>
-
-<g transform="translate(0,-16)">
-<!-- ============ SECTION 1: OVERVIEW ============ -->
-<rect x="30" y="176" width="1540" height="498" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".5" stroke-width="1.5"/>
-<rect x="50" y="162" width="300" height="30" rx="6" fill="#3b65c4"/><text x="200" y="183" class="c w">🔥 HOW CACHE WARMING WORKS</text>
-
-<!-- main pipeline -->
-<g transform="translate(50,206)"><rect width="1500" height="170" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<line x1="220" y1="34" x2="920" y2="34" stroke="#b8741f" stroke-width="1.6" stroke-dasharray="5 3"/><line x1="220" y1="28" x2="220" y2="40" stroke="#b8741f" stroke-width="1.6"/><line x1="920" y1="28" x2="920" y2="40" stroke="#b8741f" stroke-width="1.6"/>
-<text x="570" y="24" class="c b or" font-size="12">⏱ runs ahead of cutover (warm-up window)</text>
-<line x1="970" y1="34" x2="1440" y2="34" stroke="#2f855a" stroke-width="1.6"/><line x1="970" y1="28" x2="970" y2="40" stroke="#2f855a" stroke-width="1.6"/><line x1="1440" y1="28" x2="1440" y2="40" stroke="#2f855a" stroke-width="1.6"/>
-<text x="1205" y="24" class="c b gr" font-size="12">🚦 live traffic</text>
-<rect x="20" y="50" width="150" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="95" y="70" class="c b dk" font-size="12.5">⏰ batch job</text>
-<rect x="20" y="86" width="150" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="95" y="106" class="c b dk" font-size="12.5">🚀 deploy hook</text>
-<rect x="20" y="122" width="150" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="95" y="142" class="c b dk" font-size="12.5">🔁 replay script</text>
-<line x1="172" y1="65" x2="216" y2="92" stroke="#1e293b" stroke-width="1.6" marker-end="url(#a-dk)"/>
-<line x1="172" y1="101" x2="216" y2="99" stroke="#1e293b" stroke-width="1.6" marker-end="url(#a-dk)"/>
-<line x1="172" y1="137" x2="216" y2="106" stroke="#1e293b" stroke-width="1.6" marker-end="url(#a-dk)"/>
-<rect x="220" y="72" width="200" height="54" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6"/><text x="320" y="95" class="c b bl" font-size="13">📊 read top keys</text><text x="320" y="113" class="c g" font-size="11">top-N · recent traffic logs</text>
-<line x1="422" y1="99" x2="466" y2="99" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="470" y="72" width="200" height="54" rx="8" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="570" y="95" class="c b sl" font-size="13">🛢️ fetch fresh values</text><text x="570" y="113" class="c g" font-size="11">from DB or origin</text>
-<text x="570" y="148" class="c g" font-size="10.5">🐢 throttled: rate limit · concurrency cap · read replica</text>
-<line x1="672" y1="99" x2="716" y2="99" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="720" y="72" width="200" height="54" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="820" y="95" class="c b gr" font-size="13">⚡ write to cache</text><text x="820" y="113" class="c g" font-size="11">SET key · TTL + jitter</text>
-<rect x="745" y="136" width="110" height="6" rx="3" fill="#b8741f" opacity=".7"/><line x1="855" y1="133" x2="855" y2="145" stroke="#c0504d" stroke-width="2"/>
-<rect x="745" y="147" width="140" height="6" rx="3" fill="#b8741f" opacity=".7"/><line x1="885" y1="144" x2="885" y2="156" stroke="#c0504d" stroke-width="2"/>
-<rect x="745" y="158" width="90" height="6" rx="3" fill="#b8741f" opacity=".7"/><line x1="835" y1="155" x2="835" y2="167" stroke="#c0504d" stroke-width="2"/>
-<text x="892" y="152" class="g" font-size="10.5">jitter</text>
-<line x1="922" y1="99" x2="966" y2="99" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#a-dk)"/>
-<rect x="970" y="72" width="160" height="54" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.6"/><text x="1050" y="95" class="c b or" font-size="13">🚦 cutover</text><text x="1050" y="113" class="c g" font-size="11">traffic arrives</text>
-<line x1="1132" y1="99" x2="1176" y2="99" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
-<rect x="1180" y="72" width="260" height="54" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="1310" y="95" class="c b gr" font-size="13">✅ hits from warm cache</text><text x="1310" y="113" class="c g" font-size="11">smooth p99 · no pool spike</text>
-<text x="1310" y="148" class="c g" font-size="10.5">♻️ also: faster recovery after evictions</text>
+<!-- ============ SECTION 1 · rose ============ -->
+<rect x="30" y="140" width="1540" height="530" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="360" height="30" rx="6" fill="#a06a7c"/><text x="230" y="147" class="c w">🔥 THE WARM-UP PIPELINE</text>
+<g transform="translate(50,170)">
+<rect width="1500" height="210" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">🔁 Six steps, run before the cutover</text><text x="1484" y="26" class="e g" font-size="12">job · deploy hook · failover</text>
+<rect x="10" y="42" width="1480" height="158" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<g fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"><rect x="40" y="62" width="200" height="64" rx="8"/><rect x="284" y="62" width="200" height="64" rx="8"/><rect x="528" y="62" width="200" height="64" rx="8"/><rect x="772" y="62" width="200" height="64" rx="8"/><rect x="1016" y="62" width="200" height="64" rx="8"/></g>
+<rect x="1260" y="62" width="200" height="64" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".55"/>
+<text x="140" y="90" class="c b dk" font-size="12.5">1. ⏰ trigger</text><text x="140" y="110" class="c g" font-size="11.5">deploy / cron / failover</text>
+<text x="384" y="90" class="c b dk" font-size="12.5">2. 📋 pick keys</text><text x="384" y="110" class="c g" font-size="11.5">top N from access logs</text>
+<text x="628" y="90" class="c b dk" font-size="12.5">3. 🚦 throttle</text><text x="628" y="110" class="c g" font-size="11.5">N keys / s · batches</text>
+<text x="872" y="90" class="c b dk" font-size="12.5">4. 🛢️ fetch</text><text x="872" y="110" class="c g" font-size="11.5">from a replica</text>
+<text x="1116" y="90" class="c b dk" font-size="12.5">5. ⚡ write</text><text x="1116" y="110" class="c g" font-size="11.5">jittered TTLs · shards 1–3</text>
+<text x="1360" y="90" class="c b gr" font-size="12.5">6. 👥 go live</text><text x="1360" y="110" class="c g" font-size="11.5">first requests hit</text>
+<g stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".7" marker-end="url(#a-s1)"><line x1="242" y1="94" x2="280" y2="94"/><line x1="486" y1="94" x2="524" y2="94"/><line x1="730" y1="94" x2="768" y2="94"/><line x1="974" y1="94" x2="1012" y2="94"/><line x1="1218" y1="94" x2="1256" y2="94"/></g>
+<path d="M872 126V150H628V130" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-dasharray="5 4" stroke-opacity=".7" marker-end="url(#a-rd)"/>
+<text x="750" y="166" class="c b rd" font-size="11.5">↻ fetch error → back off, retry the batch</text>
+<text x="750" y="190" class="c b ok" font-size="13">✅ warm before cutover · read from replicas · cap the rate</text>
 </g>
 
-<!-- before / after strip -->
-<rect x="50" y="392" width="740" height="76" rx="10" fill="#fff" stroke="#c0504d" stroke-opacity=".4" stroke-width="1.5"/>
-<text x="70" y="422" class="b rd" font-size="15">❄️ Without warming ✳️</text>
-<text x="70" y="442" class="g" font-size="11.5">first requests after a deploy or eviction</text>
-<circle cx="320" cy="412" r="5" fill="#3b65c4"/><circle cx="320" cy="430" r="5" fill="#3b65c4"/><circle cx="320" cy="448" r="5" fill="#3b65c4"/>
-<line x1="327" y1="412" x2="362" y2="426" stroke="#94a3b8" stroke-width="1.3" marker-end="url(#a-g)"/><line x1="327" y1="430" x2="362" y2="430" stroke="#94a3b8" stroke-width="1.3" marker-end="url(#a-g)"/><line x1="327" y1="448" x2="362" y2="434" stroke="#94a3b8" stroke-width="1.3" marker-end="url(#a-g)"/>
-<rect x="366" y="413" width="120" height="34" rx="7" fill="#fbefee" stroke="#c0504d" stroke-width="1.6"/><text x="426" y="434" class="c b rd" font-size="12">⚡ cache ✕ miss</text>
-<line x1="488" y1="420" x2="552" y2="420" stroke="#c0504d" stroke-width="1.4" marker-end="url(#a-rd)"/><line x1="488" y1="430" x2="552" y2="430" stroke="#c0504d" stroke-width="1.4" marker-end="url(#a-rd)"/><line x1="488" y1="440" x2="552" y2="440" stroke="#c0504d" stroke-width="1.4" marker-end="url(#a-rd)"/>
-<rect x="556" y="413" width="100" height="34" rx="7" fill="#fff" stroke="#c0504d" stroke-width="2"/><text x="606" y="434" class="c b rd" font-size="12">🛢️ DB 🔥</text>
-<text x="670" y="426" class="b rd" font-size="11.5">📈 p99 spikes</text><text x="670" y="442" class="g" font-size="11">pool exhaustion</text>
-
-<rect x="810" y="392" width="740" height="76" rx="10" fill="#fff" stroke="#2f855a" stroke-opacity=".4" stroke-width="1.5"/>
-<text x="830" y="422" class="b gr" font-size="15">🔥 With warming ✳️</text>
-<text x="830" y="442" class="g" font-size="11.5">hot keys preloaded before cutover</text>
-<circle cx="1080" cy="412" r="5" fill="#3b65c4"/><circle cx="1080" cy="430" r="5" fill="#3b65c4"/><circle cx="1080" cy="448" r="5" fill="#3b65c4"/>
-<line x1="1087" y1="412" x2="1122" y2="426" stroke="#94a3b8" stroke-width="1.3" marker-end="url(#a-g)"/><line x1="1087" y1="430" x2="1122" y2="430" stroke="#94a3b8" stroke-width="1.3" marker-end="url(#a-g)"/><line x1="1087" y1="448" x2="1122" y2="434" stroke="#94a3b8" stroke-width="1.3" marker-end="url(#a-g)"/>
-<rect x="1126" y="413" width="120" height="34" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="1186" y="434" class="c b gr" font-size="12">⚡ cache ✓ hit</text>
-<line x1="1248" y1="430" x2="1312" y2="430" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a-g)"/>
-<text x="1280" y="422" class="c g" font-size="9.5">long tail only</text>
-<rect x="1316" y="413" width="100" height="34" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3"/><text x="1366" y="434" class="c b g" font-size="12">🛢️ DB calm</text>
-<text x="1430" y="426" class="b gr" font-size="11.5">📉 smooth p99</text><text x="1430" y="442" class="g" font-size="11">few DB calls</text>
-
-<!-- info tiles -->
-<rect x="50" y="488" width="365" height="166" rx="12" fill="#fff" stroke="#3b65c4" stroke-opacity=".45" stroke-width="1.5"/>
-<path d="M50 500A12 12 0 0 1 62 488H403A12 12 0 0 1 415 500V524H50Z" fill="#eef3fc"/>
-<text x="66" y="512" class="b dk" font-size="14">🛠️ How it works</text>
-<text x="70" y="548" class="t">A batch job, deploy hook, or replay script reads</text>
-<text x="70" y="565.5" class="t">top keys or recent traffic logs → fetches fresh</text>
-<text x="70" y="583" class="t">values from the DB or origin → writes them into</text>
-<text x="70" y="600.5" class="t">the cache with jittered TTLs ahead of cutover.</text>
-
-<rect x="425" y="488" width="365" height="166" rx="12" fill="#fff" stroke="#2f855a" stroke-opacity=".45" stroke-width="1.5"/>
-<path d="M425 500A12 12 0 0 1 437 488H778A12 12 0 0 1 790 500V524H425Z" fill="#eef7f1"/>
-<text x="441" y="512" class="b dk" font-size="14">✅ When to use</text>
-<text x="445" y="548" class="t">🚀 New deployments</text>
-<text x="445" y="565.5" class="t">🌍 Regional failovers</text>
-<text x="445" y="583" class="t">🛒 Flash sales</text>
-<text x="445" y="600.5" class="t">🔄 Cache cluster replacements</text>
-<text x="445" y="618" class="t">🧊 Large cold-start migrations</text>
-
-<rect x="800" y="488" width="365" height="166" rx="12" fill="#fff" stroke="#c0504d" stroke-opacity=".45" stroke-width="1.5"/>
-<path d="M800 500A12 12 0 0 1 812 488H1153A12 12 0 0 1 1165 500V524H800Z" fill="#fbefee"/>
-<text x="816" y="512" class="b dk" font-size="14">🚫 When to avoid</text>
-<text x="820" y="548" class="t">• Huge keyspaces with low reuse</text>
-<text x="830" y="565.5" class="t g">(wastes memory and DB IOPS)</text>
-<text x="820" y="583" class="t">• Rapidly changing data that would</text>
-<text x="830" y="600.5" class="t">immediately go stale</text>
-
-<rect x="1175" y="488" width="365" height="166" rx="12" fill="#fff" stroke="#b8741f" stroke-opacity=".45" stroke-width="1.5"/>
-<path d="M1175 500A12 12 0 0 1 1187 488H1528A12 12 0 0 1 1540 500V524H1175Z" fill="#fdf4e8"/>
-<text x="1191" y="512" class="b dk" font-size="14">⚠️ Watch-outs</text>
-<text x="1195" y="548" class="t">• Throttle warmers (rate limits, concurrency</text>
-<text x="1205" y="565.5" class="t">caps, read-replica routing) so they do not</text>
-<text x="1205" y="583" class="t">starve live DB traffic.</text>
-<text x="1195" y="600.5" class="t">• Warm all tiers or shards evenly (avoid</text>
-<text x="1205" y="618" class="t">single-pod in-process blind spots).</text>
-<text x="1195" y="635.5" class="t">• Handle partial failures and retries cleanly.</text>
-
-<!-- ============ SECTION 2: APPROACHES ============ -->
-<rect x="30" y="712" width="1540" height="470" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".5" stroke-width="1.5"/>
-<rect x="50" y="698" width="260" height="30" rx="6" fill="#2f855a"/><text x="180" y="719" class="c w">🛠️ WARMING APPROACHES</text>
-
-<!-- A: Top-N / historical replay -->
-<rect x="50" y="742" width="480" height="420" rx="12" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<path d="M50 754A12 12 0 0 1 62 742H518A12 12 0 0 1 530 754V782H50Z" fill="#eef3fc"/>
-<text x="68" y="768" class="b dk" font-size="16">📜 Top-N / historical replay</text>
-<rect x="400" y="751" width="112" height="22" rx="11" fill="#fff" stroke="#3b65c4"/><text x="456" y="766.5" class="tag" fill="#3b65c4">LOG-DRIVEN</text>
-<text x="68" y="808" class="dk" font-size="13.5">Seed the most-read keys from access logs, metrics,</text>
-<text x="68" y="825" class="dk" font-size="13.5">or analytics.</text>
-<g transform="translate(68,836)"><rect width="444" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
-<rect x="8" y="8" width="112" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="64" y="28" class="c b sl" font-size="11.5">📜 logs · metrics</text>
-<line x1="122" y1="23" x2="150" y2="23" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="154" y="8" width="128" height="30" rx="7" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6"/><text x="218" y="28" class="c b bl" font-size="11.5">🏆 top-N by hits</text>
-<line x1="284" y1="23" x2="312" y2="23" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="316" y="8" width="120" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="376" y="28" class="c b sl" font-size="11.5">📦 bounded chunks</text>
-<line x1="376" y1="40" x2="376" y2="56" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="316" y="58" width="120" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="376" y="78" class="c b sl" font-size="11.5">🛢️ batch fetch</text>
-<line x1="314" y1="73" x2="286" y2="73" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="154" y="58" width="128" height="30" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="218" y="78" class="c b gr" font-size="11.5">⚡ SET + TTL jitter</text>
-<line x1="152" y1="73" x2="124" y2="73" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
-<rect x="8" y="58" width="112" height="30" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="64" y="78" class="c b gr" font-size="11.5">✅ cache warm</text>
+<!-- cold -->
+<g transform="translate(50,400)">
+<rect width="735" height="250" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">❄️ Cold cutover</text><text x="719" y="26" class="e g" font-size="12">empty cache meets full traffic</text>
+<rect x="10" y="42" width="715" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<path d="M70 186H240L252 70C300 72 340 130 420 160S600 182 700 182V196H70Z" fill="#f8eeee"/>
+<path d="M70 186H240L252 70C300 72 340 130 420 160S600 182 700 182" fill="none" stroke="#b65a5a" stroke-width="1.8" stroke-opacity=".8" stroke-linejoin="round"/>
+<line x1="70" y1="96" x2="700" y2="96" stroke="#b65a5a" stroke-width="1.2" stroke-dasharray="6 4" stroke-opacity=".6"/>
+<text x="700" y="90" class="e b rd" font-size="11.5">DB capacity</text>
+<line x1="240" y1="56" x2="240" y2="196" stroke="#a06a7c" stroke-width="1.3" stroke-dasharray="4 3" stroke-opacity=".7"/>
+<text x="440" y="134" class="b rd" font-size="12">💥 every request misses</text>
+<line x1="70" y1="196" x2="70" y2="56" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<line x1="70" y1="196" x2="706" y2="196" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="80" y="66" class="g" font-size="12">DB load</text><text x="240" y="212" class="c b s1" font-size="11.5">🚀 cutover</text><text x="706" y="212" class="e g" font-size="11.5">time →</text>
+<text x="367" y="232" class="c b rd" font-size="13">❌ misses flood the DB at cutover</text>
 </g>
-<line x1="68" y1="946" x2="512" y2="946" stroke="#e8edf3"/>
-<text x="68" y="968" class="lb bl">🛠️ HOW IT WORKS</text>
-<text x="68" y="987" class="t">Export top keys by hit count → batch-fetch in bounded chunks →</text>
-<text x="68" y="1004" class="t">write to cache with TTL jitter.</text>
-<text x="68" y="1045" class="lb bl">🎯 BEST FOR</text>
-<text x="68" y="1064" class="t">Predictable catalogs, homepages, high-traffic tenant configs.</text>
-<text x="68" y="1105" class="lb rd">⚠️ WATCH-OUTS</text>
-<text x="68" y="1124" class="t">Stale logs missing brand-new launches; duplicate keys causing</text>
-<text x="68" y="1141" class="t">redundant DB queries.</text>
 
-<!-- B: Shadow / dual-read ramp -->
-<rect x="560" y="742" width="480" height="420" rx="12" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<path d="M560 754A12 12 0 0 1 572 742H1028A12 12 0 0 1 1040 754V782H560Z" fill="#fdf4e8"/>
-<text x="578" y="768" class="b dk" font-size="16">🌗 Shadow / dual-read ramp</text>
-<rect x="898" y="751" width="124" height="22" rx="11" fill="#fff" stroke="#b8741f"/><text x="960" y="766.5" class="tag" fill="#b8741f">TRAFFIC RAMP</text>
-<text x="578" y="808" class="dk" font-size="13.5">Send a small slice of live traffic to warm the new cache before</text>
-<text x="578" y="825" class="dk" font-size="13.5">full cutover.</text>
-<g transform="translate(578,836)"><rect width="444" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
-<rect x="8" y="8" width="112" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="64" y="28" class="c b sl" font-size="11.5">👥 live reads</text>
-<line x1="122" y1="23" x2="150" y2="23" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="154" y="8" width="128" height="30" rx="7" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.6"/><text x="218" y="28" class="c b or" font-size="11.5">🔀 router</text>
-<line x1="284" y1="23" x2="312" y2="23" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<text x="298" y="17" class="c g" font-size="9.5">serve</text>
-<rect x="316" y="8" width="120" height="30" rx="7" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6"/><text x="376" y="28" class="c b bl" font-size="11.5">⚡ primary path</text>
-<line x1="190" y1="40" x2="92" y2="56" stroke="#b8741f" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#a-or)"/>
-<text x="198" y="52" class="b or" font-size="10.5">1–10% mirrored</text>
-<rect x="8" y="58" width="112" height="30" rx="7" fill="#fff" stroke="#b8741f" stroke-width="1.6" stroke-dasharray="5 3"/><text x="64" y="78" class="c b or" font-size="11.5">🆕 new cache</text>
-<line x1="122" y1="73" x2="150" y2="73" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="154" y="58" width="128" height="30" rx="7" fill="#fff" stroke="#b8741f" stroke-width="1.6" stroke-dasharray="5 3"/><text x="218" y="78" class="c b or" font-size="11.5">📈 hit ratio stable?</text>
-<line x1="284" y1="73" x2="312" y2="73" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
-<text x="298" y="66" class="c b gr" font-size="10.5">yes</text>
-<rect x="316" y="58" width="120" height="30" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="376" y="78" class="c b gr" font-size="11.5">🚦 ramp to 100%</text>
+<!-- warmed -->
+<g transform="translate(815,400)">
+<rect width="735" height="250" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">🔥 Warmed cutover</text><text x="719" y="26" class="e g" font-size="12">preloaded before traffic</text>
+<rect x="10" y="42" width="715" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<path d="M70 186H110L118 164H232L240 180H700V196H70Z" fill="#eef5f0"/>
+<path d="M70 186H110L118 164H232L240 180H700" fill="none" stroke="#4f8a62" stroke-width="1.8" stroke-opacity=".8" stroke-linejoin="round"/>
+<line x1="70" y1="96" x2="700" y2="96" stroke="#b65a5a" stroke-width="1.2" stroke-dasharray="6 4" stroke-opacity=".6"/>
+<text x="700" y="90" class="e b rd" font-size="11.5">DB capacity</text>
+<line x1="240" y1="56" x2="240" y2="196" stroke="#a06a7c" stroke-width="1.3" stroke-dasharray="4 3" stroke-opacity=".7"/>
+<text x="175" y="154" class="c b s1" font-size="11.5">🔥 throttled warm-up</text>
+<text x="470" y="170" class="c b gr" font-size="12">steady · well under capacity</text>
+<line x1="70" y1="196" x2="70" y2="56" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<line x1="70" y1="196" x2="706" y2="196" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="80" y="66" class="g" font-size="12">DB load</text><text x="240" y="212" class="c b s1" font-size="11.5">🚀 cutover</text><text x="706" y="212" class="e g" font-size="11.5">time →</text>
+<text x="367" y="232" class="c b ok" font-size="13">✅ hits from the first request</text>
 </g>
-<line x1="578" y1="946" x2="1022" y2="946" stroke="#e8edf3"/>
-<text x="578" y="968" class="lb or">🛠️ HOW IT WORKS</text>
-<text x="578" y="987" class="t">Route 1% to 10% of reads (or mirror traffic) to populate the cold</text>
-<text x="578" y="1004" class="t">cluster while serving responses from the primary path → ramp</text>
-<text x="578" y="1021" class="t">up once hit ratio stabilizes.</text>
-<text x="578" y="1045" class="lb or">🎯 BEST FOR</text>
-<text x="578" y="1064" class="t">Zero-downtime cache migrations, new serialization formats,</text>
-<text x="578" y="1081" class="t">multi-region warmups.</text>
-<text x="578" y="1105" class="lb rd">⚠️ WATCH-OUTS</text>
-<text x="578" y="1124" class="t">Side effects on non-idempotent handlers; extra compute/network</text>
-<text x="578" y="1141" class="t">cost during the ramp.</text>
 
-<!-- C: Incremental / lazy-assisted -->
-<rect x="1070" y="742" width="480" height="420" rx="12" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<path d="M1070 754A12 12 0 0 1 1082 742H1538A12 12 0 0 1 1550 754V782H1070Z" fill="#eef7f1"/>
-<text x="1088" y="768" class="b dk" font-size="16">🪜 Incremental / lazy-assisted</text>
-<rect x="1448" y="751" width="84" height="22" rx="11" fill="#fff" stroke="#2f855a"/><text x="1490" y="766.5" class="tag" fill="#2f855a">HYBRID</text>
-<text x="1088" y="808" class="dk" font-size="13.5">Warm only the top tier or critical subset on startup and let</text>
-<text x="1088" y="825" class="dk" font-size="13.5">remaining keys fill on demand.</text>
-<g transform="translate(1088,836)"><rect width="444" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
-<rect x="8" y="8" width="112" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="64" y="28" class="c b sl" font-size="11.5">🚀 pod boot</text>
-<line x1="122" y1="23" x2="150" y2="23" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="154" y="8" width="128" height="30" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="218" y="28" class="c b gr" font-size="11.5">📌 preload top-100</text>
-<line x1="284" y1="23" x2="312" y2="23" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
-<rect x="316" y="8" width="120" height="30" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="376" y="28" class="c b gr" font-size="11.5">⚡ hot keys warm ✅</text>
-<text x="222" y="52" class="c g" font-size="10.5">long tail → filled on demand</text>
-<rect x="8" y="58" width="112" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="64" y="78" class="c b sl" font-size="11.5">👤 long-tail read</text>
-<line x1="122" y1="73" x2="150" y2="73" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="154" y="58" width="128" height="30" rx="7" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.6"/><text x="218" y="78" class="c b or" font-size="11.5">🧲 cache-aside fill</text>
-<line x1="284" y1="73" x2="312" y2="73" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<text x="298" y="66" class="c g" font-size="9.5">1 flight</text>
-<rect x="316" y="58" width="120" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="376" y="78" class="c b sl" font-size="11.5">🛢️ 1 DB call/key</text>
+<!-- ============ SECTION 2 · slate ============ -->
+<rect x="30" y="710" width="1540" height="570" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="696" width="300" height="30" rx="6" fill="#52708f"/><text x="200" y="717" class="c w">🛠️ THREE APPROACHES</text>
+
+<!-- top-N -->
+<g transform="translate(50,740)">
+<rect width="490" height="330" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s2" font-size="14.5">📋 1. Top-N replay</text><text x="474" y="26" class="e g" font-size="12">from access logs</text>
+<rect x="10" y="42" width="470" height="278" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="466" y="58" class="e b s2" font-size="11.5">🔥 top N = preload set</text>
+<rect x="18" y="62" width="454" height="80" rx="6" fill="none" stroke="#52708f" stroke-width="1.2" stroke-dasharray="5 4" stroke-opacity=".6"/>
+<g class="m" font-size="11.5"><text x="28" y="80" class="dk">product:7</text><text x="28" y="106" class="dk">product:3</text><text x="28" y="132" class="dk">user:42</text><text x="28" y="158" class="g">cat:hats</text><text x="28" y="184" class="g">user:9</text><text x="28" y="210" class="g">… 2M keys</text></g>
+<g fill="#52708f" fill-opacity=".45"><rect x="130" y="70" width="240" height="14" rx="2"/><rect x="130" y="96" width="195" height="14" rx="2"/><rect x="130" y="122" width="155" height="14" rx="2"/></g>
+<g fill="#cbd5e1"><rect x="130" y="148" width="82" height="14" rx="2"/><rect x="130" y="174" width="32" height="14" rx="2"/><rect x="130" y="200" width="8" height="14" rx="2"/></g>
+<g class="e" font-size="11.5"><text x="460" y="81" class="b dk">9,120</text><text x="460" y="107" class="b dk">7,400</text><text x="460" y="133" class="b dk">5,900</text><text x="460" y="159" class="g">3,100</text><text x="460" y="185" class="g">1,200</text><text x="460" y="211" class="g">long tail</text></g>
+<g fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"><rect x="24" y="234" width="130" height="30" rx="6"/><rect x="180" y="234" width="130" height="30" rx="6"/><rect x="336" y="234" width="130" height="30" rx="6"/></g>
+<text x="89" y="254" class="c b dk" font-size="12">📜 logs</text><text x="245" y="254" class="c b dk" font-size="12">📊 rank</text><text x="401" y="254" class="c b dk" font-size="12">🔥 preload</text>
+<g stroke="#52708f" stroke-width="1.4" stroke-opacity=".7" marker-end="url(#a-s2)"><line x1="156" y1="249" x2="176" y2="249"/><line x1="312" y1="249" x2="332" y2="249"/></g>
+<text x="245" y="286" class="c g" font-size="12">the long tail stays lazy</text>
+<text x="245" y="308" class="c b ok" font-size="13">✅ covers the hot head of traffic</text>
 </g>
-<line x1="1088" y1="946" x2="1532" y2="946" stroke="#e8edf3"/>
-<text x="1088" y="968" class="lb gr">🛠️ HOW IT WORKS</text>
-<text x="1088" y="987" class="t">Preload core reference data or top-100 keys on boot → rely on</text>
-<text x="1088" y="1004" class="t">Cache-Aside or Read-Through (with singleflight) for the long</text>
-<text x="1088" y="1021" class="t">tail.</text>
-<text x="1088" y="1045" class="lb gr">🎯 BEST FOR</text>
-<text x="1088" y="1064" class="t">Fast container startups, autoscaling pods, wide keyspaces with</text>
-<text x="1088" y="1081" class="t">skewed demand.</text>
-<text x="1088" y="1105" class="lb rd">⚠️ WATCH-OUTS</text>
-<text x="1088" y="1124" class="t">Brief latency bumps on un-warmed medium-frequency keys.</text>
 
-<!-- ============ FOOTER ============ -->
-<text x="50" y="1222" class="g">✳️ The before/after strip is an illustration of the benefits listed above, not a measurement.</text>
-<text x="800" y="1268" class="c g" font-size="17" font-style="italic">“Warm what is hot, throttle the warmer, and let the long tail fill itself.”</text>
+<!-- shadow ramp -->
+<g transform="translate(555,740)">
+<rect width="490" height="330" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s2" font-size="14.5">🌗 2. Shadow / dual-read ramp</text><text x="474" y="26" class="e g" font-size="12">live traffic fills it</text>
+<rect x="10" y="42" width="470" height="278" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<use href="#srv" x="74" y="120" color="#52708f"/><text x="74" y="166" class="c b dk" font-size="12">🖥️ app</text>
+<rect x="230" y="62" width="236" height="50" rx="8" fill="#fff" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="230" y="128" width="236" height="50" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-dasharray="5 4" stroke-opacity=".7"/>
+<text x="348" y="84" class="c b dk" font-size="12">⚡ old cluster</text><text x="348" y="102" class="c g" font-size="11.5">serves reads</text>
+<text x="348" y="150" class="c b s2" font-size="12">🆕 new cluster</text><text x="348" y="168" class="c g" font-size="11.5">shadow fill on every read</text>
+<line x1="100" y1="110" x2="226" y2="87" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<line x1="100" y1="130" x2="226" y2="153" stroke="#52708f" stroke-width="1.4" stroke-dasharray="5 4" stroke-opacity=".75" marker-end="url(#a-s2)"/>
+<text x="24" y="204" class="b g" font-size="12">reads served by the new cluster</text>
+<g fill="#52708f" fill-opacity=".5"><rect x="40" y="256" width="56" height="2"/><rect x="112" y="254" width="56" height="4"/><rect x="184" y="250" width="56" height="8"/><rect x="256" y="242" width="56" height="16"/><rect x="328" y="232" width="56" height="26"/><rect x="400" y="208" width="56" height="50"/></g>
+<line x1="30" y1="258" x2="466" y2="258" stroke="#64748b" stroke-width="1.2" stroke-opacity=".6"/>
+<g class="c b dk" font-size="11"><text x="68" y="272">0%</text><text x="140" y="272">1%</text><text x="212" y="272">5%</text><text x="284" y="272">25%</text><text x="356" y="272">50%</text><text x="428" y="272">100%</text></g>
+<text x="245" y="290" class="c g" font-size="11.5">check hit ratio before each step</text>
+<text x="245" y="308" class="c b ok" font-size="13">✅ real traffic warms it · gradual cutover</text>
+</g>
+
+<!-- lazy -->
+<g transform="translate(1060,740)">
+<rect width="490" height="330" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s2" font-size="14.5">🐢 3. Incremental / lazy</text><text x="474" y="26" class="e g" font-size="12">fill on first miss</text>
+<rect x="10" y="42" width="470" height="278" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="70" width="120" height="144" fill="#f8eeee"/>
+<text x="110" y="92" class="c b rd" font-size="11.5">❄️ cold window</text><text x="110" y="108" class="c g" font-size="11">misses → DB</text>
+<line x1="50" y1="84" x2="460" y2="84" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="460" y="78" class="e g" font-size="11">target 90%</text>
+<path d="M50 212C120 130 200 98 460 88" fill="none" stroke="#52708f" stroke-width="1.8" stroke-opacity=".85"/>
+<line x1="50" y1="214" x2="50" y2="60" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<line x1="50" y1="214" x2="466" y2="214" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="300" y="130" class="c b s2" font-size="12">📈 hit ratio climbs</text>
+<text x="466" y="230" class="e g" font-size="11.5">time after deploy →</text>
+<g fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"><rect x="24" y="246" width="142" height="28" rx="6"/><rect x="174" y="246" width="142" height="28" rx="6"/><rect x="324" y="246" width="142" height="28" rx="6"/></g>
+<text x="95" y="265" class="c b dk" font-size="12">🧩 singleflight</text><text x="245" y="265" class="c b dk" font-size="12">🚦 rate cap</text><text x="395" y="265" class="c b dk" font-size="12">🎲 jitter TTLs</text>
+<text x="245" y="290" class="c g" font-size="11.5">guards that keep the DB alive meanwhile</text>
+<text x="245" y="308" class="c b dk" font-size="12.5">⚠️ simplest, but slow to warm</text>
+</g>
+
+<!-- table -->
+<g transform="translate(50,1080)">
+<rect width="1500" height="180" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s2" font-size="14.5">📊 Key differences</text><text x="1484" y="26" class="e g" font-size="12">pick by when you can afford the DB cost</text>
+<rect x="10" y="42" width="1480" height="128" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<g class="b s2" font-size="12.5"><text x="30" y="66">approach</text><text x="330" y="66">when it runs</text><text x="640" y="66">what it warms</text><text x="950" y="66">DB cost</text><text x="1220" y="66">best for</text></g>
+<g stroke="#e2e8f0" stroke-width="1.2"><line x1="24" y1="76" x2="1476" y2="76"/><line x1="24" y1="110" x2="1476" y2="110"/><line x1="24" y1="136" x2="1476" y2="136"/></g>
+<g font-size="12"><text x="30" y="100" class="b dk">📋 top-N replay</text><text x="330" y="100" class="dk">before cutover (job)</text><text x="640" y="100" class="dk">known hot keys</text><text x="950" y="100" class="gr b">controlled, up front</text><text x="1220" y="100" class="dk">deploys · failover · new nodes</text>
+<text x="30" y="126" class="b dk">🌗 shadow ramp</text><text x="330" y="126" class="dk">during migration</text><text x="640" y="126" class="dk">what live traffic asks for</text><text x="950" y="126" class="gr b">spread over the ramp</text><text x="1220" y="126" class="dk">cluster moves · resharding</text>
+<text x="30" y="152" class="b dk">🐢 incremental / lazy</text><text x="330" y="152" class="dk">after cutover, on miss</text><text x="640" y="152" class="dk">keys as they are requested</text><text x="950" y="152" class="rd b">spiky without guards</text><text x="1220" y="152" class="dk">small caches · low traffic</text></g>
 </g>
 </svg>

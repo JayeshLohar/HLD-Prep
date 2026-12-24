@@ -1,278 +1,190 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2858" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.tl{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1870" width="1600" height="1870" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.c1{fill:#52708f}.c2{fill:#76689a}.c4{fill:#a0804e}.c3{fill:#5b8a7a}.c5{fill:#a06a7c}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.s13{font-size:13px}.s12{font-size:12.5px}.A{fill:none;stroke:#64748b;stroke-width:1.4;stroke-opacity:.85;marker-end:url(#a-g)}.AG{fill:none;stroke:#4f8a62;stroke-width:1.4;stroke-opacity:.85;marker-end:url(#a-gr)}.AR{fill:none;stroke:#b65a5a;stroke-width:1.4;stroke-opacity:.85;marker-end:url(#a-rd)}.P{fill:#fff;stroke:#94a3b8;stroke-width:1.2;stroke-opacity:.5}.ln{stroke:#94a3b8;stroke-width:1.3;stroke-dasharray:4 3}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
-<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
-<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
-<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b8a87"/></marker>
-<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
-<g id="ec"><rect width="40" height="34" rx="5" fill="#fff" stroke="#2b8a87" stroke-width="2"/><g fill="#2b8a87" fill-opacity=".55"><rect x="6" y="7" width="28" height="5" rx="1"/><rect x="6" y="15" width="28" height="5" rx="1"/><rect x="6" y="23" width="28" height="5" rx="1"/></g></g>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
+<g id="cloud"><path d="M-18 12H18A10 10 0 0 0 16 -7A14 14 0 0 0 -10 -10A12 12 0 0 0 -18 12Z" fill="#fff" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></g>
+<g id="doc"><path d="M-16 -22H8L18 -12V22H-16Z" fill="#fff" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 -22V-12H18" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M-9 -8H10M-9 0H10M-9 8H4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></g>
 </defs>
-<rect width="1600" height="2858" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#2b8a87"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🌐 ⚡ CDN: serve content from <tspan class="tl">edge caches (PoPs)</tspan> close to users</text>
-<text x="30" y="94" class="g" font-size="15.5">Pull vs. push, edge locations, origin shielding, Cache-Control headers, invalidation, and signed URLs / cookies.</text>
-
-<!-- ========== DEFINITION ========== -->
-<rect x="30" y="140" width="1540" height="310" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="180" height="30" rx="6" fill="#2b8a87"/><text x="135" y="147" class="c w">📖 DEFINITION</text>
-<text x="50" y="186">A <tspan class="b tl">Content Delivery Network</tspan> is a globally distributed network of <tspan class="b tl">edge cache servers (PoPs)</tspan> that serves static, media, and cacheable dynamic content closer to users</text>
-<text x="50" y="208">→ <tspan class="b">lowers latency</tspan>, <tspan class="b">offloads origin servers</tspan>, and <tspan class="b">absorbs traffic spikes</tspan>.</text>
-<text x="1550" y="228" class="e g" font-size="11.5">numbers illustrative</text>
-<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="50" y="240" width="150" height="44" rx="8"/><rect x="50" y="300" width="150" height="44" rx="8"/><rect x="50" y="360" width="150" height="44" rx="8"/></g>
-<g class="c b" font-size="12.5"><text x="125" y="267">👥 Users · London</text><text x="125" y="327">👥 Users · Tokyo</text><text x="125" y="387">👥 Users · São Paulo</text></g>
-<g stroke="#3b65c4" stroke-width="2"><path d="M202 262H276" marker-end="url(#ab)"/><path d="M202 322H276" marker-end="url(#ab)"/><path d="M202 382H276" marker-end="url(#ab)"/></g>
-<text x="239" y="254" class="c g" font-size="10.5">nearby</text>
-<g fill="#e8f5f4" stroke="#2b8a87" stroke-width="1.5"><rect x="280" y="240" width="180" height="44" rx="8"/><rect x="280" y="300" width="180" height="44" rx="8"/><rect x="280" y="360" width="180" height="44" rx="8"/></g>
-<use href="#ec" transform="translate(290,245)"/><use href="#ec" transform="translate(290,305)"/><use href="#ec" transform="translate(290,365)"/>
-<g class="b" font-size="12.5"><text x="340" y="258">PoP · London</text><text x="340" y="318">PoP · Tokyo</text><text x="340" y="378">PoP · São Paulo</text></g>
-<g class="g" font-size="11"><text x="340" y="274">⚡ edge cache</text><text x="340" y="334">⚡ edge cache</text><text x="340" y="394">⚡ edge cache</text></g>
-<g stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"><path d="M462 262L684 300" marker-end="url(#ad)"/><path d="M462 322L684 316" marker-end="url(#ad)"/><path d="M462 382L684 332" marker-end="url(#ad)"/></g>
-<use href="#sb" transform="translate(690,286) scale(.8)"/>
-<text x="714" y="362" class="c b" font-size="13">Origin</text><text x="714" y="378" class="c g" font-size="11">one region</text>
-<text x="572" y="428" class="c g" font-size="11.5">🔁 only cache misses reach the origin</text>
-<path d="M800 236V436" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 5"/>
-<rect x="820" y="236" width="730" height="60" rx="10" fill="#eef3fc"/><rect x="820" y="306" width="730" height="60" rx="10" fill="#eef7f1"/><rect x="820" y="376" width="730" height="60" rx="10" fill="#fdf4e8"/>
-<g class="b" font-size="13.5"><text x="836" y="262">⏱️ Lower latency</text><text x="836" y="332">🛡️ Offloads origin</text><text x="836" y="402">🌊 Absorbs traffic spikes</text></g>
-<g class="g" font-size="11.5"><text x="836" y="282">shorter network path</text><text x="836" y="352">repeat hits stay at the edge</text><text x="836" y="422">a spike is spread over many PoPs</text></g>
-<rect x="1030" y="246" width="340" height="16" rx="3" fill="#b8741f"/><rect x="1030" y="270" width="38" height="16" rx="3" fill="#2f855a"/>
-<g font-size="11.5"><text x="1378" y="259">direct to origin · 180 ms</text><text x="1076" y="283">nearby PoP · 20 ms</text></g>
-<rect x="1030" y="324" width="405" height="24" fill="#2f855a"/><rect x="1435" y="324" width="45" height="24" fill="#b8741f"/>
-<g class="c b" fill="#fff"><text x="1232" y="341" font-size="12">90% served from edge cache</text><text x="1457" y="341" font-size="10.5">10%</text></g>
-<text x="1488" y="341" class="or" font-size="11">→ origin</text>
-<rect x="1030" y="394" width="112" height="24" fill="#2b8a87"/><rect x="1142" y="394" width="112" height="24" fill="#3b65c4"/><rect x="1254" y="394" width="112" height="24" fill="#7c5cbf"/><rect x="1366" y="394" width="112" height="24" fill="#2f855a"/>
-<g class="c b" font-size="11.5" fill="#fff"><text x="1086" y="411">PoP 1 · 25%</text><text x="1198" y="411">PoP 2 · 25%</text><text x="1310" y="411">PoP 3 · 25%</text><text x="1422" y="411">PoP 4 · 25%</text></g>
-
-<!-- ========== PULL ========== -->
-<rect x="30" y="490" width="760" height="470" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="476" width="300" height="30" rx="6" fill="#3b65c4"/><text x="195" y="497" class="c w">⬇️ PULL CDN (ORIGIN-PULL)</text>
-<rect x="50" y="520" width="120" height="36" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="250" y="520" width="160" height="36" rx="8" fill="#e8f5f4" stroke="#2b8a87" stroke-width="1.5"/>
-<rect x="560" y="520" width="140" height="36" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<g class="c b" font-size="13.5"><text x="110" y="543">💻 User</text><text x="330" y="543">PoP edge cache</text><text x="630" y="543">Origin server</text></g>
-<path d="M110 560V780M330 560V780M630 560V780" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
-<g stroke="#3b65c4" stroke-width="2"><path d="M112 590H326" marker-end="url(#ab)"/><path d="M112 742H326" marker-end="url(#ab)"/></g>
-<path d="M334 620H626" stroke="#b8741f" stroke-width="2" marker-end="url(#ao)"/>
-<g stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"><path d="M628 650H336" marker-end="url(#ad)"/><path d="M326 712H114" marker-end="url(#ad)"/></g>
-<path d="M326 770H114" stroke="#2f855a" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ak)"/>
-<rect x="316" y="662" width="28" height="24" rx="4" fill="#2b8a87" fill-opacity=".25" stroke="#2b8a87"/>
-<g class="c" font-size="12"><text x="220" y="582">1️⃣ GET <tspan class="m">/logo.png</tspan></text><text x="480" y="612" class="or b">❌ MISS → fetch from origin</text><text x="480" y="642" class="g">200 OK + content</text>
-<text x="220" y="704" class="g">response</text><text x="220" y="734">2️⃣ GET <tspan class="m">/logo.png</tspan> again</text><text x="220" y="762" class="gr b">✅ HIT · served from cache</text><text x="630" y="762" class="g">🙌 origin not contacted</text></g>
-<text x="352" y="679" class="b tl" font-size="12">💾 stored at the edge</text>
-<g font-size="13.5"><text x="50" y="806">⚙️ <tspan class="b">How it works:</tspan> fetches content from the origin on a cache miss, stores it at the edge,</text><text x="50" y="826">and serves repeat requests directly from cache.</text></g>
-<rect x="50" y="844" width="350" height="104" rx="10" fill="#eef7f1"/><rect x="420" y="844" width="350" height="104" rx="10" fill="#fbefee"/>
-<g font-size="13"><text x="66" y="868" class="b gr" font-size="14">✅ Best for</text><text x="66" y="892">Most web and API workloads, since it</text><text x="66" y="912">caches only what gets requested.</text>
-<text x="436" y="868" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="436" y="892">First-time cache misses still hit the</text><text x="436" y="912">origin.</text></g>
-
-<!-- ========== PUSH ========== -->
-<rect x="810" y="490" width="760" height="470" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="476" width="170" height="30" rx="6" fill="#7c5cbf"/><text x="910" y="497" class="c w">⬆️ PUSH CDN</text>
-<text x="830" y="530" class="b pu" font-size="13">⏮️ Ahead of time</text>
-<rect x="830" y="556" width="150" height="52" rx="8" fill="#f3effa" stroke="#7c5cbf" stroke-width="1.5"/>
-<text x="905" y="578" class="c b" font-size="13">📤 Publisher / app</text><text x="905" y="596" class="c g" font-size="11">upload pipeline</text>
-<path d="M982 582H1036" stroke="#7c5cbf" stroke-width="2" marker-end="url(#ap)"/><text x="1009" y="572" class="c g" font-size="11">upload</text>
-<rect x="1040" y="548" width="180" height="68" rx="8" fill="#e8f5f4" stroke="#2b8a87" stroke-width="1.5"/>
-<use href="#ec" transform="translate(1050,565)"/>
-<text x="1100" y="578" class="b" font-size="13">CDN storage</text><text x="1100" y="596" class="g" font-size="11">files land here</text>
-<g stroke="#2b8a87" stroke-width="1.6"><path d="M1222 576L1296 558" marker-end="url(#at)"/><path d="M1222 582L1296 604" marker-end="url(#at)"/><path d="M1222 588L1296 650" marker-end="url(#at)"/></g>
-<text x="1252" y="550" class="c g" font-size="11">sync</text>
-<g fill="#e8f5f4" stroke="#2b8a87" stroke-width="1.2"><rect x="1300" y="540" width="250" height="36" rx="8"/><rect x="1300" y="586" width="250" height="36" rx="8"/></g>
-<rect x="1300" y="632" width="250" height="36" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.2" stroke-dasharray="5 4"/>
-<g class="b" font-size="12.5"><text x="1316" y="563">PoP · London</text><text x="1316" y="609">PoP · Tokyo</text><text x="1316" y="655">PoP · São Paulo</text></g>
-<g class="e b" font-size="12"><text x="1538" y="563" class="gr">✅ file ready</text><text x="1538" y="609" class="gr">✅ file ready</text><text x="1538" y="655" class="or">⏳ sync pending</text></g>
-<text x="830" y="702" class="b pu" font-size="13">📅 Release day / traffic spike</text>
-<rect x="830" y="718" width="150" height="44" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/><text x="905" y="745" class="c b" font-size="13">👥 Users</text>
-<path d="M982 740H1036" stroke="#2f855a" stroke-width="3" marker-end="url(#ak)"/>
-<rect x="1040" y="718" width="180" height="44" rx="8" fill="#e8f5f4" stroke="#2b8a87" stroke-width="1.5"/>
-<text x="1130" y="736" class="c b" font-size="12.5">PoP edge</text><text x="1130" y="752" class="c b gr" font-size="11">✅ HIT on first request</text>
-<rect x="1300" y="718" width="250" height="44" rx="8" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="5 4"/>
-<text x="1425" y="737" class="c b g" font-size="12.5">Origin</text><text x="1425" y="753" class="c g" font-size="11">no cold-miss trip needed</text>
-<text x="830" y="786" class="g" font-size="12">Files are already in place, so even the first request after a release is served from the edge.</text>
-<g font-size="13.5"><text x="830" y="806">⚙️ <tspan class="b">How it works:</tspan> the application or publisher uploads files directly to CDN storage</text><text x="830" y="826">or edge locations ahead of time.</text></g>
-<rect x="830" y="844" width="350" height="104" rx="10" fill="#eef7f1"/><rect x="1200" y="844" width="350" height="104" rx="10" fill="#fbefee"/>
-<g font-size="13"><text x="846" y="868" class="b gr" font-size="14">✅ Best for</text><text x="846" y="892">Large media files or predictable traffic</text><text x="846" y="912">spikes and releases.</text>
-<text x="1216" y="868" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="1216" y="892">Requires managing upload pipelines,</text><text x="1216" y="912">storage, and sync state.</text></g>
-
-<!-- ========== EDGE LOCATIONS ========== -->
-<rect x="30" y="1010" width="760" height="490" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="996" width="280" height="30" rx="6" fill="#2b8a87"/><text x="185" y="1017" class="c w">📍 EDGE LOCATIONS (PoPs)</text>
-<text x="50" y="1056">Points of Presence located in <tspan class="b tl">cities and regions close to end users</tspan>.</text>
-<text x="50" y="1086" class="b" font-size="12.5">1️⃣ Anycast DNS routes the client to a nearby PoP</text>
-<rect x="50" y="1110" width="110" height="50" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/><text x="105" y="1140" class="c b" font-size="13">💻 Client</text>
-<rect x="260" y="1100" width="220" height="60" rx="8" fill="#e8f5f4" stroke="#2b8a87" stroke-width="2"/>
-<use href="#ec" transform="translate(270,1113)"/>
-<text x="320" y="1124" class="b" font-size="12.5">PoP · nearby</text><text x="320" y="1142" font-size="11.5">🔐 TLS terminates here</text>
-<rect x="260" y="1180" width="220" height="40" rx="8" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="5 4"/>
-<text x="370" y="1205" class="c g" font-size="12">PoP · far away (not chosen)</text>
-<path d="M162 1128L256 1124" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/>
-<path d="M162 1145L256 1196" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ad)"/>
-<text x="208" y="1116" class="c b bl" font-size="11">12 ms</text><text x="180" y="1192" class="c g" font-size="11">95 ms</text>
-<rect x="600" y="1100" width="170" height="60" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<use href="#sb" transform="translate(610,1109) scale(.6)"/>
-<text x="656" y="1126" class="b" font-size="12.5">Origin</text><text x="656" y="1144" class="g" font-size="11">far region</text>
-<path d="M482 1130H596" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ad)"/><text x="539" y="1122" class="c g" font-size="11">miss only</text>
-<text x="50" y="1244" class="b" font-size="12.5">2️⃣ TLS handshake + cached response come from the nearby PoP, not the far origin</text>
-<g font-size="12.5"><text x="50" y="1271">🐢 at the far origin</text><text x="50" y="1299">⚡ at the nearby PoP</text></g>
-<rect x="250" y="1258" width="380" height="18" rx="3" fill="#b8741f"/><rect x="250" y="1286" width="48" height="18" rx="3" fill="#2f855a"/>
-<g font-size="11.5"><text x="638" y="1271">≈ 190 ms</text><text x="306" y="1299">≈ 24 ms</text></g>
-<text x="50" y="1324" class="g" font-size="11.5">2 round trips × RTT (95 ms vs 12 ms) · illustrative</text>
-<g font-size="13.5"><text x="50" y="1350">⚙️ <tspan class="b">How it works:</tspan> requests route to a nearby PoP (often via Anycast DNS), which terminates TLS</text><text x="50" y="1370">closer to the client and serves cached responses when available.</text></g>
-<rect x="50" y="1386" width="280" height="100" rx="10" fill="#eef7f1"/><rect x="345" y="1386" width="425" height="100" rx="10" fill="#fbefee"/>
-<g font-size="13"><text x="66" y="1408" class="b gr" font-size="14">✅ Best for</text><text x="66" y="1430">Lowering network round-trip times</text><text x="66" y="1450">and reducing origin load.</text>
-<text x="361" y="1408" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="361" y="1430">Fragmented cache keys caused by extra query</text><text x="361" y="1448">parameters, headers, or encodings:</text></g>
-<text x="361" y="1472" class="m rd" font-size="11.5">/a.js?utm=x · /a.js?utm=y · br · gzip → 4 copies</text>
-
-<!-- ========== ORIGIN SHIELDING ========== -->
-<rect x="810" y="1010" width="760" height="490" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="996" width="240" height="30" rx="6" fill="#b8741f"/><text x="945" y="1017" class="c w">🛡️ ORIGIN SHIELDING</text>
-<g font-size="15"><text x="830" y="1056">An intermediate caching layer (<tspan class="b or">one or more designated shield PoPs</tspan>) placed between</text><text x="830" y="1076">edge PoPs and the origin.</text></g>
-<g class="b" font-size="13"><text x="830" y="1106" class="rd">❌ Without shield</text><text x="1190" y="1106" class="gr">✅ With shield</text></g>
-<g fill="#e8f5f4" stroke="#2b8a87" stroke-width="1.2"><rect x="830" y="1120" width="90" height="26" rx="6"/><rect x="830" y="1154" width="90" height="26" rx="6"/><rect x="830" y="1188" width="90" height="26" rx="6"/><rect x="830" y="1222" width="90" height="26" rx="6"/>
-<rect x="1190" y="1120" width="90" height="26" rx="6"/><rect x="1190" y="1154" width="90" height="26" rx="6"/><rect x="1190" y="1188" width="90" height="26" rx="6"/><rect x="1190" y="1222" width="90" height="26" rx="6"/></g>
-<g class="c" font-size="11.5"><text x="875" y="1138">Edge PoP 1</text><text x="875" y="1172">Edge PoP 2</text><text x="875" y="1206">Edge PoP 3</text><text x="875" y="1240">Edge PoP 4</text>
-<text x="1235" y="1138">Edge PoP 1</text><text x="1235" y="1172">Edge PoP 2</text><text x="1235" y="1206">Edge PoP 3</text><text x="1235" y="1240">Edge PoP 4</text></g>
-<g stroke="#c0504d" stroke-width="2"><path d="M922 1133L1094 1170" marker-end="url(#ar)"/><path d="M922 1167L1094 1180" marker-end="url(#ar)"/><path d="M922 1201L1094 1190" marker-end="url(#ar)"/><path d="M922 1235L1094 1200" marker-end="url(#ar)"/></g>
-<use href="#sb" transform="translate(1100,1160) scale(.7)"/>
-<text x="1121" y="1226" class="c b" font-size="12">Origin</text><text x="1121" y="1244" class="c rd" font-size="11.5">💥 4 misses at once</text>
-<rect x="1320" y="1150" width="110" height="70" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="2"/>
-<text x="1375" y="1180" class="c b" font-size="12.5">🛡️ Shield PoP</text><text x="1375" y="1198" class="c g" font-size="11">1 shared cache</text>
-<g stroke="#b8741f" stroke-width="1.6"><path d="M1282 1133L1316 1165" marker-end="url(#ao)"/><path d="M1282 1167L1316 1178" marker-end="url(#ao)"/><path d="M1282 1201L1316 1192" marker-end="url(#ao)"/><path d="M1282 1235L1316 1205" marker-end="url(#ao)"/></g>
-<path d="M1432 1185H1486" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
-<use href="#sb" transform="translate(1490,1160) scale(.7)"/>
-<text x="1511" y="1226" class="c b" font-size="12">Origin</text><text x="1511" y="1244" class="c gr" font-size="11.5">1 request</text>
-<text x="1375" y="1238" class="c g" font-size="11">collapses misses</text>
-<g class="g" font-size="12"><text x="830" y="1280">Miss path without shield:</text><text x="830" y="1314">Miss path with shield:</text></g>
-<g fill="#e8f5f4" stroke="#2b8a87"><rect x="1020" y="1265" width="70" height="22" rx="11"/><rect x="1020" y="1299" width="70" height="22" rx="11"/></g>
-<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".5"><rect x="1120" y="1265" width="70" height="22" rx="11"/><rect x="1220" y="1299" width="70" height="22" rx="11"/></g>
-<rect x="1120" y="1299" width="70" height="22" rx="11" fill="#fdf4e8" stroke="#b8741f"/>
-<g stroke="#64748b" stroke-width="1.5"><path d="M1092 1276H1116" marker-end="url(#ad)"/><path d="M1092 1310H1116" marker-end="url(#ad)"/><path d="M1192 1310H1216" marker-end="url(#ad)"/></g>
-<g class="c" font-size="11.5"><text x="1055" y="1280">Edge</text><text x="1155" y="1280">Origin</text><text x="1055" y="1314">Edge</text><text x="1155" y="1314">Shield</text><text x="1255" y="1314">Origin</text></g>
-<text x="1304" y="1314" class="b or" font-size="12">⚠️ +1 hop</text>
-<g font-size="13.5"><text x="830" y="1350">⚙️ <tspan class="b">How it works:</tspan> cache misses and revalidations from multiple edge PoPs pass through</text><text x="830" y="1370">the shield layer first instead of hitting the origin all at once.</text></g>
-<rect x="830" y="1386" width="350" height="100" rx="10" fill="#eef7f1"/><rect x="1200" y="1386" width="350" height="100" rx="10" fill="#fbefee"/>
-<g font-size="13"><text x="846" y="1408" class="b gr" font-size="14">✅ Best for</text><text x="846" y="1430">Protecting origins from traffic or cache</text><text x="846" y="1450">stampedes and improving overall hit rates.</text>
-<text x="1216" y="1408" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="1216" y="1430">Adds one extra hop on cache misses.</text></g>
-
-<g transform="translate(0,-590)">
-<!-- ========== INVALIDATION ========== -->
-<rect x="30" y="2140" width="760" height="520" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="2126" width="280" height="30" rx="6" fill="#c0504d"/><text x="185" y="2147" class="c w">🧹 INVALIDATION (PURGING)</text>
-<text x="50" y="2186">Removing or expiring cached entries <tspan class="b rd">before their TTL runs out</tspan>, by:</text>
-<g fill="#fbefee" stroke="#c0504d" stroke-opacity=".4"><rect x="50" y="2202" width="230" height="66" rx="10"/><rect x="295" y="2202" width="230" height="66" rx="10"/><rect x="540" y="2202" width="230" height="66" rx="10"/></g>
-<g class="b" font-size="12.5"><text x="64" y="2226">🎯 Exact URL</text><text x="309" y="2226">🗂️ Prefix or wildcard</text><text x="554" y="2226">🏷️ Cache tags / surrogate keys</text></g>
-<g class="m dk" font-size="12"><text x="64" y="2252">/img/logo.png</text><text x="309" y="2252">/img/*</text><text x="554" y="2252">tag: product-42</text></g>
-<text x="50" y="2290" class="g" font-size="12">🏷️ tags group items by product, tenant, or release → one purge evicts the whole group</text>
-<rect x="50" y="2330" width="130" height="50" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<text x="115" y="2352" class="c b" font-size="12.5">📣 App / CI</text><text x="115" y="2368" class="c g" font-size="11">content changed</text>
-<path d="M182 2355H236" stroke="#c0504d" stroke-width="2" marker-end="url(#ar)"/><text x="209" y="2345" class="c g" font-size="11">purge</text>
-<rect x="240" y="2330" width="150" height="50" rx="8" fill="#fbefee" stroke="#c0504d" stroke-width="1.5"/>
-<text x="315" y="2352" class="c b" font-size="12.5">🧹 CDN purge API</text><text x="315" y="2368" class="c g" font-size="11">match URL / tag</text>
-<g stroke="#c0504d" stroke-width="1.6"><path d="M392 2350L446 2321" marker-end="url(#ar)"/><path d="M392 2355H446" marker-end="url(#ar)"/><path d="M392 2360L446 2389" marker-end="url(#ar)"/></g>
-<g fill="#e8f5f4" stroke="#2b8a87" stroke-width="1.2"><rect x="450" y="2306" width="170" height="30" rx="6"/><rect x="450" y="2340" width="170" height="30" rx="6"/></g>
-<rect x="450" y="2374" width="170" height="30" rx="6" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.2" stroke-dasharray="4 3"/>
-<g font-size="11.5"><text x="462" y="2326"><tspan class="b">PoP 1</tspan> · ✅ evicted</text><text x="462" y="2360"><tspan class="b">PoP 2</tspan> · ✅ marked stale</text><text x="462" y="2394"><tspan class="b">PoP 3</tspan> · ⏳ propagating</text></g>
-<g stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3"><path d="M622 2321L694 2342" marker-end="url(#ad)"/><path d="M622 2355H694" marker-end="url(#ad)"/><path d="M622 2389L694 2362" marker-end="url(#ad)"/></g>
-<use href="#sb" transform="translate(700,2330) scale(.6)"/>
-<text x="718" y="2392" class="c b" font-size="11.5">Origin</text><text x="718" y="2408" class="c g" font-size="10.5">refills on miss</text>
-<text x="50" y="2440" font-size="12">⏱️ <tspan class="b">global propagation takes seconds</tspan> · 📈 broad purges send many misses to the origin at once</text>
-<g font-size="13.5"><text x="50" y="2470">⚙️ <tspan class="b">How it works:</tspan> sends a purge request to the CDN so matching objects are evicted or</text><text x="50" y="2490">marked stale ahead of normal expiry.</text></g>
-<rect x="50" y="2508" width="260" height="138" rx="10" fill="#eef7f1"/><rect x="325" y="2508" width="445" height="138" rx="10" fill="#fbefee"/>
-<g font-size="13"><text x="66" y="2530" class="b gr" font-size="14">✅ Best for</text><text x="66" y="2552">Mutable content when targeted</text><text x="66" y="2572">by URL, prefix, or cache tags.</text>
-<text x="341" y="2530" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="341" y="2552">Use versioned filenames for immutable static</text><text x="341" y="2570">files to avoid frequent purges:</text>
-<text x="341" y="2614">Global propagation takes seconds, and broad</text><text x="341" y="2632">purges can raise origin load.</text></g>
-<text x="341" y="2592" class="m" font-size="12"><tspan class="b">app.9f3a2c.js</tspan> → <tspan class="b gr">app.b71e04.js</tspan> (new URL)</text>
-
-<!-- ========== SIGNED URLS ========== -->
-<rect x="810" y="2140" width="760" height="520" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="2126" width="290" height="30" rx="6" fill="#2f855a"/><text x="970" y="2147" class="c w">🔏 SIGNED URLS &amp; COOKIES</text>
-<g font-size="15"><text x="830" y="2186"><tspan class="b gr">Time-limited, cryptographically signed</tspan> URLs or cookies used to control access to</text><text x="830" y="2206">protected content at the edge.</text></g>
-<rect x="830" y="2224" width="100" height="36" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="1040" y="2224" width="140" height="36" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/>
-<rect x="1260" y="2224" width="140" height="36" rx="8" fill="#e8f5f4" stroke="#2b8a87" stroke-width="1.5"/>
-<g class="c b" font-size="13"><text x="880" y="2247">💻 User</text><text x="1110" y="2247">App backend</text><text x="1330" y="2247">Edge PoP</text></g>
-<path d="M880 2264V2472M1110 2264V2472M1330 2264V2472" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
-<g stroke="#3b65c4" stroke-width="2"><path d="M882 2290H1106" marker-end="url(#ab)"/><path d="M882 2378H1326" marker-end="url(#ab)"/></g>
-<path d="M1106 2344H884" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ad)"/>
-<path d="M1326 2432H884" stroke="#2f855a" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ak)"/>
-<path d="M1326 2462H884" stroke="#c0504d" stroke-width="1.6" stroke-dasharray="3 3" marker-end="url(#ar)"/>
-<rect x="1102" y="2300" width="16" height="24" rx="3" fill="#3b65c4" fill-opacity=".3" stroke="#3b65c4"/>
-<rect x="1322" y="2388" width="16" height="24" rx="3" fill="#2f855a" fill-opacity=".3" stroke="#2f855a"/>
-<g font-size="11.5"><text x="995" y="2282" class="c">1️⃣ log in, ask for a file</text><text x="1124" y="2317" class="b bl">🔐 authenticate + sign</text>
-<text x="995" y="2336" class="c">2️⃣ signed URL / cookie</text><text x="1344" y="2405" class="b gr" font-size="11">✅ verify</text>
-<text x="1105" y="2424" class="c b gr">4️⃣ 200 · file or stream served from the edge</text><text x="1105" y="2454" class="c rd">❌ expired or tampered → 403</text></g>
-<text x="1105" y="2370" class="c m" font-size="10.5">3️⃣ GET /video.mp4?Expires=…&amp;Signature=…</text>
-<rect x="1420" y="2224" width="130" height="200" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5"/>
-<text x="1432" y="2248" class="b" font-size="12">🎫 Signed token</text>
-<g font-size="11.5"><text x="1432" y="2272">• resource path</text><text x="1432" y="2292">• ⏳ expires at</text><text x="1432" y="2312">• 🔏 signature</text></g>
-<g class="g" font-size="11"><text x="1432" y="2342">edge checks the</text><text x="1432" y="2358">signature and</text><text x="1432" y="2374">expiry before</text><text x="1432" y="2390">serving</text></g>
-<g font-size="13.5"><text x="830" y="2494">⚙️ <tspan class="b">How it works:</tspan> the backend authenticates the user and attaches a signed expiration token</text><text x="830" y="2514">→ the edge verifies the signature before serving the file or stream.</text></g>
-<rect x="830" y="2530" width="400" height="116" rx="10" fill="#eef7f1"/><rect x="1245" y="2530" width="305" height="116" rx="10" fill="#fbefee"/>
-<g font-size="13"><text x="846" y="2552" class="b gr" font-size="14">✅ Best for</text><text x="846" y="2574">Serving private media, downloads, or gated</text><text x="846" y="2592">streams directly from the CDN without proxying</text><text x="846" y="2610">every byte through app servers.</text>
-<text x="1261" y="2552" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="1261" y="2574">Account for ⏰ clock skew, ⏳ TTL</text><text x="1261" y="2592">length, and 🔗 link sharing.</text></g>
-<g class="g" font-size="11.5"><text x="1261" y="2616">a shared link keeps working</text><text x="1261" y="2632">until it expires</text></g>
+<rect width="1600" height="1870" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#5b8a7a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🌍 CDN · <tspan class="c3">Content Delivery Network</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Edge caches (PoPs) near users serve static files, media and cacheable API responses.</text>
+<!-- ============ 1. EDGE -> SHIELD -> ORIGIN ============ -->
+<rect x="30" y="140" width="1540" height="460" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="1520" height="424" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="460" height="30" rx="6" fill="#52708f"/><text x="280" y="147" class="c w">📡 EDGE PoPs → ORIGIN SHIELD → ORIGIN</text>
+<text x="50" y="192" class="g s13">only misses travel further · the shield funnels them into one stream</text>
+<rect x="250" y="210" width="160" height="282" rx="10" fill="#ecf3f1" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5" stroke-dasharray="5 4"/>
+<text x="330" y="230" class="c b c3 s13">⚡ edge · 300+ PoPs</text>
+<g class="c" font-size="28"><text x="110" y="270">👤</text><text x="110" y="370">👤</text><text x="110" y="460">👤</text></g>
+<g class="c g s13"><text x="110" y="296">Mumbai</text><text x="110" y="396">London</text><text x="110" y="486">São Paulo</text></g>
+<path d="M136 260H300M136 360H300M136 450H300" class="A"/>
+<g class="c m dk s13"><text x="218" y="252">10 ms</text><text x="218" y="352">8 ms</text><text x="218" y="442">12 ms</text></g>
+<use href="#srv" transform="translate(330,264) scale(.65)" color="#5b8a7a"/>
+<use href="#srv" transform="translate(330,364) scale(.65)" color="#5b8a7a"/>
+<use href="#srv" transform="translate(330,446) scale(.65)" color="#5b8a7a"/>
+<g class="c b c3 s13"><text x="330" y="300">PoP BOM</text><text x="330" y="400">PoP LHR</text><text x="330" y="482">PoP GRU</text></g>
+<path d="M360 264L606 350M360 364H606M360 446L606 372" class="A"/>
+<text x="490" y="352" class="c g s13">🧊 misses only</text>
+<use href="#srv" transform="translate(640,362) scale(.8)" color="#76689a"/>
+<text x="640" y="408" class="c b c2 s13">🛡️ origin shield</text>
+<text x="640" y="426" class="c g s13">Ashburn PoP</text>
+<path d="M674 362H862" class="A"/>
+<text x="768" y="352" class="c g s13">shield miss</text>
+<use href="#srv" transform="translate(900,362) scale(.9)" color="#475569"/>
+<text x="900" y="410" class="c b dk s13">🖥️ origin</text>
+<text x="900" y="428" class="c g s13">us-east-1 (Virginia)</text>
+<rect x="50" y="506" width="940" height="72" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<g class="c b s13"><text x="124" y="532" class="c1">👥 100,000 req/s</text><text x="330" y="532" class="c3">⚡ 95% hit</text><text x="640" y="532" class="c2">5,000 req/s · 80% hit</text><text x="900" y="532" class="dk">1,000 req/s</text></g>
+<g class="c g s13"><text x="124" y="556">from users</text><text x="330" y="556">95,000 served here</text><text x="640" y="556">4,000 served here</text><text x="900" y="556">1% of all traffic</text></g>
+<!-- right: latency, anycast, cache key -->
+<text x="1030" y="192" class="b dk s13">⏱️ LATENCY · USER IN MUMBAI</text>
+<rect x="1030" y="206" width="18" height="26" rx="3" fill="#4f8a62" fill-opacity=".55"/>
+<text x="1060" y="224" class="b gr">✅ HIT at the Mumbai PoP · 10 ms</text>
+<rect x="1030" y="248" width="18" height="26" rx="3" fill="#4f8a62" fill-opacity=".55"/>
+<rect x="1048" y="248" width="340" height="26" rx="3" fill="#b65a5a" fill-opacity=".55"/>
+<text x="1218" y="266" class="c b dk s13">❌ MISS → origin · +220 ms</text>
+<text x="1398" y="266" class="b rd">230 ms</text>
+<text x="1030" y="302" class="dk s13">🔐 TLS ends at the PoP: 10 ms handshake, not 220 ms</text>
+<text x="1030" y="340" class="b dk s13">📍 REACHING THE NEAREST PoP</text>
+<rect x="1030" y="354" width="100" height="44" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1080" y="381" class="c b c1 s13">👤 user</text>
+<rect x="1170" y="354" width="220" height="44" rx="8" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1280" y="372" class="c b c2 s13">🌐 anycast IP</text>
+<text x="1280" y="390" class="c m g s12">203.0.113.10</text>
+<rect x="1430" y="354" width="120" height="44" rx="8" fill="#ecf3f1" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1490" y="381" class="c b c3 s13">⚡ nearest</text>
+<path d="M1130 376H1168M1390 376H1428" class="A"/>
+<text x="1410" y="368" class="c g s12">BGP</text>
+<text x="1030" y="420" class="g s12">every PoP announces one IP · BGP picks closest · alt: GeoDNS</text>
+<text x="1030" y="456" class="b dk s13">🔑 CACHE-KEY FRAGMENTATION</text>
+<g fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"><rect x="1030" y="468" width="150" height="24" rx="5"/><rect x="1030" y="498" width="150" height="24" rx="5"/><rect x="1030" y="528" width="150" height="24" rx="5"/></g>
+<g class="m dk s12"><text x="1040" y="485">/logo.png?utm=a</text><text x="1040" y="515">/logo.png?utm=b</text><text x="1040" y="545">/logo.png?utm=c</text></g>
+<path d="M1184 495L1298 481" class="AR"/>
+<path d="M1184 525L1298 537" class="AG"/>
+<text x="1240" y="477" class="c rd s12">as-is</text>
+<text x="1240" y="555" class="c gr s12">✂️ strip</text>
+<rect x="1300" y="466" width="250" height="30" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1425" y="486" class="c b rd s13">❌ 3 entries · low hit %</text>
+<rect x="1300" y="522" width="250" height="30" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1425" y="542" class="c b gr s13">✅ 1 entry · normalized</text>
+<!-- ============ 2. PULL / PUSH ============ -->
+<rect x="30" y="640" width="760" height="300" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="666" width="740" height="264" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="626" width="300" height="30" rx="6" fill="#76689a"/><text x="200" y="647" class="c w">⬇️ PULL CDN · origin-pull</text>
+<text x="50" y="690" class="g s13">first miss: the edge fetches from origin · later requests: served from cache</text>
+<g class="c" font-size="28"><text x="100" y="770">👤</text><text x="100" y="890">👤</text></g>
+<g class="c g s13"><text x="100" y="796">user 1</text><text x="100" y="916">user 2</text></g>
+<use href="#srv" transform="translate(380,782) scale(.75)" color="#5b8a7a"/>
+<use href="#srv" transform="translate(680,782) scale(.75)" color="#475569"/>
+<text x="380" y="824" class="c b c3 s13">⚡ edge PoP</text>
+<text x="680" y="824" class="c b dk s13">🖥️ origin</text>
+<path d="M126 758L348 772" class="A"/>
+<text x="232" y="752" class="c m dk s13">1. GET /logo.png</text>
+<path d="M410 772H648" class="AR"/>
+<text x="530" y="762" class="c m rd s13">2. MISS → fetch</text>
+<path d="M648 798H410" class="A"/>
+<text x="530" y="820" class="c m dk s13">3. 200 + 💾 store</text>
+<text x="530" y="840" class="c g s12">(1st request per PoP only)</text>
+<path d="M126 880L348 802" class="AG"/>
+<text x="250" y="870" class="b gr s13">4. ✅ HIT · from cache</text>
+<g transform="translate(780,0)">
+<rect x="30" y="640" width="760" height="300" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="666" width="740" height="264" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="626" width="240" height="30" rx="6" fill="#a0804e"/><text x="170" y="647" class="c w">⬆️ PUSH CDN</text>
+<text x="50" y="690" class="g s13">you upload files to CDN storage before anyone asks for them</text>
+<use href="#doc" transform="translate(100,790)" color="#76689a"/>
+<text x="112" y="834" class="c b c2 s13">🚀 release pipeline</text>
+<path d="M126 790H296" class="A"/>
+<text x="211" y="780" class="c m dk s13">1. upload v2</text>
+<use href="#db" transform="translate(330,792)" color="#52708f"/>
+<text x="330" y="834" class="c b c1 s13">💾 CDN storage</text>
+<path d="M356 780L494 732M356 790H494M356 800L494 848" class="A"/>
+<text x="420" y="726" class="c m dk s13">2. replicate</text>
+<text x="520" y="711" class="c b c3 s12">⚡ PoPs</text>
+<use href="#srv" transform="translate(520,730) scale(.55)" color="#5b8a7a"/>
+<use href="#srv" transform="translate(520,790) scale(.55)" color="#5b8a7a"/>
+<use href="#srv" transform="translate(520,850) scale(.55)" color="#5b8a7a"/>
+<path d="M664 730H548M664 790H548M664 850H548" class="AG"/>
+<g class="c" font-size="26"><text x="686" y="740">👤</text><text x="686" y="800">👤</text><text x="686" y="860">👤</text></g>
+<text x="600" y="904" class="c b gr s13">3. ✅ even the first request is a HIT</text>
 </g>
-
-<!-- ========== CACHE-CONTROL ========== -->
-<rect x="30" y="2120" width="760" height="628" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="2106" width="270" height="30" rx="6" fill="#3b65c4"/><text x="180" y="2127" class="c w">🧾 CACHE-CONTROL HEADERS</text>
-<g font-size="15"><text x="50" y="2166">HTTP directives that tell <tspan class="b">browsers, shared proxies, and CDNs</tspan> how to</text><text x="50" y="2186">cache, expire, and revalidate responses:</text></g>
-<g fill="#eef3fc"><rect x="50" y="2202" width="340" height="52" rx="10"/><rect x="50" y="2262" width="340" height="52" rx="10"/><rect x="50" y="2322" width="340" height="52" rx="10"/><rect x="50" y="2382" width="340" height="52" rx="10"/></g>
-<g fill="#e8f5f4"><rect x="430" y="2202" width="340" height="52" rx="10"/><rect x="430" y="2262" width="340" height="52" rx="10"/><rect x="430" y="2322" width="340" height="52" rx="10"/><rect x="430" y="2382" width="340" height="52" rx="10"/></g>
-<g fill="#fff" stroke="#cbd5e1" stroke-width="1.5"><circle cx="410" cy="2228" r="14"/><circle cx="410" cy="2288" r="14"/><circle cx="410" cy="2348" r="14"/><circle cx="410" cy="2408" r="14"/></g>
-<g class="c b g" font-size="11"><text x="410" y="2232">vs</text><text x="410" y="2292">vs</text><text x="410" y="2352">vs</text><text x="410" y="2412">vs</text></g>
-<g class="b" font-size="13.5"><text x="64" y="2223">🌐 <tspan class="m bl">public</tspan></text><text x="444" y="2223">🔒 <tspan class="m tl">private</tspan></text>
-<text x="64" y="2283">⏱️ <tspan class="m bl">max-age=&lt;sec&gt;</tspan></text><text x="444" y="2283">🌐 <tspan class="m tl">s-maxage=&lt;sec&gt;</tspan></text>
-<text x="64" y="2343">🔄 <tspan class="m bl">no-cache</tspan></text><text x="444" y="2343">🚫 <tspan class="m tl">no-store</tspan></text>
-<text x="64" y="2403">⚡ <tspan class="m bl">stale-while-revalidate=&lt;sec&gt;</tspan></text><text x="444" y="2403">🛟 <tspan class="m tl">stale-if-error=&lt;sec&gt;</tspan></text></g>
-<g font-size="12"><text x="64" y="2242">Shared caches (CDNs, proxies) may store it.</text><text x="444" y="2242">Only the user's browser may store it.</text>
-<text x="64" y="2302">Freshness lifetime (browser + shared).</text><text x="444" y="2302">Overrides max-age for shared caches / CDNs.</text>
-<text x="64" y="2362">Revalidate (<tspan class="m">ETag</tspan> / <tspan class="m">Last-Modified</tspan>) before reuse.</text><text x="444" y="2362">Never stored in any cache (sensitive data).</text>
-<text x="64" y="2422">Serve stale now, refresh in the background.</text><text x="444" y="2422">Serve stale while the origin is failing.</text></g>
-<text x="50" y="2460" class="b dk" font-size="13">🗄️ Who may store the response?</text>
-<rect x="50" y="2470" width="350" height="26" rx="6" fill="#f1f5f9"/>
-<g class="b dk" font-size="12"><text x="60" y="2488">Directive</text><text x="245" y="2488" class="c">🧑 Browser</text><text x="345" y="2488" class="c">🌐 CDN / proxy</text></g>
-<path d="M50 2524H400M50 2550H400M50 2576H400" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="m" font-size="12"><text x="60" y="2516">public</text><text x="60" y="2542">private</text><text x="60" y="2568">no-cache</text><text x="60" y="2594">no-store</text></g>
-<g class="c" font-size="11.5"><text x="245" y="2516">✅</text><text x="345" y="2516">✅</text><text x="245" y="2542">✅</text><text x="345" y="2542">❌</text><text x="245" y="2568" class="bl">🔄 revalidate</text><text x="345" y="2568" class="bl">🔄 revalidate</text><text x="245" y="2594">❌</text><text x="345" y="2594">❌</text></g>
-<text x="420" y="2460" class="b dk" font-size="13">⏱️ Freshness timeline <tspan class="g" font-weight="400">(illustrative)</tspan></text>
-<g class="b" font-size="11.5"><text x="420" y="2490">Browser</text><text x="420" y="2520">CDN</text></g>
-<rect x="480" y="2477" width="26" height="18" fill="#2f855a"/>
-<text x="512" y="2490" font-size="11"><tspan class="m">max-age=60</tspan> → then revalidate</text>
-<rect x="480" y="2507" width="132" height="18" fill="#2f855a"/><rect x="612" y="2507" width="26" height="18" fill="#b8741f"/><rect x="638" y="2507" width="132" height="18" fill="#94a3b8"/>
-<g class="c b" fill="#fff"><text x="546" y="2520" font-size="10.5">s-maxage=300</text><text x="625" y="2519" font-size="8.5">SWR</text><text x="704" y="2520" font-size="10.5">stale-if-error=300</text></g>
-<g class="g" font-size="10"><text x="480" y="2539">0s</text><text x="610" y="2539" class="c">300s</text><text x="640" y="2539" class="c">360s</text><text x="770" y="2539" class="e">660s</text></g>
-<rect x="420" y="2551" width="10" height="10" fill="#2f855a"/><rect x="420" y="2567" width="10" height="10" fill="#b8741f"/><rect x="420" y="2583" width="10" height="10" fill="#94a3b8"/>
-<g font-size="11"><text x="436" y="2560">fresh: served from cache</text><text x="436" y="2576">SWR: serve stale, refresh in background</text><text x="436" y="2592">stale-if-error: stale only while the origin is failing</text></g>
-<rect x="50" y="2616" width="400" height="112" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
-<text x="66" y="2638" class="b" font-size="12.5">📨 Example response headers <tspan class="g" font-weight="400">(illustrative)</tspan></text>
-<g class="m dk" font-size="11.5"><text x="66" y="2660">Cache-Control: public, max-age=60, s-maxage=300,</text><text x="66" y="2677">  stale-while-revalidate=60, stale-if-error=300</text><text x="66" y="2694">Vary: Accept-Encoding</text><text x="66" y="2711">ETag: "v42"</text></g>
-<rect x="465" y="2616" width="305" height="54" rx="10" fill="#e8f5f4"/><rect x="465" y="2674" width="305" height="54" rx="10" fill="#fbefee"/>
-<text x="479" y="2636" class="b tl" font-size="13.5">🧭 Rule of thumb</text>
-<text x="479" y="2657" font-size="12">Set <tspan class="m b">s-maxage</tspan> + <tspan class="m b">Vary</tspan> for shared caching.</text>
-<text x="479" y="2694" class="b rd" font-size="13.5">⚠️ Never mark user data <tspan class="m">public</tspan></text>
-<text x="479" y="2715" class="g" font-size="11.5">❌ <tspan class="m">/api/me</tspan> cached → user A's profile shown to B</text>
-
-<!-- ========== AT A GLANCE ========== -->
-<rect x="810" y="2120" width="760" height="628" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="825" y="2106" width="200" height="30" rx="6" fill="#475569"/><text x="925" y="2127" class="c w">⚖️ AT A GLANCE</text>
-<g fill="#f8fafc"><rect x="830" y="2156" width="720" height="76" rx="8"/><rect x="830" y="2238" width="720" height="76" rx="8"/><rect x="830" y="2320" width="720" height="76" rx="8"/><rect x="830" y="2402" width="720" height="76" rx="8"/><rect x="830" y="2484" width="720" height="76" rx="8"/><rect x="830" y="2566" width="720" height="76" rx="8"/><rect x="830" y="2648" width="720" height="76" rx="8"/></g>
-<rect x="830" y="2156" width="5" height="76" rx="2" fill="#3b65c4"/><rect x="830" y="2238" width="5" height="76" rx="2" fill="#7c5cbf"/><rect x="830" y="2320" width="5" height="76" rx="2" fill="#2b8a87"/><rect x="830" y="2402" width="5" height="76" rx="2" fill="#b8741f"/><rect x="830" y="2484" width="5" height="76" rx="2" fill="#3b65c4"/><rect x="830" y="2566" width="5" height="76" rx="2" fill="#c0504d"/><rect x="830" y="2648" width="5" height="76" rx="2" fill="#2f855a"/>
-<path d="M1030 2166V2222M1030 2248V2304M1030 2330V2386M1030 2412V2468M1030 2494V2550M1030 2576V2632M1030 2658V2714" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="b" font-size="13.5"><text x="848" y="2199" class="bl">⬇️ Pull CDN</text><text x="848" y="2281" class="pu">⬆️ Push CDN</text><text x="848" y="2363" class="tl">📍 Edge PoPs</text><text x="848" y="2445" class="or">🛡️ Origin shield</text><text x="848" y="2527" class="bl">🧾 Cache-Control</text><text x="848" y="2609" class="rd">🧹 Invalidation</text><text x="848" y="2691" class="gr">🔏 Signed URLs/cookies</text></g>
-<g font-size="12.5">
-<text x="1046" y="2180">⚙️ fetch on miss, store at edge, serve repeats from cache</text><text x="1046" y="2200"><tspan class="gr">✅</tspan> most web and API workloads</text><text x="1046" y="2220"><tspan class="rd">⚠️</tspan> first-time misses still hit the origin</text>
-<text x="1046" y="2262">⚙️ publisher uploads files to CDN storage ahead of time</text><text x="1046" y="2282"><tspan class="gr">✅</tspan> large media, predictable spikes and releases</text><text x="1046" y="2302"><tspan class="rd">⚠️</tspan> upload pipelines, storage, sync state</text>
-<text x="1046" y="2344">⚙️ Anycast DNS → nearby PoP; TLS ends close to the client</text><text x="1046" y="2364"><tspan class="gr">✅</tspan> lower round-trip times, less origin load</text><text x="1046" y="2384"><tspan class="rd">⚠️</tspan> fragmented cache keys</text>
-<text x="1046" y="2426">⚙️ misses &amp; revalidations funnel through shield PoPs</text><text x="1046" y="2446"><tspan class="gr">✅</tspan> stampede protection, higher hit rates</text><text x="1046" y="2466"><tspan class="rd">⚠️</tspan> one extra hop on cache misses</text>
-<text x="1046" y="2508">⚙️ public/private, max-age/s-maxage, no-cache/no-store, SWR/SIE</text><text x="1046" y="2528"><tspan class="gr">✅</tspan> set s-maxage + Vary for shared caching</text><text x="1046" y="2548"><tspan class="rd">⚠️</tspan> never mark user-specific data public</text>
-<text x="1046" y="2590">⚙️ purge by exact URL, prefix / wildcard, or cache tags</text><text x="1046" y="2610"><tspan class="gr">✅</tspan> mutable content</text><text x="1046" y="2630"><tspan class="rd">⚠️</tspan> version static files; propagation, origin load</text>
-<text x="1046" y="2672">⚙️ backend signs an expiring token, edge verifies it</text><text x="1046" y="2692"><tspan class="gr">✅</tspan> private media, downloads, gated streams</text><text x="1046" y="2712"><tspan class="rd">⚠️</tspan> clock skew, TTL length, link sharing</text>
+<!-- ============ 3. CACHE-CONTROL ============ -->
+<rect x="30" y="980" width="1540" height="390" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1006" width="1520" height="354" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="966" width="340" height="30" rx="6" fill="#5b8a7a"/><text x="220" y="987" class="c w">🏷️ CACHE-CONTROL HEADERS</text>
+<text x="50" y="1028" class="g s13">response headers tell browsers and CDNs how long to keep a copy and when to recheck it</text>
+<rect x="50" y="1044" width="680" height="170" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<g class="m s13" fill="#334155" xml:space="preserve"><text x="66" y="1070" font-weight="700">HTTP/1.1 200 OK</text><text x="66" y="1094">Cache-Control: public, max-age=60, s-maxage=86400,</text><text x="66" y="1116">  stale-while-revalidate=30, stale-if-error=600</text><text x="66" y="1140">ETag: "9f3a2c"</text><text x="66" y="1164">Vary: Accept-Encoding</text><text x="66" y="1196" fill="#64748b"># browser: fresh 60 s · CDN: fresh 24 h · then 30 s stale</text></g>
+<text x="50" y="1246" class="b dk s13">⏳ THE CDN COPY OVER TIME</text>
+<rect x="50" y="1258" width="350" height="30" rx="4" fill="#4f8a62" fill-opacity=".55"/>
+<rect x="400" y="1258" width="200" height="30" fill="#a0804e" fill-opacity=".55"/>
+<rect x="600" y="1258" width="130" height="30" rx="4" fill="#94a3b8" fill-opacity=".55"/>
+<g class="c b dk s13"><text x="225" y="1278">✅ fresh · s-maxage 24 h</text><text x="500" y="1278">🧊 SWR · stale 30 s</text><text x="665" y="1278">🔁 recheck</text></g>
+<rect x="50" y="1310" width="250" height="34" rx="8" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="175" y="1332" class="c m c2 s12">🔁 If-None-Match: "9f3a2c"</text>
+<path d="M300 1327H330" class="A"/>
+<rect x="334" y="1310" width="186" height="34" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="427" y="1332" class="c b gr s12">✅ 304 · no body</text>
+<text x="536" y="1332" class="c g s12">or</text>
+<rect x="552" y="1310" width="178" height="34" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="641" y="1332" class="c b c1 s12">📄 200 + new copy</text>
+<rect x="760" y="1044" width="790" height="32" rx="6" fill="#f1f5f9"/>
+<g class="b g s13"><text x="776" y="1065">DIRECTIVE</text><text x="1010" y="1065">MEANING</text></g>
+<path d="M760 1162H1550M760 1218H1550M760 1274H1550" stroke="#e2e8f0" stroke-opacity=".5"/>
+<g class="m b s13"><text x="776" y="1100" class="gr">public</text><text x="776" y="1128" class="rd">private</text><text x="776" y="1156" class="c1">max-age=60</text><text x="776" y="1184" class="c1">s-maxage=86400</text><text x="776" y="1212" class="c2">no-cache</text><text x="776" y="1240" class="rd">no-store</text><text x="776" y="1268" class="c4">stale-while-revalidate=30</text><text x="776" y="1296" class="c4">stale-if-error=600</text><text x="776" y="1324" class="c3">Vary: Accept-Encoding</text></g>
+<g class="dk s13"><text x="1010" y="1100">🌐 CDN + proxies may store it</text><text x="1010" y="1128">👤 only the user's browser may store it</text><text x="1010" y="1156">⏰ fresh for 60 s in any cache</text><text x="1010" y="1184">⚡ 24 h at the CDN (overrides max-age)</text><text x="1010" y="1212">🔁 store, but revalidate (ETag) before reuse</text><text x="1010" y="1240">🚫 never store anywhere · sensitive data</text><text x="1010" y="1268">🧊 serve stale 30 s while refreshing</text><text x="1010" y="1296">🛡️ serve stale 10 min if the origin errors</text><text x="1010" y="1324">🗂️ one copy per encoding (gzip, br, none)</text></g>
+<!-- ============ 4. INVALIDATION / SIGNED URLS ============ -->
+<rect x="30" y="1410" width="760" height="420" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1436" width="740" height="384" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1396" width="320" height="30" rx="6" fill="#a06a7c"/><text x="210" y="1417" class="c w">🧹 INVALIDATION · PURGING</text>
+<text x="50" y="1458" class="g s13">drop or mark stale before the TTL ends · three ways to target</text>
+<rect x="50" y="1474" width="100" height="26" rx="13" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="50" y="1512" width="100" height="26" rx="13" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="50" y="1550" width="100" height="26" rx="13" fill="#ecf3f1" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c b s13"><text x="100" y="1492" class="c1">🎯 URL</text><text x="100" y="1530" class="c2">🗂️ PREFIX</text><text x="100" y="1568" class="c3">🏷️ TAG</text></g>
+<g class="m dk s13"><text x="166" y="1492">purge /products/42.html</text><text x="166" y="1530">purge /img/products/*</text><text x="166" y="1568">purge tag:product-42</text></g>
+<g class="e g s13"><text x="770" y="1492">exactly 1 object</text><text x="770" y="1530">every matching path</text><text x="770" y="1568">37 objects: page, images, API</text></g>
+<use href="#srv" transform="translate(90,1650) scale(.55)" color="#52708f"/>
+<text x="90" y="1684" class="c b c1 s13">🖥️ your app</text>
+<path d="M112 1650H254" class="A"/>
+<text x="183" y="1640" class="c m dk s13">1. purge API</text>
+<use href="#cloud" transform="translate(290,1650) scale(1.4)" color="#64748b"/>
+<text x="290" y="1684" class="c b g s13">CDN control</text>
+<path d="M320 1642L424 1616M322 1650H424M320 1658L424 1684" class="A"/>
+<use href="#srv" transform="translate(446,1614) scale(.4)" color="#5b8a7a"/>
+<use href="#srv" transform="translate(446,1650) scale(.4)" color="#5b8a7a"/>
+<use href="#srv" transform="translate(446,1686) scale(.4)" color="#5b8a7a"/>
+<g class="s13"><text x="480" y="1620" class="dk">2. 🧹 all PoPs drop it in ~s</text><text x="480" y="1656" class="c4">3. 💥 wide purge: all miss</text><text x="480" y="1692" class="rd">4. 📈 origin traffic spike</text></g>
+<text x="50" y="1736" class="b gr s13">✅ HASHED FILENAMES: NO PURGE NEEDED</text>
+<rect x="50" y="1750" width="170" height="28" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="135" y="1769" class="c m dk s13">app.9f3a2c.js</text>
+<path d="M222 1764H326" class="A"/>
+<text x="274" y="1756" class="c g s12">🚀 deploy</text>
+<rect x="330" y="1750" width="170" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="415" y="1769" class="c m gr s13">app.7b1e04.js</text>
+<text x="516" y="1769" class="g s12">🆕 new URL = new entry</text>
+<text x="50" y="1806" class="m g s12">Cache-Control: public, max-age=31536000, immutable</text>
+<g transform="translate(780,0)">
+<rect x="30" y="1410" width="760" height="420" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1436" width="740" height="384" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1396" width="340" height="30" rx="6" fill="#52708f"/><text x="220" y="1417" class="c w">🔏 SIGNED URLs + COOKIES</text>
+<text x="50" y="1458" class="g s13">a short-lived signature gates private files at the edge, no app in the path</text>
+<text x="100" y="1504" class="c" font-size="26">👤</text>
+<use href="#srv" transform="translate(400,1494) scale(.5)" color="#52708f"/>
+<use href="#srv" transform="translate(660,1494) scale(.5)" color="#5b8a7a"/>
+<g class="b s13"><text x="124" y="1500" class="dk">user</text><text x="420" y="1500" class="c1">🖥️ app</text><text x="636" y="1500" class="e c3">⚡ edge</text></g>
+<path d="M100 1520V1700M400 1520V1700M660 1520V1700" class="ln"/>
+<path d="M104 1552H396" class="A"/>
+<text x="250" y="1544" class="c m dk s13">1. login + request video</text>
+<path d="M396 1590H104" class="A"/>
+<text x="250" y="1582" class="c m c1 s13">2. 🔑 signed URL · 5 min</text>
+<path d="M104 1630H656" class="A"/>
+<text x="380" y="1622" class="c m dk s13">3. GET signed URL</text>
+<text x="652" y="1652" class="e b c3 s13">🔍 verify signature + expiry</text>
+<path d="M656 1682H104" class="AG"/>
+<text x="380" y="1674" class="c m gr s13">4. ✅ 200 video from cache · or ❌ 403</text>
+<rect x="50" y="1716" width="720" height="34" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="64" y="1738" class="m dk s12">cdn.example.com/v/42.mp4?Expires=1767225600&amp;Signature=Ab3x…&amp;Key-Pair-Id=K2JC</text>
+<g class="c s13"><text x="320" y="1790" class="c2">⏰ Expires</text><text x="455" y="1790" class="c1">🔑 Signature</text><text x="590" y="1790" class="c3">🗝️ Key-Pair-Id</text></g>
+<path d="M320 1754V1774M455 1754V1774M590 1754V1774" class="ln"/>
 </g>
-
-<text x="800" y="2808" class="c dk" font-size="18" font-weight="600">“Cache close to users, shield the origin, state exactly who may cache what, and version or sign what you can't simply purge.”</text>
 </svg>

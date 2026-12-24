@@ -1,148 +1,126 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1678" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1290" width="1600" height="1290" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.s1{fill:#a0804e}.s11{stroke:#a0804e;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#76689a}.s31{stroke:#76689a;marker-end:url(#a-s3)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
-<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
-<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
-<g id="sg"><rect width="60" height="70" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><g fill="#fff" stroke="#2f855a" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
-<g id="sp"><rect width="60" height="70" rx="6" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="2"/><g fill="#fff" stroke="#7c5cbf" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#7c5cbf"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
-<g id="dbr"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#fbefee" stroke="#c0504d" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#c0504d" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#c0504d" stroke-opacity=".5" stroke-width="1.5"/></g>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
+<g id="lb"><circle r="22" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-13 0H0L11 -9M0 0H12M0 0L11 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-13" r="3" fill="currentColor"/><circle cx="12" cy="-10" r="2.5" fill="currentColor"/><circle cx="13" r="2.5" fill="currentColor"/><circle cx="12" cy="10" r="2.5" fill="currentColor"/></g>
+<g id="web"><rect x="-28" y="-20" width="56" height="40" rx="4" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-28 -10H28" stroke="currentColor" stroke-width="1.5"/><circle cx="-22" cy="-15" r="1.8" fill="currentColor"/><circle cx="-16" cy="-15" r="1.8" fill="currentColor"/><circle cx="-10" cy="-15" r="1.8" fill="currentColor"/><path d="M-18 -1H18M-18 6H10M-18 13H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></g>
+<g id="cache"><rect x="-22" y="-20" width="44" height="40" rx="8" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M3 -13L-8 3H0L-3 13L8 -3H0Z" fill="currentColor"/></g>
+<g id="lock"><rect x="-16" y="-4" width="32" height="24" rx="4" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-10 -4V-10A10 10 0 0 1 10 -10V-4" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cy="6" r="3" fill="currentColor"/><path d="M0 7V13" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></g>
+<g id="x"><circle r="9" fill="#b65a5a" stroke="#fff" stroke-width="1.5"/><path d="M-3.8 -3.8L3.8 3.8M3.8 -3.8L-3.8 3.8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></g>
 </defs>
-<rect width="1600" height="1678" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#b8741f"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🍪 🌍 Cookies, Sessions &amp; CORS</text>
-<text x="30" y="94" class="g" font-size="15.5">How browsers remember you, and whose scripts may read what.</text>
-
-<!-- ========== ROW 1: Cookies ========== -->
-<rect x="30" y="140" width="1540" height="376" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="130" height="30" rx="6" fill="#b8741f"/><text x="110" y="147" class="c w">COOKIES</text>
-<text x="50" y="188">🍪 Small key-value data stored by the browser and <tspan class="b">automatically attached</tspan> to matching requests via the <tspan class="m b">Cookie</tspan> header.</text>
-<rect x="50" y="204" width="1500" height="42" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="800" y="231" class="c m" font-size="15"><tspan class="b dk">Set-Cookie:</tspan> sid=abc123; <tspan class="rd b">HttpOnly</tspan>; <tspan class="gr b">Secure</tspan>; <tspan class="bl b">SameSite=Lax</tspan>; <tspan class="pu b">Path=/; Max-Age=3600</tspan></text>
-<!-- flow (right column) -->
-<g class="c" font-size="13.5">
-<rect x="1130" y="264" width="420" height="34" rx="17" fill="#eef3fc"/><text x="1340" y="286" class="bl">🖥️ server responds with <tspan class="m">Set-Cookie</tspan></text>
-<rect x="1130" y="330" width="420" height="34" rx="17" fill="#fdf4e8"/><text x="1340" y="352" class="or">🍪 browser stores it (cookie jar)</text>
-<rect x="1130" y="396" width="420" height="34" rx="17" fill="#eef7f1"/><text x="1340" y="418" class="gr">📨 auto-sent: <tspan class="m">Cookie: sid=abc123</tspan></text>
+<rect width="1600" height="1290" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a0804e" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🍪 Cookies, Sessions <tspan class="c4">and CORS</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Cookies carry state the browser sends automatically, sessions decide where it lives, CORS decides who may read your API.</text>
+<!-- ============ COOKIES ============ -->
+<rect x="30" y="140" width="1540" height="350" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="1520" height="314" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="220" height="30" rx="6" fill="#a0804e"/><text x="160" y="147" class="c w">🍪 COOKIES</text>
+<use href="#web" x="150" y="196" color="#475569"/>
+<use href="#srv" transform="translate(670,196) scale(.8)" color="#5b8a7a"/>
+<text x="150" y="234" class="c b dk" font-size="13">🌐 browser</text><text x="670" y="234" class="c b c3" font-size="13">🖥️ app.example.com</text>
+<path d="M150 242V470M670 242V470" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3" stroke-opacity=".5"/>
+<text x="410" y="264" class="c m dk" font-size="12.5">1. POST /login · user + password</text>
+<line x1="152" y1="274" x2="666" y2="274" stroke="#475569" stroke-width="1.4" marker-end="url(#a-dk)" stroke-opacity=".65"/>
+<text x="410" y="300" class="c m c4 b" font-size="12.5">2. 200 · Set-Cookie: sid=8f3a; HttpOnly;</text>
+<text x="410" y="316" class="c m c4 b" font-size="12.5">Secure; SameSite=Lax; Max-Age=3600</text>
+<line x1="668" y1="326" x2="154" y2="326" stroke="#a0804e" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#a-c4)" stroke-opacity=".65"/>
+<rect x="162" y="346" width="300" height="34" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="312" y="368" class="c b c4" font-size="12.5">🫙 3. jar stores sid=8f3a · 1 h</text>
+<text x="410" y="414" class="c m dk b" font-size="12.5">4. GET /cart · Cookie: sid=8f3a</text>
+<line x1="152" y1="424" x2="666" y2="424" stroke="#4f8a62" stroke-width="1.4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<text x="410" y="446" class="c gr b" font-size="12">🔁 attached automatically on every matching request</text>
+<rect x="800" y="168" width="750" height="34" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="1175" y="190" class="c m dk b" font-size="12.5">Set-Cookie: sid=8f3a; <tspan class="gr">HttpOnly</tspan>; <tspan class="c1">Secure</tspan>; <tspan class="c4">SameSite=Lax</tspan>; <tspan class="c2">Path=/; Max-Age=3600</tspan></text>
+<g font-size="12.5">
+<rect x="800" y="214" width="368" height="48" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="814" y="234" class="b gr">🔒 HttpOnly</text><text x="814" y="252" class="g" font-size="12">JS can't read it → XSS can't steal it</text>
+<rect x="1182" y="214" width="368" height="48" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="1196" y="234" class="b c1">🔐 Secure</text><text x="1196" y="252" class="g" font-size="12">sent only over HTTPS</text>
+<rect x="800" y="272" width="368" height="48" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="814" y="292" class="b c4">🛡️ SameSite</text><text x="814" y="310" class="g" font-size="12">cross-site sending → CSRF defense</text>
+<rect x="1182" y="272" width="368" height="48" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="1196" y="292" class="b c2">📏 Domain · Path · Max-Age</text><text x="1196" y="310" class="g" font-size="12">scope + lifetime (none = until close)</text>
 </g>
-<path d="M1340 300V324M1340 366V390" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
-<text x="1130" y="458" class="g" font-size="13">Max-Age / Expires set the lifetime (no value = session cookie,</text>
-<text x="1130" y="476" class="g" font-size="13">gone when the browser closes)</text>
-<!-- attribute table -->
-<rect x="50" y="264" width="1060" height="36" rx="6" fill="#fdf4e8"/>
-<g class="b dk" font-size="14"><text x="66" y="288">Attribute</text><text x="246" y="288">What it does</text><text x="796" y="288">Defends against / why</text></g>
-<g stroke="#e2e8f0" stroke-width="1.2"><path d="M50 344H1110M50 388H1110M50 448H1110M230 300V492M780 300V492"/></g>
-<g font-size="14">
-<text x="66" y="327" class="m b rd">HttpOnly</text><text x="246" y="327">Blocks JavaScript access (<tspan class="m">document.cookie</tspan>)</text><text x="796" y="327">Mitigates <tspan class="b">XSS</tspan> token theft</text>
-<text x="66" y="371" class="m b gr">Secure</text><text x="246" y="371">Sends cookie only over <tspan class="b">HTTPS</tspan></text><text x="796" y="371">Sniffing on plain HTTP</text>
-<text x="66" y="412" class="m b bl">SameSite</text><text x="66" y="432" class="m g" font-size="12.5">Strict · Lax · None</text>
-<text x="246" y="412">Controls cross-site request attachment</text>
-<text x="246" y="432" class="g" font-size="12.5">Strict: never · Lax: top-level GET links (default) · None: needs Secure</text>
-<text x="796" y="422">Primary defense against <tspan class="b">CSRF</tspan></text>
-<text x="66" y="475" class="m b pu">Domain · Path</text><text x="246" y="475"><tspan class="m">Domain</tspan>, <tspan class="m">Path</tspan>, <tspan class="m">Max-Age</tspan> / <tspan class="m">Expires</tspan> → scope and lifetime</text><text x="796" y="475">Send only where / as long as needed</text>
+<text x="800" y="348" class="b dk" font-size="13">🛡️ SameSite: is the cookie sent?</text>
+<rect x="800" y="358" width="750" height="28" rx="6" fill="#f1f5f9"/>
+<g class="b g" font-size="12"><text x="814" y="377">mode</text><text x="1110" y="377" class="c">same-site</text><text x="1270" y="377" class="c">link from other site</text><text x="1440" y="377" class="c">cross-site POST / fetch</text></g>
+<path d="M800 414H1550M800 442H1550" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5"/>
+<g font-size="13" class="b"><text x="814" y="405" class="rd">Strict</text><text x="814" y="433" class="c4">Lax <tspan class="g" font-size="12">(default)</tspan></text><text x="814" y="461" class="gr">None; Secure</text></g>
+<g class="c" font-size="13"><text x="1110" y="405">✅</text><text x="1270" y="405">❌</text><text x="1440" y="405">❌</text><text x="1110" y="433">✅</text><text x="1270" y="433">✅</text><text x="1440" y="433">❌</text><text x="1110" y="461">✅</text><text x="1270" y="461">✅</text><text x="1440" y="461">✅</text></g>
+<!-- ============ SESSIONS ============ -->
+<rect x="30" y="540" width="1540" height="290" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="566" width="1520" height="254" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="526" width="420" height="30" rx="6" fill="#52708f"/><text x="260" y="547" class="c w">🔑 SESSIONS · WHERE STATE LIVES</text>
+<line x1="800" y1="576" x2="800" y2="810" stroke="#cbd5e1" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="50" y="586" class="b c3" font-size="14.5">🗄️ Server-side session · state in Redis</text>
+<use href="#web" x="100" y="660" color="#475569"/>
+<line x1="130" y1="660" x2="222" y2="660" stroke="#475569" stroke-width="1.4" marker-end="url(#a-dk)" stroke-opacity=".65"/>
+<use href="#lb" x="250" y="660" color="#76689a"/>
+<line x1="274" y1="652" x2="374" y2="626" stroke="#76689a" stroke-width="1.4" marker-end="url(#a-c2)" stroke-opacity=".65"/>
+<line x1="274" y1="668" x2="374" y2="694" stroke="#76689a" stroke-width="1.3" stroke-dasharray="5 4" stroke-opacity=".5"/>
+<use href="#srv" transform="translate(400,622) scale(.65)" color="#5b8a7a"/>
+<use href="#srv" transform="translate(400,698) scale(.65)" color="#5b8a7a"/>
+<line x1="418" y1="626" x2="530" y2="652" stroke="#a0804e" stroke-width="1.4" marker-end="url(#a-c4)" stroke-opacity=".65"/>
+<use href="#cache" x="560" y="660" color="#a0804e"/>
+<rect x="598" y="636" width="180" height="48" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/>
+<text x="608" y="656" class="m dk" font-size="12.5">session:8f3a →</text><text x="608" y="674" class="m dk" font-size="12.5">{user:42, cart:3}</text>
+<text x="100" y="700" class="c b dk" font-size="13">🌐 browser</text><text x="100" y="718" class="c m g" font-size="12">1. sid=8f3a</text>
+<text x="250" y="700" class="c b c2" font-size="13">⚖️ LB</text><text x="250" y="718" class="c g" font-size="12">2. any app</text>
+<text x="400" y="746" class="c b c3" font-size="13">🖥️ app ×2</text>
+<text x="560" y="700" class="c b c4" font-size="13">⚡ Redis</text><text x="560" y="718" class="c g" font-size="12">3. lookup sid</text>
+<rect x="50" y="772" width="728" height="34" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="414" y="794" class="c b" fill="#2f6b47" font-size="13" style="fill:#2f6b47">🧹 logout = DEL session:8f3a → revoked instantly</text>
+<text x="830" y="586" class="b c2" font-size="14.5">🎫 Token (JWT) · state travels in the token</text>
+<rect x="830" y="602" width="100" height="26" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><rect x="930" y="602" width="230" height="26" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><rect x="1160" y="602" width="130" height="26" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c b" fill="#fff" font-size="12.5"><text x="880" y="620" style="fill:#b65a5a">header</text><text x="1045" y="620" style="fill:#76689a">payload {sub:42,exp}</text><text x="1225" y="620" style="fill:#52708f">signature</text></g>
+<text x="1304" y="620" class="m g" font-size="12.5">eyJhbGc.eyJzdWI.SflKx</text>
+<use href="#web" x="880" y="690" color="#475569"/>
+<text x="1030" y="680" class="c m dk" font-size="12.5">1. Bearer eyJ…</text>
+<line x1="910" y1="690" x2="1144" y2="690" stroke="#76689a" stroke-width="1.4" marker-end="url(#a-c2)" stroke-opacity=".65"/>
+<use href="#srv" transform="translate(1172,690) scale(.75)" color="#5b8a7a"/>
+<use href="#lock" transform="translate(1204,664) scale(.55)" color="#76689a"/>
+<line x1="1200" y1="690" x2="1330" y2="690" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4" stroke-opacity=".5"/>
+<use href="#db" transform="translate(1360,692) scale(.75)" color="#94a3b8"/>
+<use href="#x" x="1265" y="690"/>
+<text x="880" y="730" class="c b dk" font-size="13">🌐 browser</text>
+<text x="1172" y="736" class="c b c3" font-size="13">🖥️ app</text><text x="1172" y="754" class="c g" font-size="12">2. 🔑 verify signature + exp</text>
+<text x="1360" y="736" class="c b g" font-size="13">🛢️ no session store</text>
+<rect x="830" y="772" width="720" height="34" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="1190" y="794" class="c b" fill="#76689a" font-size="13" style="fill:#76689a">⚡ verified locally → no lookup on any instance</text>
+<!-- ============ CORS ============ -->
+<rect x="30" y="880" width="1540" height="370" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="906" width="1520" height="334" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="866" width="380" height="30" rx="6" fill="#76689a"/><text x="240" y="887" class="c w">🌍 CORS · CROSS-ORIGIN READS</text>
+<use href="#web" x="170" y="936" color="#475569"/>
+<use href="#srv" transform="translate(690,936) scale(.8)" color="#5b8a7a"/>
+<text x="170" y="974" class="c b dk" font-size="13">🌐 page on app.example.com</text><text x="690" y="974" class="c b c3" font-size="13">🖥️ api.example.com</text>
+<path d="M170 982V1186M690 982V1186" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3" stroke-opacity=".5"/>
+<text x="430" y="1002" class="c m dk b" font-size="12.5">1. OPTIONS /orders/42 · Origin: app.example.com</text>
+<text x="430" y="1018" class="c m g" font-size="12">Access-Control-Request-Method: PUT</text>
+<line x1="172" y1="1028" x2="686" y2="1028" stroke="#a0804e" stroke-width="1.4" marker-end="url(#a-c4)" stroke-opacity=".65"/>
+<text x="430" y="1052" class="c m gr b" font-size="12.5">2. 204 · Allow-Origin: app.example.com</text>
+<text x="430" y="1068" class="c m g" font-size="12">Allow-Methods: GET, PUT · Max-Age: 600</text>
+<line x1="688" y1="1078" x2="174" y2="1078" stroke="#4f8a62" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<path d="M162 1028H154V1078H162" fill="none" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="146" y="1050" class="e b c4" font-size="12">✈️ preflight</text><text x="146" y="1066" class="e g" font-size="12">cached 600 s</text>
+<text x="430" y="1110" class="c m dk b" font-size="12.5">3. PUT /orders/42 · Authorization</text>
+<line x1="172" y1="1120" x2="686" y2="1120" stroke="#475569" stroke-width="1.4" marker-end="url(#a-dk)" stroke-opacity=".65"/>
+<text x="430" y="1148" class="c m gr b" font-size="12.5">4. 200 + Access-Control-Allow-Origin</text>
+<line x1="688" y1="1158" x2="174" y2="1158" stroke="#4f8a62" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<rect x="50" y="1198" width="720" height="34" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="410" y="1220" class="c b" fill="#2f6b47" font-size="13" style="fill:#2f6b47">✅ JS may read it · no Allow-Origin → 🚫 browser blocks it</text>
+<line x1="800" y1="916" x2="800" y2="1232" stroke="#cbd5e1" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="830" y="926" class="b dk" font-size="14">🔍 Origin = scheme + host + port</text>
+<text x="830" y="946" class="g" font-size="12">compared with https://app.example.com</text>
+<g font-size="12.5">
+<text x="830" y="974">✅ <tspan class="m dk">https://app.example.com/orders</tspan></text><text x="1120" y="974" class="gr b">same origin (path ignored)</text>
+<text x="830" y="998">❌ <tspan class="m dk">http://app.example.com</tspan></text><text x="1120" y="998" class="rd b">different scheme</text>
+<text x="830" y="1022">❌ <tspan class="m dk">https://api.example.com</tspan></text><text x="1120" y="1022" class="rd b">different host</text>
+<text x="830" y="1046">❌ <tspan class="m dk">https://app.example.com:8443</tspan></text><text x="1120" y="1046" class="rd b">different port</text>
 </g>
-
-<g transform="translate(0,-84)">
-<!-- ========== ROW 2: Sessions ========== -->
-<rect x="30" y="650" width="1540" height="374" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="636" width="590" height="30" rx="6" fill="#3b65c4"/><text x="340" y="657" class="c w">SEE THE DIFFERENCE: SESSIONS (STATEFUL vs STATELESS)</text>
-<!-- Server-side -->
-<rect x="50" y="680" width="740" height="324" rx="10" fill="#eef3fc"/>
-<text x="420" y="708" class="c b bl" font-size="16">🗂️ Server-side sessions</text>
-<rect x="80" y="736" width="124" height="48" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="142" y="765" class="c b dk" font-size="14">🌐 browser</text>
-<path d="M206 760H286" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/><text x="246" y="782" class="c m bl" font-size="11.5">Cookie: sid</text>
-<use href="#sg" transform="translate(296,738) scale(.6)"/><use href="#sg" transform="translate(338,738) scale(.6)"/><use href="#sg" transform="translate(380,738) scale(.6)"/>
-<text x="356" y="802" class="c b gr" font-size="14">app × N</text><text x="356" y="818" class="c g" font-size="12">stateless instances</text>
-<path d="M426 760H528" stroke="#c0504d" stroke-width="2" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="477" y="752" class="c rd" font-size="12">lookup</text>
-<use href="#dbr" transform="translate(540,730) scale(.9)"/>
-<text x="606" y="756" class="b rd" font-size="14">Redis / DB</text><text x="606" y="776" class="m" font-size="12">sid → {user, roles}</text>
-<text x="70" y="848" font-size="14">Server creates a <tspan class="b">random session ID</tspan>, stores session state in Redis / DB,</text>
-<text x="70" y="868" font-size="14">sends the ID in an <tspan class="m">HttpOnly; Secure</tspan> cookie.</text>
-<g font-size="14"><text x="70" y="904" class="gr">✅ Easy immediate revocation / logout (delete the key)</text>
-<text x="70" y="928" class="gr">✅ Token is opaque: nothing sensitive in the browser</text>
-<text x="70" y="952" class="rd">❌ Requires a shared session store across stateless app instances</text>
-<text x="70" y="976" class="rd">❌ One store lookup per request</text></g>
-<!-- Token-based -->
-<rect x="810" y="680" width="740" height="324" rx="10" fill="#fdf4e8"/>
-<text x="1180" y="708" class="c b or" font-size="16">🎫 Token-based / stateless (e.g., JWT)</text>
-<rect x="840" y="736" width="124" height="48" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="902" y="765" class="c b dk" font-size="14">🌐 browser</text>
-<path d="M966 760H1146" stroke="#b8741f" stroke-width="2" marker-end="url(#ao)"/><text x="1056" y="782" class="c m or" font-size="11.5">Bearer eyJ…</text>
-<use href="#sg" transform="translate(1156,738) scale(.6)"/>
-<text x="1206" y="756" class="b gr" font-size="14">app verifies signature</text><text x="1206" y="776" class="g" font-size="12.5">🔑 locally, no DB call</text>
-<g class="c m b" font-size="12" fill="#fff">
-<rect x="914" y="800" width="150" height="26" rx="5" fill="#c0504d"/><text x="989" y="818">header</text>
-<rect x="1070" y="800" width="200" height="26" rx="5" fill="#7c5cbf"/><text x="1170" y="818">payload (claims)</text>
-<rect x="1276" y="800" width="170" height="26" rx="5" fill="#3b65c4"/><text x="1361" y="818">signature</text>
-</g>
-<text x="830" y="848" font-size="14">Client sends a bearer token / cookie containing <tspan class="b">signed claims</tspan>.</text>
-<g font-size="14"><text x="830" y="904" class="gr">✅ Avoids a DB lookup per request</text>
-<text x="830" y="928" class="gr">✅ Scales across instances / services easily</text>
-<text x="830" y="952" class="rd">❌ Immediate revocation before expiry needs a denylist / short TTL + refresh token flow</text>
-<text x="830" y="976" class="rd">❌ Claims are readable (signed, not encrypted)</text></g>
-<text x="1530" y="1000" class="e g" font-size="12.5">typical: access token 5–15 min + refresh token (illustrative)</text>
-
-<g transform="translate(0,-28)">
-<!-- ========== ROW 3: CORS ========== -->
-<rect x="30" y="1102" width="1540" height="528" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1088" width="410" height="30" rx="6" fill="#7c5cbf"/><text x="250" y="1109" class="c w">CORS (CROSS-ORIGIN RESOURCE SHARING)</text>
-<text x="50" y="1150">🌍 A <tspan class="b">browser security mechanism</tspan> (enforced by the browser, not a replacement for server auth) that governs whether web</text>
-<text x="50" y="1172">scripts on <tspan class="b">Origin A</tspan> (<tspan class="m">scheme + host + port</tspan>) can read responses from <tspan class="b">Origin B</tspan>.</text>
-<rect x="50" y="1192" width="330" height="34" rx="8" fill="#eef3fc"/><text x="215" y="1214" class="c m b bl" font-size="13">Origin A: https://app.example.com</text>
-<g class="m" font-size="12.5">
-<text x="400" y="1205">https://app.example.com/cart → <tspan class="gr b">same origin ✅</tspan></text>
-<text x="400" y="1223">http://app.example.com → <tspan class="rd b">scheme differs ❌</tspan></text>
-<text x="860" y="1205">https://app.example.com:8443 → <tspan class="rd b">port ❌</tspan></text>
-<text x="860" y="1223">https://api.example.com → <tspan class="rd b">host ❌</tspan></text>
-</g>
-<!-- sequence lanes -->
-<rect x="70" y="1250" width="170" height="34" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".55"/><text x="155" y="1272" class="c b bl" font-size="13.5">🌐 browser (A)</text>
-<rect x="756" y="1250" width="218" height="34" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".55"/>
-<use href="#sp" transform="translate(764,1253) scale(.4)"/><text x="796" y="1272" class="b pu" font-size="13.5">api.example.com (B)</text>
-<path d="M155 1284V1560M865 1284V1560" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 5"/>
-<g class="c">
-<text x="510" y="1308" class="b dk" font-size="13.5">1️⃣ Preflight: OPTIONS /orders</text>
-<g class="m" font-size="12"><text x="510" y="1326">Origin: https://app.example.com</text><text x="510" y="1342">Access-Control-Request-Method: PUT</text><text x="510" y="1358">Access-Control-Request-Headers: Authorization, Content-Type</text></g>
-<text x="510" y="1396" class="b dk" font-size="13.5">2️⃣ 204 No Content</text>
-<g class="m" font-size="12"><text x="510" y="1414">Access-Control-Allow-Origin: https://app.example.com</text><text x="510" y="1430">Access-Control-Allow-Methods: GET, PUT</text><text x="510" y="1446">Access-Control-Allow-Headers: Authorization, Content-Type</text><text x="510" y="1462">Access-Control-Max-Age: 600</text></g>
-<text x="510" y="1498" class="b dk" font-size="13.5">3️⃣ actual request: PUT /orders</text>
-<text x="510" y="1536" class="b dk" font-size="13.5">4️⃣ 200 OK + Access-Control-Allow-Origin</text>
-<text x="510" y="1584" class="b gr" font-size="13">→ the script on Origin A may read the response ✅ (no matching headers → browser blocks it)</text>
-<text x="510" y="1606" class="g" font-size="12">Max-Age 600 → no preflight for this method + headers for 10 min (illustrative)</text>
-</g>
-<path d="M157 1370H859" stroke="#7c5cbf" stroke-width="2" marker-end="url(#au)"/>
-<path d="M863 1474H161" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
-<path d="M157 1510H859" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
-<path d="M863 1548H161" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
-<!-- right column -->
-<rect x="1010" y="1250" width="540" height="150" rx="10" fill="#f4f0fb"/>
-<text x="1030" y="1278" class="b pu" font-size="15">Preflight (<tspan class="m">OPTIONS</tspan>)</text>
-<text x="1030" y="1302" font-size="14">Triggered for non-simple requests:</text>
-<g class="c pu" font-size="12.5">
-<rect x="1030" y="1314" width="140" height="26" rx="13" fill="#fff"/><text x="1100" y="1332">custom headers</text>
-<rect x="1178" y="1314" width="140" height="26" rx="13" fill="#fff"/><text x="1248" y="1332"><tspan class="m">PUT</tspan> / <tspan class="m">DELETE</tspan></text>
-<rect x="1326" y="1314" width="180" height="26" rx="13" fill="#fff"/><text x="1416" y="1332">certain content types</text>
-</g>
-<text x="1030" y="1368" font-size="14">using <tspan class="m">Access-Control-Request-Method</tspan></text>
-<text x="1030" y="1388" font-size="14">and <tspan class="m">Access-Control-Request-Headers</tspan>.</text>
-<rect x="1010" y="1416" width="540" height="194" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="1030" y="1444" class="b dk" font-size="15">🛡️ Server response headers:</text>
-<text x="1030" y="1472" class="m b pu" font-size="13">Access-Control-Allow-Origin</text>
-<text x="1030" y="1490" font-size="13">→ never <tspan class="m">*</tspan> with <tspan class="m">Access-Control-Allow-Credentials: true</tspan></text>
-<text x="1030" y="1508" font-size="13">(browsers reject it)</text>
-<text x="1030" y="1536" class="m b pu" font-size="13">Access-Control-Allow-Methods · Access-Control-Allow-Headers</text>
-<text x="1030" y="1564" class="m b pu" font-size="13">Access-Control-Max-Age</text>
-<text x="1030" y="1582" font-size="13">→ caches the preflight to cut extra round trips</text>
-
-<!-- ========== HLD tip ========== -->
-<rect x="30" y="1662" width="1540" height="44" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".35"/>
-<text x="800" y="1690" class="c dk" font-size="15">🎯 <tspan class="b">HLD tip:</tspan> CORS only limits browsers; curl and servers ignore it, so still authenticate and authorize every request.</text>
-</g>
-</g>
-
-<text x="800" y="1640" class="c dk" font-size="18" font-weight="600">“Cookies remember, sessions decide, CORS lets the browser say no.”</text>
+<rect x="830" y="1074" width="250" height="38" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="955" y="1098" class="c b dk" font-size="12.5">📨 JS calls other origin</text>
+<line x1="955" y1="1114" x2="955" y2="1132" stroke="#475569" stroke-width="1.4" marker-end="url(#a-g)" stroke-opacity=".65"/>
+<path d="M955 1136L1075 1176L955 1216L835 1176Z" fill="#fff" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="955" y="1172" class="c b dk" font-size="12.5">🤔 simple</text><text x="955" y="1189" class="c b dk" font-size="12.5">request?</text>
+<path d="M1077 1176H1092V1112H1104" fill="none" stroke="#4f8a62" stroke-width="1.4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<path d="M1077 1176H1092V1204H1104" fill="none" stroke="#a0804e" stroke-width="1.4" marker-end="url(#a-c4)" stroke-opacity=".65"/>
+<text x="1086" y="1150" class="e gr b" font-size="12">yes</text><text x="1086" y="1198" class="e c4 b" font-size="12">no</text>
+<rect x="1108" y="1086" width="442" height="52" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="1122" y="1106" class="b gr" font-size="12.5">📨 SIMPLE · sent directly</text><text x="1122" y="1126" class="g" font-size="12">GET/HEAD/POST · form body · no custom headers</text>
+<rect x="1108" y="1178" width="442" height="52" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="1122" y="1198" class="b c4" font-size="12.5">✈️ PREFLIGHTED · OPTIONS first (1.2.)</text><text x="1122" y="1218" class="g" font-size="12">PUT/PATCH/DELETE · Authorization · JSON body</text>
 </svg>

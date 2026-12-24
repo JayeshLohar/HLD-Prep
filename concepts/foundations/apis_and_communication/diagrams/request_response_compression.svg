@@ -1,102 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1240" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1180" width="1600" height="1180" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.z1{font-size:12.5px}.z2{font-size:13px}.z3{font-size:12px}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#5b8a7a}.s21{stroke:#5b8a7a;marker-end:url(#a-s2)}.s3{fill:#a0804e}.s31{stroke:#a0804e;marker-end:url(#a-s3)}.s4{fill:#a06a7c}.s41{stroke:#a06a7c;marker-end:url(#a-s4)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b8a87"/></marker>
-<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
-<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
 </defs>
-<rect width="1600" height="1240" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#2b8a87"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🗜️ 📦 Request / Response <tspan class="te">Compression</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">Negotiated via HTTP headers · gzip, br, zstd · and when to skip it</text>
-
-<!-- ========== HOW IT WORKS ========== -->
-<rect x="30" y="140" width="760" height="360" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="210" height="30" rx="6" fill="#2b8a87"/><text x="150" y="147" class="c w">🤝 HOW IT WORKS</text>
-<rect x="50" y="180" width="130" height="120" rx="12" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<text x="115" y="236" class="c b" font-size="16">💻 Client</text><text x="115" y="260" class="c g" font-size="12.5">decompresses</text>
-<use href="#sb" transform="translate(696,186)"/><text x="726" y="278" class="c b">Server</text><text x="726" y="298" class="c g" font-size="12.5">compresses</text>
-<path d="M184 218H686" stroke="#64748b" stroke-width="2" marker-end="url(#ad)"/>
-<path d="M686 284H184" stroke="#2b8a87" stroke-width="2.5" marker-end="url(#at)"/>
-<rect x="213" y="188" width="440" height="30" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
-<text x="433" y="208" class="c m" font-size="14">GET /orders · <tspan class="b te">Accept-Encoding: gzip, br, zstd</tspan></text>
-<rect x="263" y="254" width="340" height="30" rx="6" fill="#eaf6f5" stroke="#2b8a87" stroke-opacity=".5"/>
-<text x="433" y="274" class="c m" font-size="14">200 OK · <tspan class="b te">Content-Encoding: br</tspan></text>
-<g class="c g" font-size="12.5"><text x="433" y="238">1️⃣ client lists what it can decode</text><text x="433" y="304">2️⃣ server picks one and compresses eligible bodies</text></g>
-<path d="M50 330H770" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 6"/>
-<text x="60" y="364" class="b dk" font-size="14">📏 Bytes on the wire</text>
-<text x="150" y="394" class="e" font-size="13">original JSON</text><rect x="160" y="380" width="220" height="20" rx="4" fill="#cbd5e1"/>
-<text x="150" y="424" class="e te b" font-size="13">compressed</text><rect x="160" y="410" width="55" height="20" rx="4" fill="#2b8a87"/>
-<text x="60" y="458" class="g" font-size="12.5">far fewer bytes for text / JSON (illustrative)</text>
-<path d="M410 346V470" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
-<text x="430" y="364" class="b dk" font-size="14">⬆️ Requests can be compressed too</text>
-<text x="430" y="392" font-size="14">Upload large <tspan class="b">JSON / NDJSON / CSV</tspan> with</text>
-<text x="430" y="416" font-size="14"><tspan class="m te b">Content-Encoding: gzip</tspan></text>
-<text x="430" y="444" font-size="14">⚠️ only if the server supports it</text>
-
-<!-- ========== SHOULD I COMPRESS? ========== -->
-<rect x="810" y="140" width="760" height="360" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="126" width="260" height="30" rx="6" fill="#2f855a"/><text x="955" y="147" class="c w">🧭 SHOULD I COMPRESS?</text>
-<g fill="#f8fafc" stroke="#94a3b8" stroke-opacity=".7" stroke-width="1.5"><rect x="830" y="172" width="320" height="36" rx="10"/><rect x="830" y="238" width="320" height="36" rx="10"/><rect x="830" y="304" width="320" height="36" rx="10"/><rect x="830" y="370" width="320" height="36" rx="10"/></g>
-<g class="c b" font-size="14"><text x="990" y="195">Body ≥ ~1 KB?</text><text x="990" y="261">Not already compressed?</text><text x="990" y="327">No secret + attacker input?</text><text x="990" y="393">Client sent Accept-Encoding?</text></g>
-<g stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"><path d="M990 208V234"/><path d="M990 274V300"/><path d="M990 340V366"/><path d="M990 406V436"/></g>
-<g class="b gr" font-size="12"><text x="1000" y="227">yes</text><text x="1000" y="293">yes</text><text x="1000" y="359">yes</text><text x="1000" y="427">yes</text></g>
-<rect x="830" y="440" width="320" height="40" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/>
-<text x="990" y="465" class="c"><tspan class="b gr">✅ Compress</tspan><tspan class="m" font-size="13" dx="12">br / zstd / gzip</tspan></text>
-<g stroke="#c0504d" stroke-width="1.5" stroke-dasharray="5 4" fill="none"><path d="M1150 190H1200M1150 256H1200M1150 322H1200M1150 388H1200M1200 190V388"/></g>
-<path d="M1200 289H1236" stroke="#c0504d" stroke-width="1.5" marker-end="url(#ar)"/>
-<g class="c b rd" font-size="12"><text x="1175" y="184">no</text><text x="1175" y="250">no</text><text x="1175" y="316">no</text><text x="1175" y="382">no</text></g>
-<rect x="1240" y="262" width="310" height="54" rx="8" fill="#fbefee"/>
-<text x="1395" y="284" class="c b rd" font-size="14">❌ Send as-is</text><text x="1395" y="304" class="c b rd" font-size="13">(no Content-Encoding)</text>
-
-<g transform="translate(0,10)">
-<!-- ========== ENCODINGS ========== -->
-<rect x="30" y="520" width="1540" height="290" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="506" width="250" height="30" rx="6" fill="#3b65c4"/><text x="170" y="527" class="c w">🧰 COMMON ENCODINGS</text>
-<g fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"><rect x="50" y="546" width="486" height="244" rx="10"/><rect x="557" y="546" width="486" height="244" rx="10"/><rect x="1064" y="546" width="486" height="244" rx="10"/></g>
-<g class="m b" font-size="20"><text x="70" y="580" class="bl">gzip</text><text x="577" y="580" class="pu">br <tspan font-size="15" class="g">(Brotli)</tspan></text><text x="1084" y="580" class="te">zstd <tspan font-size="15" class="g">(Zstandard)</tspan></text></g>
-<g class="e g" font-size="12.5"><text x="516" y="580">🌍 the safe default</text><text x="1023" y="580">📝 best on text / JSON</text><text x="1530" y="580">⚡ fast both ways</text></g>
-<g font-size="14"><text x="70" y="612">Widely supported across clients, proxies,</text><text x="70" y="634">CDNs and servers; balanced ratio and CPU.</text>
-<text x="577" y="612">Often higher ratio than gzip on text / JSON,</text><text x="577" y="634">but higher quality levels cost more CPU.</text>
-<text x="1084" y="612">Fast compression, very fast decompression;</text><text x="1084" y="634">growing at edge / proxy &amp; service-to-service.</text></g>
-<g class="g" font-size="13.5"><text x="70" y="680">Support</text><text x="70" y="714">Ratio</text><text x="70" y="748">Speed</text><text x="577" y="680">Support</text><text x="577" y="714">Ratio</text><text x="577" y="748">Speed</text><text x="1084" y="680">Support</text><text x="1084" y="714">Ratio</text><text x="1084" y="748">Speed</text></g>
-<g fill="#3b65c4"><rect x="160" y="668" width="300" height="14" rx="7"/><rect x="160" y="702" width="180" height="14" rx="7"/><rect x="160" y="736" width="240" height="14" rx="7"/></g>
-<g fill="#7c5cbf"><rect x="667" y="668" width="240" height="14" rx="7"/><rect x="667" y="702" width="300" height="14" rx="7"/><rect x="667" y="736" width="120" height="14" rx="7"/></g>
-<g fill="#2b8a87"><rect x="1174" y="668" width="180" height="14" rx="7"/><rect x="1174" y="702" width="250" height="14" rx="7"/><rect x="1174" y="736" width="300" height="14" rx="7"/></g>
-<g class="g" font-size="12"><text x="470" y="680">everywhere</text><text x="350" y="714">balanced</text><text x="410" y="748">balanced</text><text x="917" y="680">broad</text><text x="977" y="714">higher</text><text x="797" y="748">slower at high levels</text><text x="1364" y="680">growing</text><text x="1434" y="714">strong</text><text x="1484" y="748">fast</text></g>
-<text x="800" y="782" class="c g" font-size="12.5">qualitative comparison, not a benchmark</text>
+<rect width="1600" height="1180" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#76689a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🗜️ Request / Response <tspan class="c2">Compression</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Negotiated with HTTP headers: the client lists what it can decode, the server picks one and labels the body.</text>
+<!-- ============ HANDSHAKE ============ -->
+<rect x="30" y="140" width="760" height="474" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="740" height="438" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="300" height="30" rx="6" fill="#52708f"/><text x="200" y="147" class="c w">🤝 HEADER HANDSHAKE</text>
+<rect x="60" y="172" width="150" height="40" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="135" y="197" class="c b dk">💻 client</text>
+<use href="#srv" x="710" y="192" color="#76689a"/><text x="676" y="197" class="e b dk">🖥️ server</text>
+<path d="M135 214V436M710 220V436" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4" stroke-opacity=".5"/>
+<line x1="137" y1="257" x2="236" y2="257" stroke="#52708f" stroke-width="1.4" marker-end="url(#a-c1)" stroke-opacity=".65"/>
+<line x1="582" y1="257" x2="706" y2="257" stroke="#52708f" stroke-width="1.4" marker-end="url(#a-c1)" stroke-opacity=".65"/>
+<rect x="240" y="232" width="340" height="50" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="254" y="252" class="b dk z1">1. 📨 GET /orders</text><text x="254" y="271" class="m c1 b z3">Accept-Encoding: gzip, br, zstd</text>
+<rect x="390" y="296" width="300" height="50" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="404" y="316" class="b c2 z1">2. 🗜️ server picks br</text><text x="404" y="335" class="g z3">compresses 120 KB → 16 KB</text>
+<line x1="692" y1="321" x2="708" y2="321" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<line x1="708" y1="394" x2="584" y2="394" stroke="#4f8a62" stroke-width="1.4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<line x1="238" y1="394" x2="139" y2="394" stroke="#4f8a62" stroke-width="1.4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<rect x="240" y="360" width="340" height="68" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="254" y="380" class="b dk z1">3. ✅ 200 OK</text><text x="254" y="399" class="m gr b z3">Content-Encoding: br</text><text x="254" y="417" class="m dk z3">Vary: Accept-Encoding</text>
+<rect x="50" y="442" width="270" height="34" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="185" y="464" class="c b z1" fill="#2f6b47" style="fill:#2f6b47">4. 📦 decodes → 120 KB JSON</text>
+<text x="350" y="464" class="c2 b z3">🗂️ Vary → caches keep one copy per encoding</text>
+<text x="50" y="510" class="b dk z1">📏 bytes on the wire · 120 KB JSON response (illustrative)</text>
+<text x="50" y="536" class="dk z3">identity</text><rect x="150" y="525" width="480" height="14" rx="3" fill="#64748b" fill-opacity=".55"/><text x="640" y="536" class="dk b z3">120 KB</text>
+<text x="50" y="560" class="c2 b z3">br</text><rect x="150" y="549" width="64" height="14" rx="3" fill="#76689a" fill-opacity=".55"/><text x="224" y="560" class="c2 b z3">16 KB · 7.5× smaller</text>
+<text x="410" y="592" class="c c2 z3">⬆️ uploads too: client sends Content-Encoding: gzip on big JSON / NDJSON / CSV</text>
+<!-- ============ ENCODINGS ============ -->
+<rect x="810" y="140" width="760" height="474" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="166" width="740" height="438" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="126" width="300" height="30" rx="6" fill="#5b8a7a"/><text x="980" y="147" class="c w">⚖️ GZIP vs BR vs ZSTD</text>
+<text x="1550" y="180" class="e g z3">relative, illustrative · longer bar = better</text>
+<g class="c b dk z3"><text x="1060" y="206">compression ratio</text><text x="1250" y="206">compress speed</text><text x="1440" y="206">decompress speed</text></g>
+<g class="b z2"><text x="830" y="240" class="c4">🌍 gzip</text><text x="830" y="310" class="c2">📝 br</text><text x="830" y="380" class="c3">⚡ zstd</text></g>
+<g class="z3 g"><text x="830" y="258">deflate, 1992</text><text x="830" y="328">Brotli, Google</text><text x="830" y="398">Zstandard, Meta</text></g>
+<g fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5"><rect x="980" y="228" width="160" height="16" rx="3"/><rect x="1170" y="228" width="160" height="16" rx="3"/><rect x="1360" y="228" width="160" height="16" rx="3"/><rect x="980" y="298" width="160" height="16" rx="3"/><rect x="1170" y="298" width="160" height="16" rx="3"/><rect x="1360" y="298" width="160" height="16" rx="3"/><rect x="980" y="368" width="160" height="16" rx="3"/><rect x="1170" y="368" width="160" height="16" rx="3"/><rect x="1360" y="368" width="160" height="16" rx="3"/></g>
+<g fill="#a0804e" fill-opacity=".55"><rect x="980" y="228" width="96" height="16" rx="3"/><rect x="1170" y="228" width="96" height="16" rx="3"/><rect x="1360" y="228" width="88" height="16" rx="3"/></g>
+<g fill="#76689a" fill-opacity=".55"><rect x="980" y="298" width="150" height="16" rx="3"/><rect x="1170" y="298" width="40" height="16" rx="3"/><rect x="1360" y="298" width="104" height="16" rx="3"/></g>
+<g fill="#5b8a7a" fill-opacity=".55"><rect x="980" y="368" width="136" height="16" rx="3"/><rect x="1170" y="368" width="150" height="16" rx="3"/><rect x="1360" y="368" width="160" height="16" rx="3"/></g>
+<g class="z3"><text x="980" y="262" class="g">balanced</text><text x="1170" y="262" class="g">moderate</text><text x="1360" y="262" class="g">moderate</text>
+<text x="980" y="332" class="c2 b">best on text, high q</text><text x="1170" y="332" class="rd b">🐢 slow at q 11</text><text x="1360" y="332" class="g">fast</text>
+<text x="980" y="402" class="c3 b">strong</text><text x="1170" y="402" class="c3 b">very fast</text><text x="1360" y="402" class="c3 b">fastest</text></g>
+<text x="830" y="456" class="b dk z1">🧭 where each one is supported</text>
+<g class="c b dk z3"><text x="1030" y="480">🌐 browsers</text><text x="1180" y="480">📡 CDNs / proxies</text><text x="1330" y="480">🖥️ svc ↔ svc</text></g>
+<g class="b z3"><text x="830" y="504" class="c4">gzip</text><text x="830" y="524" class="c2">br</text><text x="830" y="544" class="c3">zstd</text></g>
+<g class="c z2"><text x="1030" y="504" class="gr">●</text><text x="1180" y="504" class="gr">●</text><text x="1330" y="504" class="gr">●</text>
+<text x="1030" y="524" class="gr">●</text><text x="1180" y="524" class="gr">●</text><text x="1330" y="524" class="c4">◐</text>
+<text x="1030" y="544" class="c4">◐</text><text x="1180" y="544" class="c4">◐</text><text x="1330" y="544" class="gr">●</text></g>
+<g class="z3 b"><text x="1430" y="504" class="gr">● everywhere</text><text x="1430" y="524" class="c4">◐ growing</text></g>
+<text x="1190" y="592" class="c c1 b z3">gzip = safe default · br for static text at the edge · zstd for fast internal traffic</text>
+<!-- ============ DECISION FLOW ============ -->
+<rect x="30" y="660" width="760" height="480" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="686" width="740" height="444" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="646" width="300" height="30" rx="6" fill="#a0804e"/><text x="200" y="667" class="c w">🧭 SHOULD I COMPRESS?</text>
+<g fill="#fff" stroke="#475569" stroke-width="1.3" stroke-opacity=".5">
+<path d="M220 696L390 732L220 768L50 732Z"/><path d="M220 790L390 826L220 862L50 826Z"/><path d="M220 884L390 920L220 956L50 920Z"/><path d="M220 978L390 1014L220 1050L50 1014Z"/>
 </g>
-
-<g transform="translate(0,-10)">
-<!-- ========== TRADE-OFFS ========== -->
-<rect x="30" y="860" width="1540" height="300" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="846" width="290" height="30" rx="6" fill="#b8741f"/><text x="190" y="867" class="c w">⚖️ PRACTICAL TRADE-OFFS</text>
-<g fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"><rect x="50" y="886" width="486" height="254" rx="10"/><rect x="557" y="886" width="486" height="254" rx="10"/><rect x="1064" y="886" width="486" height="254" rx="10"/></g>
-<g class="b or"><text x="70" y="914">🤏 Skip tiny payloads</text><text x="577" y="914">🖼️ Skip already-compressed data</text><text x="1084" y="914">🔥 Watch CPU &amp; security</text></g>
-<text x="70" y="940" font-size="14">Below <tspan class="b">~1 KB</tspan>, overhead can exceed savings</text><text x="70" y="962" font-size="14">or even bloat the size.</text>
-<path d="M80 1040H510" stroke="#64748b" stroke-width="1.5"/>
-<rect x="80" y="990" width="110" height="50" fill="#fbefee" stroke="#c0504d" stroke-opacity=".5"/><rect x="190" y="990" width="320" height="50" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5"/>
-<g class="c b" font-size="13"><text x="135" y="1012" class="rd">❌ skip</text><text x="350" y="1012" class="gr">✅ compress</text></g>
-<g class="c" font-size="12"><text x="135" y="1030" class="rd">overhead ≥ savings</text><text x="350" y="1030" class="gr">savings grow with size</text></g>
-<g class="c g" font-size="12"><text x="80" y="1058">0</text><text x="190" y="1058">~1 KB</text><text x="500" y="1058">payload size →</text></g>
-<text x="70" y="1096" class="g" font-size="13">Many servers / CDNs use a minimum-size</text><text x="70" y="1116" class="g" font-size="13">threshold for exactly this reason.</text>
-<text x="577" y="940" font-size="14">Re-compressing gains ~nothing and burns CPU:</text>
-<g fill="#fdf4e8"><rect x="577" y="958" width="90" height="30" rx="15"/><rect x="675" y="958" width="90" height="30" rx="15"/><rect x="773" y="958" width="96" height="30" rx="15"/><rect x="577" y="998" width="90" height="30" rx="15"/><rect x="675" y="998" width="100" height="30" rx="15"/><rect x="577" y="1038" width="90" height="30" rx="15"/><rect x="675" y="1038" width="96" height="30" rx="15"/><rect x="577" y="1078" width="190" height="30" rx="15"/></g>
-<g class="c b or" font-size="13"><text x="622" y="978">🖼️ JPEG</text><text x="720" y="978">🖼️ PNG</text><text x="821" y="978">🖼️ WebP</text><text x="622" y="1018">🎬 MP4</text><text x="725" y="1018">🎬 WebM</text><text x="622" y="1058">🗂️ ZIP</text><text x="723" y="1058">🗂️ GZIP</text><text x="672" y="1098">🔐 encrypted blobs</text></g>
-<text x="890" y="1060" class="c g" font-size="12.5">already</text><text x="890" y="1078" class="c g" font-size="12.5">compact</text>
-<text x="1084" y="940" font-size="14">High levels on dynamic traffic can saturate CPU.</text>
-<g class="g" font-size="12.5"><text x="1084" y="972">low level</text><text x="1084" y="996">mid level</text><text x="1084" y="1020">max level</text></g>
-<rect x="1164" y="961" width="80" height="14" rx="4" fill="#2f855a"/><rect x="1164" y="985" width="160" height="14" rx="4" fill="#b8741f"/><rect x="1164" y="1009" width="340" height="14" rx="4" fill="#c0504d"/>
-<text x="1530" y="972" class="e g" font-size="12">CPU (illustrative)</text>
-<rect x="1084" y="1040" width="446" height="88" rx="8" fill="#fbefee" stroke="#c0504d" stroke-opacity=".5"/>
-<text x="1307" y="1064" class="c b rd" font-size="14">🔓 CRIME / BREACH side channels</text>
-<text x="1307" y="1088" class="c" font-size="13">Don't compress secrets mixed with</text>
-<text x="1307" y="1108" class="c" font-size="13">attacker-controlled input on TLS responses</text>
-</g>
-
-<text x="800" y="1200" class="c dk" font-size="18" font-weight="600">“Negotiate with Accept-Encoding, compress big text bodies, skip tiny or already-compressed ones.”</text>
+<g class="c b dk z2"><text x="220" y="737">📏 body ≥ ~1 KB?</text><text x="220" y="831">🖼️ not already compressed?</text><text x="220" y="925">🔑 no secret + attacker input?</text><text x="220" y="1019">💻 client sent Accept-Encoding?</text></g>
+<g stroke="#4f8a62" stroke-width="1.4" marker-end="url(#a-gr)" stroke-opacity=".65"><line x1="220" y1="770" x2="220" y2="786"/><line x1="220" y1="864" x2="220" y2="880"/><line x1="220" y1="958" x2="220" y2="974"/><line x1="220" y1="1052" x2="220" y2="1068"/></g>
+<g class="gr b z3"><text x="230" y="783">yes</text><text x="230" y="877">yes</text><text x="230" y="971">yes</text><text x="230" y="1065">yes</text></g>
+<g stroke="#b65a5a" stroke-width="1.4" marker-end="url(#a-rd)" stroke-opacity=".65"><line x1="392" y1="732" x2="426" y2="732"/><line x1="392" y1="826" x2="426" y2="826"/><line x1="392" y1="920" x2="426" y2="920"/><line x1="392" y1="1014" x2="426" y2="1014"/></g>
+<g class="c rd b z3"><text x="409" y="724">no</text><text x="409" y="818">no</text><text x="409" y="912">no</text><text x="409" y="1006">no</text></g>
+<g fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"><rect x="430" y="706" width="340" height="52" rx="8"/><rect x="430" y="800" width="340" height="52" rx="8"/><rect x="430" y="894" width="340" height="52" rx="8"/><rect x="430" y="988" width="340" height="52" rx="8"/></g>
+<g class="z3"><text x="444" y="727" class="rd b">❌ send as-is · it can grow</text><text x="444" y="746" class="m dk">{"ok":true} 12 B → ~32 B gzipped</text>
+<text x="444" y="821" class="rd b">❌ skip · ~0% saved, CPU burnt</text><text x="444" y="840" class="m dk">JPEG · PNG · WebP · MP4 · ZIP · 🔒</text>
+<text x="444" y="915" class="rd b">❌ don't compress this response</text><text x="444" y="934" class="dk">⚠️ BREACH / CRIME leak (see →)</text>
+<text x="444" y="1009" class="rd b">❌ send identity</text><text x="444" y="1028" class="dk">no Content-Encoding header</text></g>
+<rect x="50" y="1072" width="340" height="48" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="220" y="1092" class="c b z2" fill="#2f6b47" style="fill:#2f6b47">✅ compress the body</text><text x="220" y="1110" class="c z3" fill="#2f6b47" style="fill:#2f6b47">JSON · HTML · CSS · JS · CSV · NDJSON</text>
+<text x="430" y="1092" class="g z3">text has repeats → back-refs</text><text x="430" y="1110" class="m g z3">"status":"paid" ×1000</text>
+<!-- ============ CPU + SECURITY ============ -->
+<rect x="810" y="660" width="760" height="480" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="686" width="740" height="444" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="646" width="300" height="30" rx="6" fill="#a06a7c"/><text x="980" y="667" class="c w">🔥 CPU COST &amp; SECURITY</text>
+<text x="830" y="700" class="b dk z2">📈 compression level vs payoff (illustrative)</text>
+<rect x="880" y="714" width="90" height="186" fill="#76689a" fill-opacity=".1"/>
+<path d="M840 712V900H1170" fill="none" stroke="#475569" stroke-width="1.4" marker-end="url(#a-g)" stroke-opacity=".65"/>
+<path d="M842 840C890 770 950 745 1166 732" fill="none" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<path d="M842 896C970 892 1070 870 1166 722" fill="none" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="z3 b"><text x="1000" y="770" class="gr">✅ size saved</text><text x="1050" y="886" class="rd">🔥 CPU / request</text><text x="925" y="920" class="c c2">🎯 sweet spot</text><text x="1170" y="920" class="e g">level 1 → max</text></g>
+<g class="z3"><text x="1200" y="728" class="c2 b">⚡ dynamic API</text><text x="1200" y="746" class="g">gzip 4–6 · br 4–5 · zstd 3</text>
+<text x="1200" y="780" class="c2 b">📦 static assets</text><text x="1200" y="798" class="g">pre-compress at build:</text><text x="1200" y="816" class="g">br 11, served many times</text>
+<text x="1200" y="850" class="rd b">💥 max level on hot paths</text><text x="1200" y="868" class="rd">→ CPU saturation</text></g>
+<text x="830" y="960" class="b rd z2">⚠️ BREACH / CRIME · length side-channel</text>
+<rect x="830" y="976" width="230" height="46" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="844" y="995" class="b rd z3">🔑 secret in body</text><text x="844" y="1013" class="m dk z3">csrf=a8f3…</text>
+<rect x="830" y="1032" width="230" height="46" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="844" y="1051" class="b c4 z3">😈 attacker input</text><text x="844" y="1069" class="m dk z3">?q=csrf=a8f3</text>
+<path d="M1062 999H1084V1018H1106M1062 1055H1084V1036H1106" fill="none" stroke="#64748b" stroke-width="1.4" marker-end="url(#a-dk)" stroke-opacity=".65"/>
+<rect x="1110" y="996" width="200" height="62" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="1210" y="1022" class="c b dk z3">🗜️ compressed in</text><text x="1210" y="1040" class="c b dk z3">one TLS response</text>
+<line x1="1312" y1="1027" x2="1346" y2="1027" stroke="#b65a5a" stroke-width="1.4" marker-end="url(#a-rd)" stroke-opacity=".65"/>
+<rect x="1350" y="996" width="200" height="62" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="1450" y="1022" class="c b z3" fill="#b65a5a" style="fill:#b65a5a">📏 match → shorter</text><text x="1450" y="1040" class="c b z3" fill="#b65a5a" style="fill:#b65a5a">💥 secret guessed</text>
+<text x="1190" y="1111" class="c gr b z3">🛡️ don't compress responses that mix secrets with attacker-controlled input</text>
 </svg>

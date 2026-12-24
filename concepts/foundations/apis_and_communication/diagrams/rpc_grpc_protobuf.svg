@@ -1,167 +1,158 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1136" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.te{fill:#2b8a87}.pk{fill:#c2508a}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}.sans{font-family:Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:400}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1305" width="1600" height="1305" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.z1{font-size:12.5px}.z2{font-size:13px}.z3{font-size:12px}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#64748b;marker-end:url(#a-g)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.sl1{stroke:#64748b;marker-end:url(#a-sl)}.s1{fill:#5b8a7a}.s11{stroke:#5b8a7a;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#76689a}.s31{stroke:#76689a;marker-end:url(#a-s3)}.s4{fill:#a0804e}.s41{stroke:#a0804e;marker-end:url(#a-s4)}.s5{fill:#a06a7c}.s51{stroke:#a06a7c;marker-end:url(#a-s5)}.s6{fill:#52708f}.s61{stroke:#52708f;marker-end:url(#a-s6)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b8a87"/></marker>
-<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2508a"/></marker>
-<marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
 </defs>
-<rect width="1600" height="1136" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#2b8a87"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">RPC · gRPC · Protocol Buffers</text>
-<text x="30" y="94" class="g" font-size="15.5">Model the network call as a function call (actions, not resource nouns) with explicit, schema-first input/output contracts over HTTP/2.</text>
-
-<!-- ========== ROW 1 ========== -->
-<!-- RPC model -->
-<rect x="30" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="160" height="30" rx="6" fill="#3b65c4"/><text x="125" y="147" class="c w">RPC MODEL</text>
-<text x="50" y="186">Call a remote method as if it were a <tspan class="b bl">local function</tspan>:</text>
-<rect x="50" y="204" width="460" height="50" rx="10" fill="#eef3fc"/>
-<text x="70" y="235" class="m b bl" font-size="14">user = userService.getUser(42)</text>
-<rect x="50" y="274" width="220" height="126" rx="10" fill="#f1f5f9" stroke="#475569" stroke-opacity=".25"/>
-<text x="66" y="300" class="b dk">REST</text>
-<text x="66" y="326" class="m" font-size="13.5">GET /users/42</text>
-<text x="66" y="352" class="g" font-size="13.5">nouns + HTTP verbs</text>
-<text x="66" y="374" class="g" font-size="13.5">resource-oriented</text>
-<text x="280" y="342" class="c b g" font-size="13">vs</text>
-<rect x="290" y="274" width="220" height="126" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".4"/>
-<text x="306" y="300" class="b bl">RPC</text>
-<text x="306" y="326" class="m" font-size="13.5">GetUser({id: 42})</text>
-<text x="306" y="352" class="g" font-size="13.5">actions / operations</text>
-<text x="306" y="374" class="g" font-size="13.5">contract-oriented</text>
-<text x="280" y="450" class="c g" font-size="14">Looks local, runs remote — explicit input/output contracts</text>
-
-<!-- .proto contract -->
-<rect x="550" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="565" y="126" width="200" height="30" rx="6" fill="#2b8a87"/><text x="665" y="147" class="c w">.PROTO CONTRACT</text>
-<text x="570" y="186">Schema-first <tspan class="b te">IDL</tspan>: define services and messages once.</text>
-<rect x="570" y="204" width="460" height="200" rx="10" fill="#eaf6f5"/>
-<rect x="576" y="353" width="448" height="21" rx="4" fill="#e3f2e8"/>
-<text x="584" y="228" class="m" font-size="14">syntax = "proto3";</text>
-<text x="584" y="248" class="m" font-size="14"><tspan class="b te">service</tspan> UserService {</text>
-<text x="584" y="268" class="m" font-size="14">  rpc GetUser (GetUserRequest) returns (User);</text>
-<text x="584" y="288" class="m" font-size="14">}</text>
-<text x="584" y="308" class="m" font-size="14"><tspan class="b te">message</tspan> User {</text>
-<text x="584" y="328" class="m" font-size="14">  int64  id    = <tspan class="b te">1</tspan>;</text>
-<text x="584" y="348" class="m" font-size="14">  string name  = <tspan class="b te">2</tspan>;</text>
-<text x="584" y="368" class="m" font-size="14">  string email = <tspan class="b gr">3</tspan>;  <tspan class="gr">// added later</tspan></text>
-<text x="584" y="388" class="m" font-size="14">}</text>
-<text x="800" y="450" class="c g" font-size="14">Field numbers go on the wire — not field names</text>
-
-<!-- Codegen -->
-<rect x="1070" y="140" width="500" height="340" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1085" y="126" width="200" height="30" rx="6" fill="#7c5cbf"/><text x="1185" y="147" class="c w">CODEGEN → STUBS</text>
-<text x="1090" y="186"><tspan class="b pu">protoc</tspan> compiles .proto into typed client/server stubs.</text>
-<rect x="1090" y="228" width="88" height="48" rx="8" fill="#eaf6f5" stroke="#2b8a87" stroke-opacity=".4"/><text x="1134" y="257" class="c m b te" font-size="14">.proto</text>
-<path d="M1180 252H1214" stroke="#2b8a87" stroke-width="2" marker-end="url(#at)"/>
-<rect x="1218" y="228" width="92" height="48" rx="8" fill="#475569"/><text x="1264" y="257" class="c b" fill="#fff">protoc</text>
-<path d="M1310 252H1340" fill="none" stroke="#7c5cbf" stroke-width="1.8"/>
-<path d="M1340 252V226H1374" fill="none" stroke="#7c5cbf" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#au)"/>
-<path d="M1340 252V278H1374" fill="none" stroke="#7c5cbf" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#au)"/>
-<rect x="1380" y="204" width="170" height="44" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".4"/>
-<text x="1465" y="223" class="c b pu" font-size="14">Client stub</text><text x="1465" y="240" class="c g" font-size="12">Go · Java · TS · Swift</text>
-<rect x="1380" y="256" width="170" height="44" rx="8" fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".4"/>
-<text x="1465" y="275" class="c b pu" font-size="14">Server stub</text><text x="1465" y="292" class="c g" font-size="12">Python · C++ · Kotlin</text>
-<rect x="1090" y="318" width="460" height="40" rx="8" fill="#f1f5f9"/>
-<text x="1104" y="343" class="m" font-size="13.5">user = stub.GetUser(GetUserRequest(id=42))</text>
-<rect x="1090" y="366" width="460" height="40" rx="8" fill="#f1f5f9"/>
-<text x="1104" y="391" class="m" font-size="13.5">def GetUser(self, req, ctx): return User(…)</text>
-<text x="1320" y="450" class="c g" font-size="14">Strongly typed across languages; drift caught at compile time</text>
-
-<g transform="translate(0,-20)">
-<!-- ========== ROW 2 ========== -->
-<!-- HTTP/2 transport -->
-<rect x="30" y="530" width="760" height="360" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="516" width="230" height="30" rx="6" fill="#2b8a87"/><text x="160" y="537" class="c w">HTTP/2 TRANSPORT</text>
-<rect x="50" y="562" width="210" height="32" rx="16" fill="#eaf6f5"/><text x="155" y="583" class="c b te" font-size="14">Multiplexed streams</text>
-<rect x="270" y="562" width="240" height="32" rx="16" fill="#eaf6f5"/><text x="390" y="583" class="c b te" font-size="14">HPACK header compression</text>
-<rect x="520" y="562" width="250" height="32" rx="16" fill="#eaf6f5"/><text x="645" y="583" class="c b te" font-size="14">Deadlines &amp; cancellation</text>
-<rect x="50" y="606" width="720" height="264" rx="10" fill="#f7fbfb" stroke="#2b8a87" stroke-opacity=".35" stroke-dasharray="6 4"/>
-<text x="66" y="632" class="b g" font-size="13.5">One TCP connection · four call types</text>
-<text x="360" y="632" class="c b g" font-size="13">client → server</text>
-<text x="635" y="632" class="c b g" font-size="13">server → client</text>
-<line x1="500" y1="642" x2="500" y2="858" stroke="#e2e8f0"/>
-
-<text x="66" y="673" class="b dk">Unary</text><text x="66" y="691" class="g" font-size="12.5">1 request → 1 response</text>
-<line x1="240" y1="672" x2="480" y2="672" stroke="#2b8a87" stroke-width="2" marker-end="url(#at)"/>
-<line x1="750" y1="672" x2="520" y2="672" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
-
-<text x="66" y="723" class="b dk">Server streaming</text><text x="66" y="741" class="g" font-size="12.5">live feeds, large results</text>
-<line x1="240" y1="722" x2="480" y2="722" stroke="#2b8a87" stroke-width="2" marker-end="url(#at)"/>
-<line x1="750" y1="722" x2="690" y2="722" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
-<line x1="662" y1="722" x2="602" y2="722" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
-<line x1="574" y1="722" x2="520" y2="722" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
-
-<text x="66" y="773" class="b dk">Client streaming</text><text x="66" y="791" class="g" font-size="12.5">uploads, telemetry</text>
-<line x1="240" y1="772" x2="302" y2="772" stroke="#2b8a87" stroke-width="2" marker-end="url(#at)"/>
-<line x1="330" y1="772" x2="392" y2="772" stroke="#2b8a87" stroke-width="2" marker-end="url(#at)"/>
-<line x1="420" y1="772" x2="480" y2="772" stroke="#2b8a87" stroke-width="2" marker-end="url(#at)"/>
-<line x1="750" y1="772" x2="520" y2="772" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
-
-<text x="66" y="823" class="b dk">Bidirectional</text><text x="66" y="841" class="g" font-size="12.5">chat, real-time sync</text>
-<line x1="240" y1="822" x2="302" y2="822" stroke="#2b8a87" stroke-width="2" marker-end="url(#at)"/>
-<line x1="330" y1="822" x2="392" y2="822" stroke="#2b8a87" stroke-width="2" marker-end="url(#at)"/>
-<line x1="420" y1="822" x2="480" y2="822" stroke="#2b8a87" stroke-width="2" marker-end="url(#at)"/>
-<line x1="750" y1="822" x2="690" y2="822" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
-<line x1="662" y1="822" x2="602" y2="822" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
-<line x1="574" y1="822" x2="520" y2="822" stroke="#94a3b8" stroke-width="2" marker-end="url(#ag)"/>
-
-<!-- Binary wire format -->
-<rect x="810" y="530" width="760" height="360" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="516" width="250" height="30" rx="6" fill="#b8741f"/><text x="950" y="537" class="c w">BINARY WIRE FORMAT</text>
-<text x="830" y="578">Same message — <tspan class="m" font-size="14">User { id: 42, name: "Ada" }</tspan></text>
-<text x="830" y="623" class="b dk">JSON</text>
-<rect x="915" y="604" width="484" height="28" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
-<text x="1157" y="623" class="c m" font-size="14">{"id":42,"name":"Ada"}</text>
-<text x="1410" y="623" class="b dk">22 bytes</text>
-<text x="830" y="669" class="b dk">Protobuf</text>
-<rect x="915" y="650" width="154" height="28" rx="4" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".45"/>
-<text x="992" y="669" class="c m b or" font-size="12">08 2A 12 03 41 64 61</text>
-<text x="1082" y="669" class="b or">7 bytes · ~3× smaller</text>
-<text x="830" y="712" class="g" font-size="13.5">How the 7 bytes decode:</text>
-<g class="m b" font-size="13">
-<rect x="830" y="722" width="40" height="28" rx="5" fill="#eaf6f5"/><text x="850" y="741" class="c">08</text>
-<rect x="876" y="722" width="40" height="28" rx="5" fill="#eaf6f5"/><text x="896" y="741" class="c">2A</text>
-<rect x="922" y="722" width="40" height="28" rx="5" fill="#f4f0fb"/><text x="942" y="741" class="c">12</text>
-<rect x="968" y="722" width="40" height="28" rx="5" fill="#f4f0fb"/><text x="988" y="741" class="c">03</text>
-<rect x="1014" y="722" width="40" height="28" rx="5" fill="#f4f0fb"/><text x="1034" y="741" class="c">41</text>
-<rect x="1060" y="722" width="40" height="28" rx="5" fill="#f4f0fb"/><text x="1080" y="741" class="c">64</text>
-<rect x="1106" y="722" width="40" height="28" rx="5" fill="#f4f0fb"/><text x="1126" y="741" class="c">61</text>
+<rect width="1600" height="1305" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#5b8a7a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">⚡ <tspan class="c3">RPC</tspan>, gRPC &amp; Protocol Buffers</text>
+<text x="30" y="94" class="g" font-size="15">A network call as a typed function: gRPC carries it over HTTP/2 streams, Protobuf defines the contract + binary.</text>
+<!-- ============ RPC MODEL ============ -->
+<rect x="30" y="140" width="760" height="330" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="330" height="30" rx="6" fill="#5b8a7a"/><text x="215" y="147" class="c w">📞 RPC: CALL IT LIKE A FUNCTION</text>
+<g transform="translate(50,174)">
+<g class="c z3" stroke-width="1.3" stroke-opacity=".5">
+<rect width="128" height="48" rx="7" fill="#f1f5f9" stroke="#475569" stroke-opacity=".5"/><text x="64" y="20" class="b dk">💻 app code</text><text x="64" y="38" class="m g">GetUser(42)</text>
+<rect x="148" width="128" height="48" rx="7" fill="#eef5f2" stroke="#5b8a7a" stroke-opacity=".5"/><text x="212" y="20" class="b c3">🧩 client stub</text><text x="212" y="38" class="g">encode request</text>
+<rect x="296" width="128" height="48" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-opacity=".5"/><text x="360" y="20" class="b dk">📡 HTTP/2</text><text x="360" y="38" class="g">binary frames</text>
+<rect x="444" width="128" height="48" rx="7" fill="#eef5f2" stroke="#5b8a7a" stroke-opacity=".5"/><text x="508" y="20" class="b c3">🧩 server stub</text><text x="508" y="38" class="g">decode request</text>
+<rect x="592" width="128" height="48" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".5"/><text x="656" y="20" class="b gr">⚙️ handler</text><text x="656" y="38" class="m g">GetUser() impl</text>
 </g>
-<path d="M832 756 v6 h82 v-6" fill="none" stroke="#2b8a87"/><text x="873" y="778" class="c b te" font-size="13">id = 42</text>
-<path d="M924 756 v6 h220 v-6" fill="none" stroke="#7c5cbf"/><text x="1034" y="778" class="c b pu" font-size="13">name = "Ada" (len 3)</text>
-<text x="1180" y="734" font-size="13.5"><tspan class="m b">08</tspan> = tag: field 1, varint</text>
-<text x="1180" y="754" font-size="13.5"><tspan class="m b">12</tspan> = tag: field 2, length-delimited</text>
-<text x="1180" y="774" class="g" font-size="13.5">numbers, not names → compact &amp; fast</text>
-<rect x="830" y="792" width="720" height="82" rx="10" fill="#eef7f1"/>
-<text x="846" y="815" class="b gr">Schema evolution</text>
-<text x="846" y="839" font-size="14"><tspan class="b gr">✓</tspan> Add optional fields with <tspan class="b">new numbers</tspan> → old readers skip unknown tags</text>
-<text x="846" y="861" font-size="14"><tspan class="b rd">✗</tspan> Never reuse or change an existing field number or type</text>
-
+<path d="M130 24H146" class="A c31"/><path d="M278 24H294" class="A c31"/><path d="M426 24H442" class="A c31"/><path d="M574 24H590" class="A c31"/>
+<path d="M656 50V66H64V52" class="A g1"/>
+<text x="360" y="88" class="c g z3">↩️ User{id, name} comes back as a normal return value · failures as status codes</text>
+<g class="b z2"><text y="124" class="c1">🌐 REST · nouns + HTTP verbs</text><text x="380" y="124" class="c3">📞 RPC · actions, typed in / out</text></g>
+<g fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"><rect y="136" width="320" height="28" rx="5"/><rect y="170" width="320" height="28" rx="5"/><rect y="204" width="320" height="28" rx="5"/></g>
+<g fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"><rect x="380" y="136" width="340" height="28" rx="5"/><rect x="380" y="170" width="340" height="28" rx="5"/><rect x="380" y="204" width="340" height="28" rx="5"/></g>
+<g class="m z3"><text x="12" y="155" class="c1">GET /users/42</text><text x="12" y="189" class="c1">POST /orders/7/cancel</text><text x="12" y="223" class="c1">GET /users/42/orders</text>
+<text x="392" y="155" class="c3">UserService.GetUser({id: 42})</text><text x="392" y="189" class="c3">OrderService.CancelOrder({id: 7})</text><text x="392" y="223" class="c3">OrderService.ListOrders({user_id: 42})</text></g>
+<path d="M322 150H378" class="A g1"/><path d="M322 184H378" class="A g1"/><path d="M322 218H378" class="A g1"/>
+<text x="360" y="265" class="c c3 b z3">📜 contract = method name + request / response messages, not URL + verb</text>
 </g>
-<!-- ========== ROW 3 ========== -->
-<rect x="30" y="900" width="1540" height="146" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="886" width="170" height="30" rx="6" fill="#475569"/><text x="130" y="907" class="c w">WHEN TO USE</text>
-<text x="50" y="940" class="b gr" font-size="15">✓ Great for</text>
-<text x="50" y="964" font-size="14">• Low-latency internal microservice calls</text>
-<text x="50" y="986" font-size="14">• Streaming: server, client or bidirectional</text>
-<text x="50" y="1008" font-size="14">• Polyglot teams sharing one typed contract</text>
-<text x="50" y="1030" font-size="14">• Mobile / IoT where payload size matters</text>
-<text x="560" y="940" class="b or" font-size="15">⚠ Watch out</text>
-<text x="560" y="964" font-size="14">• Browsers need gRPC-Web + a proxy</text>
-<text x="560" y="986" font-size="14">• Binary payloads aren't human-readable</text>
-<text x="560" y="1008" font-size="14">• No HTTP caching like REST GET</text>
-<text x="560" y="1030" font-size="14">• HTTP/2 needed end-to-end (LBs, proxies)</text>
-<rect x="1070" y="918" width="480" height="114" rx="10" fill="#f1f5f9"/>
-<text x="1086" y="938" class="g" font-size="13">Try it</text>
-<text x="1086" y="960" class="m" font-size="14">$ grpcurl -d '{"id": 42}' \</text>
-<text x="1086" y="980" class="m" font-size="14">    api.example.com:443 \</text>
-<text x="1086" y="1000" class="m" font-size="14">    user.UserService/GetUser</text>
-<text x="1086" y="1022" class="m b gr" font-size="14">{ "id": "42", "name": "Ada" }</text>
-
-<text x="800" y="1096" class="c dk" font-size="18" font-weight="600">“Define the contract once; call remote methods like local ones — fast, typed, streaming.”</text>
+<!-- ============ HTTP/2 ============ -->
+<rect x="810" y="140" width="760" height="330" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="166" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="126" width="290" height="30" rx="6" fill="#52708f"/><text x="975" y="147" class="c w">🌐 gRPC TRANSPORT: HTTP/2</text>
+<g transform="translate(830,166)">
+<text y="10" class="b dk z2">🔀 many streams over one TCP connection</text>
+<text y="46" class="b c4 z3">🐢 HTTP/1.1</text>
+<g class="c z3 b dk">
+<rect x="100" y="28" width="34" height="26" rx="3" fill="#52708f" fill-opacity=".55"/><rect x="138" y="28" width="90" height="26" rx="3" fill="#52708f" fill-opacity=".3"/>
+<rect x="232" y="28" width="34" height="26" rx="3" fill="#a0804e" fill-opacity=".55"/><rect x="270" y="28" width="50" height="26" rx="3" fill="#a0804e" fill-opacity=".3"/>
+<rect x="324" y="28" width="34" height="26" rx="3" fill="#76689a" fill-opacity=".55"/><rect x="362" y="28" width="50" height="26" rx="3" fill="#76689a" fill-opacity=".3"/>
+<text x="117" y="46">A</text><text x="183" y="46">A slow…</text><text x="249" y="46">B</text><text x="295" y="46">B</text><text x="341" y="46">C</text><text x="387" y="46">C</text>
+</g>
+<text x="430" y="40" class="rd b z3">⏳ one at a time:</text><text x="430" y="56" class="rd z3">B waits behind A's slow reply</text>
+<text y="104" class="b c3 z3">⚡ HTTP/2</text>
+<g fill-opacity=".55"><rect x="100" y="86" width="26" height="26" rx="3" fill="#52708f" fill-opacity=".55"/><rect x="130" y="86" width="26" height="26" rx="3" fill="#a0804e" fill-opacity=".55"/><rect x="160" y="86" width="26" height="26" rx="3" fill="#76689a" fill-opacity=".55"/><rect x="190" y="86" width="26" height="26" rx="3" fill="#52708f" fill-opacity=".55"/><rect x="220" y="86" width="26" height="26" rx="3" fill="#76689a" fill-opacity=".55"/><rect x="250" y="86" width="26" height="26" rx="3" fill="#a0804e" fill-opacity=".55"/><rect x="280" y="86" width="26" height="26" rx="3" fill="#52708f" fill-opacity=".55"/><rect x="310" y="86" width="26" height="26" rx="3" fill="#76689a" fill-opacity=".55"/><rect x="340" y="86" width="26" height="26" rx="3" fill="#a0804e" fill-opacity=".55"/><rect x="370" y="86" width="26" height="26" rx="3" fill="#52708f" fill-opacity=".55"/></g>
+<g class="c b z3 dk"><text x="113" y="104">1</text><text x="143" y="104">3</text><text x="173" y="104">5</text><text x="203" y="104">1</text><text x="233" y="104">5</text><text x="263" y="104">3</text><text x="293" y="104">1</text><text x="323" y="104">5</text><text x="353" y="104">3</text><text x="383" y="104">1</text></g>
+<text x="430" y="98" class="gr b z3">✅ streams 1, 3, 5 interleave</text><text x="430" y="114" class="gr z3">no head-of-line wait</text>
+<path d="M100 128H396" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".6" stroke-linecap="round"/><text x="248" y="148" class="c g z3">🔌 one TCP connection, reused for every call</text>
+<text y="180" class="b dk z2">🗜️ HPACK header compression</text>
+<rect y="192" width="250" height="80" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="m z3 dk"><text x="10" y="210">:method: POST</text><text x="10" y="227">:path: /UserService/GetUser</text><text x="10" y="244">content-type: application/grpc</text><text x="10" y="261">authorization: Bearer …</text></g>
+<path d="M252 232H278" class="A c31"/>
+<rect x="280" y="192" width="190" height="80" rx="8" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="z3"><text x="292" y="210" class="b c3">🗂️ dynamic table</text><g class="m dk"><text x="292" y="229">62 → authorization…</text><text x="292" y="246">63 → :path /User…</text><text x="292" y="263">3 → :method POST</text></g></g>
+<path d="M472 232H498" class="A c31"/>
+<rect x="500" y="192" width="220" height="80" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="z3"><text x="512" y="210" class="b gr">📨 next call sends</text><text x="512" y="232" class="m gr b">[3] [62] [63]</text><text x="512" y="252" class="g">a few bytes, not</text><text x="512" y="267" class="g">every header again</text></g>
+</g>
+<!-- ============ CALL PATTERNS ============ -->
+<rect x="30" y="510" width="760" height="330" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="536" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="496" width="270" height="30" rx="6" fill="#76689a"/><text x="185" y="517" class="c w">🔀 FOUR CALL PATTERNS</text>
+<g transform="translate(50,540)">
+<g fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"><rect width="171" height="236" rx="8"/><rect x="183" width="171" height="236" rx="8"/><rect x="366" width="171" height="236" rx="8"/><rect x="549" width="171" height="236" rx="8"/></g>
+<g class="c b c3 z3"><text x="85" y="20">1. 🎯 Unary</text><text x="268" y="20">2. 📡 Server stream</text><text x="451" y="20">3. 📤 Client stream</text><text x="634" y="20">4. 🔁 Bidirectional</text></g>
+<g class="c m g z3"><text x="85" y="38">Get(Req) → Res</text><text x="268" y="38">Watch → stream</text><text x="451" y="38">stream → Upload</text><text x="634" y="38">stream ↔ stream</text></g>
+<g class="g z3"><text x="8" y="60">💻 client</text><text x="191" y="60">💻 client</text><text x="374" y="60">💻 client</text><text x="557" y="60">💻 client</text></g>
+<g class="e g z3"><text x="163" y="60">🖥️ server</text><text x="346" y="60">🖥️ server</text><text x="529" y="60">🖥️ server</text><text x="712" y="60">🖥️ server</text></g>
+<path d="M30 68V198M140 68V198M213 68V198M323 68V198M396 68V198M506 68V198M579 68V198M689 68V198" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<path d="M32 95H136" class="A sl1"/><path d="M215 85H319" class="A sl1"/><path d="M398 85H502" class="A sl1"/><path d="M398 107H502" class="A sl1"/><path d="M398 129H502" class="A sl1"/><path d="M398 151H502" class="A sl1"/><path d="M581 85H685" class="A sl1"/><path d="M581 125H685" class="A sl1"/><path d="M581 165H685" class="A sl1"/>
+<path d="M138 150H34" class="A c31"/><path d="M321 110H217" class="A c31"/><path d="M321 132H217" class="A c31"/><path d="M321 154H217" class="A c31"/><path d="M321 176H217" class="A c31"/><path d="M504 180H400" class="A c31"/><path d="M687 105H583" class="A c31"/><path d="M687 145H583" class="A c31"/><path d="M687 185H583" class="A c31"/>
+<g class="c g z3"><text x="85" y="222">👤 profile lookup</text><text x="268" y="222">📈 price ticker</text><text x="451" y="222">📁 file upload</text><text x="634" y="222">💬 chat · live sync</text></g>
+<path d="M440 252H470" class="A sl1"/><text x="478" y="256" class="g z3">request</text><path d="M560 252H590" class="A c31"/><text x="598" y="256" class="c3 b z3">response</text>
+<text x="360" y="283" class="c c3 b z3">📜 in the .proto: rpc X(stream A) returns (stream B)</text>
+</g>
+<!-- ============ DEADLINES ============ -->
+<rect x="810" y="510" width="760" height="330" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="536" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="496" width="340" height="30" rx="6" fill="#a0804e"/><text x="1000" y="517" class="c w">⏳ DEADLINES &amp; CANCELLATION</text>
+<g transform="translate(830,540)">
+<text y="10" class="b dk z2">⏱️ a 500 ms budget shrinks at every hop</text>
+<g class="c z3" stroke-width="1.3" stroke-opacity=".5">
+<rect y="26" width="130" height="38" rx="6" fill="#f1f5f9" stroke="#475569" stroke-opacity=".5"/><text x="65" y="50" class="b dk">💻 client</text>
+<rect x="190" y="26" width="130" height="38" rx="6" fill="#eef2f7" stroke="#52708f" stroke-opacity=".5"/><text x="255" y="50" class="b c1">🖥️ svc A</text>
+<rect x="380" y="26" width="130" height="38" rx="6" fill="#eef2f7" stroke="#52708f" stroke-opacity=".5"/><text x="445" y="50" class="b c1">🖥️ svc B</text>
+<rect x="570" y="26" width="150" height="38" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".5"/><text x="645" y="50" class="b rd">🐢 svc C · slow DB</text>
+</g>
+<path d="M132 45H188" class="A sl1"/><path d="M322 45H378" class="A sl1"/><path d="M512 45H568" class="A sl1"/>
+<g fill="#e2e8f0"><rect y="74" width="130" height="12" rx="3"/><rect x="190" y="74" width="130" height="12" rx="3"/><rect x="380" y="74" width="130" height="12" rx="3"/><rect x="570" y="74" width="150" height="12" rx="3"/></g>
+<rect y="74" width="130" height="12" rx="3" fill="#4f8a62" fill-opacity=".55"/><rect x="190" y="74" width="104" height="12" rx="3" fill="#4f8a62" fill-opacity=".55"/><rect x="380" y="74" width="65" height="12" rx="3" fill="#a0804e" fill-opacity=".55"/><rect x="570" y="74" width="18" height="12" rx="3" fill="#b65a5a" fill-opacity=".55"/>
+<g class="c m z3"><text x="65" y="104" class="gr">500 ms</text><text x="255" y="104" class="gr">400 left</text><text x="445" y="104" class="c4">250 left</text><text x="645" y="104" class="rd b">60 left → expires</text></g>
+<path d="M640 118H4" class="A rd1" stroke-dasharray="5 3"/>
+<text y="140" class="rd z3">❌ DEADLINE_EXCEEDED to client · 🛑 cancel reaches A, B, C → they stop work</text>
+<text y="174" class="b dk z3">📈 in-flight calls when svc C stalls (illustrative)</text>
+<path d="M0 184V246H340" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/><path d="M380 184V246H720" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<path d="M2 242C100 238 200 214 336 188" fill="none" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".65"/>
+<path d="M382 242L460 214H716" fill="none" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".65"/>
+<g class="z3 b"><text y="264" class="rd">❌ no deadline: threads pile up</text><text x="380" y="264" class="gr">✅ deadline: fail fast, capacity freed</text></g>
+<text x="360" y="293" class="c c1 b z3">⏱️ grpc-timeout header carries the remaining budget to the next hop</text>
+</g>
+<!-- ============ PROTOBUF CODEGEN ============ -->
+<rect x="30" y="880" width="760" height="385" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="906" width="740" height="349" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="866" width="380" height="30" rx="6" fill="#a06a7c"/><text x="240" y="887" class="c w">📜 PROTOBUF: SCHEMA-FIRST CODEGEN</text>
+<g transform="translate(50,910)">
+<text y="10" class="b dk z3">1. 📝 write user.proto</text>
+<rect y="20" width="300" height="216" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="m z3"><text x="12" y="42" class="g">syntax = "proto3";</text><text x="12" y="60" class="dk"><tspan class="c3 b">service</tspan> UserService {</text><text x="12" y="78" class="dk" xml:space="preserve">  rpc GetUser(GetUserReq)</text><text x="12" y="96" class="dk" xml:space="preserve">      returns (User);</text><text x="12" y="114" class="dk">}</text>
+<text x="12" y="132" class="dk"><tspan class="c3 b">message</tspan> User {</text><text x="12" y="150" class="dk" xml:space="preserve">  int64  id    = <tspan class="c4 b">1</tspan>;</text><text x="12" y="168" class="dk" xml:space="preserve">  string name  = <tspan class="c4 b">2</tspan>;</text><text x="12" y="186" class="dk" xml:space="preserve">  string email = <tspan class="c4 b">3</tspan>;</text><text x="12" y="204" class="dk" xml:space="preserve">  repeated string roles = <tspan class="c4 b">4</tspan>;</text><text x="12" y="222" class="dk">}</text></g>
+<text x="150" y="254" class="c c4 b z3">🔢 field numbers go on the wire</text>
+<text x="330" y="10" class="b dk z3">2. compile</text>
+<path d="M302 128H328" class="A g1"/>
+<rect x="330" y="103" width="110" height="50" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="385" y="124" class="c b c4 z3">⚙️ protoc</text><text x="385" y="142" class="c g z3">+ grpc plugin</text>
+<path d="M442 128H460M460 50V206" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".65"/>
+<path d="M460 50H478" class="A c31"/><path d="M460 102H478" class="A c31"/><path d="M460 154H478" class="A c31"/><path d="M460 206H478" class="A c31"/>
+<text x="480" y="10" class="b dk z3">3. 🧩 typed stubs per language</text>
+<g fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"><rect x="480" y="35" width="240" height="30" rx="6"/><rect x="480" y="87" width="240" height="30" rx="6"/><rect x="480" y="139" width="240" height="30" rx="6"/><rect x="480" y="191" width="240" height="30" rx="6"/></g>
+<g class="z3"><text x="490" y="55" class="b c3">🐹 Go <tspan class="m g" font-weight="400">user_grpc.pb.go</tspan></text><text x="490" y="107" class="b c3">☕ Java <tspan class="m g" font-weight="400">UserServiceGrpc.java</tspan></text><text x="490" y="159" class="b c3">🐍 Python <tspan class="m g" font-weight="400">user_pb2_grpc.py</tspan></text><text x="490" y="211" class="b c3">🟦 TS <tspan class="m g" font-weight="400">user_pb.ts</tspan></text></g>
+<text y="284" class="b dk z3">4. 💻 call it like a local function</text>
+<rect y="294" width="720" height="50" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="m z3"><text x="12" y="314" class="dk" xml:space="preserve">resp, err := client.GetUser(ctx, &amp;pb.GetUserReq{Id: 42})   <tspan class="g">// Go</tspan></text>
+<text x="12" y="333" class="dk" xml:space="preserve">client.getUser({ idd: 42 })   <tspan class="rd b">// ❌ typo → compile error, not a runtime 400</tspan></text></g>
+</g>
+<!-- ============ WIRE FORMAT ============ -->
+<rect x="810" y="880" width="760" height="385" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="906" width="740" height="349" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="866" width="400" height="30" rx="6" fill="#52708f"/><text x="1030" y="887" class="c w">📦 WIRE FORMAT &amp; SCHEMA EVOLUTION</text>
+<g transform="translate(830,910)">
+<text y="10" class="b dk z2">✉️ the same message User{id: 150, name: "Ana"} on the wire</text>
+<text y="49" class="b c4 z3">📝 JSON</text>
+<rect x="70" y="30" width="250" height="28" rx="4" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="82" y="49" class="m dk z3">{"id":150,"name":"Ana"}</text>
+<rect x="400" y="37" width="230" height="14" rx="3" fill="#a0804e" fill-opacity=".55"/><text x="640" y="49" class="b c4 z3">23 B</text>
+<text y="91" class="b c3 z3">📦 proto</text>
+<g fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"><rect x="70" y="72" width="36" height="28" rx="4"/><rect x="190" y="72" width="36" height="28" rx="4"/></g>
+<g fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"><rect x="110" y="72" width="36" height="28" rx="4"/><rect x="150" y="72" width="36" height="28" rx="4"/><rect x="270" y="72" width="36" height="28" rx="4"/><rect x="310" y="72" width="36" height="28" rx="4"/><rect x="350" y="72" width="36" height="28" rx="4"/></g>
+<rect x="230" y="72" width="36" height="28" rx="4" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c m b z3"><text x="88" y="91" class="c3">08</text><text x="128" y="91" class="c1">96</text><text x="168" y="91" class="c1">01</text><text x="208" y="91" class="c3">12</text><text x="248" y="91" class="c4">03</text><text x="288" y="91" class="c1">41</text><text x="328" y="91" class="c1">6e</text><text x="368" y="91" class="c1">61</text></g>
+<rect x="400" y="79" width="80" height="14" rx="3" fill="#5b8a7a" fill-opacity=".55"/><text x="490" y="91" class="b c3 z3">8 B · ~3× smaller</text>
+<g class="c z3"><text x="88" y="118" class="c3">tag 1</text><text x="148" y="118" class="c1">id 150</text><text x="208" y="118" class="c3">tag 2</text><text x="248" y="118" class="c4">len 3</text><text x="328" y="118" class="c1">"Ana" UTF-8</text></g>
+<text y="144" class="g z3">🏷️ tag = (field number &lt;&lt; 3) | wire type · names never travel</text>
+<text y="176" class="b dk z2">🔄 schema evolution · field numbers are the contract</text>
+<g class="z3">
+<rect y="188" width="265" height="28" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="10" y="207" class="c2"><tspan class="b">✍️ v2 writer</tspan> · id=1 name=2 <tspan class="b">email=3</tspan></text>
+<rect x="290" y="188" width="110" height="28" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="345" y="207" class="c dk b">📖 v1 reader</text>
+<text x="420" y="207" class="gr">✅ skips tag 3 · <tspan class="b">forward compat</tspan></text>
+<rect y="224" width="265" height="28" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="10" y="243" class="dk"><tspan class="b">✍️ v1 writer</tspan> · id=1 name=2</text>
+<rect x="290" y="224" width="110" height="28" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="345" y="243" class="c c2 b">📖 v2 reader</text>
+<text x="420" y="243" class="gr">✅ email = "" · <tspan class="b">backward compat</tspan></text>
+</g>
+<path d="M267 202H288" class="A g1"/><path d="M402 202H416" class="A g1"/><path d="M267 238H288" class="A g1"/><path d="M402 238H416" class="A g1"/>
+<g fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"><rect y="268" width="230" height="48" rx="7"/><rect x="245" y="268" width="230" height="48" rx="7"/></g>
+<rect x="490" y="268" width="230" height="48" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="z3"><text x="12" y="287" class="b rd">❌ change a field's type</text><text x="12" y="306" class="m rd">int64 id=1 → string id=1</text>
+<text x="257" y="287" class="b rd">❌ renumber / reuse</text><text x="257" y="306" class="m rd">name = 2 → name = 5</text>
+<text x="502" y="287" class="b gr">✅ delete safely</text><text x="502" y="306" class="m gr">reserved 3, "email";</text></g>
+<text y="338" class="g z3">🆕 add fields with new numbers only · old + new binaries interoperate</text>
+</g>
 </svg>

@@ -1,152 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1544" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1360" width="1600" height="1360" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
-<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-c1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-c4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-c2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-c3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-c5" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#475569" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
 </defs>
-<rect width="1600" height="1544" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#2f855a"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🛡️ ⚖️ Load Balancer Redundancy: <tspan class="bl">Active-Passive</tspan>, <tspan class="gr">Active-Active</tspan> &amp; <tspan class="pu">Floating IP</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">Keep the load balancer tier from becoming a single point of failure: a standby, many live nodes, and one stable entry IP.</text>
-
-<!-- ========== ACTIVE-PASSIVE ========== -->
-<rect x="30" y="140" width="760" height="548" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="220" height="30" rx="6" fill="#3b65c4"/><text x="155" y="147" class="c w">⏸️ ACTIVE-PASSIVE</text>
-<text x="50" y="186"><tspan class="b bl">One primary load balancer</tspan> handles live traffic while a <tspan class="b">standby node</tspan> monitors its</text>
-<text x="50" y="208">health and takes over if the primary fails.</text>
-<text x="60" y="240" class="b" font-size="13.5">1️⃣ Normal</text><text x="425" y="240" class="b rd" font-size="13.5">2️⃣ Primary fails</text>
-<path d="M405 228V470" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="5 4"/>
-<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="162" y="252" width="120" height="34" rx="8"/><rect x="532" y="252" width="120" height="34" rx="8"/></g>
-<g class="c b" font-size="13"><text x="222" y="274">👥 Clients</text><text x="592" y="274">👥 Clients</text></g>
-<rect x="65" y="320" width="140" height="56" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/>
-<rect x="240" y="320" width="140" height="56" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 4"/>
-<rect x="430" y="320" width="140" height="56" rx="8" fill="#fbefee" stroke="#c0504d" stroke-width="1.5"/>
-<rect x="605" y="320" width="140" height="56" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/>
-<g class="c b" font-size="13"><text x="135" y="344">LB-1 · primary</text><text x="310" y="344">LB-2 · standby</text><text x="500" y="344">LB-1 · primary</text><text x="675" y="344">LB-2 · promoted</text></g>
-<g class="c" font-size="12"><text x="135" y="364" class="gr">✅ live traffic</text><text x="310" y="364" class="g">💤 idle, watching</text><text x="500" y="364" class="rd">❌ failed</text><text x="675" y="364" class="gr">✅ now live</text></g>
-<g stroke="#3b65c4" stroke-width="2"><path d="M200 288L150 316" marker-end="url(#ab)"/><path d="M135 378L178 416" marker-end="url(#ab)"/><path d="M610 288L660 316" marker-end="url(#ab)"/><path d="M675 378L632 416" marker-end="url(#ab)"/></g>
-<path d="M209 348H236" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3 3" marker-start="url(#ad)" marker-end="url(#ad)"/>
-<path d="M572 348H603" stroke="#c0504d" stroke-width="1.5" stroke-dasharray="3 3"/>
-<text x="310" y="398" class="c g" font-size="12">💓 heartbeat (e.g. VRRP)</text><text x="500" y="398" class="c rd" font-size="12">💔 heartbeat lost</text>
-<use href="#sb" transform="translate(167,420) scale(.45)"/><use href="#sb" transform="translate(209,420) scale(.45)"/><use href="#sb" transform="translate(251,420) scale(.45)"/>
-<use href="#sb" transform="translate(537,420) scale(.45)"/><use href="#sb" transform="translate(579,420) scale(.45)"/><use href="#sb" transform="translate(621,420) scale(.45)"/>
-<text x="222" y="466" class="c g" font-size="11">backends</text><text x="592" y="466" class="c or" font-size="11">⚠️ cutover: connections may drop / reset</text>
-<g font-size="13.5"><text x="50" y="512">⚙️ <tspan class="b">How it works:</tspan> heartbeat or failover protocols (such as VRRP) detect primary failure</text><text x="50" y="534">and promote the standby node to serve traffic.</text></g>
-<rect x="50" y="556" width="345" height="112" rx="10" fill="#eef7f1"/><rect x="410" y="556" width="360" height="112" rx="10" fill="#fbefee"/>
-<g font-size="13.5"><text x="66" y="580" class="b gr" font-size="14">✅ Best for</text><text x="66" y="606">Simpler state and failover behavior</text>
-<text x="426" y="580" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="426" y="606">Standby capacity sits idle during normal</text><text x="426" y="628">traffic, and cutover can briefly drop or</text><text x="426" y="650">reset active connections</text></g>
-
-<!-- ========== ACTIVE-ACTIVE ========== -->
-<rect x="810" y="140" width="760" height="548" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="126" width="210" height="30" rx="6" fill="#2f855a"/><text x="930" y="147" class="c w">⚡ ACTIVE-ACTIVE</text>
-<text x="830" y="186"><tspan class="b gr">Multiple load balancer nodes</tspan> serve live traffic <tspan class="b">at the same time</tspan> across the cluster</text>
-<text x="830" y="208">or pool.</text>
-<rect x="840" y="296" width="110" height="40" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/><text x="895" y="321" class="c b" font-size="13">👥 Clients</text>
-<path d="M952 316H996" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="1000" y="250" width="160" height="132" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5" stroke-dasharray="5 4"/>
-<text x="1080" y="278" class="c b" font-size="13.5">🌐 Spread traffic</text>
-<g class="c" font-size="12.5"><text x="1080" y="304">Anycast · ECMP</text><text x="1080" y="324">DNS · shared VIPs</text></g>
-<text x="1080" y="352" class="c g" font-size="11.5">drops unhealthy nodes</text>
-<g fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"><rect x="1210" y="248" width="130" height="36" rx="8"/><rect x="1210" y="298" width="130" height="36" rx="8"/></g>
-<rect x="1210" y="348" width="130" height="36" rx="8" fill="#fbefee" stroke="#c0504d" stroke-width="1.5"/>
-<g class="c b" font-size="13"><text x="1275" y="271">LB-1 ✅ live</text><text x="1275" y="321">LB-2 ✅ live</text><text x="1275" y="371" class="rd">LB-3 ❌ removed</text></g>
-<g stroke="#2f855a" stroke-width="2"><path d="M1162 285L1206 268" marker-end="url(#ak)"/><path d="M1162 316H1206" marker-end="url(#ak)"/></g>
-<path d="M1162 347L1206 364" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
-<g stroke="#94a3b8" stroke-width="1.2"><path d="M1342 266L1434 263" marker-end="url(#ad)"/><path d="M1342 266L1434 313" marker-end="url(#ad)"/><path d="M1342 266L1434 363" marker-end="url(#ad)"/><path d="M1342 316L1434 267" marker-end="url(#ad)"/><path d="M1342 316L1434 317" marker-end="url(#ad)"/><path d="M1342 316L1434 367" marker-end="url(#ad)"/></g>
-<use href="#sb" transform="translate(1440,244) scale(.55)"/><use href="#sb" transform="translate(1440,296) scale(.55)"/><use href="#sb" transform="translate(1440,348) scale(.55)"/>
-<g class="b" font-size="13"><text x="1482" y="268">A</text><text x="1482" y="320">B</text><text x="1482" y="372">C</text></g>
-<text x="830" y="412" class="b dk" font-size="13">⚖️ Load share per LB node <tspan class="g" font-weight="400">(illustrative)</tspan></text>
-<g font-size="12"><text x="830" y="441">all healthy</text><text x="830" y="475">LB-3 removed</text></g>
-<rect x="960" y="426" width="193" height="22" fill="#2f855a"/><rect x="1153" y="426" width="194" height="22" fill="#2b8a87"/><rect x="1347" y="426" width="193" height="22" fill="#475569"/>
-<rect x="960" y="460" width="290" height="22" fill="#2f855a"/><rect x="1250" y="460" width="290" height="22" fill="#2b8a87"/>
-<g class="c b" font-size="12" fill="#fff"><text x="1056" y="441">LB-1 · 33%</text><text x="1250" y="441">LB-2 · 33%</text><text x="1443" y="441">LB-3 · 33%</text><text x="1105" y="475">LB-1 · 50%</text><text x="1395" y="475">LB-2 · 50%</text></g>
-<g font-size="13.5"><text x="830" y="512">⚙️ <tspan class="b">How it works:</tspan> spreads traffic across active nodes via Anycast, ECMP, DNS, or</text><text x="830" y="534">shared virtual IPs, and removes unhealthy nodes from the active set.</text></g>
-<rect x="830" y="556" width="345" height="112" rx="10" fill="#eef7f1"/><rect x="1190" y="556" width="360" height="112" rx="10" fill="#fbefee"/>
-<g font-size="13.5"><text x="846" y="580" class="b gr" font-size="14">✅ Best for</text><text x="846" y="606">Better hardware utilization, higher</text><text x="846" y="628">aggregate throughput, and smoother burst</text><text x="846" y="650">handling</text>
-<text x="1206" y="580" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="1206" y="606">Higher distributed routing, state, and</text><text x="1206" y="628">observability complexity</text></g>
-
-<!-- ========== FLOATING IP ========== -->
-<rect x="30" y="738" width="760" height="706" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="724" width="240" height="30" rx="6" fill="#7c5cbf"/><text x="165" y="745" class="c w">📍 FLOATING IP (VIP)</text>
-<text x="50" y="784">A <tspan class="b pu">Virtual IP address</tspan> that <tspan class="b">stays constant for clients</tspan> while shifting across</text>
-<text x="50" y="806">underlying load balancer nodes as needed.</text>
-<text x="50" y="840" class="b dk" font-size="14">🔄 Same address, different node</text>
-<g transform="translate(0,10)">
-<rect x="60" y="880" width="120" height="40" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<text x="120" y="905" class="c b" font-size="13">👥 Clients</text><text x="120" y="938" class="c g" font-size="11">target never changes</text>
-<path d="M182 900H226" stroke="#7c5cbf" stroke-width="2" marker-end="url(#ap)"/>
-<rect x="230" y="882" width="180" height="36" rx="18" fill="#7c5cbf"/>
-<text x="320" y="905" class="c b" font-size="12.5" fill="#fff">📍 VIP <tspan class="m">203.0.113.10</tspan></text>
-<rect x="520" y="840" width="160" height="46" rx="8" fill="#fbefee" stroke="#c0504d" stroke-width="1.5"/>
-<rect x="520" y="915" width="160" height="46" rx="8" fill="#f3effa" stroke="#7c5cbf" stroke-width="1.5"/>
-<g class="c b" font-size="13"><text x="600" y="860">LB-1</text><text x="600" y="935">LB-2</text></g>
-<g class="c" font-size="12"><text x="600" y="877" class="rd">❌ fails</text><text x="600" y="952" class="pu">✅ takes over the VIP</text></g>
-<path d="M412 893L516 866" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ad)"/>
-<path d="M412 907L516 935" stroke="#7c5cbf" stroke-width="2.5" marker-end="url(#ap)"/>
-<g font-size="12"><text x="690" y="868" class="g">1️⃣ before</text><text x="690" y="943" class="b pu">2️⃣ after</text></g>
-<text x="50" y="994" font-size="13">Clients keep one address; only the node holding the VIP changes <tspan class="g">(IP illustrative)</tspan>.</text>
-</g>
-<path d="M50 1024H770" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
-<g transform="translate(-780,224)">
-<text x="830" y="830" class="b dk" font-size="14">🧭 How the VIP moves</text>
-<text x="830" y="860" class="b" font-size="13.5">🔁 VRRP <tspan class="g" font-size="12" font-weight="400">(Virtual Router Redundancy Protocol)</tspan></text>
-<g fill="#f3effa" stroke="#7c5cbf" stroke-width="1.5"><rect x="830" y="872" width="140" height="32" rx="6"/><rect x="1060" y="872" width="140" height="32" rx="6"/></g>
-<g class="c b" font-size="12.5"><text x="900" y="893">LB-1 · master</text><text x="1130" y="893">LB-2 · backup</text></g>
-<path d="M974 888H1056" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3 3" marker-start="url(#ad)" marker-end="url(#ad)"/>
-<path d="M1202 888H1266" stroke="#7c5cbf" stroke-width="2" marker-end="url(#ap)"/>
-<g class="c g" font-size="11"><text x="1015" y="880">💓 adverts</text><text x="1234" y="880">master dies</text></g>
-<rect x="1270" y="872" width="280" height="32" rx="6" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/>
-<text x="1410" y="893" class="c" font-size="12.5">backup claims VIP · ARP update</text>
-<text x="830" y="940" class="b" font-size="13.5">🛰️ BGP / ECMP</text>
-<g fill="#f3effa" stroke="#7c5cbf" stroke-width="1.5"><rect x="830" y="952" width="170" height="30" rx="6"/><rect x="830" y="992" width="170" height="30" rx="6"/></g>
-<g class="c" font-size="12.5"><text x="915" y="972">LB-1 announces VIP</text><text x="915" y="1012">LB-2 announces VIP</text></g>
-<g stroke="#7c5cbf" stroke-width="2"><path d="M1002 967L1074 981" marker-end="url(#ap)"/><path d="M1002 1007L1074 993" marker-end="url(#ap)"/><path d="M1124 987H1186" marker-end="url(#ap)"/></g>
-<circle cx="1100" cy="987" r="22" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
-<path d="M1088 987H1112M1100 975V999" stroke="#475569" stroke-width="2"/>
-<g class="c g" font-size="11"><text x="1040" y="960">BGP routes</text><text x="1100" y="1024">router</text><text x="1155" y="979">ECMP</text></g>
-<rect x="1190" y="966" width="360" height="42" rx="8" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/>
-<g class="c" font-size="12"><text x="1370" y="983">traffic split across healthy nodes</text><text x="1370" y="1000">failed node's route withdrawn → convergence</text></g>
-</g>
-<g font-size="13.5"><text x="50" y="1280">⚙️ <tspan class="b">How it works:</tspan> uses protocols like <tspan class="b">VRRP</tspan> (Virtual Router Redundancy Protocol) or <tspan class="b">BGP / ECMP</tspan></text>
-<text x="50" y="1302">→ traffic reaches a healthy node without clients changing target addresses.</text></g>
-<rect x="50" y="1318" width="345" height="106" rx="10" fill="#eef7f1"/><rect x="410" y="1318" width="360" height="106" rx="10" fill="#fbefee"/>
-<g font-size="13.5"><text x="66" y="1342" class="b gr" font-size="14">✅ Best for</text><text x="66" y="1366">Giving clients a single stable entry</text><text x="66" y="1388">IP across node failovers</text>
-<text x="426" y="1342" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="426" y="1366">Test failover timing, ARP / BGP</text><text x="426" y="1388">convergence and split-brain edge cases</text><text x="426" y="1410" class="g" font-size="12">🧠🧠 split-brain = both nodes claim the VIP at once</text></g>
-
-<!-- ========== AT A GLANCE ========== -->
-<rect x="810" y="738" width="760" height="706" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="825" y="724" width="200" height="30" rx="6" fill="#475569"/><text x="925" y="745" class="c w">⚖️ AT A GLANCE</text>
-<rect x="830" y="776" width="720" height="36" rx="6" fill="#f1f5f9"/>
-<g class="b" font-size="13.5"><text x="842" y="799" class="bl">⏸️ Active-Passive</text><text x="1082" y="799" class="gr">⚡ Active-Active</text><text x="1322" y="799" class="pu">📍 Floating IP (VIP)</text></g>
-<path d="M830 914H1550M830 1016H1550M830 1118H1550M830 1220H1550M830 1322H1550" stroke="#e2e8f0" stroke-width="1.2"/>
-<g fill="#f8fafc"><rect x="830" y="822" width="720" height="24" rx="4"/><rect x="830" y="924" width="720" height="24" rx="4"/><rect x="830" y="1026" width="720" height="24" rx="4"/><rect x="830" y="1128" width="720" height="24" rx="4"/><rect x="830" y="1230" width="720" height="24" rx="4"/><rect x="830" y="1332" width="720" height="24" rx="4"/></g>
-<path d="M1070 852V906M1310 852V906M1070 954V1008M1310 954V1008M1070 1056V1110M1310 1056V1110M1070 1158V1212M1310 1158V1212M1070 1260V1314M1310 1260V1314M1070 1362V1416M1310 1362V1416" stroke="#f1f5f9" stroke-width="1.2"/>
-<g class="b dk" font-size="13"><text x="842" y="839">🟢 Live nodes</text><text x="842" y="941">💓 Failure detection</text><text x="842" y="1043">🔀 Traffic spread</text><text x="842" y="1145">📊 Capacity use</text><text x="842" y="1247">✅ Best for</text><text x="842" y="1349">⚠️ Watch-outs</text></g>
-<g font-size="12.5">
-<text x="842" y="870">one primary serves traffic;</text><text x="842" y="890">standby sits idle, watching</text>
-<text x="1082" y="870">all nodes serve at once</text><text x="1082" y="890">across the cluster or pool</text>
-<text x="1322" y="870">VIP sits on the live node(s);</text><text x="1322" y="890">clients see one address</text>
-<text x="842" y="972">heartbeat / VRRP spots failure,</text><text x="842" y="992">then promotes the standby</text>
-<text x="1082" y="972">unhealthy nodes removed</text><text x="1082" y="992">from the active set</text>
-<text x="1322" y="972">VRRP or BGP / ECMP moves</text><text x="1322" y="992">traffic to a healthy node</text>
-<text x="842" y="1084">none: one node at a time</text>
-<text x="1082" y="1074">Anycast, ECMP, DNS,</text><text x="1082" y="1094">shared VIPs</text>
-<text x="1322" y="1074">one stable entry IP; ECMP</text><text x="1322" y="1094">can split it across nodes</text>
-<text x="842" y="1176">standby capacity idle</text><text x="842" y="1196">during normal traffic</text>
-<text x="1082" y="1176">every node carries load</text><text x="1082" y="1196">(33% each → 50% if one drops)</text>
-<text x="1322" y="1176">VRRP: one holder at a time;</text><text x="1322" y="1196">BGP / ECMP: many nodes</text>
-<text x="842" y="1278">simpler state &amp;</text><text x="842" y="1298">failover behavior</text>
-<text x="1082" y="1278">utilization, throughput,</text><text x="1082" y="1298">burst handling</text>
-<text x="1322" y="1278">a stable IP across</text><text x="1322" y="1298">node failovers</text>
-<text x="842" y="1380">idle standby; cutover may</text><text x="842" y="1400">drop or reset connections</text>
-<text x="1082" y="1380">routing, state &amp;</text><text x="1082" y="1400">observability complexity</text>
-<text x="1322" y="1380">failover timing, ARP / BGP</text><text x="1322" y="1400">convergence, split-brain</text>
-</g>
-
-<text x="800" y="1504" class="c dk" font-size="18" font-weight="600">“Redundancy is more than a second box: decide who serves live traffic, how failure is detected, and how clients keep one stable address.”</text>
+<rect width="1600" height="1360" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#4f8a62" fill-opacity=".55"/>
+<text x="48" y="60" fill="#334155" font-size="30" font-weight="700">🛟 <tspan fill="#4f8a62">Load Balancer Redundancy · </tspan>No Single Point of Failure</text>
+<text x="30" y="94" fill="#64748b" font-size="15.5">All 9,000 req/s pass through the LB tier, so it needs a backup: active-passive, active-active and a floating VIP.</text>
+<rect x="30" y="140" width="760" height="640" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="740" height="604" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="300" height="30" rx="6" fill="#52708f"/>
+<text x="200" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🔁 ACTIVE-PASSIVE</text>
+<rect x="810" y="140" width="760" height="640" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="166" width="740" height="604" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="126" width="300" height="30" rx="6" fill="#76689a"/>
+<text x="980" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">⚡ ACTIVE-ACTIVE</text>
+<text x="400" y="210" fill="#334155" font-size="32" text-anchor="middle">👥</text>
+<text x="470" y="214" fill="#64748b" font-size="11">clients</text>
+<line x1="400" y1="222" x2="400" y2="258" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<rect x="320" y="262" width="160" height="30" rx="15" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="400" y="282" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">🎈 VIP 203.0.113.20</text>
+<rect x="165" y="330" width="170" height="46" rx="10" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="250" y="350" fill="#4f8a62" font-size="12.5" font-weight="600" text-anchor="middle">⚖️ LB-A active</text>
+<text x="250" y="367" fill="#64748b" font-size="11" text-anchor="middle">9,000 req/s</text>
+<rect x="465" y="330" width="170" height="46" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75" stroke-dasharray="5 4"/>
+<text x="550" y="350" fill="#475569" font-size="12.5" font-weight="600" text-anchor="middle">⚖️ LB-B standby</text>
+<text x="550" y="367" fill="#64748b" font-size="11" text-anchor="middle">0 req/s</text>
+<line x1="360" y1="292" x2="270" y2="328" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<line x1="440" y1="292" x2="530" y2="328" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<line x1="337" y1="353" x2="463" y2="353" stroke="#76689a" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="3 3"/>
+<text x="400" y="344" fill="#76689a" font-size="11" font-weight="600" text-anchor="middle">💓 VRRP</text>
+<text x="400" y="372" fill="#64748b" font-size="11" text-anchor="middle">every 1 s</text>
+<use href="#srv" transform="translate(180,470) scale(0.6)" color="#5b8a7a"/>
+<text x="180" y="510" fill="#334155" font-size="11" font-weight="600" text-anchor="middle">🖥️ app-1</text>
+<use href="#srv" transform="translate(300,470) scale(0.6)" color="#5b8a7a"/>
+<text x="300" y="510" fill="#334155" font-size="11" font-weight="600" text-anchor="middle">🖥️ app-2</text>
+<use href="#srv" transform="translate(420,470) scale(0.6)" color="#5b8a7a"/>
+<text x="420" y="510" fill="#334155" font-size="11" font-weight="600" text-anchor="middle">🖥️ app-3</text>
+<use href="#srv" transform="translate(540,470) scale(0.6)" color="#5b8a7a"/>
+<text x="540" y="510" fill="#334155" font-size="11" font-weight="600" text-anchor="middle">🖥️ app-4</text>
+<line x1="250" y1="378" x2="180" y2="442" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<line x1="250" y1="378" x2="300" y2="442" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<line x1="250" y1="378" x2="420" y2="442" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<line x1="250" y1="378" x2="540" y2="442" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="50" y="562" fill="#b65a5a" font-size="12" font-weight="600">💥 FAILOVER · LB-A DIES</text>
+<rect x="50" y="576" width="720" height="28" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="62" y="595" fill="#475569" font-size="11" font-weight="600">t=0 s · LB-A crashes, heartbeats stop</text>
+<rect x="50" y="610" width="720" height="28" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="62" y="629" fill="#52708f" font-size="11" font-weight="600">t=3 s · LB-B misses 3 heartbeats → promotes itself, claims VIP (gratuitous ARP)</text>
+<rect x="50" y="644" width="720" height="28" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="62" y="663" fill="#a0804e" font-size="11" font-weight="600">t=3-4 s · new conns → LB-B · open ones on LB-A drop</text>
+<rect x="50" y="684" width="213" height="26" rx="13" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="156.5" y="701" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ simple: one owner at a time</text>
+<rect x="50" y="716" width="319" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="209.5" y="733" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ LB-B sits idle · failover drops open conns</text>
+<text x="1190" y="210" fill="#334155" font-size="32" text-anchor="middle">👥</text>
+<text x="1260" y="214" fill="#64748b" font-size="11">clients</text>
+<line x1="1190" y1="222" x2="1190" y2="258" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<rect x="1100" y="262" width="180" height="38" rx="19" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1190" y="286" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">🔀 router · ECMP / anycast</text>
+<rect x="985" y="340" width="130" height="46" rx="10" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1050" y="360" fill="#4f8a62" font-size="12.5" font-weight="600" text-anchor="middle">⚖️ LB-1</text>
+<text x="1050" y="377" fill="#64748b" font-size="11" text-anchor="middle">3,000 req/s</text>
+<line x1="1190" y1="302" x2="1050" y2="338" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<rect x="1125" y="340" width="130" height="46" rx="10" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1190" y="360" fill="#4f8a62" font-size="12.5" font-weight="600" text-anchor="middle">⚖️ LB-2</text>
+<text x="1190" y="377" fill="#64748b" font-size="11" text-anchor="middle">3,000 req/s</text>
+<line x1="1190" y1="302" x2="1190" y2="338" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<rect x="1265" y="340" width="130" height="46" rx="10" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1330" y="360" fill="#4f8a62" font-size="12.5" font-weight="600" text-anchor="middle">⚖️ LB-3</text>
+<text x="1330" y="377" fill="#64748b" font-size="11" text-anchor="middle">3,000 req/s</text>
+<line x1="1190" y1="302" x2="1330" y2="338" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<use href="#srv" transform="translate(1050,470) scale(0.6)" color="#5b8a7a"/>
+<text x="1050" y="510" fill="#334155" font-size="11" font-weight="600" text-anchor="middle">🖥️ app-1</text>
+<use href="#srv" transform="translate(1170,470) scale(0.6)" color="#5b8a7a"/>
+<text x="1170" y="510" fill="#334155" font-size="11" font-weight="600" text-anchor="middle">🖥️ app-2</text>
+<use href="#srv" transform="translate(1290,470) scale(0.6)" color="#5b8a7a"/>
+<text x="1290" y="510" fill="#334155" font-size="11" font-weight="600" text-anchor="middle">🖥️ app-3</text>
+<use href="#srv" transform="translate(1410,470) scale(0.6)" color="#5b8a7a"/>
+<text x="1410" y="510" fill="#334155" font-size="11" font-weight="600" text-anchor="middle">🖥️ app-4</text>
+<line x1="1050" y1="414" x2="1410" y2="414" stroke="#94a3b8" stroke-width="1.4" stroke-opacity=".5"/>
+<line x1="1050" y1="386" x2="1050" y2="414" stroke="#94a3b8" stroke-width="1.4" stroke-opacity=".5"/>
+<line x1="1190" y1="386" x2="1190" y2="414" stroke="#94a3b8" stroke-width="1.4" stroke-opacity=".5"/>
+<line x1="1330" y1="386" x2="1330" y2="414" stroke="#94a3b8" stroke-width="1.4" stroke-opacity=".5"/>
+<line x1="1050" y1="414" x2="1050" y2="442" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<line x1="1170" y1="414" x2="1170" y2="442" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<line x1="1290" y1="414" x2="1290" y2="442" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<line x1="1410" y1="414" x2="1410" y2="442" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="830" y="562" fill="#b65a5a" font-size="12" font-weight="600">💥 FAILOVER · LB-2 DIES</text>
+<rect x="830" y="576" width="720" height="28" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="842" y="595" fill="#475569" font-size="11" font-weight="600">t=0 s · LB-2 stops answering health checks / BGP</text>
+<rect x="830" y="610" width="720" height="28" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="842" y="629" fill="#52708f" font-size="11" font-weight="600">t=1-3 s · router withdraws LB-2 from ECMP</text>
+<rect x="830" y="644" width="720" height="28" rx="6" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="842" y="663" fill="#a0804e" font-size="11" font-weight="600">t=3 s · LB-1 + LB-3 carry 4,500 req/s each · LB-2 flows reconnect</text>
+<rect x="830" y="684" width="246" height="26" rx="13" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="953" y="701" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ no idle hardware: capacity = sum</text>
+<rect x="830" y="716" width="233" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="946.5" y="733" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ keep N-1 headroom (2 × 4,500)</text>
+<rect x="30" y="820" width="1540" height="500" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="846" width="1520" height="464" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="806" width="480" height="30" rx="6" fill="#a0804e"/>
+<text x="290" y="827" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🎈 FLOATING IP (VIP) · SAME ADDRESS, NEW OWNER</text>
+<text x="50" y="874" fill="#64748b" font-size="11.5">clients, DNS and firewalls always use 203.0.113.20; only the machine answering for it changes</text>
+<text x="50" y="900" fill="#334155" font-size="12.5" font-weight="600">🏷️ VRRP / keepalived · one L2 subnet · failover ~1-3 s</text>
+<rect x="60" y="980" width="150" height="56" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="135" y="1004" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">🔌 switch / router</text>
+<text x="135" y="1024" fill="#64748b" font-size="11" text-anchor="middle">ARP cache</text>
+<rect x="355" y="930" width="190" height="46" rx="10" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75" stroke-dasharray="5 4"/>
+<text x="450" y="950" fill="#b65a5a" font-size="12.5" font-weight="600" text-anchor="middle">❌ LB-A dead</text>
+<text x="450" y="967" fill="#64748b" font-size="11" text-anchor="middle">MAC aa:aa:aa</text>
+<rect x="355" y="1070" width="190" height="46" rx="10" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="450" y="1090" fill="#4f8a62" font-size="12.5" font-weight="600" text-anchor="middle">✅ LB-B new owner</text>
+<text x="450" y="1107" fill="#64748b" font-size="11" text-anchor="middle">MAC bb:bb:bb</text>
+<line x1="212" y1="990" x2="352" y2="962" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<line x1="212" y1="1020" x2="352" y2="1090" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="60" y="1150" fill="#76689a" font-size="11" font-weight="600">1. gratuitous ARP: VIP → bb:bb:bb</text>
+<rect x="620" y="950" width="330" height="120" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="636" y="974" fill="#334155" font-size="11.5" font-weight="600">ARP cache · VIP .20</text>
+<text x="636" y="1000" fill="#b65a5a" font-size="11.5" font-weight="600">before → aa:aa:aa</text>
+<text x="636" y="1022" fill="#4f8a62" font-size="11.5" font-weight="600" style="white-space:pre">after  → bb:bb:bb</text>
+<text x="636" y="1052" fill="#334155" font-size="11">🌐 clients still dial 203.0.113.20 ✅</text>
+<line x1="980" y1="880" x2="980" y2="1300" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<text x="1010" y="900" fill="#334155" font-size="12.5" font-weight="600">🌍 BGP anycast + ECMP · racks and sites · ~1 s with BFD</text>
+<rect x="1010" y="990" width="150" height="56" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1085" y="1014" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">🔀 router · BGP</text>
+<text x="1085" y="1034" fill="#64748b" font-size="11" text-anchor="middle">ECMP</text>
+<rect x="1235" y="930" width="190" height="46" rx="10" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1330" y="950" fill="#4f8a62" font-size="12.5" font-weight="600" text-anchor="middle">⚖️ LB-1</text>
+<text x="1330" y="967" fill="#64748b" font-size="11" text-anchor="middle">announces .20/32</text>
+<rect x="1235" y="1070" width="190" height="46" rx="10" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75" stroke-dasharray="5 4"/>
+<text x="1330" y="1090" fill="#b65a5a" font-size="12.5" font-weight="600" text-anchor="middle">❌ LB-2 dead</text>
+<text x="1330" y="1107" fill="#64748b" font-size="11" text-anchor="middle">route withdrawn</text>
+<line x1="1162" y1="1008" x2="1232" y2="960" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<line x1="1162" y1="1030" x2="1232" y2="1088" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<text x="1190" y="1150" fill="#76689a" font-size="11" font-weight="600" text-anchor="middle">BGP: both announce the same /32</text>
+<rect x="1440" y="975" width="115" height="70" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1450" y="997" fill="#334155" font-size="10.5" font-weight="600">router's routes</text>
+<text x="1450" y="1017" fill="#4f8a62" font-size="10.5" font-weight="600">.20/32 → LB-1 ✅</text>
+<text x="1450" y="1035" fill="#b65a5a" font-size="10.5" font-weight="600">.20/32 → LB-2 ✗</text>
+<rect x="50" y="1180" width="444" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="272" y="1197" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ hosts that ignore gratuitous ARP keep sending to the dead MAC</text>
+<rect x="50" y="1214" width="662" height="26" rx="13" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="381" y="1231" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">🧠 split brain: both think they are active → dedicated heartbeat link, quorum or fencing (STONITH)</text>
+<rect x="1010" y="1180" width="299" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1159.5" y="1197" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⏳ without BFD, BGP takes 30-90 s to notice</text>
+<rect x="50" y="1254" width="312" height="26" rx="13" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="206" y="1271" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ one stable entry IP through every failover</text>
+<rect x="490" y="1254" width="398" height="26" rx="13" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="689" y="1271" fill="#475569" font-size="11" font-weight="600" text-anchor="middle">☁️ managed cloud LBs are already active-active across AZs</text>
 </svg>

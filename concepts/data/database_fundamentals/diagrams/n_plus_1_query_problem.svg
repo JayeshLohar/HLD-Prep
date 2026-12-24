@@ -1,91 +1,139 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 940" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.d{fill:#475569}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1005" width="1600" height="1005" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.z1{font-size:13px}.z2{font-size:12px}.z3{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.gr1{stroke:#4f8a62;marker-end:url(#a-gr)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.s1{fill:#a06a7c}.s11{stroke:#a06a7c;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.s4{fill:#a0804e}.s41{stroke:#a0804e;marker-end:url(#a-s4)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
-<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
 </defs>
-<rect width="1600" height="940" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#c0504d"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🐌 🔁 The N+1 Query Problem: <tspan class="rd">one query per row</tspan> adds up fast</text>
-<text x="30" y="94" class="g" font-size="15.5">Fetching N parent records, then one separate query per parent for its children, multiplies network round trips and planner overhead.</text>
-
-<!-- ========== THE PROBLEM ========== -->
-<rect x="30" y="140" width="760" height="350" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="290" height="30" rx="6" fill="#c0504d"/><text x="190" y="147" class="c w">🐌 THE PROBLEM: 1 + N QUERIES</text>
-<text x="50" y="184" font-size="14.5">One query for the list, then <tspan class="b rd">one more query per row</tspan>, run one after another.</text>
-<rect x="50" y="198" width="720" height="94" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<g class="m" font-size="12"><text x="62" y="220">orders = db.query("SELECT ... FROM orders LIMIT 50")</text><text x="62" y="238">for o in orders:</text><text x="62" y="256">    o.items = db.query("SELECT ... FROM line_items WHERE order_id = ?", o.id)</text><text x="62" y="278" class="b rd"># total: 1 + 50 = 51 queries</text></g>
-<g class="e m" font-size="12"><text x="760" y="220" class="g"># 1 query</text><text x="760" y="238" class="g"># 50 rows</text><text x="760" y="256" class="b rd"># × 50</text></g>
-<text x="50" y="316" class="g" font-size="11.5">⏱️ timeline: each bar is one round trip</text>
-<rect x="50" y="324" width="60" height="18" rx="2" fill="#3b65c4"/>
-<g fill="#c0504d"><rect x="114" y="324" width="11" height="18" rx="2"/><rect x="127" y="324" width="11" height="18" rx="2"/><rect x="140" y="324" width="11" height="18" rx="2"/><rect x="153" y="324" width="11" height="18" rx="2"/><rect x="166" y="324" width="11" height="18" rx="2"/><rect x="179" y="324" width="11" height="18" rx="2"/><rect x="192" y="324" width="11" height="18" rx="2"/><rect x="205" y="324" width="11" height="18" rx="2"/><rect x="218" y="324" width="11" height="18" rx="2"/><rect x="231" y="324" width="11" height="18" rx="2"/><rect x="244" y="324" width="11" height="18" rx="2"/><rect x="257" y="324" width="11" height="18" rx="2"/><rect x="270" y="324" width="11" height="18" rx="2"/><rect x="283" y="324" width="11" height="18" rx="2"/><rect x="296" y="324" width="11" height="18" rx="2"/><rect x="309" y="324" width="11" height="18" rx="2"/><rect x="322" y="324" width="11" height="18" rx="2"/><rect x="335" y="324" width="11" height="18" rx="2"/><rect x="348" y="324" width="11" height="18" rx="2"/><rect x="361" y="324" width="11" height="18" rx="2"/><rect x="374" y="324" width="11" height="18" rx="2"/><rect x="387" y="324" width="11" height="18" rx="2"/><rect x="400" y="324" width="11" height="18" rx="2"/><rect x="413" y="324" width="11" height="18" rx="2"/><rect x="426" y="324" width="11" height="18" rx="2"/><rect x="439" y="324" width="11" height="18" rx="2"/><rect x="452" y="324" width="11" height="18" rx="2"/><rect x="465" y="324" width="11" height="18" rx="2"/><rect x="478" y="324" width="11" height="18" rx="2"/><rect x="491" y="324" width="11" height="18" rx="2"/><rect x="504" y="324" width="11" height="18" rx="2"/><rect x="517" y="324" width="11" height="18" rx="2"/><rect x="530" y="324" width="11" height="18" rx="2"/><rect x="543" y="324" width="11" height="18" rx="2"/><rect x="556" y="324" width="11" height="18" rx="2"/><rect x="569" y="324" width="11" height="18" rx="2"/><rect x="582" y="324" width="11" height="18" rx="2"/><rect x="595" y="324" width="11" height="18" rx="2"/><rect x="608" y="324" width="11" height="18" rx="2"/><rect x="621" y="324" width="11" height="18" rx="2"/><rect x="634" y="324" width="11" height="18" rx="2"/><rect x="647" y="324" width="11" height="18" rx="2"/><rect x="660" y="324" width="11" height="18" rx="2"/><rect x="673" y="324" width="11" height="18" rx="2"/><rect x="686" y="324" width="11" height="18" rx="2"/><rect x="699" y="324" width="11" height="18" rx="2"/><rect x="712" y="324" width="11" height="18" rx="2"/><rect x="725" y="324" width="11" height="18" rx="2"/><rect x="738" y="324" width="11" height="18" rx="2"/><rect x="751" y="324" width="11" height="18" rx="2"/></g>
-<g font-size="11"><text x="50" y="358" class="bl">▲ list query</text><text x="440" y="358" class="c rd">50 child queries, one after another</text><text x="770" y="358" class="e g">≈ 51 × 2 ms ≈ 100 ms+</text></g>
-<g fill="#fbefee" stroke="#c0504d" stroke-opacity=".5"><rect x="50" y="374" width="230" height="30" rx="15"/><rect x="295" y="374" width="230" height="30" rx="15"/><rect x="540" y="374" width="230" height="30" rx="15"/></g>
-<g class="c b rd" font-size="12.5"><text x="165" y="394">🔁 51 queries</text><text x="410" y="394">🌐 51 network round trips</text><text x="655" y="394">🧠 51 × planner overhead</text></g>
-<g font-size="13.5"><text x="50" y="444">⚙️ <tspan class="b">How it works:</tspan> <tspan class="m" font-size="12.5">SELECT … FROM orders LIMIT 50</tspan> → loop over 50 rows → run</text><text x="50" y="466"><tspan class="m" font-size="12.5">SELECT … FROM line_items WHERE order_id = ?</tspan> 50 times → <tspan class="b rd">51 queries total</tspan>.</text></g>
-
-<!-- ========== THE FIX ========== -->
-<rect x="810" y="140" width="760" height="350" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="126" width="300" height="30" rx="6" fill="#2f855a"/><text x="975" y="147" class="c w">🚀 THE FIX: BATCH IT (2 QUERIES)</text>
-<text x="830" y="184" font-size="14.5">Collect the parent IDs, fetch <tspan class="b gr">every child in one query</tspan>, stitch them in memory.</text>
-<rect x="830" y="198" width="720" height="94" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<g class="m" font-size="12"><text x="842" y="220">orders = db.query("SELECT ... FROM orders LIMIT 50")</text><text x="842" y="238">ids    = [o.id for o in orders]</text><text x="842" y="256">items  = db.query("SELECT ... FROM line_items WHERE order_id = ANY(:ids)", ids)</text><text x="842" y="278" class="g"># group items by order_id, attach to each order</text></g>
-<g class="e m" font-size="12"><text x="1540" y="220" class="g"># 1 query</text><text x="1540" y="256" class="b gr"># 1 query</text></g>
-<text x="830" y="316" class="g" font-size="11.5">⏱️ same timeline scale</text>
-<rect x="830" y="324" width="60" height="18" rx="2" fill="#3b65c4"/><rect x="894" y="324" width="72" height="18" rx="2" fill="#2f855a"/>
-<rect x="972" y="324" width="578" height="18" rx="4" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5" stroke-dasharray="4 3"/>
-<text x="1261" y="337" class="c b gr" font-size="11.5">⏩ time saved</text>
-<g font-size="11"><text x="830" y="358" class="bl">▲ list query</text><text x="930" y="358" class="c gr">▲ all children</text><text x="1550" y="358" class="e g">≈ 2 × 3 ms ≈ 6 ms</text></g>
-<g fill="#eef7f1" stroke="#2f855a" stroke-opacity=".5"><rect x="830" y="374" width="230" height="30" rx="15"/><rect x="1075" y="374" width="230" height="30" rx="15"/><rect x="1320" y="374" width="230" height="30" rx="15"/></g>
-<g class="c b gr" font-size="12.5"><text x="945" y="394">🔁 2 queries</text><text x="1190" y="394">🌐 2 round trips</text><text x="1435" y="394">📉 ~25× fewer queries</text></g>
-<g font-size="13.5"><text x="830" y="444">🔗 SQL side: <tspan class="m" font-size="12.5">WHERE order_id IN (…)</tspan> or <tspan class="m" font-size="12.5">= ANY(:ids)</tspan>, or a <tspan class="b">JOIN</tspan> when</text><text x="830" y="466">cardinality won't explode. <tspan class="g" font-size="12">(timings illustrative)</tspan></text></g>
-
-<!-- ========== FIXES ========== -->
-<rect x="30" y="540" width="500" height="300" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="526" width="140" height="30" rx="6" fill="#3b65c4"/><text x="115" y="547" class="c w">🧰 FIXES</text>
-<g fill="#f8fafc" stroke="#e2e8f0"><rect x="50" y="568" width="460" height="76" rx="8"/><rect x="50" y="652" width="460" height="76" rx="8"/><rect x="50" y="736" width="460" height="76" rx="8"/></g>
-<g><rect x="50" y="568" width="5" height="76" rx="2" fill="#2f855a"/><rect x="50" y="652" width="5" height="76" rx="2" fill="#7c5cbf"/><rect x="50" y="736" width="5" height="76" rx="2" fill="#2b8a87"/></g>
-<g font-size="22"><text x="66" y="614">📦</text><text x="66" y="698">🧺</text><text x="66" y="782">✂️</text></g>
-<g class="b" font-size="13.5"><text x="100" y="590" class="gr">Batch loading · <tspan class="m" font-size="12.5">IN</tspan> / <tspan class="m" font-size="12.5">ANY</tspan> / JOIN</text><text x="100" y="674" class="pu">DataLoader · request-scoped coalescing</text><text x="100" y="758" class="tl">Projection / denormalization</text></g>
-<g font-size="12.5"><text x="100" y="610">Fetch all needed child rows in one batched query;</text><text x="100" y="628">JOIN instead when cardinality will not explode.</text>
-<text x="100" y="694">Group IDs within one request / resolver tick and</text><text x="100" y="712">resolve them together in a single call.</text>
-<text x="100" y="778">Pull only the fields the screen actually needs;</text><text x="100" y="796">fewer columns, smaller rows, less to fetch.</text></g>
-
-<!-- ========== DATALOADER ========== -->
-<rect x="550" y="540" width="500" height="300" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="565" y="526" width="300" height="30" rx="6" fill="#7c5cbf"/><text x="715" y="547" class="c w">🧺 DATALOADER, ONE TICK</text>
-<text x="570" y="584" font-size="13">Calls in one request tick are <tspan class="b pu">queued, de-duped, sent once</tspan>.</text>
-<g fill="#f4f0fb" stroke="#7c5cbf" stroke-opacity=".6"><rect x="566" y="600" width="124" height="28" rx="6"/><rect x="566" y="636" width="124" height="28" rx="6"/><rect x="566" y="672" width="124" height="28" rx="6"/></g>
-<g class="m" font-size="11.5"><text x="576" y="619">🧩 load(7)</text><text x="576" y="655">🧩 load(9)</text><text x="576" y="691">🧩 load(7)</text></g>
-<g stroke="#7c5cbf" stroke-width="1.6" marker-end="url(#ap)"><path d="M692 614L722 636"/><path d="M692 650H722"/><path d="M692 686L722 664"/></g>
-<rect x="726" y="604" width="140" height="92" rx="10" fill="#fff" stroke="#7c5cbf" stroke-width="1.8"/>
-<text x="796" y="626" class="c b pu" font-size="13">🧺 DataLoader</text>
-<text x="796" y="648" class="c m" font-size="11.5">batch [7, 9]</text>
-<g class="c g" font-size="11"><text x="796" y="667">7 asked twice →</text><text x="796" y="682">fetched once</text></g>
-<path d="M868 650H900" stroke="#2f855a" stroke-width="1.8" marker-end="url(#ag)"/>
-<rect x="904" y="612" width="130" height="76" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/>
-<text x="969" y="634" class="c b gr" font-size="13">🗄️ 1 query</text>
-<text x="969" y="656" class="c m" font-size="11">WHERE id</text><text x="969" y="672" class="c m" font-size="11">IN (7, 9)</text>
-<path d="M969 690V716H628V704" stroke="#2f855a" stroke-width="1.5" stroke-dasharray="5 4" fill="none" marker-end="url(#ag)"/>
-<text x="798" y="732" class="c g" font-size="11.5">results fanned back to each caller</text>
-<rect x="566" y="746" width="468" height="78" rx="10" fill="#fdf4e8"/>
-<text x="580" y="766" class="b or" font-size="13">🕵️ Spot it ✳️</text>
-<g font-size="12"><text x="580" y="786">Query log shows the same SELECT repeated, only the id changing</text><text x="580" y="806">Count queries per request in tests / APM and alert on growth</text></g>
-
-<!-- ========== PROS / CONS / WATCH-OUTS ========== -->
-<rect x="1070" y="540" width="500" height="300" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="1085" y="526" width="330" height="30" rx="6" fill="#475569"/><text x="1250" y="547" class="c w">⚖️ PROS · CONS · WATCH-OUTS</text>
-<rect x="1086" y="566" width="468" height="62" rx="10" fill="#eef7f1"/>
-<text x="1102" y="586" class="b gr" font-size="13.5">✅ Pros</text>
-<text x="1102" y="610" font-size="13">📉 Dramatically cuts p99 latency and DB QPS on list endpoints</text>
-<rect x="1086" y="638" width="468" height="80" rx="10" fill="#fbefee"/>
-<text x="1102" y="658" class="b rd" font-size="13.5">❌ Cons</text>
-<g font-size="13"><text x="1102" y="680">🧱 Oversized <tspan class="m" font-size="12">IN</tspan> lists or wide joins can hurt memory</text><text x="1102" y="699">or plan stability</text></g>
-<rect x="1086" y="728" width="468" height="96" rx="10" fill="#fdf4e8"/>
-<text x="1102" y="748" class="b or" font-size="13.5">⚠️ Watch-outs</text>
-<g font-size="12.5"><text x="1102" y="768">🪤 ORM lazy-loading traps inside serializers</text><text x="1102" y="788">📏 Cap page sizes so batch queries stay bounded</text><text x="1102" y="808">🔍 Eager-load explicitly (e.g. includes / select_related) ✳️</text></g>
-
-<text x="800" y="900" class="c dk" font-size="18" font-weight="600">“If the query count grows with the page size, it's an N+1: fetch the children in one batch.”</text>
+<rect width="1600" height="1005" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a06a7c" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">🔁 The N+1 <tspan class="s1">Query Problem</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Load N parent rows, then run one more query per parent for its children: 1 + N round trips, where 1 or 2 would do. Each query is fast; together they are slow.</text>
+<rect x="30" y="140" width="1540" height="420" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="330" height="30" rx="6" fill="#a06a7c"/><text x="215" y="147" class="c w">📡 WHAT GOES OVER THE WIRE</text>
+<g transform="translate(50,170)">
+<rect width="735" height="370" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="320" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">❌ N+1 · 51 queries for one page</text><text x="719" y="24" class="e g z2">a loop that queries</text>
+<rect x="30" y="48" width="80" height="24" rx="5" fill="#fff" stroke="#64748b" class="o" stroke-opacity=".5"/><text x="70" y="65" class="c b dk z5">🖥️ app</text>
+<rect x="370" y="48" width="80" height="24" rx="5" fill="#fff" stroke="#64748b" class="o" stroke-opacity=".5"/><text x="410" y="65" class="c b dk z5">🗄️ DB</text>
+<path d="M70 72V300M410 72V300" fill="none" stroke-width="1.2" stroke="#94a3b8" stroke-dasharray="3 3" stroke-opacity=".5"/>
+<path d="M72 92H408" class="A s11"/><text x="240" y="87" class="c m s1 z5">1. SELECT * FROM orders LIMIT 50</text>
+<path d="M408 104H72" class="A g1 d"/><text x="240" y="117" class="c g z5">50 rows</text>
+<g class="c m rd z5"><text x="240" y="139">2. … FROM line_items WHERE order_id = 1</text><text x="240" y="169">3. … WHERE order_id = 2</text><text x="240" y="199">4. … WHERE order_id = 3</text><text x="240" y="259">51 … WHERE order_id = 50</text></g>
+<path d="M72 144H408" class="A rd1"/><path d="M72 174H408" class="A rd1"/><path d="M72 204H408" class="A rd1"/><path d="M72 264H408" class="A rd1"/>
+<path d="M408 152H72" class="A g1 d"/><path d="M408 182H72" class="A g1 d"/><path d="M408 212H72" class="A g1 d"/><path d="M408 272H72" class="A g1 d"/>
+<text x="240" y="234" class="c b rd z3" xml:space="preserve">⋮  × 50  ⋮</text>
+<text x="480" y="66" class="b dk z5">each square = 1 round trip</text>
+<g fill="#b65a5a" fill-opacity=".6">
+<rect x="480" y="76" width="16" height="16" rx="2" fill="#a06a7c" fill-opacity=".55"/>
+<rect x="500" y="76" width="16" height="16" rx="2"/><rect x="520" y="76" width="16" height="16" rx="2"/><rect x="540" y="76" width="16" height="16" rx="2"/><rect x="560" y="76" width="16" height="16" rx="2"/><rect x="580" y="76" width="16" height="16" rx="2"/><rect x="600" y="76" width="16" height="16" rx="2"/><rect x="620" y="76" width="16" height="16" rx="2"/><rect x="640" y="76" width="16" height="16" rx="2"/><rect x="660" y="76" width="16" height="16" rx="2"/><rect x="680" y="76" width="16" height="16" rx="2"/>
+<rect x="480" y="96" width="16" height="16" rx="2"/><rect x="500" y="96" width="16" height="16" rx="2"/><rect x="520" y="96" width="16" height="16" rx="2"/><rect x="540" y="96" width="16" height="16" rx="2"/><rect x="560" y="96" width="16" height="16" rx="2"/><rect x="580" y="96" width="16" height="16" rx="2"/><rect x="600" y="96" width="16" height="16" rx="2"/><rect x="620" y="96" width="16" height="16" rx="2"/><rect x="640" y="96" width="16" height="16" rx="2"/><rect x="660" y="96" width="16" height="16" rx="2"/><rect x="680" y="96" width="16" height="16" rx="2"/>
+<rect x="480" y="116" width="16" height="16" rx="2"/><rect x="500" y="116" width="16" height="16" rx="2"/><rect x="520" y="116" width="16" height="16" rx="2"/><rect x="540" y="116" width="16" height="16" rx="2"/><rect x="560" y="116" width="16" height="16" rx="2"/><rect x="580" y="116" width="16" height="16" rx="2"/><rect x="600" y="116" width="16" height="16" rx="2"/><rect x="620" y="116" width="16" height="16" rx="2"/><rect x="640" y="116" width="16" height="16" rx="2"/><rect x="660" y="116" width="16" height="16" rx="2"/><rect x="680" y="116" width="16" height="16" rx="2"/>
+<rect x="480" y="136" width="16" height="16" rx="2"/><rect x="500" y="136" width="16" height="16" rx="2"/><rect x="520" y="136" width="16" height="16" rx="2"/><rect x="540" y="136" width="16" height="16" rx="2"/><rect x="560" y="136" width="16" height="16" rx="2"/><rect x="580" y="136" width="16" height="16" rx="2"/><rect x="600" y="136" width="16" height="16" rx="2"/><rect x="620" y="136" width="16" height="16" rx="2"/><rect x="640" y="136" width="16" height="16" rx="2"/><rect x="660" y="136" width="16" height="16" rx="2"/><rect x="680" y="136" width="16" height="16" rx="2"/>
+<rect x="480" y="156" width="16" height="16" rx="2"/><rect x="500" y="156" width="16" height="16" rx="2"/><rect x="520" y="156" width="16" height="16" rx="2"/><rect x="540" y="156" width="16" height="16" rx="2"/><rect x="560" y="156" width="16" height="16" rx="2"/><rect x="580" y="156" width="16" height="16" rx="2"/><rect x="600" y="156" width="16" height="16" rx="2"/>
+</g>
+<text x="480" y="200" class="m dk z5">51 × (2 ms RTT + parse + plan)</text>
+<text x="480" y="220" class="b rd z3">≈ 150 ms just in overhead</text>
+<text x="480" y="244" class="g z5">page size 500 → 501 queries</text>
+<text x="480" y="260" class="g z5">100 req/s → 5,100 DB QPS</text>
+<rect x="20" y="314" width="695" height="44" rx="6" fill="#f1f5f9" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<text x="34" y="332" class="m dk z5">orders = Order.limit(50)</text>
+<text x="34" y="350" class="m rd z5" xml:space="preserve">for o in orders: o.items   # 👻 lazy load fires a hidden SELECT per order</text>
+</g>
+<g transform="translate(815,170)">
+<rect width="735" height="370" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="320" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">✅ Batched · 2 queries, any page size</text><text x="719" y="24" class="e g z2">fetch all children at once</text>
+<rect x="30" y="48" width="80" height="24" rx="5" fill="#fff" stroke="#64748b" class="o" stroke-opacity=".5"/><text x="70" y="65" class="c b dk z5">🖥️ app</text>
+<rect x="370" y="48" width="80" height="24" rx="5" fill="#fff" stroke="#64748b" class="o" stroke-opacity=".5"/><text x="410" y="65" class="c b dk z5">🗄️ DB</text>
+<path d="M70 72V300M410 72V300" fill="none" stroke-width="1.2" stroke="#94a3b8" stroke-dasharray="3 3" stroke-opacity=".5"/>
+<path d="M72 92H408" class="A s11"/><text x="240" y="87" class="c m s1 z5">1. SELECT * FROM orders LIMIT 50</text>
+<path d="M408 104H72" class="A g1 d"/><text x="240" y="117" class="c g z5">50 rows → collect ids [1…50]</text>
+<path d="M72 160H408" class="A gr1"/><text x="240" y="152" class="c m gr z5">2. SELECT … FROM line_items</text>
+<text x="240" y="176" class="c m gr z5">WHERE order_id = ANY($1)</text>
+<path d="M408 188H72" class="A g1 d"/><text x="240" y="202" class="c g z5">all 180 items in one result</text>
+<rect x="85" y="218" width="310" height="70" rx="6" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/>
+<text x="240" y="236" class="c b gr z5">3. group in memory by order_id</text>
+<g class="m z5"><text x="100" y="256" class="dk">1 → [a, b, c]</text><text x="100" y="274" class="dk">2 → [d]</text><text x="250" y="256" class="dk">3 → [e, f]</text><text x="250" y="274" class="g">… 50 → [z]</text></g>
+<text x="480" y="66" class="b dk z5">each square = 1 round trip</text>
+<rect x="480" y="76" width="16" height="16" rx="2" fill="#a06a7c" fill-opacity=".6"/><rect x="500" y="76" width="16" height="16" rx="2" fill="#4f8a62" fill-opacity=".6"/>
+<text x="480" y="120" class="m dk z5">2 × (2 ms RTT + parse + plan)</text>
+<text x="480" y="140" class="b gr z3">≈ 6 ms overhead</text>
+<text x="480" y="164" class="g z5">page size 500 → still 2 queries</text>
+<text x="480" y="180" class="g z5">100 req/s → 200 DB QPS</text>
+<rect x="480" y="198" width="235" height="40" rx="6" fill="#f7eff2" stroke="#a06a7c" class="o" stroke-opacity=".5"/>
+<text x="490" y="214" class="b s1 z5">⏱️ p99 on the list endpoint</text>
+<text x="490" y="230" class="m dk z5">420 ms → 35 ms</text>
+<rect x="20" y="314" width="695" height="44" rx="6" fill="#f1f5f9" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<text x="34" y="332" class="m dk z5" xml:space="preserve">Order.limit(50).includes(:items)          # Rails · prefetch_related (Django)</text>
+<text x="34" y="350" class="m gr z5" xml:space="preserve">select(Order).options(selectinload(Order.items))   # SQLAlchemy · Include (EF)</text>
+</g>
+<rect x="30" y="600" width="1540" height="205" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="586" width="260" height="30" rx="6" fill="#52708f"/><text x="180" y="607" class="c w">🛠️ THREE FIXES</text>
+<g transform="translate(50,630)">
+<rect width="490" height="155" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="105" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">📦 Batch load · IN / ANY</text><text x="474" y="24" class="e g z2">2nd query by key list</text>
+<g class="c m z5">
+<rect x="20" y="52" width="110" height="60" rx="6" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="75" y="72" class="b s2">orders</text><text x="75" y="90" class="dk">ids 1…50</text><text x="75" y="104" class="g">50 rows</text>
+<path d="M132 82H178" class="A gr1"/><text x="155" y="74" class="gr">ids</text>
+<rect x="180" y="52" width="150" height="60" rx="6" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="255" y="72" class="b gr">line_items</text><text x="255" y="90" class="dk">order_id = ANY(ids)</text><text x="255" y="104" class="g">180 rows</text>
+<path d="M332 82H358" class="A gr1"/>
+<rect x="360" y="52" width="110" height="60" rx="6" fill="#fff" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="415" y="72" class="b gr">stitch</text><text x="415" y="90" class="dk">map by key</text><text x="415" y="104" class="g">in app</text>
+</g>
+</g>
+<g transform="translate(555,630)">
+<rect width="490" height="155" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="105" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🔗 JOIN · one query</text><text x="474" y="24" class="e g z2">watch the fan-out</text>
+<g class="m z5">
+<rect x="20" y="50" width="250" height="68" rx="6" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<text x="30" y="66" class="dk">order 1 │ $99 │ Asha</text><text x="182" y="66" class="dk">│ item a</text>
+<text x="30" y="82" class="dk">order 1 │ $99 │ Asha</text><text x="182" y="82" class="dk">│ item b</text>
+<text x="30" y="98" class="dk">order 1 │ $99 │ Asha</text><text x="182" y="98" class="dk">│ item c</text>
+<text x="30" y="112" class="g">order 2 │ $40 │ Ravi │ item d</text>
+</g>
+<rect x="20" y="56" width="160" height="46" fill="#b65a5a" fill-opacity=".1"/>
+<text x="285" y="66" class="rd z5">parent columns</text><text x="285" y="82" class="rd z5">repeated per child</text>
+<text x="20" y="140" class="dk z5">💥 2 child lists joined = rows × rows</text>
+</g>
+<g transform="translate(1060,630)">
+<rect width="490" height="155" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="105" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">⏱️ DataLoader · coalesce</text><text x="474" y="24" class="e g z2">GraphQL / resolvers</text>
+<g class="c m z5">
+<rect x="20" y="50" width="90" height="20" rx="4" fill="#fff" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="65" y="64" class="s2">load(1)</text>
+<rect x="20" y="74" width="90" height="20" rx="4" fill="#fff" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="65" y="88" class="s2">load(2)</text>
+<rect x="20" y="98" width="90" height="20" rx="4" fill="#fff" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="65" y="112" class="s2">load(2)</text>
+<path d="M112 60L168 84M112 108L168 84M112 84H168" class="A s21"/>
+<rect x="170" y="56" width="140" height="56" rx="6" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="240" y="76" class="b s2">same tick</text><text x="240" y="92" class="dk">dedupe → [1, 2]</text><text x="240" y="106" class="g">+ request cache</text>
+<path d="M312 84H348" class="A s21"/>
+<rect x="350" y="62" width="120" height="44" rx="6" fill="#fff" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="410" y="80" class="b gr">1 batch query</text><text x="410" y="96" class="dk">id = ANY([1,2])</text>
+</g>
+</g>
+<g transform="translate(0,-115)">
+<rect x="30" y="960" width="760" height="150" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="986" width="740" height="114" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="946" width="320" height="30" rx="6" fill="#5b8a7a"/><text x="210" y="967" class="c w">👻 WHERE IT HIDES</text>
+<g class="c z5">
+<rect x="50" y="994" width="150" height="50" rx="8" fill="#eef5f2" stroke="#5b8a7a" class="o" stroke-opacity=".5"/><text x="125" y="1014" class="b s3">controller</text><text x="125" y="1030" class="m dk">Order.limit(50)</text>
+<path d="M202 1019H228" class="A g1"/>
+<rect x="230" y="994" width="170" height="50" rx="8" fill="#eef5f2" stroke="#5b8a7a" class="o" stroke-opacity=".5"/><text x="315" y="1014" class="b s3">serializer / template</text><text x="315" y="1030" class="m dk">order.customer.name</text>
+<path d="M402 1019H428" class="A rd1"/>
+<rect x="430" y="994" width="150" height="50" rx="8" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/><text x="505" y="1014" class="b rd">lazy relation</text><text x="505" y="1030" class="m dk">SELECT … id = ?</text>
+<path d="M582 1019H608" class="A rd1"/>
+<rect x="610" y="994" width="160" height="50" rx="8" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="690" y="1014" class="b rd">× 50 · per field</text><text x="690" y="1030" class="g">customer, items…</text>
+</g>
+<rect x="810" y="960" width="760" height="150" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="986" width="740" height="114" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="946" width="320" height="30" rx="6" fill="#a0804e"/><text x="990" y="967" class="c w">🕵️ DETECT &amp; GUARD</text>
+<rect x="830" y="992" width="720" height="78" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<text x="846" y="1010" class="b dk z5">APM trace · GET /orders · 412 ms</text>
+<rect x="846" y="1018" width="40" height="10" fill="#a0804e" fill-opacity=".55"/>
+<g fill="#b65a5a" fill-opacity=".6"><rect x="890" y="1018" width="8" height="10"/><rect x="900" y="1018" width="8" height="10"/><rect x="910" y="1018" width="8" height="10"/><rect x="920" y="1018" width="8" height="10"/><rect x="930" y="1018" width="8" height="10"/><rect x="940" y="1018" width="8" height="10"/><rect x="950" y="1018" width="8" height="10"/><rect x="960" y="1018" width="8" height="10"/><rect x="970" y="1018" width="8" height="10"/><rect x="980" y="1018" width="8" height="10"/><rect x="990" y="1018" width="8" height="10"/><rect x="1000" y="1018" width="8" height="10"/></g>
+<text x="1016" y="1027" class="rd z5">… 50 identical spans</text>
+<text x="846" y="1048" class="m rd z5" xml:space="preserve">SELECT … FROM line_items WHERE order_id = $1   × 50</text>
+<text x="846" y="1063" class="g z5">same normalized query repeated in one request = N+1</text>
+<g class="z5">
+<text x="830" y="1096" class="b gr">✅ test guard</text><text x="930" y="1096" class="m dk">assert_queries(2) { get "/orders" }</text>
+</g>
+</g>
 </svg>

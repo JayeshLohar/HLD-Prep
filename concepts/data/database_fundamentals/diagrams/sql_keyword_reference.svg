@@ -1,173 +1,381 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1466" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.sl{fill:#475569}.d{fill:#475569}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
-<rect width="1600" height="1466" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧾 🔍 SQL <tspan class="bl">Keyword Reference</tspan>: 17 groups</text>
-<text x="30" y="94" class="g" font-size="15.5">Standard ANSI / SQL keywords plus common Snowflake ❄️ and PostgreSQL 🐘 extras: a quick scanning guide for interviews and daily queries.</text>
-
-<!-- ========== COLUMN 1 ========== -->
-<rect x="30" y="130" width="500" height="180" rx="12" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="58" cy="153" r="13" fill="#3b65c4"/><text x="58" y="158" class="c b" fill="#fff" font-size="13">1</text><text x="80" y="159" class="b bl" font-size="15.5">🔎 Querying</text>
-<path d="M46 172H514" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="50" y="194" class="m b bl" font-size="12.5">SELECT</text><text x="240" y="194" class="d" font-size="13">columns to return</text>
-<text x="50" y="214" class="m b bl" font-size="12.5">DISTINCT</text><text x="240" y="214" class="d" font-size="13">deduplicate rows</text>
-<text x="50" y="234" class="m b bl" font-size="12.5">ALL</text><text x="240" y="234" class="d" font-size="13">keep duplicates (default)</text>
-<text x="50" y="254" class="m b bl" font-size="12.5">AS</text><text x="240" y="254" class="d" font-size="13">alias</text>
-<text x="50" y="274" class="m b bl" font-size="12.5">FROM</text><text x="240" y="274" class="d" font-size="13">source</text>
-<text x="50" y="294" class="m b bl" font-size="12.5">WHERE</text><text x="240" y="294" class="d" font-size="13">row filter</text>
-<rect x="30" y="326" width="500" height="180" rx="12" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="58" cy="349" r="13" fill="#2b8a87"/><text x="58" y="354" class="c b" fill="#fff" font-size="13">2</text><text x="80" y="355" class="b tl" font-size="15.5">🧺 Grouping</text>
-<path d="M46 368H514" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="50" y="390" class="m b tl" font-size="12.5">GROUP BY</text><text x="240" y="390" class="d" font-size="13">group rows</text>
-<text x="50" y="410" class="m b tl" font-size="12.5">HAVING</text><text x="240" y="410" class="d" font-size="13">filter after aggregation</text>
-<text x="50" y="430" class="m b tl" font-size="12.5">ROLLUP</text><text x="240" y="430" class="d" font-size="13">hierarchical subtotals</text>
-<text x="50" y="450" class="m b tl" font-size="12.5">CUBE</text><text x="240" y="450" class="d" font-size="13">all dimension combinations</text>
-<text x="50" y="470" class="m b tl" font-size="12.5">GROUPING SETS</text><text x="240" y="470" class="d" font-size="13">custom subtotal sets</text>
-<text x="50" y="490" class="m b tl" font-size="12.5">GROUP BY ALL</text><text x="240" y="490" class="d" font-size="13">all non-aggregate columns ❄️</text>
-<rect x="30" y="522" width="500" height="220" rx="12" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="58" cy="545" r="13" fill="#7c5cbf"/><text x="58" y="550" class="c b" fill="#fff" font-size="13">3</text><text x="80" y="551" class="b pu" font-size="15.5">↕️ Sorting and limiting</text>
-<path d="M46 564H514" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="50" y="586" class="m b pu" font-size="12.5">ORDER BY</text><text x="240" y="586" class="d" font-size="13">sort</text>
-<text x="50" y="606" class="m b pu" font-size="12.5">ASC / DESC</text><text x="240" y="606" class="d" font-size="13">direction</text>
-<text x="50" y="626" class="m b pu" font-size="12.5">NULLS FIRST / LAST</text><text x="240" y="626" class="d" font-size="13">null placement</text>
-<text x="50" y="646" class="m b pu" font-size="12.5">LIMIT</text><text x="240" y="646" class="d" font-size="13">cap rows</text>
-<text x="50" y="666" class="m b pu" font-size="12.5">OFFSET</text><text x="240" y="666" class="d" font-size="13">skip rows</text>
-<text x="50" y="686" class="m b pu" font-size="12.5">TOP</text><text x="240" y="686" class="d" font-size="13">first N rows</text>
-<text x="50" y="706" class="m b pu" font-size="12.5">FETCH NEXT … ROWS ONLY</text><text x="240" y="706" class="d" font-size="13">ANSI limit</text>
-<text x="50" y="726" class="m b pu" font-size="12.5">QUALIFY</text><text x="240" y="726" class="d" font-size="13">filter window-function output</text>
-<rect x="30" y="758" width="500" height="260" rx="12" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="58" cy="781" r="13" fill="#b8741f"/><text x="58" y="786" class="c b" fill="#fff" font-size="13">4</text><text x="80" y="787" class="b or" font-size="15.5">🔗 Joins</text>
-<path d="M46 800H514" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="50" y="822" class="m b or" font-size="12.5">JOIN / INNER JOIN</text><text x="240" y="822" class="d" font-size="13">matching rows only</text>
-<text x="50" y="842" class="m b or" font-size="12.5">LEFT / RIGHT JOIN</text><text x="240" y="842" class="d" font-size="13">keep all rows of one side</text>
-<text x="50" y="862" class="m b or" font-size="12.5">FULL JOIN</text><text x="240" y="862" class="d" font-size="13">keep all rows of both sides</text>
-<text x="50" y="882" class="m b or" font-size="12.5">OUTER</text><text x="240" y="882" class="d" font-size="13">optional keyword</text>
-<text x="50" y="902" class="m b or" font-size="12.5">CROSS JOIN</text><text x="240" y="902" class="d" font-size="13">every row combination</text>
-<text x="50" y="922" class="m b or" font-size="12.5">NATURAL JOIN</text><text x="240" y="922" class="d" font-size="13">join on same-named columns</text>
-<text x="50" y="942" class="m b or" font-size="12.5">ON</text><text x="240" y="942" class="d" font-size="13">join predicate</text>
-<text x="50" y="962" class="m b or" font-size="12.5">USING</text><text x="240" y="962" class="d" font-size="13">shared column</text>
-<text x="50" y="982" class="m b or" font-size="12.5">LATERAL</text><text x="240" y="982" class="d" font-size="13">correlated right-side evaluation</text>
-<text x="50" y="1002" class="m b or" font-size="12.5">ASOF JOIN</text><text x="240" y="1002" class="d" font-size="13">nearest ordered / time match ❄️</text>
-<rect x="30" y="1034" width="500" height="120" rx="12" fill="#fff" stroke="#475569" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="58" cy="1057" r="13" fill="#475569"/><text x="58" y="1062" class="c b" fill="#fff" font-size="13">5</text><text x="80" y="1063" class="b sl" font-size="15.5">🧠 Logical</text>
-<path d="M46 1076H514" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="50" y="1098" class="m b sl" font-size="12.5">AND</text><text x="240" y="1098" class="d" font-size="13">both true</text>
-<text x="50" y="1118" class="m b sl" font-size="12.5">OR</text><text x="240" y="1118" class="d" font-size="13">either true</text>
-<text x="50" y="1138" class="m b sl" font-size="12.5">NOT</text><text x="240" y="1138" class="d" font-size="13">negates a boolean</text>
-
-<!-- ========== COLUMN 2 ========== -->
-<rect x="550" y="130" width="500" height="100" rx="12" fill="#fff" stroke="#475569" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="578" cy="153" r="13" fill="#475569"/><text x="578" y="158" class="c b" fill="#fff" font-size="13">6</text><text x="600" y="159" class="b sl" font-size="15.5">⚖️ Comparison</text>
-<path d="M566 172H1034" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="570" y="194" class="m b sl" font-size="12.5">=   &lt;&gt;   !=</text><text x="760" y="194" class="d" font-size="13">equal / not equal</text>
-<text x="570" y="214" class="m b sl" font-size="12.5">&lt;   &gt;   &lt;=   &gt;=</text><text x="760" y="214" class="d" font-size="13">ordering comparisons</text>
-<rect x="550" y="246" width="500" height="120" rx="12" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="578" cy="269" r="13" fill="#2f855a"/><text x="578" y="274" class="c b" fill="#fff" font-size="13">7</text><text x="600" y="275" class="b gr" font-size="15.5">📏 Range and list</text>
-<path d="M566 288H1034" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="570" y="310" class="m b gr" font-size="12.5">IN</text><text x="760" y="310" class="d" font-size="13">membership</text>
-<text x="570" y="330" class="m b gr" font-size="12.5">NOT IN</text><text x="760" y="330" class="d" font-size="13">⚠️ a NULL in the list → no matches</text>
-<text x="570" y="350" class="m b gr" font-size="12.5">BETWEEN … AND</text><text x="760" y="350" class="d" font-size="13">inclusive bounds</text>
-<rect x="550" y="382" width="500" height="140" rx="12" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="578" cy="405" r="13" fill="#7c5cbf"/><text x="578" y="410" class="c b" fill="#fff" font-size="13">8</text><text x="600" y="411" class="b pu" font-size="15.5">🧩 Pattern matching</text>
-<path d="M566 424H1034" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="570" y="446" class="m b pu" font-size="12.5">LIKE</text><text x="760" y="446" class="d" font-size="13">% any sequence, _ single char</text>
-<text x="570" y="466" class="m b pu" font-size="12.5">ILIKE</text><text x="760" y="466" class="d" font-size="13">case-insensitive LIKE</text>
-<text x="570" y="486" class="m b pu" font-size="12.5">RLIKE / REGEXP</text><text x="760" y="486" class="d" font-size="13">regex match</text>
-<text x="570" y="506" class="m b pu" font-size="12.5">ESCAPE</text><text x="760" y="506" class="d" font-size="13">literal wildcard escape</text>
-<rect x="550" y="538" width="500" height="180" rx="12" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="578" cy="561" r="13" fill="#c0504d"/><text x="578" y="566" class="c b" fill="#fff" font-size="13">9</text><text x="600" y="567" class="b rd" font-size="15.5">🕳️ NULL handling</text>
-<path d="M566 580H1034" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="570" y="602" class="m b rd" font-size="12.5">NULL</text><text x="760" y="602" class="d" font-size="13">unknown / missing</text>
-<text x="570" y="622" class="m b rd" font-size="12.5">IS NULL / IS NOT NULL</text><text x="760" y="622" class="d" font-size="13">null test</text>
-<text x="570" y="642" class="m b rd" font-size="12.5">IS DISTINCT FROM</text><text x="760" y="642" class="d" font-size="13">NULL-safe inequality</text>
-<text x="570" y="662" class="m b rd" font-size="12.5">COALESCE</text><text x="760" y="662" class="d" font-size="13">first non-NULL</text>
-<text x="570" y="682" class="m b rd" font-size="12.5">NULLIF</text><text x="760" y="682" class="d" font-size="13">NULL if the two are equal</text>
-<text x="570" y="702" class="m b rd" font-size="12.5">NVL / IFNULL</text><text x="760" y="702" class="d" font-size="13">two-argument fallback</text>
-<rect x="550" y="734" width="500" height="140" rx="12" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="578" cy="757" r="13" fill="#b8741f"/><text x="578" y="762" class="c b" fill="#fff" font-size="13">10</text><text x="600" y="763" class="b or" font-size="15.5">🔀 Conditionals</text>
-<path d="M566 776H1034" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="570" y="798" class="m b or" font-size="12.5">CASE WHEN THEN ELSE END</text><text x="760" y="798" class="d" font-size="13">conditional expression</text>
-<text x="570" y="818" class="m b or" font-size="12.5">IFF</text><text x="760" y="818" class="d" font-size="13">inline conditional</text>
-<text x="570" y="838" class="m b or" font-size="12.5">DECODE</text><text x="760" y="838" class="d" font-size="13">compact equality mapping</text>
-<text x="570" y="858" class="m b or" font-size="12.5">GREATEST / LEAST</text><text x="760" y="858" class="d" font-size="13">row-wise max / min across exprs</text>
-<rect x="550" y="890" width="500" height="140" rx="12" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="578" cy="913" r="13" fill="#2b8a87"/><text x="578" y="918" class="c b" fill="#fff" font-size="13">11</text><text x="600" y="919" class="b tl" font-size="15.5">🪆 Subqueries and CTEs</text>
-<path d="M566 932H1034" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="570" y="954" class="m b tl" font-size="12.5">WITH</text><text x="760" y="954" class="d" font-size="13">Common Table Expression</text>
-<text x="570" y="974" class="m b tl" font-size="12.5">RECURSIVE</text><text x="760" y="974" class="d" font-size="13">self-referencing CTE (trees, graphs)</text>
-<text x="570" y="994" class="m b tl" font-size="12.5">CONNECT BY / START WITH</text><text x="760" y="994" class="d" font-size="13">hierarchical traversal</text>
-<text x="570" y="1014" class="m b tl" font-size="12.5">PRIOR</text><text x="760" y="1014" class="d" font-size="13">parent-row reference · ❄️ / Oracle</text>
-<rect x="550" y="1046" width="500" height="140" rx="12" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="578" cy="1069" r="13" fill="#3b65c4"/><text x="578" y="1074" class="c b" fill="#fff" font-size="13">12</text><text x="600" y="1075" class="b bl" font-size="15.5">❓ Subquery predicates</text>
-<path d="M566 1088H1034" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="570" y="1110" class="m b bl" font-size="12.5">EXISTS</text><text x="760" y="1110" class="d" font-size="13">any row returned</text>
-<text x="570" y="1130" class="m b bl" font-size="12.5">NOT EXISTS</text><text x="760" y="1130" class="d" font-size="13">no rows · NULL-safer than NOT IN</text>
-<text x="570" y="1150" class="m b bl" font-size="12.5">ANY / SOME</text><text x="760" y="1150" class="d" font-size="13">matches at least one</text>
-<text x="570" y="1170" class="m b bl" font-size="12.5">ALL</text><text x="760" y="1170" class="d" font-size="13">matches every value</text>
-
-<!-- ========== COLUMN 3 ========== -->
-<rect x="1070" y="130" width="500" height="140" rx="12" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="1098" cy="153" r="13" fill="#2f855a"/><text x="1098" y="158" class="c b" fill="#fff" font-size="13">13</text><text x="1120" y="159" class="b gr" font-size="15.5">➕ Set operators</text>
-<path d="M1086 172H1554" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="1090" y="194" class="m b gr" font-size="12.5">UNION</text><text x="1280" y="194" class="d" font-size="13">combine + deduplicate</text>
-<text x="1090" y="214" class="m b gr" font-size="12.5">UNION ALL</text><text x="1280" y="214" class="d" font-size="13">combine + keep all</text>
-<text x="1090" y="234" class="m b gr" font-size="12.5">INTERSECT</text><text x="1280" y="234" class="d" font-size="13">shared rows</text>
-<text x="1090" y="254" class="m b gr" font-size="12.5">EXCEPT / MINUS</text><text x="1280" y="254" class="d" font-size="13">left minus right</text>
-<rect x="1070" y="286" width="500" height="200" rx="12" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="1098" cy="309" r="13" fill="#7c5cbf"/><text x="1098" y="314" class="c b" fill="#fff" font-size="13">14</text><text x="1120" y="315" class="b pu" font-size="15.5">🧮 Functions</text>
-<path d="M1086 328H1554" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="1090" y="350" class="b pu" font-size="13">Aggregates</text><text x="1210" y="350" class="m dk" font-size="11.5">COUNT  SUM  AVG  MIN  MAX  COUNT_IF</text>
-<text x="1210" y="370" class="m dk" font-size="11.5">LISTAGG  ARRAY_AGG  MEDIAN</text>
-<text x="1090" y="390" class="b pu" font-size="13">Window clauses</text><text x="1210" y="390" class="m dk" font-size="11.5">OVER  PARTITION BY  ROWS / RANGE (frame)</text>
-<text x="1210" y="410" class="m dk" font-size="11.5">UNBOUNDED PRECEDING  CURRENT ROW</text>
-<text x="1210" y="430" class="m dk" font-size="11.5">FOLLOWING (frame bounds)</text>
-<text x="1090" y="450" class="b pu" font-size="13">Window fns</text><text x="1210" y="450" class="m dk" font-size="11.5">ROW_NUMBER  RANK  DENSE_RANK  NTILE</text>
-<text x="1210" y="470" class="m dk" font-size="11.5">LAG / LEAD  FIRST_VALUE / LAST_VALUE</text>
-<rect x="1070" y="502" width="500" height="220" rx="12" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="1098" cy="525" r="13" fill="#c0504d"/><text x="1098" y="530" class="c b" fill="#fff" font-size="13">15</text><text x="1120" y="531" class="b rd" font-size="15.5">✏️ Changing data (DML)</text>
-<path d="M1086 544H1554" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="1090" y="566" class="m b rd" font-size="12.5">INSERT INTO · VALUES</text><text x="1280" y="566" class="d" font-size="13">add rows</text>
-<text x="1090" y="586" class="m b rd" font-size="12.5">INSERT OVERWRITE</text><text x="1280" y="586" class="d" font-size="13">replace target contents</text>
-<text x="1090" y="606" class="m b rd" font-size="12.5">UPDATE · SET</text><text x="1280" y="606" class="d" font-size="13">change rows</text>
-<text x="1090" y="626" class="m b rd" font-size="12.5">DELETE FROM</text><text x="1280" y="626" class="d" font-size="13">remove rows</text>
-<text x="1090" y="646" class="m b rd" font-size="12.5">TRUNCATE</text><text x="1280" y="646" class="d" font-size="13">fast wipe, no per-row undo logs</text>
-<text x="1090" y="666" class="m b rd" font-size="12.5">MERGE INTO</text><text x="1280" y="666" class="d" font-size="13">upsert / sync</text>
-<text x="1090" y="686" class="m b rd" font-size="12.5">WHEN [NOT] MATCHED</text><text x="1280" y="686" class="d" font-size="13">MERGE branches</text>
-<text x="1090" y="706" class="m b rd" font-size="12.5">RETURNING</text><text x="1280" y="706" class="d" font-size="13">return mutated rows 🐘</text>
-<rect x="1070" y="738" width="500" height="200" rx="12" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="1098" cy="761" r="13" fill="#3b65c4"/><text x="1098" y="766" class="c b" fill="#fff" font-size="13">16</text><text x="1120" y="767" class="b bl" font-size="15.5">🏗️ Structure and constraints (DDL)</text>
-<path d="M1086 780H1554" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="1090" y="802" class="b bl" font-size="13">Objects</text><text x="1210" y="802" class="m dk" font-size="11.5">CREATE  ALTER  DROP  RENAME  OR REPLACE</text>
-<text x="1210" y="822" class="m dk" font-size="11.5">IF [NOT] EXISTS  TABLE  VIEW  SCHEMA</text>
-<text x="1210" y="842" class="m dk" font-size="11.5">MATERIALIZED VIEW  DATABASE  INDEX</text>
-<text x="1210" y="862" class="m dk" font-size="11.5">TEMPORARY  CLONE  UNDROP  COMMENT</text>
-<text x="1090" y="882" class="b bl" font-size="13">Constraints</text><text x="1210" y="882" class="m dk" font-size="11.5">PRIMARY KEY  FOREIGN KEY  REFERENCES</text>
-<text x="1210" y="902" class="m dk" font-size="11.5">UNIQUE  NOT NULL  CHECK  DEFAULT</text>
-<text x="1210" y="922" class="m dk" font-size="11.5">IDENTITY / AUTOINCREMENT  ON DELETE CASCADE</text>
-<rect x="1070" y="954" width="500" height="240" rx="12" fill="#fff" stroke="#475569" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="1098" cy="977" r="13" fill="#475569"/><text x="1098" y="982" class="c b" fill="#fff" font-size="13">17</text><text x="1120" y="983" class="b sl" font-size="15.5">🔐 Permissions, transactions, other</text>
-<path d="M1086 996H1554" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="1090" y="1018" class="b sl" font-size="13">Permissions</text><text x="1210" y="1018" class="m dk" font-size="11.5">GRANT  REVOKE  TO / FROM ROLE</text>
-<text x="1090" y="1038" class="b sl" font-size="13">Transactions</text><text x="1210" y="1038" class="m dk" font-size="11.5">BEGIN  COMMIT  ROLLBACK  SAVEPOINT</text>
-<text x="1090" y="1058" class="b sl" font-size="13">Types</text><text x="1210" y="1058" class="m dk" font-size="11.5">CAST  TRY_CAST (NULL on error)  ::</text>
-<text x="1210" y="1078" class="m dk" font-size="11.5">INT  VARCHAR  DATE  TIMESTAMP  BOOLEAN</text>
-<text x="1090" y="1098" class="b sl" font-size="13">Other</text><text x="1210" y="1098" class="m dk" font-size="11.5">VARIANT  PIVOT / UNPIVOT  SAMPLE</text>
-<text x="1210" y="1118" class="m dk" font-size="11.5">FLATTEN (expand arrays / objects)</text>
-<text x="1210" y="1138" class="m dk" font-size="11.5">AT / BEFORE (Time Travel)  EXPLAIN</text>
-<text x="1210" y="1158" class="m dk" font-size="11.5">DESCRIBE  SHOW  USE  INTERVAL  TRUE / FALSE</text>
-<text x="1210" y="1178" class="m dk" font-size="11.5">CURRENT_DATE  CURRENT_TIMESTAMP</text>
-
-<!-- ========== PRACTICAL SQL HABITS ========== -->
-<rect x="30" y="1250" width="1540" height="120" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1236" width="330" height="30" rx="6" fill="#2f855a"/><text x="210" y="1257" class="c w">🧭 PRACTICAL SQL HABITS ✳️</text>
-<g fill="#eef7f1"><rect x="50" y="1276" width="486" height="78" rx="10"/><rect x="557" y="1276" width="486" height="78" rx="10"/><rect x="1064" y="1276" width="486" height="78" rx="10"/></g>
-<g class="b dk" font-size="14"><text x="68" y="1300">🧯 Prefer <tspan class="m gr">NOT EXISTS</tspan> over <tspan class="m rd">NOT IN</tspan> on nullable columns</text><text x="575" y="1300">🚫 Avoid <tspan class="m rd">SELECT *</tspan> in production queries</text><text x="1082" y="1300">⏱️ Keep transactions short and deterministic</text></g>
-<g class="d" font-size="13"><text x="68" y="1322">One NULL in a subquery list can make NOT IN</text><text x="68" y="1340">return zero rows unexpectedly.</text>
-<text x="575" y="1322">Hurts column pruning, breaks covering indexes,</text><text x="575" y="1340">and leaks schema changes downstream.</text>
-<text x="1082" y="1322">Don't hold row locks across network calls</text><text x="1082" y="1340">or slow external APIs.</text></g>
-<text x="1550" y="1257" class="g" font-size="12" text-anchor="end">✳️ Extra section beyond the keyword groups</text>
-
-<text x="800" y="1426" class="c dk" font-size="18" font-weight="600">“Know the keywords, but watch the NULLs: most SQL surprises hide there.”</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1370" width="1600" height="1370" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#76689a}.s21{stroke:#76689a;marker-end:url(#a-s2)}.s3{fill:#a0804e}.s31{stroke:#a0804e;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#3f9d6e"/><circle cx="11" cy="0" r="2.2" fill="#3f9d6e"/><circle cx="11" cy="15" r="2.2" fill="#3f9d6e"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
+</defs>
+<rect width="1600" height="1370" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" fill="#334155" font-size="30" font-weight="700">📖 SQL <tspan fill="#52708f">Keyword Reference</tspan></text>
+<text x="30" y="94" fill="#64748b" font-size="15.5">17 groups of standard ANSI SQL keywords, plus common Snowflake and PostgreSQL extras. A quick scanning guide for interviews and daily queries.</text>
+<rect x="30" y="140" width="1540" height="390" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="360" height="30" rx="6" fill="#52708f"/>
+<text x="230.0" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🔎 READ &amp; FILTER · GROUPS 1–8</text>
+<rect x="50" y="170" width="360" height="180" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="60" y="212" width="340" height="130" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="66" y="194" fill="#52708f" font-size="14.5" font-weight="600">🔎 1 · Querying</text>
+<text x="394" y="194" fill="#64748b" font-size="11" text-anchor="end">read rows</text>
+<rect x="62" y="218" width="60" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="92.0" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">SELECT</text>
+<rect x="128" y="218" width="74" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="165.0" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">DISTINCT</text>
+<rect x="208" y="218" width="39" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="227.5" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">ALL</text>
+<rect x="253" y="218" width="32" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="269.0" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">AS</text>
+<rect x="291" y="218" width="46" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="314.0" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">FROM</text>
+<rect x="343" y="218" width="53" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="369.5" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">WHERE</text>
+<rect x="62" y="248" width="109" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="116.5" y="264" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">LIKE … ESCAPE</text>
+<text x="230.0" y="332.0" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">SELECT … FROM … WHERE</text>
+<rect x="430" y="170" width="360" height="180" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="440" y="212" width="340" height="130" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="446" y="194" fill="#52708f" font-size="14.5" font-weight="600">🧮 2 · Grouping</text>
+<text x="774" y="194" fill="#64748b" font-size="11" text-anchor="end">aggregate buckets</text>
+<rect x="442" y="218" width="74" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="479.0" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">GROUP BY</text>
+<rect x="522" y="218" width="60" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="552.0" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">HAVING</text>
+<rect x="588" y="218" width="60" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="618.0" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">ROLLUP</text>
+<rect x="654" y="218" width="46" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="677.0" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">CUBE</text>
+<rect x="442" y="248" width="109" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="496.5" y="264" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">GROUPING SETS</text>
+<rect x="557" y="248" width="102" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="608.0" y="264" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">GROUP BY ALL</text>
+<rect x="665" y="248" width="88" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="709.0" y="264" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">GROUPING()</text>
+<rect x="442" y="278" width="74" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="479.0" y="294" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">COUNT(*)</text>
+<text x="610.0" y="332.0" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">HAVING filters groups, WHERE filters rows</text>
+<rect x="810" y="170" width="360" height="180" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="820" y="212" width="340" height="130" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="826" y="194" fill="#52708f" font-size="14.5" font-weight="600">↕️ 3 · Sorting &amp; limiting</text>
+<text x="1154" y="194" fill="#64748b" font-size="11" text-anchor="end">order and cap</text>
+<rect x="822" y="218" width="74" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="859.0" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">ORDER BY</text>
+<rect x="902" y="218" width="88" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="946.0" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">ASC / DESC</text>
+<rect x="996" y="218" width="144" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1068.0" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">NULLS FIRST / LAST</text>
+<rect x="822" y="248" width="116" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="880.0" y="264" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">LIMIT / OFFSET</text>
+<rect x="944" y="248" width="53" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="970.5" y="264" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">TOP n</text>
+<rect x="822" y="278" width="172" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="908.0" y="294" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">FETCH NEXT n ROWS ONLY</text>
+<rect x="1000" y="278" width="67" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1033.5" y="294" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">QUALIFY</text>
+<text x="990.0" y="332.0" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">ORDER BY runs late · LIMIT last</text>
+<rect x="1190" y="170" width="360" height="180" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="1200" y="212" width="340" height="130" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1206" y="194" fill="#52708f" font-size="14.5" font-weight="600">🔗 4 · Joins</text>
+<text x="1534" y="194" fill="#64748b" font-size="11" text-anchor="end">combine sources</text>
+<rect x="1202" y="218" width="102" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1253.0" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">[INNER] JOIN</text>
+<rect x="1310" y="218" width="151" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1385.5" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">LEFT / RIGHT / FULL</text>
+<rect x="1467" y="218" width="53" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1493.5" y="234" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">OUTER</text>
+<rect x="1202" y="248" width="88" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1246.0" y="264" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">CROSS JOIN</text>
+<rect x="1296" y="248" width="102" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1347.0" y="264" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">NATURAL JOIN</text>
+<rect x="1404" y="248" width="130" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1469.0" y="264" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">ON / USING (col)</text>
+<rect x="1202" y="278" width="67" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1235.5" y="294" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">LATERAL</text>
+<rect x="1275" y="278" width="81" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1315.5" y="294" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">ASOF JOIN</text>
+<text x="1370.0" y="332.0" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">see sql_joins for row examples</text>
+<rect x="50" y="370" width="360" height="150" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="60" y="412" width="340" height="100" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="66" y="394" fill="#52708f" font-size="14.5" font-weight="600">🧠 5 · Logical</text>
+<text x="394" y="394" fill="#64748b" font-size="11" text-anchor="end">three-valued logic</text>
+<rect x="62" y="418" width="39" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="81.5" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">AND</text>
+<rect x="107" y="418" width="32" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="123.0" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">OR</text>
+<rect x="145" y="418" width="39" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="164.5" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">NOT</text>
+<rect x="190" y="418" width="172" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="276.0" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">NULL AND FALSE → FALSE</text>
+<rect x="62" y="448" width="151" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="137.5" y="464" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">NULL OR TRUE → TRUE</text>
+<text x="230.0" y="502.0" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">TRUE · FALSE · UNKNOWN</text>
+<rect x="430" y="370" width="360" height="150" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="440" y="412" width="340" height="100" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="446" y="394" fill="#52708f" font-size="14.5" font-weight="600">⚖️ 6 · Comparison</text>
+<text x="774" y="394" fill="#64748b" font-size="11" text-anchor="end">binary operators</text>
+<rect x="442" y="418" width="25" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="454.5" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">=</text>
+<rect x="473" y="418" width="67" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="506.5" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">&lt;&gt; / !=</text>
+<rect x="546" y="418" width="53" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="572.5" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">&lt; / &gt;</text>
+<rect x="605" y="418" width="67" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="638.5" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">&lt;= / &gt;=</text>
+<rect x="442" y="448" width="144" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="514.0" y="464" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">x = NULL → UNKNOWN</text>
+<rect x="592" y="448" width="186" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="685.0" y="464" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">'5' = 5 ⚠️ implicit cast</text>
+<text x="610.0" y="502.0" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">NULL = NULL is UNKNOWN, not TRUE</text>
+<rect x="810" y="370" width="360" height="150" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="820" y="412" width="340" height="100" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="826" y="394" fill="#52708f" font-size="14.5" font-weight="600">📏 7 · Range &amp; list</text>
+<text x="1154" y="394" fill="#64748b" font-size="11" text-anchor="end">membership tests</text>
+<rect x="822" y="418" width="60" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="852.0" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">IN (…)</text>
+<rect x="888" y="418" width="88" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="932.0" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">NOT IN (…)</text>
+<rect x="982" y="418" width="123" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1043.5" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">BETWEEN a AND b</text>
+<rect x="822" y="448" width="172" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="908.0" y="464" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">ts &gt;= d1 AND ts &lt; d2 ✅</text>
+<rect x="1000" y="448" width="109" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1054.5" y="464" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">IN (SELECT …)</text>
+<text x="990.0" y="502.0" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">BETWEEN is inclusive on both ends</text>
+<rect x="1190" y="370" width="360" height="150" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="1200" y="412" width="340" height="100" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1206" y="394" fill="#52708f" font-size="14.5" font-weight="600">🔤 8 · Pattern matching</text>
+<text x="1534" y="394" fill="#64748b" font-size="11" text-anchor="end">string search</text>
+<rect x="1202" y="418" width="46" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1225.0" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">LIKE</text>
+<rect x="1254" y="418" width="53" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1280.5" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">ILIKE</text>
+<rect x="1313" y="418" width="116" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1371.0" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">RLIKE / REGEXP</text>
+<rect x="1435" y="418" width="60" height="24" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1465.0" y="434" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">ESCAPE</text>
+<rect x="1202" y="448" width="74" height="24" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1239.0" y="464" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">'abc%' ✅</text>
+<rect x="1282" y="448" width="74" height="24" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1319.0" y="464" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">'%abc' ❌</text>
+<text x="1370.0" y="502.0" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">leading % cannot use a B-tree index</text>
+<rect x="30" y="580" width="1540" height="450" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="566" width="470" height="30" rx="6" fill="#76689a"/>
+<text x="285.0" y="587" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🧱 EXPRESSIONS · SETS · WRITES · GROUPS 9–16</text>
+<rect x="50" y="610" width="360" height="180" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="60" y="652" width="340" height="130" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="66" y="634" fill="#76689a" font-size="14.5" font-weight="600">🕳️ 9 · NULL handling</text>
+<text x="394" y="634" fill="#64748b" font-size="11" text-anchor="end">unknown / missing</text>
+<rect x="62" y="658" width="46" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="85.0" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">NULL</text>
+<rect x="114" y="658" width="109" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="168.5" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">IS [NOT] NULL</text>
+<rect x="229" y="658" width="130" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="294.0" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">IS DISTINCT FROM</text>
+<rect x="62" y="688" width="137" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="130.5" y="704" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">COALESCE(a, b, …)</text>
+<rect x="205" y="688" width="102" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="256.0" y="704" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">NULLIF(a, b)</text>
+<rect x="62" y="718" width="102" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="113.0" y="734" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">NVL / IFNULL</text>
+<rect x="170" y="718" width="88" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="214.0" y="734" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">COUNT(col)</text>
+<text x="230.0" y="772.0" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">COALESCE is ANSI · NVL / IFNULL are vendor</text>
+<rect x="430" y="610" width="360" height="180" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="440" y="652" width="340" height="130" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="446" y="634" fill="#76689a" font-size="14.5" font-weight="600">🔀 10 · Conditionals</text>
+<text x="774" y="634" fill="#64748b" font-size="11" text-anchor="end">branch per row</text>
+<rect x="442" y="658" width="130" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="507.0" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">CASE WHEN … THEN</text>
+<rect x="578" y="658" width="88" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="622.0" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">ELSE … END</text>
+<rect x="672" y="658" width="102" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="723.0" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">IFF(c, a, b)</text>
+<rect x="442" y="688" width="144" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="514.0" y="704" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">DECODE(x, k, v, …)</text>
+<rect x="592" y="688" width="130" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="657.0" y="704" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">GREATEST / LEAST</text>
+<rect x="442" y="718" width="130" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="507.0" y="734" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">SUM(CASE WHEN …)</text>
+<rect x="578" y="718" width="116" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="636.0" y="734" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">COUNT_IF(cond)</text>
+<text x="610.0" y="772.0" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">CASE stops at the first true WHEN</text>
+<rect x="810" y="610" width="360" height="180" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="820" y="652" width="340" height="130" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="826" y="634" fill="#76689a" font-size="14.5" font-weight="600">🧩 11 · Subqueries &amp; CTEs</text>
+<text x="1154" y="634" fill="#64748b" font-size="11" text-anchor="end">named steps</text>
+<rect x="822" y="658" width="109" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="876.5" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">WITH x AS (…)</text>
+<rect x="937" y="658" width="81" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="977.5" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">RECURSIVE</text>
+<rect x="1024" y="658" width="88" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1068.0" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">CONNECT BY</text>
+<rect x="822" y="688" width="144" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="894.0" y="704" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">START WITH / PRIOR</text>
+<rect x="972" y="688" width="123" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1033.5" y="704" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">(SELECT …) AS t</text>
+<rect x="822" y="718" width="123" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="883.5" y="734" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">scalar subquery</text>
+<rect x="951" y="718" width="151" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1026.5" y="734" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">correlated subquery</text>
+<text x="990.0" y="772.0" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">CTEs are for readability, not caching</text>
+<rect x="1190" y="610" width="360" height="180" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="1200" y="652" width="340" height="130" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1206" y="634" fill="#76689a" font-size="14.5" font-weight="600">🔍 12 · Predicates</text>
+<text x="1534" y="634" fill="#64748b" font-size="11" text-anchor="end">test a row set</text>
+<rect x="1202" y="658" width="60" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1232.0" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">EXISTS</text>
+<rect x="1268" y="658" width="102" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1319.0" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">NOT EXISTS ✅</text>
+<rect x="1376" y="658" width="88" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1420.0" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">ANY / SOME</text>
+<rect x="1470" y="658" width="39" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1489.5" y="674" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">ALL</text>
+<rect x="1202" y="688" width="95" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1249.5" y="704" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">x &gt; ALL (…)</text>
+<rect x="1303" y="688" width="95" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1350.5" y="704" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">x = ANY (…)</text>
+<rect x="1202" y="718" width="151" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1277.5" y="734" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">EXISTS (SELECT 1 …)</text>
+<text x="1370.0" y="772.0" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">NOT EXISTS is NULL-safe; NOT IN is not</text>
+<rect x="50" y="810" width="360" height="210" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="60" y="852" width="340" height="160" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="66" y="834" fill="#76689a" font-size="14.5" font-weight="600">➕ 13 · Set operators</text>
+<text x="394" y="834" fill="#64748b" font-size="11" text-anchor="end">stack results</text>
+<rect x="62" y="858" width="53" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="88.5" y="874" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">UNION</text>
+<rect x="121" y="858" width="144" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="193.0" y="874" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">UNION ALL ✅ faster</text>
+<rect x="271" y="858" width="81" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="311.5" y="874" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">INTERSECT</text>
+<rect x="62" y="888" width="116" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="120.0" y="904" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">EXCEPT / MINUS</text>
+<rect x="184" y="888" width="193" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="280.5" y="904" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">same column count + types</text>
+<text x="230.0" y="1002.0" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">UNION ALL skips the dedup sort</text>
+<rect x="430" y="810" width="360" height="210" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="440" y="852" width="340" height="160" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="446" y="834" fill="#76689a" font-size="14.5" font-weight="600">🧰 14 · Functions</text>
+<text x="774" y="834" fill="#64748b" font-size="11" text-anchor="end">aggregate and window</text>
+<rect x="442" y="858" width="165" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="524.5" y="874" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">COUNT SUM AVG MIN MAX</text>
+<rect x="613" y="858" width="151" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="688.5" y="874" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">LISTAGG / ARRAY_AGG</text>
+<rect x="442" y="888" width="137" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="510.5" y="904" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">MEDIAN / COUNT_IF</text>
+<rect x="585" y="888" width="165" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="667.5" y="904" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">OVER (PARTITION BY …)</text>
+<rect x="442" y="918" width="102" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="493.0" y="934" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">ROWS / RANGE</text>
+<rect x="550" y="918" width="151" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="625.5" y="934" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">UNBOUNDED PRECEDING</text>
+<rect x="442" y="948" width="123" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="503.5" y="964" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">ROW_NUMBER RANK</text>
+<rect x="571" y="948" width="74" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="608.0" y="964" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">LAG LEAD</text>
+<text x="610.0" y="1002.0" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">windows keep rows; GROUP BY collapses them</text>
+<rect x="810" y="810" width="360" height="210" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="820" y="852" width="340" height="160" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="826" y="834" fill="#76689a" font-size="14.5" font-weight="600">✍️ 15 · Changing data</text>
+<text x="1154" y="834" fill="#64748b" font-size="11" text-anchor="end">DML · write rows</text>
+<rect x="822" y="858" width="158" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="901.0" y="874" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">INSERT INTO … VALUES</text>
+<rect x="986" y="858" width="130" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1051.0" y="874" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">INSERT OVERWRITE</text>
+<rect x="822" y="888" width="102" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="873.0" y="904" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">UPDATE … SET</text>
+<rect x="930" y="888" width="95" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="977.5" y="904" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">DELETE FROM</text>
+<rect x="1031" y="888" width="74" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1068.0" y="904" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">TRUNCATE</text>
+<rect x="822" y="918" width="88" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="866.0" y="934" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">MERGE INTO</text>
+<rect x="916" y="918" width="144" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="988.0" y="934" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">WHEN [NOT] MATCHED</text>
+<rect x="1066" y="918" width="81" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1106.5" y="934" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">RETURNING</text>
+<text x="990.0" y="1002.0" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">TRUNCATE skips per-row undo logs</text>
+<rect x="1190" y="810" width="360" height="210" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="1200" y="852" width="340" height="160" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1206" y="834" fill="#76689a" font-size="14.5" font-weight="600">🏗️ 16 · Structure</text>
+<text x="1534" y="834" fill="#64748b" font-size="11" text-anchor="end">DDL · constraints</text>
+<rect x="1202" y="858" width="165" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1284.5" y="874" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">CREATE / ALTER / DROP</text>
+<rect x="1373" y="858" width="123" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1434.5" y="874" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">IF [NOT] EXISTS</text>
+<rect x="1202" y="888" width="137" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1270.5" y="904" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">TABLE VIEW SCHEMA</text>
+<rect x="1345" y="888" width="116" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1403.0" y="904" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">CLONE / UNDROP</text>
+<rect x="1202" y="918" width="165" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1284.5" y="934" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">PRIMARY / FOREIGN KEY</text>
+<rect x="1373" y="918" width="123" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1434.5" y="934" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">UNIQUE NOT NULL</text>
+<rect x="1202" y="948" width="109" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1256.5" y="964" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">CHECK DEFAULT</text>
+<rect x="1317" y="948" width="74" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1354.0" y="964" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">IDENTITY</text>
+<rect x="1397" y="948" width="137" height="24" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1465.5" y="964" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">ON DELETE CASCADE</text>
+<text x="1370.0" y="1002.0" fill="#76689a" font-size="11.5" font-weight="600" text-anchor="middle">CLONE / UNDROP are Snowflake</text>
+<rect x="30" y="1080" width="1540" height="250" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1066" width="470" height="30" rx="6" fill="#a0804e"/>
+<text x="285.0" y="1087" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🔐 GROUP 17 · ACCESS · TYPES · OTHER + HABITS</text>
+<rect x="50" y="1110" width="360" height="210" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="60" y="1152" width="340" height="160" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="66" y="1134" fill="#a0804e" font-size="14.5" font-weight="600">🔐 17a · Access &amp; tx</text>
+<text x="394" y="1134" fill="#64748b" font-size="11" text-anchor="end">grants · atomicity</text>
+<rect x="62" y="1158" width="53" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="88.5" y="1174" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">GRANT</text>
+<rect x="121" y="1158" width="60" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="151.0" y="1174" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">REVOKE</text>
+<rect x="187" y="1158" width="116" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="245.0" y="1174" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">TO / FROM ROLE</text>
+<rect x="309" y="1158" width="53" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="335.5" y="1174" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">BEGIN</text>
+<rect x="62" y="1188" width="60" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="92.0" y="1204" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">COMMIT</text>
+<rect x="128" y="1188" width="74" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="165.0" y="1204" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">ROLLBACK</text>
+<rect x="208" y="1188" width="81" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="248.5" y="1204" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">SAVEPOINT</text>
+<text x="230.0" y="1302.0" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">keep transactions short</text>
+<rect x="430" y="1110" width="360" height="210" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="440" y="1152" width="340" height="160" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="446" y="1134" fill="#a0804e" font-size="14.5" font-weight="600">🏷️ 17b · Types</text>
+<text x="774" y="1134" fill="#64748b" font-size="11" text-anchor="end">cast and declare</text>
+<rect x="442" y="1158" width="102" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="493.0" y="1174" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">CAST(x AS t)</text>
+<rect x="550" y="1158" width="74" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="587.0" y="1174" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">TRY_CAST</text>
+<rect x="630" y="1158" width="60" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="660.0" y="1174" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">x::INT</text>
+<rect x="442" y="1188" width="95" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="489.5" y="1204" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">INT VARCHAR</text>
+<rect x="543" y="1188" width="116" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="601.0" y="1204" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">DATE TIMESTAMP</text>
+<rect x="665" y="1188" width="67" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="698.5" y="1204" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">BOOLEAN</text>
+<rect x="442" y="1218" width="67" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="475.5" y="1234" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">VARIANT</text>
+<text x="610.0" y="1302.0" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">TRY_CAST returns NULL on parse error</text>
+<rect x="810" y="1110" width="360" height="210" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="820" y="1152" width="340" height="160" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="826" y="1134" fill="#a0804e" font-size="14.5" font-weight="600">🧪 17c · Other</text>
+<text x="1154" y="1134" fill="#64748b" font-size="11" text-anchor="end">reshape and inspect</text>
+<rect x="822" y="1158" width="123" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="883.5" y="1174" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">PIVOT / UNPIVOT</text>
+<rect x="951" y="1158" width="67" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="984.5" y="1174" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">FLATTEN</text>
+<rect x="1024" y="1158" width="60" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1054.0" y="1174" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">SAMPLE</text>
+<rect x="822" y="1188" width="95" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="869.5" y="1204" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">AT / BEFORE</text>
+<rect x="923" y="1188" width="67" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="956.5" y="1204" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">EXPLAIN</text>
+<rect x="822" y="1218" width="165" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="904.5" y="1234" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">DESCRIBE / SHOW / USE</text>
+<rect x="993" y="1218" width="74" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1030.0" y="1234" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">INTERVAL</text>
+<rect x="822" y="1248" width="102" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="873.0" y="1264" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">CURRENT_DATE</text>
+<text x="990.0" y="1302.0" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">AT / BEFORE = Snowflake Time Travel</text>
+<rect x="1190" y="1110" width="360" height="210" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="1200" y="1152" width="340" height="160" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1206" y="1134" fill="#a0804e" font-size="14.5" font-weight="600">✅ Practical habits</text>
+<text x="1534" y="1134" fill="#64748b" font-size="11" text-anchor="end">daily rules</text>
+<rect x="1202" y="1158" width="172" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1288.0" y="1174" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">NOT EXISTS over NOT IN</text>
+<rect x="1380" y="1158" width="151" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1455.5" y="1174" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">no SELECT * in prod</text>
+<rect x="1202" y="1188" width="144" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1274.0" y="1204" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">short transactions</text>
+<rect x="1352" y="1188" width="130" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1417.0" y="1204" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">half-open ranges</text>
+<rect x="1202" y="1218" width="130" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1267.0" y="1234" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">SARGable filters</text>
+<rect x="1338" y="1218" width="81" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1378.5" y="1234" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">UNION ALL</text>
+<rect x="1425" y="1218" width="109" height="24" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1479.5" y="1234" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">EXPLAIN first</text>
+<text x="1370.0" y="1302.0" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">small habits, big wins</text>
 </svg>

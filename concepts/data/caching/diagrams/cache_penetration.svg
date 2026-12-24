@@ -1,85 +1,136 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 718" width="1600" height="718" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
-<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace;font-size:12px}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.or{fill:#b8741f}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.lb{font-size:11.5px;font-weight:700;letter-spacing:.6px}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 930" width="1600" height="930" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,monospace}.dk{fill:#334155}.g{fill:#64748b}.s1{fill:#52708f}.s2{fill:#5b8a7a}.rd{fill:#b65a5a}.gr{fill:#4f8a62}.ok{fill:#2f6b47}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}</style>
 <defs>
-<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
-<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
-<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
-<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#3f9d6e"/><circle cx="11" cy="0" r="2.2" fill="#3f9d6e"/><circle cx="11" cy="15" r="2.2" fill="#3f9d6e"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
+<g id="chip"><rect x="-20" y="-14" width="40" height="28" rx="4" fill="#fff"/><rect x="-20" y="-14" width="40" height="28" rx="4" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1.6"/><path d="M-12 -14V-20M-4 -14V-20M4 -14V-20M12 -14V-20M-12 14V20M-4 14V20M4 14V20M12 14V20" stroke="currentColor" stroke-width="1.4"/><text y="4.5" class="c b" font-size="11" fill="currentColor">RAM</text></g>
 </defs>
-<rect width="1600" height="718" fill="#f6f7fb"/>
+<rect width="1600" height="930" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🕳️ Cache <tspan class="s1">Penetration</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Requests for keys that exist nowhere: every lookup misses the cache and hits the database, forever.</text>
 
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🕳️ 🛢️ Cache <tspan class="sl">Penetration</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">Cache Failure Modes 2/4: lookups for keys that exist nowhere miss the cache and hit the database every time</text>
-
-<!-- ============ 2. PENETRATION ============ -->
-<g transform="translate(0,140)">
-<rect x="30" y="0" width="1540" height="458" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
-<rect x="50" y="-14" width="240" height="30" rx="6" fill="#475569"/><text x="170" y="7" class="c w">🕳️ CACHE PENETRATION</text>
-<text x="50" y="46" class="dk" font-size="14.5">Requests repeatedly ask for keys that do not exist anywhere (neither in cache nor in the database), so every lookup misses and hits the database.</text>
-<text x="50" y="74" class="lb sl">🔗 HOW IT HAPPENS</text>
-<rect x="50" y="84" width="260" height="48" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.6"/><text x="180" y="104" class="c b dk">🕷️ Invalid IDs / scrapers</text><text x="180" y="122" class="c g" font-size="11">or enumeration attacks</text>
-<rect x="360" y="84" width="260" height="48" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.6"/><text x="490" y="104" class="c b dk">⚡ Cache miss</text><text x="490" y="122" class="c g" font-size="11">key never cached</text>
-<rect x="670" y="84" width="260" height="48" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.6"/><text x="800" y="104" class="c b dk">🛢️ DB returns empty</text><text x="800" y="122" class="c g" font-size="11">row does not exist</text>
-<rect x="980" y="84" width="260" height="48" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.6"/><text x="1110" y="104" class="c b dk">🚫 Nothing gets cached</text><text x="1110" y="122" class="c g" font-size="11">no value to store</text>
-<rect x="1290" y="84" width="260" height="48" rx="8" fill="#c0504d"/><text x="1420" y="104" class="c b" fill="#fff">🔁 Repeat forever</text><text x="1420" y="122" class="c" fill="#fff" font-size="11">every lookup hits the DB</text>
-<line x1="312" y1="108" x2="356" y2="108" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<line x1="622" y1="108" x2="666" y2="108" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<line x1="932" y1="108" x2="976" y2="108" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<line x1="1242" y1="108" x2="1286" y2="108" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<text x="50" y="162" class="lb gr">🛠️ FIXES</text>
-
-<!-- Fix: Bloom -->
-<g transform="translate(50,174)">
-<rect width="740" height="264" rx="12" fill="#fff" stroke="#2f855a" stroke-opacity=".45" stroke-width="1.5"/>
-<path d="M0 12A12 12 0 0 1 12 0H728A12 12 0 0 1 740 12V34H0Z" fill="#eef7f1"/>
-<text x="16" y="23" class="b dk" font-size="15">🌸 Bloom filter (or cuckoo/XOR filter)</text>
-<g transform="translate(18,46)"><rect width="704" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
-<rect x="16" y="33" width="140" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="86" y="53" class="c b dk" font-size="12">🔑 GET unknown id</text>
-<line x1="158" y1="48" x2="196" y2="48" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="200" y="28" width="140" height="40" rx="7" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6"/><text x="270" y="53" class="c b bl" font-size="12.5">🌸 Bloom filter</text>
-<line x1="342" y1="40" x2="426" y2="23" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
-<line x1="342" y1="56" x2="426" y2="73" stroke="#b8741f" stroke-width="1.8" marker-end="url(#a-or)"/>
-<text x="372" y="21" class="c b gr" font-size="11">definitely absent</text>
-<text x="372" y="86" class="c b or" font-size="11">maybe present</text>
-<rect x="430" y="8" width="220" height="30" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="540" y="28" class="c b gr" font-size="12">🚫 reject — DB untouched</text>
-<rect x="430" y="58" width="130" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="495" y="78" class="c b dk" font-size="12">🛢️ query DB</text>
-<text x="574" y="70" class="b rd" font-size="10.5">false positives</text>
-<text x="574" y="84" class="g" font-size="10.5">still hit DB</text>
-</g>
-<text x="20" y="166" class="t">Check a compact probabilistic set before querying the DB; if it says “definitely absent,”</text>
-<text x="20" y="183" class="t">reject immediately.</text>
-<text x="20" y="208" class="lb rd">⚠️ WATCH-OUTS</text>
-<text x="20" y="226" class="t">False positives still hit DB, false negatives cannot happen if maintained properly,</text>
-<text x="20" y="243" class="t">rebuild/sync cost on inserts.</text>
+<!-- ============ SECTION 1 · slate ============ -->
+<rect x="30" y="140" width="1540" height="270" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="340" height="30" rx="6" fill="#52708f"/><text x="220" y="147" class="c w">🔁 THE PENETRATION LOOP</text>
+<g transform="translate(50,170)">
+<rect width="1500" height="220" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">🔁 Nothing to cache, so nothing ever gets cached</text><text x="1484" y="26" class="e g" font-size="12">missing keys</text>
+<rect x="10" y="42" width="1480" height="168" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="90" y="118" class="c" font-size="30">🤖</text>
+<text x="90" y="146" class="c b dk" font-size="12.5">bots / scrapers</text><text x="90" y="162" class="c g" font-size="12">invalid IDs</text>
+<line x1="124" y1="108" x2="296" y2="108" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="210" y="98" class="c m dk" font-size="12">GET user:99999999</text>
+<use href="#srv" x="330" y="108" color="#52708f"/>
+<text x="330" y="152" class="c b dk" font-size="12.5">🖥️ app</text>
+<line x1="356" y1="108" x2="536" y2="108" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".7" marker-end="url(#a-rd)"/>
+<text x="446" y="98" class="c b rd" font-size="12">1. cache miss</text>
+<use href="#chip" transform="translate(570,108) scale(1.2)" color="#52708f"/>
+<text x="570" y="152" class="c b dk" font-size="12.5">⚡ cache</text><text x="570" y="168" class="c g" font-size="12">key absent</text>
+<line x1="600" y1="108" x2="780" y2="108" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".7" marker-end="url(#a-rd)"/>
+<text x="690" y="98" class="c b rd" font-size="12">2. SELECT</text>
+<use href="#db" x="810" y="108" color="#b65a5a"/>
+<text x="810" y="152" class="c b dk" font-size="12.5">🛢️ DB</text><text x="810" y="168" class="c g" font-size="12">no row</text>
+<path d="M840 108H880V186H90V170" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-dasharray="5 4" stroke-opacity=".7" marker-end="url(#a-rd)"/>
+<text x="450" y="202" class="c b rd" font-size="12">3. empty → nothing cached · 4. ↻ repeat forever</text>
+<line x1="930" y1="54" x2="930" y2="198" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="1220" y="70" class="c g" font-size="12">requests for missing keys (illustrative)</text>
+<text x="1070" y="111" class="e b dk" font-size="12">cache hits</text><text x="1070" y="145" class="e b dk" font-size="12">reach DB</text>
+<rect x="1080" y="96" width="320" height="20" rx="4" fill="#fff" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="1080" y="130" width="320" height="20" rx="4" fill="#b65a5a" fill-opacity=".55"/>
+<text x="1410" y="111" class="b g" font-size="12">0%</text><text x="1410" y="145" class="b rd" font-size="12">100%</text>
+<text x="1220" y="182" class="c b rd" font-size="13">❌ every request reaches the DB · hit ratio 0%</text>
 </g>
 
-<!-- Fix: negative caching -->
-<g transform="translate(810,174)">
-<rect width="740" height="264" rx="12" fill="#fff" stroke="#2f855a" stroke-opacity=".45" stroke-width="1.5"/>
-<path d="M0 12A12 12 0 0 1 12 0H728A12 12 0 0 1 740 12V34H0Z" fill="#eef7f1"/>
-<text x="16" y="23" class="b dk" font-size="15">🕳️ Caching nulls / negative caching</text>
-<g transform="translate(18,46)"><rect width="704" height="96" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
-<rect x="16" y="8" width="170" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="101" y="28" class="c b dk" font-size="12">🔑 GET unknown id</text>
-<line x1="188" y1="23" x2="226" y2="23" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="230" y="8" width="180" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="320" y="28" class="c b dk" font-size="12">🛢️ DB: not found</text>
-<line x1="412" y1="23" x2="450" y2="23" stroke="#1e293b" stroke-width="1.8" marker-end="url(#a-dk)"/>
-<rect x="454" y="8" width="234" height="30" rx="7" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6"/><text x="571" y="28" class="c b bl" font-size="12">⚡ SET NOT_FOUND · short TTL</text>
-<rect x="16" y="58" width="170" height="30" rx="7" fill="#fff" stroke="#475569" stroke-width="1.6"/><text x="101" y="78" class="c b dk" font-size="12">🔁 same GET again</text>
-<line x1="188" y1="73" x2="226" y2="73" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
-<rect x="230" y="58" width="180" height="30" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="320" y="78" class="c b gr" font-size="12">⚡ hit: NOT_FOUND</text>
-<line x1="412" y1="73" x2="450" y2="73" stroke="#2f855a" stroke-width="1.8" marker-end="url(#a-gr)"/>
-<rect x="454" y="58" width="234" height="30" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="571" y="78" class="c b gr" font-size="12">✅ DB untouched</text>
-</g>
-<text x="20" y="166" class="t">Store a sentinel (<tspan class="m">NULL</tspan> or <tspan class="m">NOT_FOUND</tspan>) with a short TTL so repeated misses stay in cache.</text>
-<text x="20" y="208" class="lb rd">⚠️ WATCH-OUTS</text>
-<text x="20" y="226" class="t">Memory bloat on huge attack keyspaces, stale negatives right after a new record is created</text>
-<text x="20" y="243" class="t">(invalidate on insert).</text>
-</g>
+<!-- ============ SECTION 2 · sage ============ -->
+<rect x="30" y="450" width="1540" height="450" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="436" width="300" height="30" rx="6" fill="#5b8a7a"/><text x="200" y="457" class="c w">🛡️ THREE DEFENSES</text>
+
+<!-- Bloom -->
+<g transform="translate(50,480)">
+<rect width="490" height="400" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s2" font-size="14.5">🌸 1. Bloom filter</text><text x="474" y="26" class="e g" font-size="12">check before the DB</text>
+<rect x="10" y="42" width="470" height="348" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<g fill="#fff" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"><rect x="25" y="54" width="110" height="26" rx="6"/><rect x="355" y="54" width="110" height="26" rx="6"/></g>
+<text x="80" y="72" class="c b m dk" font-size="12">🔑 id:999</text><text x="410" y="72" class="c b m dk" font-size="12">🔑 id:42</text>
+<g stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"><line x1="80" y1="82" x2="96.5" y2="118"/><line x1="80" y1="82" x2="285.5" y2="118"/></g>
+<line x1="80" y1="82" x2="177.5" y2="118" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".8"/>
+<g stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".7"><line x1="410" y1="82" x2="123.5" y2="118"/><line x1="410" y1="82" x2="258.5" y2="118"/><line x1="410" y1="82" x2="420.5" y2="118"/></g>
+<g stroke="#5b8a7a" stroke-width="1" stroke-opacity=".6">
+<rect x="29" y="120" width="27" height="26" fill="#eef5f2"/><rect x="56" y="120" width="27" height="26" fill="#fff"/><rect x="83" y="120" width="27" height="26" fill="#eef5f2"/><rect x="110" y="120" width="27" height="26" fill="#eef5f2"/><rect x="137" y="120" width="27" height="26" fill="#fff"/><rect x="164" y="120" width="27" height="26" fill="#f8eeee"/><rect x="191" y="120" width="27" height="26" fill="#eef5f2"/><rect x="218" y="120" width="27" height="26" fill="#fff"/><rect x="245" y="120" width="27" height="26" fill="#eef5f2"/><rect x="272" y="120" width="27" height="26" fill="#eef5f2"/><rect x="299" y="120" width="27" height="26" fill="#fff"/><rect x="326" y="120" width="27" height="26" fill="#eef5f2"/><rect x="353" y="120" width="27" height="26" fill="#fff"/><rect x="380" y="120" width="27" height="26" fill="#fff"/><rect x="407" y="120" width="27" height="26" fill="#eef5f2"/><rect x="434" y="120" width="27" height="26" fill="#fff"/></g>
+<g class="c b" font-size="12"><text x="42.5" y="138" class="dk">1</text><text x="69.5" y="138" class="g">0</text><text x="96.5" y="138" class="dk">1</text><text x="123.5" y="138" class="dk">1</text><text x="150.5" y="138" class="g">0</text><text x="177.5" y="138" class="rd">0</text><text x="204.5" y="138" class="dk">1</text><text x="231.5" y="138" class="g">0</text><text x="258.5" y="138" class="dk">1</text><text x="285.5" y="138" class="dk">1</text><text x="312.5" y="138" class="g">0</text><text x="339.5" y="138" class="dk">1</text><text x="366.5" y="138" class="g">0</text><text x="393.5" y="138" class="g">0</text><text x="420.5" y="138" class="dk">1</text><text x="447.5" y="138" class="g">0</text></g>
+<g class="c g" font-size="9.5"><text x="42.5" y="158">0</text><text x="69.5" y="158">1</text><text x="96.5" y="158">2</text><text x="123.5" y="158">3</text><text x="150.5" y="158">4</text><text x="177.5" y="158">5</text><text x="204.5" y="158">6</text><text x="231.5" y="158">7</text><text x="258.5" y="158">8</text><text x="285.5" y="158">9</text><text x="312.5" y="158">10</text><text x="339.5" y="158">11</text><text x="366.5" y="158">12</text><text x="393.5" y="158">13</text><text x="420.5" y="158">14</text><text x="447.5" y="158">15</text></g>
+<text x="24" y="180" class="b rd" font-size="12">999: bit 5 = 0 → absent</text><text x="466" y="180" class="e b s2" font-size="12">42: all 1 → maybe</text>
+<text x="245" y="198" class="c g" font-size="11.5">16 bits · 3 hashes (illustrative)</text>
+<rect x="24" y="225" width="80" height="30" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="64" y="245" class="c b dk" font-size="12">📥 GET</text>
+<line x1="106" y1="240" x2="136" y2="240" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<path d="M200 215L260 240L200 265L140 240Z" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".6"/><text x="200" y="244" class="c b dk" font-size="11.5">in filter?</text>
+<line x1="260" y1="240" x2="296" y2="240" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".7" marker-end="url(#a-s2)"/><text x="278" y="232" class="c b s2" font-size="11">maybe</text>
+<g fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"><rect x="300" y="225" width="76" height="30" rx="6"/><rect x="396" y="225" width="70" height="30" rx="6"/></g>
+<text x="338" y="245" class="c b dk" font-size="12">⚡ cache</text><text x="431" y="245" class="c b dk" font-size="12">🛢️ DB</text>
+<line x1="378" y1="240" x2="392" y2="240" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<line x1="200" y1="265" x2="200" y2="286" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".7" marker-end="url(#a-rd)"/><text x="210" y="280" class="b g" font-size="11">absent</text>
+<text x="200" y="302" class="c b rd" font-size="12">❌ 404 / empty, instantly</text>
+<g fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"><rect x="24" y="318" width="216" height="28" rx="6"/><rect x="250" y="318" width="216" height="28" rx="6"/></g>
+<text x="132" y="337" class="c b dk" font-size="12">📥 startup: load IDs</text><text x="358" y="337" class="c b dk" font-size="12">➕ on create: add key</text>
+<text x="245" y="378" class="c b ok" font-size="13">✅ missing keys never reach the DB</text>
 </g>
 
-<text x="50" y="638" class="g">✳️ The short sub-captions under the “how it happens” steps are illustrative.</text>
-<text x="800" y="684" class="c g" font-size="17" font-style="italic">“Filter the absent.”</text>
+<!-- Negative caching -->
+<g transform="translate(555,480)">
+<rect width="490" height="400" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s2" font-size="14.5">🚫 2. Caching nulls</text><text x="474" y="26" class="e g" font-size="12">store a sentinel</text>
+<rect x="10" y="42" width="470" height="348" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<g fill="#fff" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"><rect x="22" y="52" width="96" height="24" rx="6"/><rect x="132" y="52" width="96" height="24" rx="6"/><rect x="242" y="52" width="96" height="24" rx="6"/><rect x="362" y="52" width="96" height="24" rx="6"/></g>
+<text x="70" y="69" class="c b dk" font-size="12">📖 client</text><text x="180" y="69" class="c b dk" font-size="12">⚡ cache</text><text x="290" y="69" class="c b dk" font-size="12">🛢️ DB</text><text x="410" y="69" class="c b dk" font-size="12">✍️ writer</text>
+<g stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"><line x1="70" y1="78" x2="70" y2="246"/><line x1="180" y1="78" x2="180" y2="246"/><line x1="290" y1="78" x2="290" y2="246"/><line x1="410" y1="78" x2="410" y2="246"/></g>
+<g stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"><line x1="72" y1="102" x2="176" y2="102"/><line x1="72" y1="128" x2="286" y2="128"/><line x1="408" y1="206" x2="294" y2="206"/><line x1="408" y1="232" x2="184" y2="232"/></g>
+<line x1="72" y1="154" x2="176" y2="154" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".75" marker-end="url(#a-s2)"/>
+<line x1="72" y1="180" x2="176" y2="180" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".75" marker-end="url(#a-gr)"/>
+<text x="125" y="96" class="c dk" font-size="11.5">1. GET → miss</text>
+<text x="235" y="122" class="c dk" font-size="11.5">2. SELECT → empty</text>
+<text x="125" y="148" class="c b s2" font-size="11.5">3. SET NOT_FOUND</text>
+<text x="125" y="174" class="c b gr" font-size="11.5">4. GET → 404</text>
+<text x="350" y="200" class="c dk" font-size="11.5">5. INSERT</text>
+<text x="295" y="226" class="c dk" font-size="11.5">6. DEL / overwrite</text>
+<text x="24" y="278" class="b g" font-size="12">sentinel lifetime</text>
+<rect x="24" y="288" width="176" height="20" rx="4" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".6"/>
+<text x="112" y="302" class="c b dk" font-size="11.5">⏳ ttl 30–120 s</text>
+<text x="212" y="302" class="g" font-size="11.5">← repeat GETs hit, DB idle</text>
+<g fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"><rect x="24" y="322" width="142" height="28" rx="6"/><rect x="174" y="322" width="142" height="28" rx="6"/><rect x="324" y="322" width="142" height="28" rx="6"/></g>
+<text x="95" y="341" class="c b dk" font-size="12">🎲 jittered TTL</text><text x="245" y="341" class="c b dk" font-size="12">🧹 volatile-*</text><text x="395" y="341" class="c b dk" font-size="12">⚡ cache-aside</text>
+<text x="245" y="378" class="c b ok" font-size="13">✅ repeat misses are absorbed by the cache</text>
+</g>
+
+<!-- Gateway -->
+<g transform="translate(1060,480)">
+<rect width="490" height="400" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s2" font-size="14.5">🚧 3. Validation + rate limits</text><text x="474" y="26" class="e g" font-size="12">practical extra</text>
+<rect x="10" y="42" width="470" height="348" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<g fill="#fff" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"><rect x="24" y="72" width="146" height="40" rx="6"/><rect x="24" y="132" width="146" height="40" rx="6"/><rect x="24" y="192" width="146" height="40" rx="6"/></g>
+<text x="97" y="97" class="c b m dk" font-size="11.5">🔤 GET /user/ab!!</text>
+<text x="97" y="149" class="c b m dk" font-size="11.5">🔁 GET /user/7…</text><text x="97" y="165" class="c g" font-size="10.5">5,000 misses / min</text>
+<text x="97" y="217" class="c b m dk" font-size="11.5">👤 GET /user/42</text>
+<rect x="200" y="72" width="110" height="160" rx="8" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".6"/>
+<text x="255" y="124" class="c b s2" font-size="12.5">🛡️ gateway</text>
+<text x="255" y="150" class="c dk" font-size="11.5">1. format check</text>
+<text x="255" y="170" class="c dk" font-size="11.5">2. miss budget</text>
+<text x="255" y="188" class="c g" font-size="11">per IP / token</text>
+<g stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"><line x1="172" y1="92" x2="196" y2="92"/><line x1="172" y1="152" x2="196" y2="152"/><line x1="172" y1="212" x2="196" y2="212"/></g>
+<g stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".7" marker-end="url(#a-rd)"><line x1="312" y1="92" x2="336" y2="92"/><line x1="312" y1="152" x2="336" y2="152"/></g>
+<line x1="312" y1="212" x2="336" y2="212" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".7" marker-end="url(#a-gr)"/>
+<g fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".55"><rect x="340" y="77" width="126" height="30" rx="6"/><rect x="340" y="137" width="126" height="30" rx="6"/></g>
+<rect x="340" y="197" width="126" height="30" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".55"/>
+<text x="403" y="97" class="c b rd" font-size="12">❌ 400 bad</text><text x="403" y="157" class="c b rd" font-size="12">⚠️ 429 slow</text><text x="403" y="217" class="c b gr" font-size="12">✅ read path</text>
+<text x="24" y="272" class="b g" font-size="12">miss budget per IP (illustrative)</text>
+<rect x="24" y="284" width="88" height="20" fill="#4f8a62" fill-opacity=".5"/>
+<rect x="112" y="284" width="354" height="20" fill="#b65a5a" fill-opacity=".45"/>
+<line x1="112" y1="279" x2="112" y2="309" stroke="#334155" stroke-width="1.5"/>
+<text x="24" y="324" class="b gr" font-size="11.5">budget 1,000 / min</text><text x="466" y="324" class="e b rd" font-size="11.5">5,000 / min → throttled</text>
+<text x="245" y="378" class="c b ok" font-size="13">✅ junk and floods stop at the edge</text>
+</g>
 </svg>

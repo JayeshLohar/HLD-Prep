@@ -1,329 +1,176 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1950" width="1600" height="1950" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif" font-size="15" fill="#334155">
-<style>.c{text-anchor:middle}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.w{fill:#fff;font-weight:700;font-size:14.5px;letter-spacing:.4px}.bl{fill:#3b65c4}.gr{fill:#2f855a}.rd{fill:#c0504d}.or{fill:#b8741f}.pu{fill:#7c5cbf}.h{font-weight:700;font-size:14px}.t{font-size:13.5px}.tag{font-weight:700;font-size:11.5px;letter-spacing:.6px;text-anchor:middle}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1660" width="1600" height="1660" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.c1{fill:#52708f}.c2{fill:#76689a}.c4{fill:#a0804e}.c3{fill:#5b8a7a}.c5{fill:#a06a7c}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.wt{fill:#fff;font-weight:700}</style>
 <defs>
-<marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
-<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
-<marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f8a8a"/></marker>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1e293b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-c4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
+<g id="lb"><circle r="22" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-13 0H0L11 -9M0 0H12M0 0L11 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-13" r="3" fill="currentColor"/><circle cx="12" cy="-10" r="2.5" fill="currentColor"/><circle cx="13" r="2.5" fill="currentColor"/><circle cx="12" cy="10" r="2.5" fill="currentColor"/></g>
+<g id="x"><circle r="9" fill="#b65a5a" stroke="#fff" stroke-width="1.5"/><path d="M-3.8 -3.8L3.8 3.8M3.8 -3.8L-3.8 3.8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></g>
 </defs>
-<rect width="1600" height="1950" fill="#f8fafc"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">⚖️ 🔀 Load Balancing <tspan class="bl">Algorithms</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">How a load balancer decides which healthy server gets the next request</text>
-<text x="30" y="124" class="g" font-size="13.5">✳️ Tags: <tspan class="b" fill="#64748b">STATIC</tspan> fixed rule, no live data · <tspan class="b gr">DYNAMIC</tspan> reads live load · <tspan class="b pu">STICKY</tspan> same key → same node · <tspan class="b or">RANDOM</tspan> chance-based pick</text>
-
-<!-- 1 ROUND ROBIN -->
-<g transform="translate(30,150)">
-<rect width="755" height="350" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#eef3fc"/>
-<rect width="755" height="350" rx="14" fill="none" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#3b65c4"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">1</text>
-<text x="62" y="35" class="b dk" font-size="20">🔁 Round Robin</text>
-<rect x="659" y="16" width="76" height="24" rx="12" fill="#fff" stroke="#64748b"/><text x="697" y="32.5" class="tag" fill="#64748b">STATIC</text>
-<text x="20" y="82" class="dk" font-size="14">Cycles through healthy servers in order (<tspan class="m">1 → 2 → 3 → 1…</tspan>).</text>
-<rect x="20" y="96" width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="165" y="120" class="c b dk" font-size="13">↻ pointer moves 1 → 2 → 3 → 1…</text>
-<rect x="36" y="132" width="38" height="22" rx="6" fill="#3b65c4"/><text x="55" y="147.5" class="c b" fill="#fff" font-size="12">#1</text>
-<rect x="80" y="132" width="38" height="22" rx="6" fill="#2f855a"/><text x="99" y="147.5" class="c b" fill="#fff" font-size="12">#2</text>
-<rect x="124" y="132" width="38" height="22" rx="6" fill="#b8741f"/><text x="143" y="147.5" class="c b" fill="#fff" font-size="12">#3</text>
-<rect x="168" y="132" width="38" height="22" rx="6" fill="#3b65c4"/><text x="187" y="147.5" class="c b" fill="#fff" font-size="12">#4</text>
-<rect x="212" y="132" width="38" height="22" rx="6" fill="#2f855a"/><text x="231" y="147.5" class="c b" fill="#fff" font-size="12">#5</text>
-<rect x="256" y="132" width="38" height="22" rx="6" fill="#b8741f"/><text x="275" y="147.5" class="c b" fill="#fff" font-size="12">#6</text>
-<path d="M165 157V169" stroke="#64748b" stroke-width="1.5" marker-end="url(#ad)"/>
-<rect x="115" y="172" width="100" height="32" rx="8" fill="#fdf4e8" stroke="#b8741f"/><text x="165" y="193" class="c b dk" font-size="13">⚖️ LB</text>
-<path d="M140 206L76 236M165 206V236M190 206L254 236" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#ad)"/>
-<rect x="32" y="240" width="80" height="74" rx="8" fill="#fff" stroke="#3b65c4"/><text x="72" y="262" class="c b dk" font-size="13">🖥️ S1</text>
-<rect x="40" y="276" width="30" height="22" rx="5" fill="#3b65c4"/><text x="55" y="291.5" class="c b" fill="#fff" font-size="11.5">#1</text>
-<rect x="74" y="276" width="30" height="22" rx="5" fill="#3b65c4"/><text x="89" y="291.5" class="c b" fill="#fff" font-size="11.5">#4</text>
-<rect x="125" y="240" width="80" height="74" rx="8" fill="#fff" stroke="#2f855a"/><text x="165" y="262" class="c b dk" font-size="13">🖥️ S2</text>
-<rect x="133" y="276" width="30" height="22" rx="5" fill="#2f855a"/><text x="148" y="291.5" class="c b" fill="#fff" font-size="11.5">#2</text>
-<rect x="167" y="276" width="30" height="22" rx="5" fill="#2f855a"/><text x="182" y="291.5" class="c b" fill="#fff" font-size="11.5">#5</text>
-<rect x="218" y="240" width="80" height="74" rx="8" fill="#fff" stroke="#b8741f"/><text x="258" y="262" class="c b dk" font-size="13">🖥️ S3</text>
-<rect x="226" y="276" width="30" height="22" rx="5" fill="#b8741f"/><text x="241" y="291.5" class="c b" fill="#fff" font-size="11.5">#3</text>
-<rect x="260" y="276" width="30" height="22" rx="5" fill="#b8741f"/><text x="275" y="291.5" class="c b" fill="#fff" font-size="11.5">#6</text>
-<text x="330" y="118" class="h dk">⚙️ How it works</text>
-<text x="330" y="138" class="t">Moves a pointer around the pool and hands one</text>
-<text x="330" y="155" class="t">request to each server in turn.</text>
-<text x="330" y="182" class="h gr">✅ Best for</text>
-<text x="330" y="202" class="t">Matching hardware and fairly even request times.</text>
-<text x="330" y="229" class="h rd">⚠️ Watch-outs</text>
-<text x="330" y="249" class="t">Can overload a server if some requests are heavy</text>
-<text x="330" y="266" class="t">or connections stay open for ages.</text>
+<rect width="1600" height="1660" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🎯 Load Balancing <tspan class="c1">Algorithms</tspan></text>
+<text x="30" y="94" class="g" font-size="15">How the balancer picks one healthy server for each request. Same small pool in every card behind one LB.</text>
+<g transform="translate(0,140)">
+<rect x="30" y="0" width="760" height="285" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="26" width="740" height="249" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="-14" width="260" height="30" rx="6" fill="#52708f"/><text x="180" y="7" class="c w">🔁 ROUND ROBIN</text>
+<text x="50" y="44" class="g" font-size="13">cycle through healthy servers in order: A → B → C → A …</text>
+<use href="#lb" transform="translate(110,140) scale(1.2)" color="#52708f"/>
+<text x="110" y="184" class="c b c1" font-size="13">⚖️ LB</text>
+<path d="M138 132L304 82M140 140H304M138 148L304 198" fill="none" stroke="#64748b" stroke-width="1.4" marker-end="url(#a-g)" stroke-opacity=".65"/>
+<use href="#srv" transform="translate(330,80) scale(.55)" color="#5b8a7a"/>
+<use href="#srv" transform="translate(330,140) scale(.55)" color="#5b8a7a"/>
+<use href="#srv" transform="translate(330,200) scale(.55)" color="#5b8a7a"/>
+<g class="b c3" font-size="14"><text x="352" y="86">A</text><text x="352" y="146">B</text><text x="352" y="206">C</text></g>
+<g fill="#52708f" fill-opacity=".55"><rect x="380" y="68" width="48" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="436" y="68" width="48" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="380" y="128" width="48" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="436" y="128" width="48" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="380" y="188" width="48" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="436" y="188" width="48" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/></g>
+<g class="c wt" font-size="12.5"><text x="404" y="85" style="fill:#52708f">#1</text><text x="460" y="85" style="fill:#52708f">#4</text><text x="404" y="145" style="fill:#52708f">#2</text><text x="460" y="145" style="fill:#52708f">#5</text><text x="404" y="205" style="fill:#52708f">#3</text><text x="460" y="205" style="fill:#52708f">#6</text></g>
+<text x="530" y="132" class="b dk" font-size="13.5">📨 6 requests</text>
+<text x="530" y="154" class="dk" font-size="13">→ 2 per server</text>
+<rect x="50" y="242" width="720" height="28" rx="7" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="410" y="261" class="c wt" font-size="13" style="fill:#52708f">🔁 each server takes the next turn · even spread</text>
 </g>
-
-<!-- 2 WEIGHTED ROUND ROBIN -->
-<g transform="translate(815,150)">
-<rect width="755" height="350" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#f4f0fb"/>
-<rect width="755" height="350" rx="14" fill="none" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#7c5cbf"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">2</text>
-<text x="62" y="35" class="b dk" font-size="20">🏋️ Weighted Round Robin</text>
-<rect x="659" y="16" width="76" height="24" rx="12" fill="#fff" stroke="#64748b"/><text x="697" y="32.5" class="tag" fill="#64748b">STATIC</text>
-<text x="20" y="82" class="dk" font-size="14">Gives bigger or stronger servers higher numbers so they take more turns.</text>
-<rect x="20" y="96" width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="165" y="120" class="c b dk" font-size="13">⚖️ weights A : B = 3 : 1</text>
-<rect x="36" y="132" width="140" height="70" rx="10" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="2"/>
-<text x="106" y="160" class="c b dk" font-size="14">🖥️🖥️ Server A</text><text x="106" y="182" class="c pu" font-size="12.5">big · weight 3</text>
-<rect x="200" y="146" width="94" height="56" rx="10" fill="#fff" stroke="#7c5cbf" stroke-opacity=".6"/>
-<text x="247" y="170" class="c b dk" font-size="13">🖥️ B</text><text x="247" y="190" class="c g" font-size="12">small · weight 1</text>
-<text x="31" y="224" class="g" font-size="12">one cycle →</text>
-<rect x="31" y="232" width="30" height="24" rx="5" fill="#7c5cbf"/><text x="46" y="248.5" class="c b" fill="#fff" font-size="12">A</text>
-<rect x="65" y="232" width="30" height="24" rx="5" fill="#7c5cbf"/><text x="80" y="248.5" class="c b" fill="#fff" font-size="12">A</text>
-<rect x="99" y="232" width="30" height="24" rx="5" fill="#7c5cbf"/><text x="114" y="248.5" class="c b" fill="#fff" font-size="12">A</text>
-<rect x="133" y="232" width="30" height="24" rx="5" fill="#d9cdf0"/><text x="148" y="248.5" class="c b" fill="#4c3a80" font-size="12">B</text>
-<rect x="167" y="232" width="30" height="24" rx="5" fill="#7c5cbf"/><text x="182" y="248.5" class="c b" fill="#fff" font-size="12">A</text>
-<rect x="201" y="232" width="30" height="24" rx="5" fill="#7c5cbf"/><text x="216" y="248.5" class="c b" fill="#fff" font-size="12">A</text>
-<rect x="235" y="232" width="30" height="24" rx="5" fill="#7c5cbf"/><text x="250" y="248.5" class="c b" fill="#fff" font-size="12">A</text>
-<rect x="269" y="232" width="30" height="24" rx="5" fill="#d9cdf0"/><text x="284" y="248.5" class="c b" fill="#4c3a80" font-size="12">B</text>
-<rect x="31" y="270" width="268" height="22" rx="5" fill="#d9cdf0"/><rect x="31" y="270" width="201" height="22" rx="5" fill="#7c5cbf"/>
-<text x="131" y="285.5" class="c b" fill="#fff" font-size="12">A ≈ 75%</text><text x="265" y="285.5" class="c b" fill="#4c3a80" font-size="12">B ≈ 25%</text>
-<text x="165" y="318" class="c g" font-size="12">🐤 canary: new version at a low weight</text>
-<text x="330" y="118" class="h dk">⚙️ How it works</text>
-<text x="330" y="138" class="t">Higher-weight nodes get more slots per cycle</text>
-<text x="330" y="155" class="t">(like <tspan class="m">3:1</tspan>, sending about three requests to A for</text>
-<text x="330" y="172" class="t">every one to B).</text>
-<text x="330" y="199" class="h gr">✅ Best for</text>
-<text x="330" y="219" class="t">Mixed instance sizes or gradual canary rollouts.</text>
-<text x="330" y="246" class="h rd">⚠️ Watch-outs</text>
-<text x="330" y="266" class="t">Static weights do not react automatically if a</text>
-<text x="330" y="283" class="t">server slows down at runtime.</text>
+<g transform="translate(780,140)">
+<rect x="30" y="0" width="760" height="285" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="26" width="740" height="249" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="-14" width="340" height="30" rx="6" fill="#76689a"/><text x="220" y="7" class="c w">⚖️ WEIGHTED ROUND ROBIN</text>
+<text x="50" y="44" class="g" font-size="13">bigger servers get more turns per cycle · weights A : B = 3 : 1</text>
+<use href="#lb" transform="translate(110,140) scale(1.2)" color="#52708f"/>
+<text x="110" y="184" class="c b c1" font-size="13">⚖️ LB</text>
+<path d="M138 134L298 104M138 146L310 186" fill="none" stroke="#64748b" stroke-width="1.4" marker-end="url(#a-g)" stroke-opacity=".65"/>
+<use href="#srv" transform="translate(330,104) scale(.8)" color="#5b8a7a"/>
+<use href="#srv" transform="translate(330,190) scale(.5)" color="#5b8a7a"/>
+<g class="b c3" font-size="13"><text x="380" y="78">🖥️ A · weight 3 · 8 vCPU</text><text x="380" y="176">🖥️ B · weight 1 · 2 vCPU</text></g>
+<g fill="#52708f" fill-opacity=".55"><rect x="380" y="88" width="44" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="430" y="88" width="44" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="480" y="88" width="44" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="530" y="88" width="44" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="580" y="88" width="44" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="630" y="88" width="44" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="380" y="186" width="44" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="430" y="186" width="44" height="24" rx="12" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/></g>
+<g class="c wt" font-size="12.5"><text x="402" y="105" style="fill:#52708f">#1</text><text x="452" y="105" style="fill:#52708f">#2</text><text x="502" y="105" style="fill:#52708f">#3</text><text x="552" y="105" style="fill:#52708f">#5</text><text x="602" y="105" style="fill:#52708f">#6</text><text x="652" y="105" style="fill:#52708f">#7</text><text x="402" y="203" style="fill:#52708f">#4</text><text x="452" y="203" style="fill:#52708f">#8</text></g>
+<rect x="50" y="242" width="720" height="28" rx="7" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="410" y="261" class="c wt" font-size="13" style="fill:#52708f">⚖️ per cycle of 4 requests → A 75% · B 25%</text>
 </g>
-
-<!-- 3 LEAST CONNECTIONS -->
-<g transform="translate(30,525)">
-<rect width="755" height="350" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#eef7f1"/>
-<rect width="755" height="350" rx="14" fill="none" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#2f855a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">3</text>
-<text x="62" y="35" class="b dk" font-size="20">🔢 Least Connections</text>
-<rect x="645" y="16" width="90" height="24" rx="12" fill="#fff" stroke="#2f855a"/><text x="690" y="32.5" class="tag gr">DYNAMIC</text>
-<text x="20" y="82" class="dk" font-size="14">Sends each new request to the server with the fewest open connections right now.</text>
-<rect x="20" y="96" width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="165" y="120" class="c b dk" font-size="13">📨 new request → fewest connections</text>
-<text x="34" y="162" class="b dk" font-size="13">🖥️ S1</text>
-<rect x="95" y="148" width="150" height="18" rx="4" fill="#e2e8f0"/><rect x="95" y="148" width="129" height="18" rx="4" fill="#94a3b8"/><text x="252" y="162" font-size="13">12</text>
-<rect x="28" y="178" width="274" height="38" rx="8" fill="#eef7f1" stroke="#2f855a"/>
-<text x="34" y="202" class="b dk" font-size="13">🖥️ S2</text>
-<rect x="95" y="188" width="150" height="18" rx="4" fill="#e2e8f0"/><rect x="95" y="188" width="32" height="18" rx="4" fill="#2f855a"/><text x="252" y="202" class="b gr" font-size="13">3 ✅</text>
-<text x="34" y="242" class="b dk" font-size="13">🖥️ S3</text>
-<rect x="95" y="228" width="150" height="18" rx="4" fill="#e2e8f0"/><rect x="95" y="228" width="86" height="18" rx="4" fill="#94a3b8"/><text x="252" y="242" font-size="13">8</text>
-<text x="95" y="266" class="g" font-size="11.5">open connections</text>
-<text x="165" y="296" class="c b gr" font-size="13">✅ next request → S2</text>
-<text x="165" y="318" class="c g" font-size="12">🐘 but 1 heavy connection can still max CPU</text>
-<text x="330" y="118" class="h dk">⚙️ How it works</text>
-<text x="330" y="138" class="t">Tracks active connection counts per node and picks</text>
-<text x="330" y="155" class="t">the lowest → often combined with weights.</text>
-<text x="330" y="182" class="h gr">✅ Best for</text>
-<text x="330" y="202" class="t">Uneven request lengths or long-lived connections.</text>
-<text x="330" y="229" class="h rd">⚠️ Watch-outs</text>
-<text x="330" y="249" class="t">A single connection can still burn tons of CPU even</text>
-<text x="330" y="266" class="t">if counts look low.</text>
+<g transform="translate(0,465)">
+<rect x="30" y="0" width="760" height="285" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="26" width="740" height="249" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="-14" width="320" height="30" rx="6" fill="#a0804e"/><text x="210" y="7" class="c w">🔗 LEAST CONNECTIONS</text>
+<text x="50" y="44" class="g" font-size="13">send the new request to the server with the fewest open connections</text>
+<use href="#lb" transform="translate(110,140) scale(1.2)" color="#52708f"/>
+<text x="110" y="184" class="c b c1" font-size="13">⚖️ LB</text>
+<path d="M138 132L304 82M138 148L304 198" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4" stroke-opacity=".5"/>
+<path d="M140 140H304" fill="none" stroke="#4f8a62" stroke-width="1.4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<use href="#srv" transform="translate(330,80) scale(.55)" color="#a0804e"/>
+<use href="#srv" transform="translate(330,140) scale(.55)" color="#4f8a62"/>
+<use href="#srv" transform="translate(330,200) scale(.55)" color="#a0804e"/>
+<g class="b" font-size="14"><text x="352" y="86" class="c4">A</text><text x="352" y="146" class="gr">B</text><text x="352" y="206" class="c4">C</text></g>
+<rect x="376" y="69" width="264" height="22" rx="4" fill="#a0804e" fill-opacity=".55"/>
+<rect x="376" y="129" width="66" height="22" rx="4" fill="#4f8a62" fill-opacity=".55"/>
+<rect x="376" y="189" width="198" height="22" rx="4" fill="#a0804e" fill-opacity=".35"/>
+<g class="b" font-size="13"><text x="648" y="85" class="dk">🔗 12 open</text><text x="450" y="145" class="gr">3 open ← picked</text><text x="582" y="205" class="dk">🔗 9 open</text></g>
+<rect x="50" y="242" width="720" height="28" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="410" y="261" class="c wt" font-size="13" style="fill:#3f6e4f">✅ new request → B (fewest open connections)</text>
 </g>
-
-<!-- 4 LEAST RESPONSE TIME -->
-<g transform="translate(815,525)">
-<rect width="755" height="350" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#fdf4e8"/>
-<rect width="755" height="350" rx="14" fill="none" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#b8741f"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">4</text>
-<text x="62" y="35" class="b dk" font-size="20">⏱️ Least Response Time</text>
-<rect x="645" y="16" width="90" height="24" rx="12" fill="#fff" stroke="#2f855a"/><text x="690" y="32.5" class="tag gr">DYNAMIC</text>
-<text x="20" y="82" class="dk" font-size="14">Favors the server with the fastest recent replies, usually alongside active connection counts.</text>
-<rect x="20" y="96" width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="165" y="120" class="c b dk" font-size="13">⏱️ recent response time (lower wins)</text>
-<text x="34" y="162" class="b dk" font-size="13">🖥️ S1</text>
-<rect x="90" y="148" width="130" height="18" rx="4" fill="#e2e8f0"/><rect x="90" y="148" width="21" height="18" rx="4" fill="#b8741f"/><text x="228" y="162" font-size="13">40 ms</text>
-<text x="34" y="202" class="b dk" font-size="13">🖥️ S2</text>
-<rect x="90" y="188" width="130" height="18" rx="4" fill="#e2e8f0"/><rect x="90" y="188" width="114" height="18" rx="4" fill="#c0504d"/><text x="228" y="202" class="rd" font-size="13">220 ms 🐢</text>
-<rect x="28" y="218" width="274" height="38" rx="8" fill="#eef7f1" stroke="#2f855a"/>
-<text x="34" y="242" class="b dk" font-size="13">🖥️ S3</text>
-<rect x="90" y="228" width="130" height="18" rx="4" fill="#e2e8f0"/><rect x="90" y="228" width="18" height="18" rx="4" fill="#2f855a"/><text x="228" y="242" class="b gr" font-size="13">35 ms ⚡</text>
-<text x="165" y="296" class="c b gr" font-size="13">✅ steer traffic → S3</text>
-<text x="165" y="318" class="c g" font-size="12">〰️ smooth it: one blip ≠ starved node</text>
-<text x="330" y="118" class="h dk">⚙️ How it works</text>
-<text x="330" y="138" class="t">Watches recent response or probe latency and steers</text>
-<text x="330" y="155" class="t">traffic toward quicker, lighter nodes.</text>
-<text x="330" y="182" class="h gr">✅ Best for</text>
-<text x="330" y="202" class="t">Dodging slow or degraded servers fast.</text>
-<text x="330" y="229" class="h rd">⚠️ Watch-outs</text>
-<text x="330" y="249" class="t">Needs smoothing or decay so a brief blip or cold</text>
-<text x="330" y="266" class="t">cache does not starve or flood a node.</text>
+<g transform="translate(780,465)">
+<rect x="30" y="0" width="760" height="285" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="26" width="740" height="249" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="-14" width="320" height="30" rx="6" fill="#5b8a7a"/><text x="210" y="7" class="c w">⏱️ LEAST RESPONSE TIME</text>
+<text x="50" y="44" class="g" font-size="13">prefer the server that has been answering fastest lately</text>
+<use href="#lb" transform="translate(110,140) scale(1.2)" color="#52708f"/>
+<text x="110" y="184" class="c b c1" font-size="13">⚖️ LB</text>
+<path d="M138 132L304 82M138 148L304 198" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4" stroke-opacity=".5"/>
+<path d="M140 140H304" fill="none" stroke="#4f8a62" stroke-width="1.4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<use href="#srv" transform="translate(330,80) scale(.55)" color="#a0804e"/>
+<use href="#srv" transform="translate(330,140) scale(.55)" color="#4f8a62"/>
+<use href="#srv" transform="translate(330,200) scale(.55)" color="#b65a5a"/>
+<g class="b" font-size="14"><text x="352" y="86" class="c4">A</text><text x="352" y="146" class="gr">B</text><text x="352" y="206" class="rd">C</text></g>
+<rect x="376" y="69" width="120" height="22" rx="4" fill="#a0804e" fill-opacity=".55"/>
+<rect x="376" y="129" width="36" height="22" rx="4" fill="#4f8a62" fill-opacity=".55"/>
+<rect x="376" y="189" width="250" height="22" rx="4" fill="#b65a5a" fill-opacity=".55"/>
+<g class="b" font-size="13"><text x="504" y="85" class="dk">⏱️ 40 ms</text><text x="420" y="145" class="gr">⚡ 12 ms ← picked</text><text x="634" y="205" class="rd">🐢 95 ms</text></g>
+<text x="634" y="224" class="rd" font-size="12">degraded</text>
+<rect x="50" y="242" width="720" height="28" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="410" y="261" class="c wt" font-size="13" style="fill:#3f6e4f">✅ new request → B · 🐢 C is steered around</text>
 </g>
-
-<!-- 5 IP HASH -->
-<g transform="translate(30,900)">
-<rect width="755" height="350" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#fbf1ea"/>
-<rect width="755" height="350" rx="14" fill="none" stroke="#a0522d" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#a0522d"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">5</text>
-<text x="62" y="35" class="b dk" font-size="20">#️⃣ IP Hash</text>
-<rect x="659" y="16" width="76" height="24" rx="12" fill="#fff" stroke="#7c5cbf"/><text x="697" y="32.5" class="tag pu">STICKY</text>
-<text x="20" y="82" class="dk" font-size="14">Hashes the client IP (or key) with modulo math so repeat calls usually hit the same server.</text>
-<rect x="20" y="96" width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="165" y="120" class="c b dk m" font-size="12.5">hash(key) % N   ·   N: 10 → 9</text>
-<text x="70" y="146" class="c b g" font-size="12.5">key</text><text x="160" y="146" class="c b g" font-size="12.5">% 10</text><text x="245" y="146" class="c b g" font-size="12.5">% 9 (1 down)</text>
-<line x1="36" y1="153" x2="294" y2="153" stroke="#cbd5e1"/>
-<rect x="32" y="158" width="266" height="20" rx="4" fill="#fbf1ea"/>
-<g class="m" font-size="13" text-anchor="middle">
-<text x="70" y="172" class="dk">52</text><text x="160" y="172">2</text><text x="245" y="172" class="rd b">7</text>
-<text x="70" y="192" class="dk">17</text><text x="160" y="192">7</text><text x="245" y="192" class="rd b">8</text>
-<text x="70" y="212" class="dk">33</text><text x="160" y="212">3</text><text x="245" y="212" class="rd b">6</text>
-<text x="70" y="232" class="dk">48</text><text x="160" y="232">8</text><text x="245" y="232" class="rd b">3</text>
-<text x="70" y="252" class="dk">61</text><text x="160" y="252">1</text><text x="245" y="252" class="rd b">7</text>
-<text x="70" y="272" class="dk">90</text><text x="160" y="272">0</text><text x="245" y="272" class="gr b">0</text>
+<g transform="translate(0,790)">
+<rect x="30" y="0" width="760" height="285" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="26" width="740" height="249" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="-14" width="300" height="30" rx="6" fill="#a06a7c"/><text x="200" y="7" class="c w">#️⃣ IP HASH · hash % N</text>
+<text x="50" y="44" class="g" font-size="13">hash(client IP) % N picks the server → a client usually lands on the same one</text>
+<text x="50" y="72" class="m b dk" font-size="13">🔑 hash(198.51.100.7) = 52</text>
+<text x="50" y="104" class="b c1" font-size="14">N = 10</text>
+<text x="50" y="124" class="m g" font-size="12.5">52 % 10 = 2</text>
+<g fill="#fff" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"><rect x="200" y="88" width="44" height="36" rx="4"/><rect x="252" y="88" width="44" height="36" rx="4"/><rect x="304" y="88" width="44" height="36" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".5"/><rect x="356" y="88" width="44" height="36" rx="4"/><rect x="408" y="88" width="44" height="36" rx="4"/><rect x="460" y="88" width="44" height="36" rx="4"/><rect x="512" y="88" width="44" height="36" rx="4"/><rect x="564" y="88" width="44" height="36" rx="4"/><rect x="616" y="88" width="44" height="36" rx="4"/><rect x="668" y="88" width="44" height="36" rx="4"/></g>
+<g class="c b g" font-size="13"><text x="222" y="111">0</text><text x="274" y="111">1</text><text x="326" y="111" fill="#52708f" style="fill:#52708f">2</text><text x="378" y="111">3</text><text x="430" y="111">4</text><text x="482" y="111">5</text><text x="534" y="111">6</text><text x="586" y="111">7</text><text x="638" y="111">8</text><text x="690" y="111">9</text></g>
+<text x="50" y="164" class="b rd" font-size="14">N = 9</text>
+<text x="50" y="184" class="m g" font-size="12.5">52 % 9 = 7</text>
+<g fill="#fff" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"><rect x="200" y="148" width="44" height="36" rx="4"/><rect x="252" y="148" width="44" height="36" rx="4"/><rect x="304" y="148" width="44" height="36" rx="4"/><rect x="356" y="148" width="44" height="36" rx="4"/><rect x="408" y="148" width="44" height="36" rx="4"/><rect x="460" y="148" width="44" height="36" rx="4"/><rect x="512" y="148" width="44" height="36" rx="4"/><rect x="564" y="148" width="44" height="36" rx="4" fill="#f7f2ea" stroke="#a0804e" stroke-opacity=".5"/><rect x="616" y="148" width="44" height="36" rx="4"/></g>
+<g class="c b g" font-size="13"><text x="222" y="171">0</text><text x="274" y="171">1</text><text x="326" y="171">2</text><text x="378" y="171">3</text><text x="430" y="171">4</text><text x="482" y="171">5</text><text x="534" y="171">6</text><text x="586" y="171" fill="#7a6338" style="fill:#7a6338">7</text><text x="638" y="171">8</text></g>
+<use href="#x" x="690" y="166"/>
+<text x="704" y="171" class="rd b" font-size="12">9 died</text>
+<path d="M326 126V140H586V146" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#a-c4)" stroke-opacity=".65"/>
+<text x="456" y="212" class="c c4 b" font-size="12.5">🔀 same client, new server</text>
+<rect x="50" y="242" width="720" height="28" rx="7" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="410" y="261" class="c wt" font-size="13" style="fill:#b65a5a">💥 ~90% of clients move to another server · warm caches lost</text>
 </g>
-<g font-size="12" text-anchor="middle"><text x="285" y="172">🔀</text><text x="285" y="192">🔀</text><text x="285" y="212">🔀</text><text x="285" y="232">🔀</text><text x="285" y="252">🔀</text><text x="285" y="272" class="gr b">✓</text></g>
-<text x="165" y="298" class="c b rd" font-size="12.5">🔀 5 of 6 keys move → caches go cold</text>
-<text x="165" y="320" class="c g" font-size="12">👥 big NAT = many users, one IP → hot spot</text>
-<text x="330" y="118" class="h dk">⚙️ How it works</text>
-<text x="330" y="138" class="t">Uses <tspan class="m">hash(key) % N</tspan> to pick a node → when a server</text>
-<text x="330" y="155" class="t">drops, <tspan class="m">N</tspan> shrinks and almost everything reshuffles</text>
-<text x="330" y="172" class="t">(like <tspan class="m">52 % 10 = 2</tspan> turning into <tspan class="m">52 % 9 = 7</tspan>,</text>
-<text x="330" y="189" class="t">losing warm caches).</text>
-<text x="330" y="216" class="h gr">✅ Best for</text>
-<text x="330" y="236" class="t">Simple stickiness or small pools where cache misses</text>
-<text x="330" y="253" class="t">are cheap.</text>
-<text x="330" y="280" class="h rd">⚠️ Watch-outs</text>
-<text x="330" y="300" class="t">Big NAT gateways or carrier IP shifts can bunch</text>
-<text x="330" y="317" class="t">traffic up, and scaling or failovers trigger wide</text>
-<text x="330" y="334" class="t">reshuffles.</text>
+<g transform="translate(780,790)">
+<rect x="30" y="0" width="760" height="285" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="26" width="740" height="249" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="-14" width="320" height="30" rx="6" fill="#52708f"/><text x="210" y="7" class="c w">💍 CONSISTENT HASHING</text>
+<circle cx="150" cy="140" r="80" fill="none" stroke="#cbd5e1" stroke-width="1.3" stroke-opacity=".5"/>
+<path d="M215 75A92 92 0 0 1 241 124" fill="none" stroke="#a0804e" stroke-width="1.4" marker-end="url(#a-c4)" stroke-opacity=".65"/>
+<path d="M241 156A92 92 0 0 1 170 230" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<g fill="#94a3b8"><circle cx="93" cy="83" r="6"/><circle cx="93" cy="197" r="6"/><circle cx="207" cy="197" r="6"/></g>
+<circle cx="150" cy="60" r="14" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><circle cx="230" cy="140" r="14" fill="#f1f5f9" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5" stroke-dasharray="3 2"/><circle cx="150" cy="220" r="14" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><circle cx="70" cy="140" r="14" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c b" font-size="13"><text x="150" y="65" class="c1">A</text><text x="230" y="145" class="sl">B</text><text x="150" y="225" class="gr">C</text><text x="70" y="145" class="c2">D</text></g>
+<use href="#x" x="244" y="124"/>
+<path d="M207 75L215 83L207 91L199 83Z" fill="#a0804e"/>
+<text x="220" y="70" class="b c4" font-size="12.5">🔑 key</text>
+<text x="150" y="145" class="c g" font-size="12.5">ring</text>
+<text x="300" y="50" class="dk" font-size="13">💍 servers + keys share one hash ring</text>
+<text x="300" y="72" class="dk" font-size="13">🔑 a key walks clockwise to the next server</text>
+<text x="300" y="110" class="b rd" font-size="13">❌ B removed (1 of 4 servers):</text>
+<text x="300" y="132" class="b gr" font-size="13">only B's keys move, to C · ~25%</text>
+<text x="300" y="154" class="b c4" font-size="13">hash % N, 4 → 3 servers: ~75% move</text>
+<text x="300" y="190" class="g" font-size="12">grey dots = virtual nodes: ~100 points</text>
+<text x="300" y="208" class="g" font-size="12">per server on the ring → even spread</text>
+<rect x="50" y="242" width="720" height="28" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="410" y="261" class="c wt" font-size="13" style="fill:#3f6e4f">✅ only the removed node's keys move · others stay warm</text>
 </g>
-
-<!-- 6 CONSISTENT HASHING -->
-<g transform="translate(815,900)">
-<rect width="755" height="350" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#e9f6f6"/>
-<rect width="755" height="350" rx="14" fill="none" stroke="#1f8a8a" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#1f8a8a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">6</text>
-<text x="62" y="35" class="b dk" font-size="20">🔄 Consistent Hashing</text>
-<rect x="659" y="16" width="76" height="24" rx="12" fill="#fff" stroke="#7c5cbf"/><text x="697" y="32.5" class="tag pu">STICKY</text>
-<text x="20" y="82" class="dk" font-size="14">Maps both nodes and keys onto a shared hash ring so pool changes only move a small slice of traffic.</text>
-<rect x="20" y="96" width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="165" y="114" class="c b dk" font-size="12.5">🔄 hash ring · keys walk clockwise ↻</text>
-<circle cx="165" cy="206" r="72" fill="none" stroke="#1f8a8a" stroke-width="3" stroke-opacity=".6"/>
-<path d="M174.6 151.8A55 55 0 0 1 216.7 187.2" stroke="#1f8a8a" stroke-width="1.5" fill="none" marker-end="url(#at)"/>
-<path d="M197.2 294.3A94 94 0 0 1 71.9 219.1" stroke="#c0504d" stroke-width="1.6" stroke-dasharray="5 4" fill="none" marker-end="url(#ar)"/>
-<g stroke="#fff" stroke-width="1.5" fill="#b8741f"><circle cx="215.9" cy="155.1" r="6"/><circle cx="114.1" cy="155.1" r="6"/><circle cx="114.1" cy="256.9" r="6"/></g>
-<g stroke="#c0504d" stroke-width="2" fill="#b8741f"><circle cx="227.4" cy="242" r="6"/><circle cx="201" cy="268.4" r="6"/></g>
-<g stroke="#fff" stroke-width="2" fill="#1f8a8a"><circle cx="165" cy="134" r="15"/><circle cx="237" cy="206" r="15"/><circle cx="93" cy="206" r="15"/></g>
-<g class="c b" fill="#fff" font-size="13"><text x="165" y="138.5">A</text><text x="237" y="210.5">B</text><text x="93" y="210.5">D</text></g>
-<circle cx="165" cy="278" r="15" fill="#fbefee" stroke="#c0504d" stroke-width="2"/><text x="165" y="282.5" class="c b rd" font-size="13">C</text>
-<circle cx="178" cy="266" r="7" fill="#c0504d"/><text x="178" y="269.5" class="c b" fill="#fff" font-size="9">✕</text>
-<text x="238" y="142" class="gr b" font-size="11">keys stay ✓</text>
-<text x="165" y="322" class="c b rd" font-size="12.5">C ✕ → only C's keys move to D</text>
-<text x="330" y="118" class="h dk">⚙️ How it works</text>
-<text x="330" y="138" class="t">Each key walks clockwise to the next healthy node on</text>
-<text x="330" y="155" class="t">the ring → if one node drops, only its keys move to</text>
-<text x="330" y="172" class="t">the next neighbor while others keep their warm caches.</text>
-<text x="330" y="199" class="h gr">✅ Best for</text>
-<text x="330" y="219" class="t">Distributed caches, sharded stores, and stateful</text>
-<text x="330" y="236" class="t">routing where node changes happen often.</text>
-<text x="330" y="263" class="h rd">⚠️ Watch-outs</text>
-<text x="330" y="283" class="t">Needs virtual nodes to keep the ring balanced, and</text>
-<text x="330" y="300" class="t">the receiving neighbor can still take a load spike.</text>
+<g transform="translate(0,1115)">
+<rect x="30" y="0" width="760" height="285" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="26" width="740" height="249" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="-14" width="420" height="30" rx="6" fill="#76689a"/><text x="260" y="7" class="c w">🎲 RANDOM + POWER OF TWO CHOICES</text>
+<text x="50" y="44" class="g" font-size="13">pick at random, or sample 2 at random and take the less loaded one</text>
+<use href="#srv" transform="translate(110,124) scale(.55)" color="#64748b"/>
+<use href="#srv" transform="translate(230,124) scale(.55)" color="#64748b"/>
+<use href="#srv" transform="translate(350,124) scale(.55)" color="#4f8a62"/>
+<use href="#srv" transform="translate(470,124) scale(.55)" color="#64748b"/>
+<use href="#srv" transform="translate(590,124) scale(.55)" color="#a0804e"/>
+<rect x="320" y="84" width="60" height="80" rx="8" fill="none" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="560" y="84" width="60" height="80" rx="8" fill="none" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c" font-size="15"><text x="350" y="76">🎲</text><text x="590" y="76">🎲</text></g>
+<g class="c b" font-size="13"><text x="110" y="186" class="dk">A · 8</text><text x="230" y="186" class="dk">B · 5</text><text x="350" y="186" class="gr">C · 2</text><text x="470" y="186" class="dk">D · 4</text><text x="590" y="186" class="c4">E · 7</text></g>
+<text x="700" y="120" class="c g" font-size="12">🔗 open</text><text x="700" y="138" class="c g" font-size="12">conns</text>
+<text x="50" y="222" class="b dk" font-size="13">1. 🎲 sample 2 at random → 2. 🔗 compare open conns → 3. ✅ pick the lighter</text>
+<rect x="50" y="242" width="720" height="28" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="410" y="261" class="c wt" font-size="13" style="fill:#3f6e4f">✅ sampled C (2) and E (7) → send to C</text>
 </g>
-
-<!-- 7 RANDOM / P2C -->
-<g transform="translate(30,1275)">
-<rect width="755" height="350" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#fbeef4"/>
-<rect width="755" height="350" rx="14" fill="none" stroke="#b5487a" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#b5487a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">7</text>
-<text x="62" y="35" class="b dk" font-size="20">🎲 Random (and Power of Two Choices)</text>
-<rect x="649" y="16" width="86" height="24" rx="12" fill="#fff" stroke="#b8741f"/><text x="692" y="32.5" class="tag or">RANDOM</text>
-<text x="20" y="82" class="dk" font-size="14">Picks a server at random, or samples two at random and picks the better one (<tspan class="b">Power of Two Choices</tspan>).</text>
-<rect x="20" y="96" width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="165" y="120" class="c b dk" font-size="12.5">🎲🎲 sample 2 at random → pick lighter</text>
-<text x="165" y="145" class="c" font-size="14">🎲</text><text x="221" y="145" class="c" font-size="14">🎲</text>
-<rect x="30" y="150" width="46" height="64" rx="7" fill="#fff" stroke="#cbd5e1"/>
-<rect x="86" y="150" width="46" height="64" rx="7" fill="#fff" stroke="#cbd5e1"/>
-<rect x="142" y="150" width="46" height="64" rx="7" fill="#fbefee" stroke="#c0504d" stroke-width="1.8" stroke-dasharray="4 3"/>
-<rect x="198" y="150" width="46" height="64" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/>
-<rect x="254" y="150" width="46" height="64" rx="7" fill="#fff" stroke="#cbd5e1"/>
-<g class="c" font-size="15"><text x="53" y="172">🖥️</text><text x="109" y="172">🖥️</text><text x="165" y="172">🖥️</text><text x="221" y="172">🖥️</text><text x="277" y="172">🖥️</text></g>
-<g class="c b dk" font-size="12"><text x="53" y="190">S1</text><text x="109" y="190">S2</text><text x="165" y="190">S3</text><text x="221" y="190">S4</text><text x="277" y="190">S5</text></g>
-<g class="c" font-size="10.5"><text x="53" y="206" class="g">7 conn</text><text x="109" y="206" class="g">2 conn</text><text x="165" y="206" class="rd b">9 conn</text><text x="221" y="206" class="gr b">4 conn</text><text x="277" y="206" class="g">6 conn</text></g>
-<text x="165" y="240" class="c m dk" font-size="12.5">S3: 9  vs  S4: 4</text>
-<text x="165" y="262" class="c b gr" font-size="13">✅ send to S4</text>
-<line x1="36" y1="276" x2="294" y2="276" stroke="#e2e8f0"/>
-<text x="165" y="298" class="c g" font-size="12">🎲 pure random: any one, zero coordination</text>
-<text x="165" y="318" class="c g" font-size="12">…but can still pile up on skewed traffic</text>
-<text x="330" y="118" class="h dk">⚙️ How it works</text>
-<text x="330" y="138" class="t">Pure random needs zero coordination. Power of Two</text>
-<text x="330" y="155" class="t">Choices checks two healthy nodes and picks whichever</text>
-<text x="330" y="172" class="t">has fewer active connections or less load.</text>
-<text x="330" y="199" class="h gr">✅ Best for</text>
-<text x="330" y="219" class="t">High scale with minimal overhead → Power of Two</text>
-<text x="330" y="236" class="t">Choices cuts hot spots way better than blind random.</text>
-<text x="330" y="263" class="h rd">⚠️ Watch-outs</text>
-<text x="330" y="283" class="t">Pure random can still leave hot spots on skewed</text>
-<text x="330" y="300" class="t">traffic.</text>
+<g transform="translate(780,1115)">
+<rect x="30" y="0" width="760" height="285" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="26" width="740" height="249" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="-14" width="300" height="30" rx="6" fill="#a0804e"/><text x="200" y="7" class="c w">📈 RESOURCE-BASED</text>
+<text x="50" y="44" class="g" font-size="13">agents report live CPU, memory, queue depth; LB steers to spare capacity</text>
+<use href="#lb" transform="translate(110,150) scale(1.2)" color="#52708f"/>
+<text x="110" y="194" class="c b c1" font-size="13">⚖️ LB</text>
+<path d="M140 150H304" fill="none" stroke="#4f8a62" stroke-width="1.4" marker-end="url(#a-gr)" stroke-opacity=".65"/>
+<path d="M304 92Q200 66 128 118" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#a-g)" stroke-opacity=".65"/>
+<text x="214" y="76" class="c g b" font-size="12">📈 metrics every 5 s</text>
+<use href="#srv" transform="translate(330,90) scale(.55)" color="#b65a5a"/>
+<use href="#srv" transform="translate(330,150) scale(.55)" color="#4f8a62"/>
+<use href="#srv" transform="translate(330,210) scale(.55)" color="#a0804e"/>
+<g class="b" font-size="14"><text x="352" y="96" class="rd">A</text><text x="352" y="156" class="gr">B</text><text x="352" y="216" class="c4">C</text></g>
+<g fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"><rect x="376" y="79" width="300" height="22" rx="4"/><rect x="376" y="139" width="300" height="22" rx="4"/><rect x="376" y="199" width="300" height="22" rx="4"/></g>
+<rect x="376" y="79" width="255" height="22" rx="4" fill="#b65a5a" fill-opacity=".4"/>
+<rect x="376" y="139" width="90" height="22" rx="4" fill="#4f8a62" fill-opacity=".4"/>
+<rect x="376" y="199" width="180" height="22" rx="4" fill="#a0804e" fill-opacity=".4"/>
+<g class="b dk" font-size="12.5"><text x="386" y="95">🔥 CPU 85%</text><text x="386" y="155">✅ CPU 30%</text><text x="386" y="215">CPU 60%</text></g>
+<text x="684" y="155" class="b gr" font-size="13">← picked</text>
+<rect x="50" y="242" width="720" height="28" rx="7" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="410" y="261" class="c wt" font-size="13" style="fill:#3f6e4f">✅ B has the most spare capacity → gets the request</text>
 </g>
-
-<!-- 8 RESOURCE-BASED -->
-<g transform="translate(815,1275)">
-<rect width="755" height="350" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#f1f5f9"/>
-<rect width="755" height="350" rx="14" fill="none" stroke="#475569" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#475569"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">8</text>
-<text x="62" y="35" class="b dk" font-size="20">📡 Resource-Based</text>
-<rect x="645" y="16" width="90" height="24" rx="12" fill="#fff" stroke="#2f855a"/><text x="690" y="32.5" class="tag gr">DYNAMIC</text>
-<text x="20" y="82" class="dk" font-size="14">Picks servers using live health and resource signals instead of just weights or connection counts.</text>
-<rect x="20" y="96" width="290" height="236" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="165" y="120" class="c b dk" font-size="13">📡 live CPU · memory · queue depth</text>
-<rect x="28" y="132" width="84" height="132" rx="8" fill="#fff" stroke="#cbd5e1"/>
-<rect x="123" y="132" width="84" height="132" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/>
-<rect x="218" y="132" width="84" height="132" rx="8" fill="#fff" stroke="#cbd5e1"/>
-<g class="c b dk" font-size="13"><text x="70" y="152">🖥️ S1</text><text x="165" y="152">🖥️ S2</text><text x="260" y="152">🖥️ S3</text></g>
-<g class="g" font-size="10.5">
-<text x="36" y="174">CPU</text><text x="36" y="198">MEM</text><text x="36" y="222">QUE</text>
-<text x="131" y="174">CPU</text><text x="131" y="198">MEM</text><text x="131" y="222">QUE</text>
-<text x="226" y="174">CPU</text><text x="226" y="198">MEM</text><text x="226" y="222">QUE</text>
+<rect x="30" y="1440" width="1540" height="180" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1466" width="1520" height="144" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1426" width="260" height="30" rx="6" fill="#5b8a7a"/><text x="180" y="1447" class="c w">🧭 WHICH ONE?</text>
+<rect x="50" y="1476" width="280" height="114" rx="10" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="190" y="1514" class="c b rd" font-size="13.5">💓 health checks first</text>
+<text x="190" y="1538" class="c g" font-size="12">every algorithm picks only</text>
+<text x="190" y="1556" class="c g" font-size="12">among healthy servers</text>
+<path d="M332 1533H370" fill="none" stroke="#475569" stroke-width="1.4" marker-end="url(#a-dk)" stroke-opacity=".65"/>
+<g fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5">
+<rect x="376" y="1476" width="384" height="52" rx="8"/><rect x="770" y="1476" width="384" height="52" rx="8"/><rect x="1164" y="1476" width="384" height="52" rx="8"/>
+<rect x="376" y="1538" width="384" height="52" rx="8"/><rect x="770" y="1538" width="384" height="52" rx="8"/><rect x="1164" y="1538" width="384" height="52" rx="8"/>
 </g>
-<g fill="#e2e8f0">
-<rect x="66" y="164" width="38" height="11" rx="3"/><rect x="66" y="188" width="38" height="11" rx="3"/><rect x="66" y="212" width="38" height="11" rx="3"/>
-<rect x="161" y="164" width="38" height="11" rx="3"/><rect x="161" y="188" width="38" height="11" rx="3"/><rect x="161" y="212" width="38" height="11" rx="3"/>
-<rect x="256" y="164" width="38" height="11" rx="3"/><rect x="256" y="188" width="38" height="11" rx="3"/><rect x="256" y="212" width="38" height="11" rx="3"/>
-</g>
-<rect x="66" y="164" width="32" height="11" rx="3" fill="#c0504d"/><rect x="66" y="188" width="27" height="11" rx="3" fill="#b8741f"/><rect x="66" y="212" width="30" height="11" rx="3" fill="#c0504d"/>
-<rect x="161" y="164" width="11" height="11" rx="3" fill="#2f855a"/><rect x="161" y="188" width="15" height="11" rx="3" fill="#2f855a"/><rect x="161" y="212" width="6" height="11" rx="3" fill="#2f855a"/>
-<rect x="256" y="164" width="23" height="11" rx="3" fill="#b8741f"/><rect x="256" y="188" width="34" height="11" rx="3" fill="#c0504d"/><rect x="256" y="212" width="17" height="11" rx="3" fill="#2f855a"/>
-<g class="c b" font-size="12"><text x="70" y="250" class="rd">🔥 busy</text><text x="165" y="250" class="gr">✅ pick</text><text x="260" y="250" class="or">⚠️ mem</text></g>
-<text x="165" y="290" class="c b gr" font-size="13">⚖️ LB → S2 (most headroom)</text>
-<text x="165" y="314" class="c g" font-size="12">🧊 cooldowns stop traffic flip-flopping</text>
-<text x="330" y="118" class="h dk">⚙️ How it works</text>
-<text x="330" y="138" class="t">Reads metrics like CPU, memory, queue depth, or load</text>
-<text x="330" y="155" class="t">headers to steer away from busy nodes.</text>
-<text x="330" y="182" class="h gr">✅ Best for</text>
-<text x="330" y="202" class="t">Messy workloads and noisy neighbors.</text>
-<text x="330" y="229" class="h rd">⚠️ Watch-outs</text>
-<text x="330" y="249" class="t">Adds telemetry overhead and needs damping or</text>
-<text x="330" y="266" class="t">cooldowns so traffic does not bounce back and forth.</text>
-</g>
-
-<!-- QUICK PICK -->
-<g>
-<rect x="30" y="1660" width="1540" height="175" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="50" y="1646" width="200" height="30" rx="6" fill="#475569"/><text x="150" y="1667" class="c w">🧭 QUICK PICK</text>
-<rect x="50" y="1692" width="360" height="56" rx="10" fill="#eef3fc"/><rect x="50" y="1692" width="6" height="56" rx="3" fill="#3b65c4"/>
-<text x="70" y="1715" class="dk" font-size="14">⚖️ Equal servers, even requests</text><text x="70" y="1737" class="b bl" font-size="14.5">→ Round Robin</text>
-<rect x="430" y="1692" width="360" height="56" rx="10" fill="#f4f0fb"/><rect x="430" y="1692" width="6" height="56" rx="3" fill="#7c5cbf"/>
-<text x="450" y="1715" class="dk" font-size="14">📏 Mixed sizes or canary rollout</text><text x="450" y="1737" class="b pu" font-size="14.5">→ Weighted Round Robin</text>
-<rect x="810" y="1692" width="360" height="56" rx="10" fill="#eef7f1"/><rect x="810" y="1692" width="6" height="56" rx="3" fill="#2f855a"/>
-<text x="830" y="1715" class="dk" font-size="14">⏳ Uneven or long-lived connections</text><text x="830" y="1737" class="b gr" font-size="14.5">→ Least Connections</text>
-<rect x="1190" y="1692" width="360" height="56" rx="10" fill="#fdf4e8"/><rect x="1190" y="1692" width="6" height="56" rx="3" fill="#b8741f"/>
-<text x="1210" y="1715" class="dk" font-size="14">🐢 Need to dodge slow nodes fast</text><text x="1210" y="1737" class="b or" font-size="14.5">→ Least Response Time</text>
-<rect x="50" y="1762" width="360" height="56" rx="10" fill="#fbf1ea"/><rect x="50" y="1762" width="6" height="56" rx="3" fill="#a0522d"/>
-<text x="70" y="1785" class="dk" font-size="14">📌 Simple stickiness, small pool</text><text x="70" y="1807" class="b" fill="#a0522d" font-size="14.5">→ IP Hash</text>
-<rect x="430" y="1762" width="360" height="56" rx="10" fill="#e9f6f6"/><rect x="430" y="1762" width="6" height="56" rx="3" fill="#1f8a8a"/>
-<text x="450" y="1785" class="dk" font-size="14">🗂️ Caches, shards, frequent node changes</text><text x="450" y="1807" class="b" fill="#1f8a8a" font-size="14.5">→ Consistent Hashing</text>
-<rect x="810" y="1762" width="360" height="56" rx="10" fill="#fbeef4"/><rect x="810" y="1762" width="6" height="56" rx="3" fill="#b5487a"/>
-<text x="830" y="1785" class="dk" font-size="14">🚀 High scale, minimal overhead</text><text x="830" y="1807" class="b" fill="#b5487a" font-size="14.5">→ Power of Two Choices</text>
-<rect x="1190" y="1762" width="360" height="56" rx="10" fill="#f1f5f9"/><rect x="1190" y="1762" width="6" height="56" rx="3" fill="#475569"/>
-<text x="1210" y="1785" class="dk" font-size="14">🌪️ Messy workloads, noisy neighbors</text><text x="1210" y="1807" class="b" fill="#475569" font-size="14.5">→ Resource-Based</text>
-</g>
-
-<text x="50" y="1866" class="g" font-size="13">✳️ The STATIC / DYNAMIC / STICKY / RANDOM tags and the example numbers in the mini-diagrams go beyond the notes; they are illustrative.</text>
-<text x="800" y="1912" class="c g" font-size="17" font-style="italic">“Match the algorithm to how uneven your servers and requests are.”</text>
+<g class="g" font-size="12"><text x="392" y="1496">identical servers, short requests</text><text x="786" y="1496">mixed sizes or a canary</text><text x="1180" y="1496">long-lived or uneven requests</text><text x="392" y="1558">slow or degraded nodes</text><text x="786" y="1558">caches, shards, stickiness</text><text x="1180" y="1558">huge scale, many LB nodes</text></g>
+<g class="b c1" font-size="13.5"><text x="392" y="1518">→ 🔁 round robin</text><text x="786" y="1518">→ ⚖️ weighted round robin</text><text x="1180" y="1518">→ 🔗 least connections</text><text x="392" y="1580">→ ⏱️ least response time</text><text x="786" y="1580">→ 💍 consistent hashing</text><text x="1180" y="1580">→ 🎲 power of two choices</text></g>
 </svg>

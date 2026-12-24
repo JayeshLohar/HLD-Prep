@@ -1,320 +1,157 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2006" width="1600" height="2006" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
-<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.dk{fill:#1e293b}.g{fill:#64748b}.t{fill:#334155;font-size:13px}.h{font-weight:700;font-size:14px}.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}.gr{fill:#2f855a}.rd{fill:#c0504d}.bl{fill:#3b65c4}.pu{fill:#7c5cbf}.or{fill:#b8741f}.tl{fill:#1f8a8a}.pk{fill:#b5487a}.sl{fill:#475569}.w{fill:#fff;font-weight:700;font-size:15px}.tag{font-size:11.5px;font-weight:700;text-anchor:middle;letter-spacing:.5px}.f{font-family:Georgia,'Times New Roman',serif;font-style:italic}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1130" width="1600" height="1130" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,monospace}.dk{fill:#334155}.g{fill:#64748b}.s1{fill:#52708f}.s2{fill:#a06a7c}.rd{fill:#b65a5a}.gr{fill:#4f8a62}.ok{fill:#2f6b47}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}</style>
 <defs>
-<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
-<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
-<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="a-pu" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
-<marker id="a-or" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
-<marker id="a-tl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f8a8a"/></marker>
-<marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
-<marker id="a-pk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b5487a"/></marker>
-<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
-<linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#3b65c4"/><stop offset=".5" stop-color="#b5487a"/><stop offset="1" stop-color="#475569"/></linearGradient>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
 </defs>
-<rect width="1600" height="2006" fill="#f6f7fb"/>
+<rect width="1600" height="1130" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🗑️ Eviction <tspan class="s1">Policies</tspan></text>
+<text x="30" y="94" class="g" font-size="15">When the cache is full, the policy decides which key leaves to make room for a new one.</text>
 
-<!-- ============ HEADER ============ -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧹 📦 Eviction <tspan class="pu">Policies</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">Which entry to drop when the cache is full depends on access patterns, memory limits and how fast workloads shift</text>
+<!-- ============ SECTION 1 · slate ============ -->
+<rect x="30" y="140" width="1540" height="570" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="360" height="30" rx="6" fill="#52708f"/><text x="230" y="147" class="c w">🗂️ SIX CLASSIC POLICIES</text>
 
-<g transform="translate(0,-40)">
-<g transform="translate(30,160)">
-<rect width="755" height="390" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#eef3fc"/>
-<rect width="755" height="390" rx="14" fill="none" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#3b65c4"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">1</text>
-<text x="62" y="35" class="b dk" font-size="20">🕒 LRU (Least Recently Used)</text>
-<rect x="653" y="16" width="82" height="24" rx="12" fill="#fff" stroke="#3b65c4"/><text x="694" y="32.5" class="tag" fill="#3b65c4">RECENCY</text>
-<text x="20" y="82" class="dk" font-size="14">Drops the entry that has not been read or written for the longest time.</text>
-<g transform="translate(20,96)"><rect width="715" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="357" y="20" class="c b dk" font-size="12.5">🕒 access order (hash map + doubly linked list)</text>
-<rect x="70" y="34" width="84" height="36" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="112" y="57" class="c b gr" font-size="13">C ✓</text>
-<rect x="168" y="34" width="84" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="210" y="57" class="c b dk" font-size="13">A</text>
-<rect x="266" y="34" width="84" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="308" y="57" class="c b dk" font-size="13">F</text>
-<rect x="364" y="34" width="84" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="406" y="57" class="c b dk" font-size="13">B</text>
-<rect x="462" y="34" width="84" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="504" y="57" class="c b dk" font-size="13">D</text>
-<rect x="560" y="34" width="84" height="36" rx="7" fill="#fbefee" stroke="#c0504d" stroke-width="1.6"/><text x="602" y="57" class="c b rd" font-size="13">E ✕</text>
-<text x="70" y="88" class="g" font-size="11">← front · most recent</text>
-<text x="644" y="88" class="e g" font-size="11">back · least recent →</text>
-<text x="70" y="110" class="b gr" font-size="11.5">① hit on C → moves to the front</text>
-<text x="644" y="110" class="e b rd" font-size="11.5">② cache full → evict from the back (E)</text>
-</g>
-<text x="20" y="242" class="b dk" font-size="13">⚙️ How it works</text>
-<text x="152" y="242" class="t">Hash map + doubly linked list (or approximate sampling, like Redis); every hit</text>
-<text x="152" y="259" class="t">moves the item to the front.</text>
-<line x1="20" y1="269" x2="735" y2="269" stroke="#e8edf3"/>
-<text x="20" y="286" class="b gr" font-size="13">✅ Pros</text>
-<text x="152" y="286" class="t">Works well for temporal locality and shifting hot sets.</text>
-<line x1="20" y1="296" x2="735" y2="296" stroke="#e8edf3"/>
-<text x="20" y="313" class="b rd" font-size="13">❌ Cons</text>
-<text x="152" y="313" class="t">Weak against scan pollution: a one-time batch read wipes out hot keys.</text>
-<line x1="20" y1="323" x2="735" y2="323" stroke="#e8edf3"/>
-<text x="20" y="340" class="b bl" font-size="13">🎯 Best for</text>
-<text x="152" y="340" class="t">General-purpose caches, session lookups, user profiles.</text>
-<line x1="20" y1="350" x2="735" y2="350" stroke="#e8edf3"/>
-<text x="20" y="367" class="b or" font-size="13">⚠️ Watch-outs</text>
-<text x="152" y="367" class="t">Lock contention on frequent reads if not sharded or approximated.</text>
-</g>
-<g transform="translate(815,160)">
-<rect width="755" height="390" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#f4f0fb"/>
-<rect width="755" height="390" rx="14" fill="none" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#7c5cbf"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">2</text>
-<text x="62" y="35" class="b dk" font-size="20">🔢 LFU (Least Frequently Used)</text>
-<rect x="637" y="16" width="98" height="24" rx="12" fill="#fff" stroke="#7c5cbf"/><text x="686" y="32.5" class="tag" fill="#7c5cbf">FREQUENCY</text>
-<text x="20" y="82" class="dk" font-size="14">Drops the entry with the lowest access count.</text>
-<g transform="translate(20,96)"><rect width="715" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="357" y="20" class="c b dk" font-size="12.5">🔢 per-key hit counts ✳️ · the lowest count is evicted</text>
-<rect x="100" y="44" width="60" height="56" rx="4" fill="#e7defa" stroke="#7c5cbf" stroke-width="1.4"/>
-<text x="130" y="40" class="c b pu" font-size="11.5">42</text>
-<text x="130" y="114" class="c b dk" font-size="12">A</text>
-<rect x="210" y="76" width="60" height="24" rx="4" fill="#e7defa" stroke="#7c5cbf" stroke-width="1.4"/>
-<text x="240" y="72" class="c b pu" font-size="11.5">17</text>
-<text x="240" y="114" class="c b dk" font-size="12">B</text>
-<rect x="320" y="87" width="60" height="13" rx="4" fill="#e7defa" stroke="#7c5cbf" stroke-width="1.4"/>
-<text x="350" y="83" class="c b pu" font-size="11.5">9</text>
-<text x="350" y="114" class="c b dk" font-size="12">C</text>
-<rect x="430" y="94" width="60" height="6" rx="4" fill="#e7defa" stroke="#7c5cbf" stroke-width="1.4"/>
-<text x="460" y="90" class="c b pu" font-size="11.5">3</text>
-<text x="460" y="114" class="c b dk" font-size="12">D</text>
-<rect x="540" y="97" width="60" height="3" rx="4" fill="#fbefee" stroke="#c0504d" stroke-width="1.4"/>
-<text x="570" y="93" class="c b rd" font-size="11.5">1 ✕ evict</text>
-<text x="570" y="114" class="c b dk" font-size="12">E</text>
-<line x1="80" y1="100" x2="640" y2="100" stroke="#94a3b8"/>
-</g>
-<text x="20" y="242" class="b dk" font-size="13">⚙️ How it works</text>
-<text x="152" y="242" class="t">Per-key hit counts, often with aging or decay so old hits don’t stay pinned forever.</text>
-<line x1="20" y1="252" x2="735" y2="252" stroke="#e8edf3"/>
-<text x="20" y="269" class="b gr" font-size="13">✅ Pros</text>
-<text x="152" y="269" class="t">Keeps long-lived hot items safe from brief scans.</text>
-<line x1="20" y1="279" x2="735" y2="279" stroke="#e8edf3"/>
-<text x="20" y="296" class="b rd" font-size="13">❌ Cons</text>
-<text x="152" y="296" class="t">Slow to adapt when traffic shifts to new keys.</text>
-<line x1="20" y1="306" x2="735" y2="306" stroke="#e8edf3"/>
-<text x="20" y="323" class="b bl" font-size="13">🎯 Best for</text>
-<text x="152" y="323" class="t">Catalog items, popular media, steady heavy-hitter keys.</text>
-<line x1="20" y1="333" x2="735" y2="333" stroke="#e8edf3"/>
-<text x="20" y="350" class="b or" font-size="13">⚠️ Watch-outs</text>
-<text x="152" y="350" class="t">Old favorites stuck in memory without decay or frequency halving.</text>
-</g>
-<g transform="translate(30,575)">
-<rect width="755" height="390" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#e9f6f6"/>
-<rect width="755" height="390" rx="14" fill="none" stroke="#1f8a8a" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#1f8a8a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">3</text>
-<text x="62" y="35" class="b dk" font-size="20">📥 FIFO (First-In, First-Out)</text>
-<rect x="589" y="16" width="146" height="24" rx="12" fill="#fff" stroke="#1f8a8a"/><text x="662" y="32.5" class="tag" fill="#1f8a8a">INSERTION ORDER</text>
-<text x="20" y="82" class="dk" font-size="14">Drops the oldest inserted entry, regardless of recent reads.</text>
-<g transform="translate(20,96)"><rect width="715" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="357" y="20" class="c b dk" font-size="12.5">📥 a simple queue · popularity is ignored</text>
-<rect x="20" y="34" width="70" height="36" rx="7" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6" stroke-dasharray="5 3"/><text x="55" y="57" class="c b bl" font-size="13">K7</text>
-<line x1="92" y1="52" x2="124" y2="52" stroke="#3b65c4" stroke-width="2" marker-end="url(#a-bl)"/>
-<rect x="130" y="34" width="78" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="169" y="57" class="c b dk" font-size="13">K6</text>
-<rect x="218" y="34" width="78" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="257" y="57" class="c b dk" font-size="13">K5</text>
-<rect x="306" y="34" width="78" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="345" y="57" class="c b dk" font-size="13">K4</text>
-<rect x="394" y="34" width="78" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="433" y="57" class="c b dk" font-size="13">K3</text>
-<rect x="482" y="34" width="78" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="521" y="57" class="c b dk" font-size="13">K2</text>
-<rect x="570" y="34" width="78" height="36" rx="7" fill="#fbefee" stroke="#c0504d" stroke-width="1.6"/><text x="609" y="57" class="c b rd" font-size="13">K1 🔥</text>
-<line x1="650" y1="52" x2="690" y2="52" stroke="#c0504d" stroke-width="2" marker-end="url(#a-rd)"/><text x="672" y="44" class="c b rd" font-size="12">✕</text>
-<text x="130" y="88" class="g" font-size="11">← back · newest</text>
-<text x="648" y="88" class="e g" font-size="11">front · oldest →</text>
-<text x="357" y="110" class="c b rd" font-size="11.5">K1 is still hot, but it was inserted first → evicted anyway</text>
-</g>
-<text x="20" y="242" class="b dk" font-size="13">⚙️ How it works</text>
-<text x="152" y="242" class="t">A simple queue: new keys enter at the back, evictions come from the front.</text>
-<line x1="20" y1="252" x2="735" y2="252" stroke="#e8edf3"/>
-<text x="20" y="269" class="b gr" font-size="13">✅ Pros</text>
-<text x="152" y="269" class="t">Very low overhead and easy to reason about.</text>
-<line x1="20" y1="279" x2="735" y2="279" stroke="#e8edf3"/>
-<text x="20" y="296" class="b rd" font-size="13">❌ Cons</text>
-<text x="152" y="296" class="t">Ignores popularity, so active keys get evicted early.</text>
-<line x1="20" y1="306" x2="735" y2="306" stroke="#e8edf3"/>
-<text x="20" y="323" class="b bl" font-size="13">🎯 Best for</text>
-<text x="152" y="323" class="t">Short-lived queues, bounded event buffers, simple caches.</text>
-<line x1="20" y1="333" x2="735" y2="333" stroke="#e8edf3"/>
-<text x="20" y="350" class="b or" font-size="13">⚠️ Watch-outs</text>
-<text x="152" y="350" class="t">Poor hit ratios on skewed read workloads.</text>
-</g>
-<g transform="translate(815,575)">
-<rect width="755" height="390" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#fbeef4"/>
-<rect width="755" height="390" rx="14" fill="none" stroke="#b5487a" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#b5487a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">4</text>
-<text x="62" y="35" class="b dk" font-size="20">🔄 MRU (Most Recently Used)</text>
-<rect x="629" y="16" width="106" height="24" rx="12" fill="#fff" stroke="#b5487a"/><text x="682" y="32.5" class="tag" fill="#b5487a">NEWEST OUT</text>
-<text x="20" y="82" class="dk" font-size="14">Drops the entry that was used most recently.</text>
-<g transform="translate(20,96)"><rect width="715" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="357" y="20" class="c b dk" font-size="12.5">🔄 same access order, but evict from the newest end</text>
-<rect x="70" y="34" width="84" height="36" rx="7" fill="#fbefee" stroke="#c0504d" stroke-width="1.6"/><text x="112" y="57" class="c b rd" font-size="13">F ✕</text>
-<rect x="168" y="34" width="84" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="210" y="57" class="c b dk" font-size="13">E</text>
-<rect x="266" y="34" width="84" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="308" y="57" class="c b dk" font-size="13">D</text>
-<rect x="364" y="34" width="84" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="406" y="57" class="c b dk" font-size="13">C</text>
-<rect x="462" y="34" width="84" height="36" rx="7" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/><text x="504" y="57" class="c b dk" font-size="13">B</text>
-<rect x="560" y="34" width="84" height="36" rx="7" fill="#eef7f1" stroke="#2f855a" stroke-width="1.6"/><text x="602" y="57" class="c b gr" font-size="13">A ↻</text>
-<text x="70" y="88" class="g" font-size="11">← front · most recent</text>
-<text x="644" y="88" class="e g" font-size="11">back · least recent →</text>
-<text x="357" y="110" class="c b pk" font-size="11.5">cyclic scan A→F, then A again: the oldest (A) is needed next, the newest (F) is not</text>
-</g>
-<text x="20" y="242" class="b dk" font-size="13">⚙️ How it works</text>
-<text x="152" y="242" class="t">Evicts from the newest end of the access order instead of the oldest.</text>
-<line x1="20" y1="252" x2="735" y2="252" stroke="#e8edf3"/>
-<text x="20" y="269" class="b gr" font-size="13">✅ Pros</text>
-<text x="152" y="269" class="t">Helps when older items are more likely to be reused than the latest one.</text>
-<line x1="20" y1="279" x2="735" y2="279" stroke="#e8edf3"/>
-<text x="20" y="296" class="b rd" font-size="13">❌ Cons</text>
-<text x="152" y="296" class="t">Unintuitive for typical web traffic.</text>
-<line x1="20" y1="306" x2="735" y2="306" stroke="#e8edf3"/>
-<text x="20" y="323" class="b bl" font-size="13">🎯 Best for</text>
-<text x="152" y="323" class="t">Cyclic scans or large range reads where the newest item is least likely to</text>
-<text x="152" y="340" class="t">repeat soon.</text>
-<line x1="20" y1="350" x2="735" y2="350" stroke="#e8edf3"/>
-<text x="20" y="367" class="b or" font-size="13">⚠️ Watch-outs</text>
-<text x="152" y="367" class="t">High miss rates on standard recency-driven APIs.</text>
-</g>
-<g transform="translate(30,990)">
-<rect width="755" height="390" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#f1f5f9"/>
-<rect width="755" height="390" rx="14" fill="none" stroke="#475569" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#475569"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">5</text>
-<text x="62" y="35" class="b dk" font-size="20">🎲 Random</text>
-<rect x="597" y="16" width="138" height="24" rx="12" fill="#fff" stroke="#475569"/><text x="666" y="32.5" class="tag" fill="#475569">NO BOOKKEEPING</text>
-<text x="20" y="82" class="dk" font-size="14">Picks a random key to evict when space is needed.</text>
-<g transform="translate(20,96)"><rect width="715" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="357" y="20" class="c b dk" font-size="12.5">🎲 sample keys, evict one · no order queues, no hit counters</text>
-<rect x="115" y="32" width="54" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="142" y="49" class="c b dk" font-size="11.5">k1</text>
-<rect x="177" y="32" width="54" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="204" y="49" class="c b dk" font-size="11.5">k2</text>
-<rect x="239" y="32" width="54" height="26" rx="6" fill="#fff" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 2"/><text x="266" y="49" class="c b dk" font-size="11.5">k3</text>
-<rect x="301" y="32" width="54" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="328" y="49" class="c b dk" font-size="11.5">k4</text>
-<rect x="363" y="32" width="54" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="390" y="49" class="c b dk" font-size="11.5">k5</text>
-<rect x="425" y="32" width="54" height="26" rx="6" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/><text x="452" y="49" class="c b or" font-size="11.5">k6 🔥</text>
-<rect x="487" y="32" width="54" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="514" y="49" class="c b dk" font-size="11.5">k7</text>
-<rect x="549" y="32" width="54" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="576" y="49" class="c b dk" font-size="11.5">k8</text>
-<rect x="115" y="66" width="54" height="26" rx="6" fill="#fff" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 2"/><text x="142" y="83" class="c b dk" font-size="11.5">k9</text>
-<rect x="177" y="66" width="54" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="204" y="83" class="c b dk" font-size="11.5">k10</text>
-<rect x="239" y="66" width="54" height="26" rx="6" fill="#fbefee" stroke="#c0504d" stroke-width="1.5"/><text x="266" y="83" class="c b rd" font-size="11.5">k11 ✕</text>
-<rect x="301" y="66" width="54" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="328" y="83" class="c b dk" font-size="11.5">k12</text>
-<rect x="363" y="66" width="54" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="390" y="83" class="c b dk" font-size="11.5">k13</text>
-<rect x="425" y="66" width="54" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="452" y="83" class="c b dk" font-size="11.5">k14</text>
-<rect x="487" y="66" width="54" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="514" y="83" class="c b dk" font-size="11.5">k15</text>
-<rect x="549" y="66" width="54" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/><text x="576" y="83" class="c b dk" font-size="11.5">k16</text>
-<text x="357" y="112" class="c b sl" font-size="11.5">dashed = sampled · red = picked · the hot 🔥 key could just as easily be the unlucky pick</text>
-</g>
-<text x="20" y="242" class="b dk" font-size="13">⚙️ How it works</text>
-<text x="152" y="242" class="t">Samples keys without maintaining order queues or hit counters.</text>
-<line x1="20" y1="252" x2="735" y2="252" stroke="#e8edf3"/>
-<text x="20" y="269" class="b gr" font-size="13">✅ Pros</text>
-<text x="152" y="269" class="t">Minimal memory and CPU overhead, no starvation bugs.</text>
-<line x1="20" y1="279" x2="735" y2="279" stroke="#e8edf3"/>
-<text x="20" y="296" class="b rd" font-size="13">❌ Cons</text>
-<text x="152" y="296" class="t">Lower hit rates on strongly skewed sets.</text>
-<line x1="20" y1="306" x2="735" y2="306" stroke="#e8edf3"/>
-<text x="20" y="323" class="b bl" font-size="13">🎯 Best for</text>
-<text x="152" y="323" class="t">Huge distributed caches, uniform access distributions, baseline comparisons.</text>
-<line x1="20" y1="333" x2="735" y2="333" stroke="#e8edf3"/>
-<text x="20" y="350" class="b or" font-size="13">⚠️ Watch-outs</text>
-<text x="152" y="350" class="t">Occasional eviction of a very hot key during tight memory windows.</text>
-</g>
-<g transform="translate(815,990)">
-<rect width="755" height="390" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#fdf4e8"/>
-<rect width="755" height="390" rx="14" fill="none" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#b8741f"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">6</text>
-<text x="62" y="35" class="b dk" font-size="20">⏱️ TTL-based (Time-To-Live)</text>
-<rect x="613" y="16" width="122" height="24" rx="12" fill="#fff" stroke="#b8741f"/><text x="674" y="32.5" class="tag" fill="#b8741f">AGE / EXPIRY</text>
-<text x="20" y="82" class="dk" font-size="14">Drops entries after a fixed lifetime, often paired with a size-based policy as a safety net.</text>
-<g transform="translate(20,96)"><rect width="715" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="357" y="20" class="c b dk" font-size="12.5">⏱️ each key carries an expiry · expired keys are skipped or swept</text>
-<rect x="80" y="30" width="250" height="18" rx="5" fill="#fbefee" stroke="#c0504d" stroke-width="1.4"/><text x="205" y="43" class="c b rd" font-size="11">auth token · expired ✕</text>
-<rect x="150" y="54" width="410" height="18" rx="5" fill="#eef7f1" stroke="#2f855a" stroke-width="1.4"/><text x="355" y="67" class="c b gr" font-size="11">quote · live</text>
-<rect x="250" y="78" width="400" height="18" rx="5" fill="#eef7f1" stroke="#2f855a" stroke-width="1.4"/><text x="450" y="91" class="c b gr" font-size="11">rate-limit window · live</text>
-<line x1="60" y1="102" x2="672" y2="102" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a-g)"/><line x1="420" y1="26" x2="420" y2="104" stroke="#b8741f" stroke-width="2" stroke-dasharray="5 3"/>
-<text x="420" y="116" class="c b or" font-size="11">now</text>
-<text x="60" y="116" class="g" font-size="11">set</text>
-<text x="684" y="106" class="g" font-size="11">t</text>
-</g>
-<text x="20" y="242" class="b dk" font-size="13">⚙️ How it works</text>
-<text x="152" y="242" class="t">Each key carries an expiration time; expired keys are skipped on read, cleaned</text>
-<text x="152" y="259" class="t">lazily, or swept in background batches.</text>
-<line x1="20" y1="269" x2="735" y2="269" stroke="#e8edf3"/>
-<text x="20" y="286" class="b gr" font-size="13">✅ Pros</text>
-<text x="152" y="286" class="t">Bounds staleness automatically and frees space from dead keys.</text>
-<line x1="20" y1="296" x2="735" y2="296" stroke="#e8edf3"/>
-<text x="20" y="313" class="b rd" font-size="13">❌ Cons</text>
-<text x="152" y="313" class="t">Fixed TTLs can still cause stampedes or premature misses.</text>
-<line x1="20" y1="323" x2="735" y2="323" stroke="#e8edf3"/>
-<text x="20" y="340" class="b bl" font-size="13">🎯 Best for</text>
-<text x="152" y="340" class="t">Auth tokens, rate-limit windows, quotes, time-bound feeds.</text>
-<line x1="20" y1="350" x2="735" y2="350" stroke="#e8edf3"/>
-<text x="20" y="367" class="b or" font-size="13">⚠️ Watch-outs</text>
-<text x="152" y="367" class="t">Synced expirations causing thundering herds (add jitter).</text>
-</g>
-<!-- ============ ARC + COMPARISON (side by side) ============ -->
-<g transform="translate(30,1420)">
-<rect width="755" height="496" rx="14" fill="#fff"/>
-<path d="M0 14A14 14 0 0 1 14 0H741A14 14 0 0 1 755 14V56H0Z" fill="#eef7f1"/>
-<rect width="755" height="496" rx="14" fill="none" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="34" cy="28" r="17" fill="#2f855a"/><text x="34" y="33.5" class="c b" fill="#fff" font-size="15">7</text>
-<text x="62" y="35" class="b dk" font-size="20">🧠 ARC (Adaptive Replacement Cache)</text>
-<rect x="557" y="16" width="178" height="24" rx="12" fill="#fff" stroke="#2f855a"/><text x="646" y="32.5" class="tag" fill="#2f855a">RECENCY + FREQUENCY</text>
-<text x="20" y="79" class="dk" font-size="14">Balances recency and frequency dynamically with two sliding windows and a ghost</text>
-<text x="20" y="97" class="dk" font-size="14">history of recently evicted keys.</text>
-<g transform="translate(20,110)"><rect width="715" height="210" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="357" y="22" class="c b dk" font-size="12.5">🧠 two live lists + two ghost lists · the split p adapts</text>
-<rect x="20" y="40" width="120" height="44" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 3"/><text x="80" y="60" class="c b g" font-size="12.5">👻 B1</text><text x="80" y="76" class="c g" font-size="10.5">ghost of T1</text>
-<rect x="150" y="40" width="230" height="44" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.6"/><text x="265" y="60" class="c b bl" font-size="12.5">T1 · recent</text><text x="265" y="76" class="c bl" font-size="10.5">seen once</text>
-<rect x="380" y="40" width="180" height="44" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.6"/><text x="470" y="60" class="c b pu" font-size="12.5">T2 · frequent</text><text x="470" y="76" class="c pu" font-size="10.5">seen 2+ times</text>
-<rect x="570" y="40" width="120" height="44" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 3"/><text x="630" y="60" class="c b g" font-size="12.5">👻 B2</text><text x="630" y="76" class="c g" font-size="10.5">ghost of T2</text>
-<line x1="380" y1="34" x2="380" y2="90" stroke="#1e293b" stroke-width="3"/>
-<text x="380" y="106" class="c b dk" font-size="12">◀ target split p ▶</text>
-<path d="M80 86 Q90 128 300 128" stroke="#3b65c4" stroke-width="1.8" stroke-dasharray="5 3" fill="none" marker-end="url(#a-bl)"/><path d="M630 86 Q620 128 460 128" stroke="#7c5cbf" stroke-width="1.8" stroke-dasharray="5 3" fill="none" marker-end="url(#a-pu)"/>
-<text x="40" y="150" class="b bl" font-size="12">hit in B1 → grow T1 (favor recency)</text>
-<text x="675" y="150" class="e b pu" font-size="12">hit in B2 → grow T2 (favor frequency)</text>
-<line x1="20" y1="166" x2="695" y2="166" stroke="#e2e8f0"/>
-<text x="357" y="190" class="c b gr" font-size="12.5">✅ resists scans and follows shifting hot sets better than plain LRU or LFU</text>
-</g>
-<text x="20" y="346" class="b dk" font-size="13">⚙️ How it works</text>
-<text x="152" y="346" class="t">Tracks recent items (T1) and frequent items (T2) plus ghost lists (B1, B2) to adjust</text>
-<text x="152" y="363" class="t">the target split on the fly.</text>
-<line x1="20" y1="375" x2="735" y2="375" stroke="#e8edf3"/>
-<text x="20" y="395" class="b gr" font-size="13">✅ Pros</text>
-<text x="152" y="395" class="t">Handles both scans and shifting hot sets better than plain LRU or LFU.</text>
-<line x1="20" y1="405" x2="735" y2="405" stroke="#e8edf3"/>
-<text x="20" y="425" class="b rd" font-size="13">❌ Cons</text>
-<text x="152" y="425" class="t">Higher implementation complexity and extra metadata memory.</text>
-<line x1="20" y1="435" x2="735" y2="435" stroke="#e8edf3"/>
-<text x="20" y="455" class="b bl" font-size="13">🎯 Best for</text>
-<text x="152" y="455" class="t">Storage engines, block caches, mixed OLTP read workloads.</text>
-<line x1="20" y1="465" x2="735" y2="465" stroke="#e8edf3"/>
-<text x="20" y="485" class="b or" font-size="13">⚠️ Watch-outs</text>
-<text x="152" y="485" class="t">Tuning overhead and extra bookkeeping compared to sampled LRU.</text>
+<g transform="translate(50,170)">
+<rect width="490" height="250" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">🕰️ LRU · least recently used</text><text x="474" y="26" class="e g" font-size="12">recency</text>
+<rect x="10" y="42" width="470" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="35" y="70" class="g" font-size="11.5">← most recent</text><text x="455" y="70" class="e g" font-size="11.5">least recent →</text>
+<rect x="35" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="73" y="101" class="c b m dk" font-size="12.5">K1</text><text x="73" y="118" class="c g" font-size="11">1 s ago</text>
+<rect x="121" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="159" y="101" class="c b m dk" font-size="12.5">K4</text><text x="159" y="118" class="c g" font-size="11">5 s ago</text>
+<rect x="207" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="245" y="101" class="c b m dk" font-size="12.5">K2</text><text x="245" y="118" class="c g" font-size="11">12 s ago</text>
+<rect x="293" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="331" y="101" class="c b m dk" font-size="12.5">K5</text><text x="331" y="118" class="c g" font-size="11">30 s ago</text>
+<rect x="379" y="82" width="76" height="44" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".6"/><text x="417" y="101" class="c b m rd" font-size="12.5">K3</text><text x="417" y="118" class="c rd" font-size="11">90 s ago</text>
+<line x1="417" y1="128" x2="417" y2="144" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".75" marker-end="url(#a-rd)"/><text x="417" y="162" class="c b rd" font-size="12">🗑️ evicted</text>
+<text x="245" y="186" class="c b dk" font-size="12.5">evict the key unused the longest</text>
+<text x="245" y="206" class="c g" font-size="12">hash map + doubly linked list · O(1)</text>
+<text x="245" y="230" class="c b ok" font-size="13">✅ great default for recency-heavy reads</text>
 </g>
 
-<rect x="815" y="1420" width="755" height="496" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".5" stroke-width="1.5"/>
-<rect x="835" y="1406" width="291" height="30" rx="6" fill="#475569"/><text x="980.5" y="1427" class="c w">⚖️ EVICTION POLICY COMPARISON</text>
-<rect x="835" y="1450" width="715" height="40" rx="8" fill="#475569"/>
-<text x="849" y="1475" class="w" style="font-size:13px">Policy</text>
-<text x="942" y="1475" class="w" style="font-size:13px">Signal used</text>
-<text x="1075" y="1475" class="w" style="font-size:13px">Scan resistance</text>
-<text x="1195" y="1475" class="w" style="font-size:13px">Overhead</text>
-<text x="1315" y="1475" class="w" style="font-size:13px">Main weakness</text>
-<rect x="835" y="1490" width="715" height="57" fill="#fff" stroke="#e2e8f0"/><rect x="843" y="1505" width="86" height="26" rx="13" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.4"/><text x="886" y="1522.5" class="c b" fill="#3b65c4" font-size="12.5">LRU</text>
-<text x="942" y="1523" class="t" style="font-size:12.5px">Last access time</text><text x="1075" y="1523" class="b" fill="#c0504d" font-size="12.5">Low</text><text x="1195" y="1523" class="b" fill="#b8741f" font-size="12.5">Low to moderate</text><text x="1315" y="1523" class="t" style="font-size:12.5px">Large scans evict hot keys</text>
-<rect x="835" y="1547" width="715" height="57" fill="#f8fafc" stroke="#e2e8f0"/><rect x="843" y="1562" width="86" height="26" rx="13" fill="#f4f0fb" stroke="#7c5cbf" stroke-width="1.4"/><text x="886" y="1579.5" class="c b" fill="#7c5cbf" font-size="12.5">LFU</text>
-<text x="942" y="1580" class="t" style="font-size:12.5px">Access count</text><text x="1075" y="1580" class="b" fill="#2f855a" font-size="12.5">High</text><text x="1195" y="1580" class="b" fill="#b8741f" font-size="12.5">Moderate</text><text x="1315" y="1580" class="t" style="font-size:12.5px">Stale favorites without decay</text>
-<rect x="835" y="1604" width="715" height="57" fill="#fff" stroke="#e2e8f0"/><rect x="843" y="1619" width="86" height="26" rx="13" fill="#e9f6f6" stroke="#1f8a8a" stroke-width="1.4"/><text x="886" y="1636.5" class="c b" fill="#1f8a8a" font-size="12.5">FIFO</text>
-<text x="942" y="1637" class="t" style="font-size:12.5px">Insertion order</text><text x="1075" y="1637" class="b" fill="#c0504d" font-size="12.5">Low</text><text x="1195" y="1637" class="b" fill="#2f855a" font-size="12.5">Very low</text><text x="1315" y="1637" class="t" style="font-size:12.5px">Ignores popularity</text>
-<rect x="835" y="1661" width="715" height="57" fill="#f8fafc" stroke="#e2e8f0"/><rect x="843" y="1676" width="86" height="26" rx="13" fill="#fbeef4" stroke="#b5487a" stroke-width="1.4"/><text x="886" y="1693.5" class="c b" fill="#b5487a" font-size="12.5">MRU</text>
-<text x="942" y="1694" class="t" style="font-size:12.5px">Most recent access</text><text x="1075" y="1694" class="b" fill="#b8741f" font-size="12.5">Situational</text><text x="1195" y="1694" class="b" fill="#2f855a" font-size="12.5">Low</text><text x="1315" y="1694" class="t" style="font-size:12.5px">Hurts normal recency traffic</text>
-<rect x="835" y="1718" width="715" height="57" fill="#fff" stroke="#e2e8f0"/><rect x="843" y="1733" width="86" height="26" rx="13" fill="#f1f5f9" stroke="#475569" stroke-width="1.4"/><text x="886" y="1750.5" class="c b" fill="#475569" font-size="12.5">Random</text>
-<text x="942" y="1751" class="t" style="font-size:12.5px">None</text><text x="1075" y="1751" class="b" fill="#b8741f" font-size="12.5">Moderate</text><text x="1195" y="1751" class="b" fill="#2f855a" font-size="12.5">Lowest</text><text x="1315" y="1751" class="t" style="font-size:12.5px">Unpredictable hot-key drops</text>
-<rect x="835" y="1775" width="715" height="57" fill="#f8fafc" stroke="#e2e8f0"/><rect x="843" y="1790" width="86" height="26" rx="13" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.4"/><text x="886" y="1807.5" class="c b" fill="#b8741f" font-size="12.5">TTL-based</text>
-<text x="942" y="1808" class="t" style="font-size:12.5px">Age / expiry</text><text x="1075" y="1808" class="b" fill="#64748b" font-size="12.5">N/A (time-bound)</text><text x="1195" y="1808" class="b" fill="#2f855a" font-size="12.5">Low</text><text x="1315" y="1808" class="t" style="font-size:12.5px">Expiration spikes without jitter</text>
-<rect x="835" y="1832" width="715" height="57" fill="#fff" stroke="#e2e8f0"/><rect x="843" y="1847" width="86" height="26" rx="13" fill="#eef7f1" stroke="#2f855a" stroke-width="1.4"/><text x="886" y="1864.5" class="c b" fill="#2f855a" font-size="12.5">ARC</text>
-<text x="942" y="1865" class="t" style="font-size:12.5px">Recency + frequency</text><text x="1075" y="1865" class="b" fill="#2f855a" font-size="12.5">High</text><text x="1195" y="1865" class="b" fill="#c0504d" font-size="12.5">Higher</text><text x="1315" y="1865" class="t" style="font-size:12.5px">Complex state and metadata</text>
-<text x="50" y="1956" class="g" font-size="13">✳️ Keys, hit counts, slot order and TTL bar lengths are illustrative.</text>
-<text x="800" y="2006" class="c g" font-size="17" font-style="italic">“Evict what you won’t miss: match the policy to how your keys are actually read.”</text>
+<g transform="translate(555,170)">
+<rect width="490" height="250" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">📊 LFU · least frequently used</text><text x="474" y="26" class="e g" font-size="12">frequency</text>
+<rect x="10" y="42" width="470" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="35" y="70" class="g" font-size="11.5">← most hits</text><text x="455" y="70" class="e g" font-size="11.5">fewest hits →</text>
+<rect x="35" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="73" y="101" class="c b m dk" font-size="12.5">K1</text><text x="73" y="118" class="c g" font-size="11">42 hits</text>
+<rect x="121" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="159" y="101" class="c b m dk" font-size="12.5">K4</text><text x="159" y="118" class="c g" font-size="11">17 hits</text>
+<rect x="207" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="245" y="101" class="c b m dk" font-size="12.5">K2</text><text x="245" y="118" class="c g" font-size="11">9 hits</text>
+<rect x="293" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="331" y="101" class="c b m dk" font-size="12.5">K5</text><text x="331" y="118" class="c g" font-size="11">6 hits</text>
+<rect x="379" y="82" width="76" height="44" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".6"/><text x="417" y="101" class="c b m rd" font-size="12.5">K3</text><text x="417" y="118" class="c rd" font-size="11">1 hit</text>
+<line x1="417" y1="128" x2="417" y2="144" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".75" marker-end="url(#a-rd)"/><text x="417" y="162" class="c b rd" font-size="12">🗑️ evicted</text>
+<text x="245" y="186" class="c b dk" font-size="12.5">evict the key with the lowest hit count</text>
+<text x="245" y="206" class="c g" font-size="12">counters decay so old favourites fade</text>
+<text x="245" y="230" class="c b ok" font-size="13">✅ a stable popular set stays put</text>
+</g>
+
+<g transform="translate(1060,170)">
+<rect width="490" height="250" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">🚶 FIFO · first in, first out</text><text x="474" y="26" class="e g" font-size="12">insert order</text>
+<rect x="10" y="42" width="470" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="35" y="70" class="g" font-size="11.5">← newest insert</text><text x="455" y="70" class="e g" font-size="11.5">oldest insert →</text>
+<rect x="35" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="73" y="101" class="c b m dk" font-size="12.5">K1</text><text x="73" y="118" class="c g" font-size="11">in #5</text>
+<rect x="121" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="159" y="101" class="c b m dk" font-size="12.5">K4</text><text x="159" y="118" class="c g" font-size="11">in #4</text>
+<rect x="207" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="245" y="101" class="c b m dk" font-size="12.5">K2</text><text x="245" y="118" class="c g" font-size="11">in #3</text>
+<rect x="293" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="331" y="101" class="c b m dk" font-size="12.5">K5</text><text x="331" y="118" class="c g" font-size="11">in #2</text>
+<rect x="379" y="82" width="76" height="44" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".6"/><text x="417" y="101" class="c b m rd" font-size="12.5">K3</text><text x="417" y="118" class="c rd" font-size="11">in #1</text>
+<line x1="417" y1="128" x2="417" y2="144" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".75" marker-end="url(#a-rd)"/><text x="417" y="162" class="c b rd" font-size="12">🗑️ evicted</text>
+<text x="245" y="186" class="c b dk" font-size="12.5">evict the oldest insert, ignore reads</text>
+<text x="245" y="206" class="c g" font-size="12">a plain queue · no work on hits</text>
+<text x="245" y="230" class="c b dk" font-size="13">⚠️ can evict a hot key that arrived early</text>
+</g>
+
+<g transform="translate(50,440)">
+<rect width="490" height="250" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">🔄 MRU · most recently used</text><text x="474" y="26" class="e g" font-size="12">anti-recency</text>
+<rect x="10" y="42" width="470" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="35" y="70" class="g" font-size="11.5">← most recent</text><text x="455" y="70" class="e g" font-size="11.5">least recent →</text>
+<rect x="35" y="82" width="76" height="44" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".6"/><text x="73" y="101" class="c b m rd" font-size="12.5">K1</text><text x="73" y="118" class="c rd" font-size="11">1 s ago</text>
+<line x1="73" y1="128" x2="73" y2="144" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".75" marker-end="url(#a-rd)"/><text x="73" y="162" class="c b rd" font-size="12">🗑️ evicted</text>
+<rect x="121" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="159" y="101" class="c b m dk" font-size="12.5">K4</text><text x="159" y="118" class="c g" font-size="11">5 s ago</text>
+<rect x="207" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="245" y="101" class="c b m dk" font-size="12.5">K2</text><text x="245" y="118" class="c g" font-size="11">12 s ago</text>
+<rect x="293" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="331" y="101" class="c b m dk" font-size="12.5">K5</text><text x="331" y="118" class="c g" font-size="11">30 s ago</text>
+<rect x="379" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="417" y="101" class="c b m dk" font-size="12.5">K3</text><text x="417" y="118" class="c g" font-size="11">90 s ago</text>
+<text x="245" y="186" class="c b dk" font-size="12.5">evict the key used most recently</text>
+<text x="245" y="206" class="c g" font-size="12">helps cyclic scans bigger than the cache</text>
+<text x="245" y="230" class="c b dk" font-size="13">⚠️ niche: loop and scan workloads</text>
+</g>
+
+<g transform="translate(555,440)">
+<rect width="490" height="250" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">🎲 Random</text><text x="474" y="26" class="e g" font-size="12">no metadata</text>
+<rect x="10" y="42" width="470" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="35" y="70" class="g" font-size="11.5">every key equally likely</text>
+<rect x="35" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="73" y="101" class="c b m dk" font-size="12.5">K1</text><text x="73" y="118" class="c g" font-size="11">kept</text>
+<rect x="121" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="159" y="101" class="c b m dk" font-size="12.5">K2</text><text x="159" y="118" class="c g" font-size="11">kept</text>
+<rect x="207" y="82" width="76" height="44" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".6"/><text x="245" y="101" class="c b m rd" font-size="12.5">K3</text><text x="245" y="118" class="c rd" font-size="11">🎲 picked</text>
+<line x1="245" y1="128" x2="245" y2="144" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".75" marker-end="url(#a-rd)"/><text x="245" y="162" class="c b rd" font-size="12">🗑️ evicted</text>
+<rect x="293" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="331" y="101" class="c b m dk" font-size="12.5">K4</text><text x="331" y="118" class="c g" font-size="11">kept</text>
+<rect x="379" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="417" y="101" class="c b m dk" font-size="12.5">K5</text><text x="417" y="118" class="c g" font-size="11">kept</text>
+<text x="245" y="186" class="c b dk" font-size="12.5">evict any key, chosen at random</text>
+<text x="245" y="206" class="c g" font-size="12">no bookkeeping · Redis allkeys-random</text>
+<text x="245" y="230" class="c b ok" font-size="13">✅ cheap and surprisingly decent</text>
+</g>
+
+<g transform="translate(1060,440)">
+<rect width="490" height="250" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s1" font-size="14.5">⏳ TTL-based</text><text x="474" y="26" class="e g" font-size="12">time left</text>
+<rect x="10" y="42" width="470" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="35" y="70" class="g" font-size="11.5">← most time left</text><text x="455" y="70" class="e g" font-size="11.5">expiring →</text>
+<rect x="35" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="73" y="101" class="c b m dk" font-size="12.5">K1</text><text x="73" y="118" class="c g" font-size="11">50 s left</text>
+<rect x="121" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="159" y="101" class="c b m dk" font-size="12.5">K4</text><text x="159" y="118" class="c g" font-size="11">32 s left</text>
+<rect x="207" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="245" y="101" class="c b m dk" font-size="12.5">K2</text><text x="245" y="118" class="c g" font-size="11">20 s left</text>
+<rect x="293" y="82" width="76" height="44" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="331" y="101" class="c b m dk" font-size="12.5">K5</text><text x="331" y="118" class="c g" font-size="11">8 s left</text>
+<rect x="379" y="82" width="76" height="44" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".6"/><text x="417" y="101" class="c b m rd" font-size="12.5">K3</text><text x="417" y="118" class="c rd" font-size="11">expired</text>
+<line x1="417" y1="128" x2="417" y2="144" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".75" marker-end="url(#a-rd)"/><text x="417" y="162" class="c b rd" font-size="12">🗑️ evicted</text>
+<text x="245" y="186" class="c b dk" font-size="12.5">evict expired or soonest-to-expire first</text>
+<text x="245" y="206" class="c g" font-size="12">Redis volatile-ttl · lazy + active expiry</text>
+<text x="245" y="230" class="c b ok" font-size="13">✅ freshness bound built in</text>
+</g>
+
+<!-- ============ SECTION 2 · rose ============ -->
+<rect x="30" y="750" width="1540" height="350" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="736" width="440" height="30" rx="6" fill="#a06a7c"/><text x="270" y="757" class="c w">🧠 ADAPTIVE ARC &amp; HOW TO CHOOSE</text>
+
+<!-- ARC -->
+<g transform="translate(50,780)">
+<rect width="735" height="300" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s2" font-size="14.5">🧠 ARC · adaptive replacement cache</text><text x="719" y="26" class="e g" font-size="12">four lists, one moving split</text>
+<rect x="10" y="42" width="715" height="248" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="367" y="68" class="c b s2" font-size="12">⚡ in cache · c entries (keys + values)</text>
+<path d="M170 84V76H565V84" fill="none" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".7"/>
+<g fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"><rect x="40" y="92" width="128" height="50" rx="6"/><rect x="567" y="92" width="128" height="50" rx="6"/></g>
+<rect x="170" y="92" width="198" height="50" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".6"/>
+<rect x="372" y="92" width="193" height="50" rx="6" fill="#a06a7c" fill-opacity=".18" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".6"/>
+<text x="104" y="113" class="c b g" font-size="12">👻 B1</text><text x="104" y="130" class="c g" font-size="11">ghosts of T1</text>
+<text x="269" y="113" class="c b s2" font-size="12">T1 · seen once</text><text x="269" y="130" class="c g" font-size="11">recency</text>
+<text x="468" y="113" class="c b s2" font-size="12">T2 · seen 2+</text><text x="468" y="130" class="c g" font-size="11">frequency</text>
+<text x="631" y="113" class="c b g" font-size="12">👻 B2</text><text x="631" y="130" class="c g" font-size="11">ghosts of T2</text>
+<line x1="370" y1="86" x2="370" y2="150" stroke="#a06a7c" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="370" y="166" class="c b s2" font-size="12">▲ p · split point, moves ↔</text>
+<text x="40" y="194" class="b dk" font-size="12">hit in B1 → p ↑ (T1 grows)</text><text x="695" y="194" class="e b dk" font-size="12">hit in B2 → p ↓ (T2 grows)</text>
+<text x="367" y="220" class="c g" font-size="12">🔁 a T1 key hit again moves to T2 · evicted keys leave a ghost</text>
+<text x="367" y="244" class="c g" font-size="12">ghosts keep keys only, no values · used by ZFS</text>
+<text x="367" y="278" class="c b ok" font-size="13">✅ self-tunes between recency and frequency</text>
+</g>
+
+<!-- decision flow -->
+<g transform="translate(815,780)">
+<rect width="735" height="300" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="16" y="26" class="b s2" font-size="14.5">🧭 Which policy?</text><text x="719" y="26" class="e g" font-size="12">start at the top</text>
+<rect x="10" y="42" width="715" height="248" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<g fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".6"><path d="M180 52L320 72L180 92L40 72Z"/><path d="M180 108L320 128L180 148L40 128Z"/><path d="M180 164L320 184L180 204L40 184Z"/></g>
+<g class="c b dk" font-size="11.5"><text x="180" y="76">keys all carry TTLs?</text><text x="180" y="132">a stable hot set?</text><text x="180" y="188">big scans or loops?</text></g>
+<g stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".7" marker-end="url(#a-gr)"><line x1="322" y1="72" x2="396" y2="72"/><line x1="322" y1="128" x2="396" y2="128"/><line x1="322" y1="184" x2="396" y2="184"/></g>
+<g class="c b gr" font-size="11"><text x="359" y="66">yes</text><text x="359" y="122">yes</text><text x="359" y="178">yes</text></g>
+<g stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"><line x1="180" y1="92" x2="180" y2="104"/><line x1="180" y1="148" x2="180" y2="160"/><line x1="180" y1="204" x2="180" y2="220"/></g>
+<g class="g" font-size="11"><text x="190" y="102">no</text><text x="190" y="158">no</text><text x="190" y="216">no</text></g>
+<g fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"><rect x="400" y="56" width="305" height="32" rx="6"/><rect x="400" y="112" width="305" height="32" rx="6"/><rect x="400" y="168" width="305" height="32" rx="6"/></g>
+<rect x="40" y="224" width="280" height="30" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".6"/>
+<g class="c b dk" font-size="12"><text x="552" y="77">⏳ volatile-ttl / volatile-lru</text><text x="552" y="133">📊 LFU · allkeys-lfu</text><text x="552" y="189">🧠 ARC · MRU for pure loops</text><text x="180" y="244">🕰️ LRU · allkeys-lru (default)</text></g>
+<text x="367" y="278" class="c b ok" font-size="13">✅ measure the hit ratio before and after a switch</text>
 </g>
 </svg>

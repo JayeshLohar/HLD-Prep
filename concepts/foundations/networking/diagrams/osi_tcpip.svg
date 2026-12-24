@@ -1,156 +1,136 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1758" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1460" width="1600" height="1460" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.wt{fill:#fff}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.s1{fill:#76689a}.s11{stroke:#76689a;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
+<marker id="a-dk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
+<g id="lb"><circle r="22" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-13 0H0L11 -9M0 0H12M0 0L11 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-13" r="3" fill="currentColor"/><circle cx="12" cy="-10" r="2.5" fill="currentColor"/><circle cx="13" r="2.5" fill="currentColor"/><circle cx="12" cy="10" r="2.5" fill="currentColor"/></g>
+<g id="pc"><rect x="-20" y="-17" width="40" height="27" rx="3" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-26 13H26L22 18H-22Z" fill="currentColor"/></g>
+<g id="gw"><path d="M-22 0L-11 -20H11L22 0L11 20H-11Z" fill="#fff" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M-8 -6H8M-8 0H8M-8 6H8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></g>
+<g id="svc"><path d="M0 -22L19 -11V11L0 22L-19 11V-11Z" fill="#fff" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M-19 -11L0 0L19 -11M0 0V22" fill="none" stroke="currentColor" stroke-width="1.5"/></g>
+<g id="lock"><rect x="-16" y="-4" width="32" height="24" rx="4" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-10 -4V-10A10 10 0 0 1 10 -10V-4" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cy="6" r="3" fill="currentColor"/><path d="M0 7V13" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></g>
+<g id="rt"><circle r="20" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-11 -5H9M5 -9L9 -5L5 -1M11 5H-9M-5 1L-9 5L-5 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="sw"><rect x="-26" y="-12" width="52" height="24" rx="4" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-18 -4V4M-10 -4V4M-2 -4V4M6 -4V4" stroke="currentColor" stroke-width="2.5"/><circle cx="17" r="2.5" fill="currentColor"/></g>
 </defs>
-<rect width="1600" height="1758" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧠 🌐 <tspan class="bl">OSI Model</tspan> <tspan class="g" font-weight="400">vs</tspan> <tspan class="or">TCP/IP Model</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">7 conceptual layers vs 4 practical layers</text>
-
-<!-- ========== DEFINITIONS (narrow right column) ========== -->
-<rect x="1150" y="140" width="420" height="230" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1165" y="126" width="280" height="30" rx="6" fill="#3b65c4"/><text x="1305" y="147" class="c w">🧠 OSI MODEL (7 LAYERS)</text>
-<text x="1170" y="196">A <tspan class="b bl">conceptual reference model</tspan> for how network</text>
-<text x="1170" y="218">communication is structured, from physical</text>
-<text x="1170" y="240">wire → app.</text>
-<text x="1170" y="280" class="b bl">→ Useful in HLD to pin down WHERE a</text>
-<text x="1170" y="302" class="b bl">bottleneck, load balancer, or failure occurs.</text>
-
-<rect x="1150" y="420" width="420" height="230" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1165" y="406" width="300" height="30" rx="6" fill="#b8741f"/><text x="1315" y="427" class="c w">🌐 TCP/IP MODEL (4 LAYERS)</text>
-<text x="1170" y="496">The <tspan class="b or">practical protocol suite</tspan> underlying</text>
-<text x="1170" y="518">the modern internet.</text>
-<text x="1170" y="558" class="b or">→ Maps onto the 7-layer OSI model, rather</text>
-<text x="1170" y="580" class="b or">than replacing the mental model.</text>
-
-<g transform="translate(0,-200)">
-<!-- ========== LAYER STACK ========== -->
-<rect x="30" y="340" width="1100" height="510" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="326" width="290" height="30" rx="6" fill="#475569"/><text x="190" y="347" class="c w">THE LAYERS, SIDE BY SIDE</text>
-<text x="60" y="384" class="b bl">OSI (conceptual)</text>
-<text x="758" y="384" class="e g" font-size="12.5">data unit</text>
-<text x="960" y="384" class="c b or">TCP/IP (practical)</text>
-<!-- OSI rows -->
-<g stroke-opacity=".55" stroke-width="1.5">
-<g fill="#f4f0fb" stroke="#7c5cbf"><rect x="50" y="398" width="720" height="56" rx="8"/><rect x="50" y="460" width="720" height="56" rx="8"/><rect x="50" y="522" width="720" height="56" rx="8"/></g>
-<rect x="50" y="584" width="720" height="56" rx="8" fill="#eef3fc" stroke="#3b65c4"/>
-<rect x="50" y="646" width="720" height="56" rx="8" fill="#eef7f1" stroke="#2f855a"/>
-<g fill="#fdf4e8" stroke="#b8741f"><rect x="50" y="708" width="720" height="56" rx="8"/><rect x="50" y="770" width="720" height="56" rx="8"/></g>
+<rect width="1600" height="1460" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#76689a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧱 OSI Model <tspan class="c2">and the TCP/IP Model</tspan></text>
+<text x="30" y="94" class="g" font-size="15">OSI = 7-layer map for naming where things happen · TCP/IP = the 4-layer suite the internet runs.</text>
+<!-- ============ LAYERS ============ -->
+<rect x="30" y="140" width="1540" height="560" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="1520" height="524" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="400" height="30" rx="6" fill="#76689a"/><text x="250" y="147" class="c w">🧱 7 OSI LAYERS → 4 TCP/IP LAYERS</text>
+<g class="b g" font-size="12"><text x="50" y="180">OSI LAYER</text><text x="515" y="180" class="c">TCP/IP</text><text x="596" y="180">PROTOCOLS</text><text x="810" y="180">UNIT (PDU)</text><text x="940" y="180">WHAT LIVES HERE</text></g>
+<rect x="50" y="190" width="380" height="56" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="50" y="254" width="380" height="56" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="50" y="318" width="380" height="56" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="50" y="382" width="380" height="56" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="50" y="446" width="380" height="56" rx="8" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="50" y="510" width="380" height="56" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="50" y="574" width="380" height="56" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="wt" font-size="16" font-weight="700"><text x="64" y="214" style="fill:#76689a">💬 L7 · Application</text><text x="64" y="278" style="fill:#76689a">🧾 L6 · Presentation</text><text x="64" y="342" style="fill:#76689a">🤝 L5 · Session</text><text x="64" y="406" style="fill:#52708f">🚚 L4 · Transport</text><text x="64" y="470" style="fill:#3f6b5e">🧭 L3 · Network</text><text x="64" y="534" style="fill:#a0804e">🔀 L2 · Data Link</text><text x="64" y="598" style="fill:#a0804e">⚡ L1 · Physical</text></g>
+<g class="wt" font-size="12"><text x="64" y="235" style="fill:#76689a">app semantics: requests, methods, status</text><text x="64" y="299" style="fill:#76689a">format, serialization, compression, crypto</text><text x="64" y="363" style="fill:#76689a">open, checkpoint, close dialogs</text><text x="64" y="427" style="fill:#52708f">end-to-end delivery, ports, reliability</text><text x="64" y="491" style="fill:#3f6b5e">logical IP addressing + routing</text><text x="64" y="555" style="fill:#a0804e">frames, MAC addresses, local switching</text><text x="64" y="619" style="fill:#a0804e">raw bits as electrical/optical/radio</text></g>
+<rect x="445" y="190" width="140" height="184" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="445" y="382" width="140" height="56" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="445" y="446" width="140" height="56" rx="8" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="445" y="510" width="140" height="120" rx="8" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c b" font-size="13"><text x="515" y="278" class="c2">💬 Application</text><text x="515" y="415" class="c1">🚚 Transport</text><text x="515" y="479" class="c3">🧭 Internet</text><text x="515" y="566" class="c4">🔀 Link</text></g>
+<g class="c g" font-size="12"><text x="515" y="298">L5+L6+L7 folded</text><text x="515" y="586">network access</text></g>
+<g class="m dk" font-size="12"><text x="596" y="214">HTTP/1.1, /2, /3 · gRPC</text><text x="596" y="230">WebSocket · DNS</text><text x="596" y="278">TLS · JSON · Protobuf</text><text x="596" y="294">gzip compression</text><text x="596" y="342">TLS sessions, RPC streams</text><text x="596" y="358" class="g">(rarely its own protocol)</text><text x="596" y="414">TCP · UDP · QUIC</text><text x="596" y="478">IPv4 · IPv6 · ICMP</text><text x="596" y="542">Ethernet · ARP · Wi-Fi</text><text x="596" y="598">fiber · copper</text><text x="596" y="614">NIC · radio</text></g>
+<g class="b" font-size="13"><text x="810" y="222" class="c2">message</text><text x="810" y="286" class="c2">message</text><text x="810" y="350" class="c2">message</text><text x="810" y="412" class="c1">segment</text><text x="810" y="429" class="g" font-size="12" font-weight="400">(UDP: datagram)</text><text x="810" y="478" class="c3">packet</text><text x="810" y="542" class="c4">frame</text><text x="810" y="606" class="c4">bits</text></g>
+<use href="#gw" transform="translate(952,218) scale(.6)" color="#76689a"/>
+<use href="#lock" transform="translate(952,280) scale(.65)" color="#76689a"/>
+<use href="#lb" transform="translate(952,410) scale(.6)" color="#52708f"/>
+<use href="#rt" transform="translate(952,474) scale(.65)" color="#5b8a7a"/>
+<use href="#sw" transform="translate(952,538) scale(.6)" color="#a0804e"/>
+<use href="#pc" transform="translate(952,604) scale(.6)" color="#a0804e"/>
+<g class="dk" font-size="12"><text x="976" y="215">L7 LB (ALB), API gateway,</text><text x="976" y="231">WAF, CDN, service mesh</text><text x="976" y="284">TLS termination</text><text x="976" y="408">L4 LB (NLB), port firewall</text><text x="976" y="424">conn pools, SYN backlog</text><text x="976" y="472">router, security group,</text><text x="976" y="488">NACL, VPC route table</text><text x="976" y="542">switch, ARP, MTU</text><text x="976" y="608">NIC, cable, rack link</text></g>
+<!-- encapsulation -->
+<rect x="1180" y="172" width="375" height="466" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1196" y="196" class="b dk" font-size="12.5">📦 ENCAPSULATION · GET /orders/42</text>
+<text x="1196" y="214" class="g" font-size="12">sender wraps ↓ · receiver unwraps ↑</text>
+<line x1="1192" y1="238" x2="1192" y2="580" stroke="#475569" stroke-width="1.4" marker-end="url(#a-dk)" stroke-opacity=".65"/>
+<rect x="1355" y="262" width="160" height="28" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1435" y="281" class="c b wt" font-size="12" style="fill:#76689a">🔒 HTTP in TLS</text>
+<text x="1300" y="308" class="m g" font-size="12">GET /orders/42 · Host: api…</text>
+<rect x="1305" y="396" width="50" height="28" rx="4" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><rect x="1355" y="396" width="160" height="28" rx="4" fill="#f2f0f7" stroke="#76689a" stroke-width="1.4" stroke-opacity=".5"/>
+<text x="1330" y="415" class="c b wt" font-size="12" style="fill:#52708f">TCP</text><text x="1435" y="415" class="c b c2" font-size="12">data</text>
+<text x="1305" y="442" class="m g" font-size="12">:52814 → :443 · seq, ack</text>
+<rect x="1255" y="460" width="50" height="28" rx="4" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/><rect x="1305" y="460" width="210" height="28" rx="4" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".5"/>
+<text x="1280" y="479" class="c b wt" font-size="12" style="fill:#3f6b5e">IP</text><text x="1410" y="479" class="c b c1" font-size="12">TCP segment</text>
+<text x="1255" y="506" class="m g" font-size="12">10.0.1.5 → 203.0.113.10 · TTL 64</text>
+<rect x="1205" y="556" width="50" height="28" rx="4" fill="#a0804e" fill-opacity=".55"/><rect x="1255" y="556" width="260" height="28" rx="4" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".5"/><rect x="1515" y="556" width="32" height="28" rx="4" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1230" y="575" class="c b wt" font-size="12" style="fill:#a0804e">Eth</text><text x="1385" y="575" class="c b c3" font-size="12">IP packet</text><text x="1531" y="575" class="c b wt" font-size="12" style="fill:#a0804e">FCS</text>
+<text x="1205" y="602" class="m g" font-size="12">MAC a4:5e… → gateway MAC</text>
+<text x="1205" y="622" class="g" font-size="12">MTU 1500 B/frame (AWS in-VPC: 9001)</text>
+<rect x="50" y="648" width="1505" height="34" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/>
+<text x="800" y="670" class="c b dk" font-size="13">🔀 switch reads <tspan class="c4">L2 MAC</tspan>  ·  🧭 router reads <tspan class="c3">L3 IP</tspan>  ·  ⚖️ L4 LB reads <tspan class="c1">ports</tspan>  ·  🧠 L7 LB opens <tspan class="c2">the whole HTTP message</tspan></text>
+<!-- ============ L4 vs L7 ============ -->
+<rect x="30" y="750" width="1540" height="290" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="776" width="1520" height="254" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="736" width="360" height="30" rx="6" fill="#52708f"/><text x="230" y="757" class="c w">⚖️ L4 vs L7 LOAD BALANCING</text>
+<line x1="800" y1="782" x2="800" y2="1024" stroke="#cbd5e1" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="50" y="798" class="b c1" font-size="13.5">⚖️ L4 · NLB · routes connections, never reads payload</text>
+<line x1="116" y1="870" x2="224" y2="870" stroke="#64748b" stroke-width="1.4" marker-end="url(#a-g)" stroke-opacity=".65"/>
+<line x1="274" y1="860" x2="392" y2="826" stroke="#52708f" stroke-width="1.4" marker-end="url(#a-dk)" stroke-opacity=".65"/>
+<line x1="274" y1="880" x2="392" y2="916" stroke="#52708f" stroke-width="1.4" marker-end="url(#a-dk)" stroke-opacity=".65"/>
+<use href="#pc" transform="translate(90,870) scale(.8)" color="#475569"/>
+<use href="#lb" x="250" y="870" color="#52708f"/>
+<use href="#srv" transform="translate(420,822) scale(.6)" color="#5b8a7a"/>
+<use href="#srv" transform="translate(420,920) scale(.6)" color="#5b8a7a"/>
+<rect x="124" y="838" width="94" height="22" rx="4" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="171" y="853" class="c m wt" font-size="12" style="fill:#334155">🔒 x8f#Q2…</text>
+<text x="90" y="902" class="c b g" font-size="12">💻 client</text><text x="250" y="908" class="c b c1" font-size="12.5">NLB</text>
+<text x="444" y="826" class="m dk" font-size="12.5">🖥️ 10.0.2.11:443</text><text x="444" y="924" class="m dk" font-size="12.5">🖥️ 10.0.2.12:443</text>
+<rect x="60" y="950" width="700" height="28" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="410" y="969" class="c m b c1" font-size="12.5">👁️ sees: src IP:port → dst IP:port · TCP (5-tuple)</text>
+<rect x="60" y="990" width="700" height="30" rx="7" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="410" y="1010" class="c b wt" font-size="13" style="fill:#52708f">⚡ fast: one routing decision per connection</text>
+<text x="830" y="798" class="b c2" font-size="13.5">🧠 L7 · ALB / gateway · reads every HTTP request</text>
+<line x1="896" y1="870" x2="1004" y2="870" stroke="#64748b" stroke-width="1.4" marker-end="url(#a-g)" stroke-opacity=".65"/>
+<line x1="1054" y1="860" x2="1172" y2="828" stroke="#76689a" stroke-width="1.4" marker-end="url(#a-dk)" stroke-opacity=".65"/>
+<line x1="1054" y1="880" x2="1172" y2="914" stroke="#76689a" stroke-width="1.4" marker-end="url(#a-dk)" stroke-opacity=".65"/>
+<use href="#pc" transform="translate(870,870) scale(.8)" color="#475569"/>
+<use href="#gw" x="1030" y="870" color="#76689a"/>
+<use href="#svc" transform="translate(1200,822) scale(.8)" color="#5b8a7a"/>
+<use href="#svc" transform="translate(1200,920) scale(.8)" color="#a0804e"/>
+<text x="870" y="902" class="c b g" font-size="12">💻 client</text><text x="1030" y="908" class="c b c2" font-size="12.5">ALB · has the cert</text>
+<g class="m b dk" font-size="12.5"><text x="1110" y="830" class="c">/api/*</text><text x="1110" y="926" class="c">/img/*</text></g>
+<g class="b" font-size="12.5"><text x="1226" y="826" class="c3">🧾 orders service</text><text x="1226" y="924" class="c4">🖼️ image service</text></g>
+<rect x="840" y="950" width="700" height="28" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="1190" y="969" class="c m b c2" font-size="12.5">👁️ sees: method, path, Host, headers, cookies, body</text>
+<rect x="840" y="990" width="700" height="30" rx="7" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="1190" y="1010" class="c b wt" font-size="13" style="fill:#76689a">🧠 smart: one routing decision per request</text>
+<!-- ============ DEBUG FLOW ============ -->
+<rect x="30" y="1090" width="1540" height="330" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1116" width="1520" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1076" width="400" height="30" rx="6" fill="#5b8a7a"/><text x="250" y="1097" class="c w">🩺 DEBUG BY LAYER · WORK UPWARD</text>
+<rect x="50" y="1122" width="345" height="92" rx="10" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="435" y="1122" width="345" height="92" rx="10" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="820" y="1122" width="345" height="92" rx="10" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="1205" y="1122" width="345" height="92" rx="10" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="b" font-size="14"><text x="64" y="1148" class="c4">🔀 1. LINK · L1-L2</text><text x="449" y="1148" class="c3">🧭 2. INTERNET · L3</text><text x="834" y="1148" class="c1">🚚 3. TRANSPORT · L4</text><text x="1219" y="1148" class="c2">💬 4. APPLICATION · L7</text></g>
+<g class="dk" font-size="12.5"><text x="64" y="1168">are frames getting through?</text><text x="449" y="1168">can I reach the IP?</text><text x="834" y="1168">is the port open?</text><text x="1219" y="1168">does it answer?</text></g>
+<g fill="#fff" stroke-width="1.2"><rect x="62" y="1180" width="321" height="24" rx="5" stroke="#a0804e" stroke-opacity=".5"/><rect x="447" y="1180" width="321" height="24" rx="5" stroke="#5b8a7a" stroke-opacity=".5"/><rect x="832" y="1180" width="321" height="24" rx="5" stroke="#52708f" stroke-opacity=".5"/><rect x="1217" y="1180" width="321" height="24" rx="5" stroke="#76689a" stroke-opacity=".5"/></g>
+<g class="c m b" font-size="12"><text x="222" y="1197" class="c4">$ ip link · ethtool · ping -s 8972</text><text x="607" y="1197" class="c3">$ ping · traceroute · ip route</text><text x="992" y="1197" class="c1">$ nc -vz host 443 · ss -tan</text><text x="1377" y="1197" class="c2">$ curl -v · dig · openssl s_client</text></g>
+<g stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"><line x1="397" y1="1150" x2="431" y2="1150" marker-end="url(#a-gr)"/><line x1="782" y1="1150" x2="816" y2="1150" marker-end="url(#a-gr)"/><line x1="1167" y1="1150" x2="1201" y2="1150" marker-end="url(#a-gr)"/></g>
+<g class="c b gr" font-size="12"><text x="414" y="1140">ok</text><text x="799" y="1140">ok</text><text x="1184" y="1140">ok</text></g>
+<g stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"><line x1="222" y1="1216" x2="222" y2="1236" marker-end="url(#a-rd)"/><line x1="607" y1="1216" x2="607" y2="1236" marker-end="url(#a-rd)"/><line x1="992" y1="1216" x2="992" y2="1236" marker-end="url(#a-rd)"/><line x1="1377" y1="1216" x2="1377" y2="1236" marker-end="url(#a-rd)"/></g>
+<g class="b rd" font-size="12"><text x="232" y="1232">❌ fails</text><text x="617" y="1232">❌ fails</text><text x="1002" y="1232">❌ fails</text><text x="1387" y="1232">❌ fails</text></g>
+<g fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5">
+<rect x="50" y="1240" width="345" height="50" rx="8"/><rect x="50" y="1298" width="345" height="50" rx="8"/>
+<rect x="435" y="1240" width="345" height="50" rx="8"/><rect x="435" y="1298" width="345" height="50" rx="8"/>
+<rect x="820" y="1240" width="345" height="50" rx="8"/><rect x="820" y="1298" width="345" height="50" rx="8"/>
+<rect x="1205" y="1240" width="345" height="50" rx="8"/><rect x="1205" y="1298" width="345" height="50" rx="8"/>
 </g>
-<g><rect x="60" y="407" width="50" height="38" rx="6" fill="#7c5cbf"/><rect x="60" y="469" width="50" height="38" rx="6" fill="#7c5cbf"/><rect x="60" y="531" width="50" height="38" rx="6" fill="#7c5cbf"/>
-<rect x="60" y="593" width="50" height="38" rx="6" fill="#3b65c4"/><rect x="60" y="655" width="50" height="38" rx="6" fill="#2f855a"/>
-<rect x="60" y="717" width="50" height="38" rx="6" fill="#b8741f"/><rect x="60" y="779" width="50" height="38" rx="6" fill="#b8741f"/></g>
-<g class="c b" fill="#fff" font-size="16"><text x="85" y="432">L7</text><text x="85" y="494">L6</text><text x="85" y="556">L5</text><text x="85" y="618">L4</text><text x="85" y="680">L3</text><text x="85" y="742">L2</text><text x="85" y="804">L1</text></g>
-<g class="b" font-size="16"><text x="126" y="421" class="pu">Application</text><text x="126" y="483" class="pu">Presentation</text><text x="126" y="545" class="pu">Session</text><text x="126" y="607" class="bl">Transport</text><text x="126" y="669" class="gr">Network</text><text x="126" y="731" class="or">Data Link</text><text x="126" y="793" class="or">Physical</text></g>
-<g class="e b" font-size="13.5"><text x="758" y="421" class="pu">Data</text><text x="758" y="483" class="pu">Data</text><text x="758" y="545" class="pu">Data</text><text x="758" y="607" class="bl">Segment / Datagram</text><text x="758" y="669" class="gr">Packet</text><text x="758" y="731" class="or">Frame</text><text x="758" y="793" class="or">Bits</text></g>
-<g font-size="13.5"><text x="126" y="442">App semantics: HTTP/1.1, HTTP/2, HTTP/3, gRPC, WebSockets, DNS</text>
-<text x="126" y="504">Formatting, serialization (JSON, Protobuf), compression, encryption (TLS)</text>
-<text x="126" y="566">Session setup, checkpointing, dialog control (often folded into L7/L4)</text>
-<text x="126" y="628">End-to-end delivery, ports, reliability / flow control: TCP, UDP</text>
-<text x="126" y="690">Logical IP addressing, routing across networks: IP, ICMP, routers</text>
-<text x="126" y="752">Frames, MAC addresses, local switching: Ethernet, ARP</text>
-<text x="126" y="814">Raw bits, electrical / optical signals, cables, NICs</text></g>
-<!-- connectors -->
-<g stroke-width="2.5"><path d="M770 426H810M770 488H810M770 550H810" stroke="#7c5cbf"/><path d="M770 612H810" stroke="#3b65c4"/><path d="M770 674H810" stroke="#2f855a"/><path d="M770 736H810M770 798H810" stroke="#b8741f"/></g>
-<!-- TCP/IP boxes -->
-<g stroke-opacity=".6" stroke-width="2">
-<rect x="810" y="398" width="300" height="180" rx="10" fill="#f4f0fb" stroke="#7c5cbf"/>
-<rect x="810" y="584" width="300" height="56" rx="10" fill="#eef3fc" stroke="#3b65c4"/>
-<rect x="810" y="646" width="300" height="56" rx="10" fill="#eef7f1" stroke="#2f855a"/>
-<rect x="810" y="708" width="300" height="118" rx="10" fill="#fdf4e8" stroke="#b8741f"/>
+<g class="b dk" font-size="12.5">
+<text x="64" y="1261">📦 big packets vanish, small pass</text><text x="64" y="1319">📉 packet loss on one NIC / rack</text>
+<text x="449" y="1261">⏳ request hangs, then times out</text><text x="449" y="1319">🐢 slow only across regions</text>
+<text x="834" y="1261">❌ "connection refused" at once</text><text x="834" y="1319">⏳ SYN times out under load</text>
+<text x="1219" y="1261">💥 502 / 504 from the LB</text><text x="1219" y="1319">🔐 TLS error, wrong site returned</text>
 </g>
-<g class="c">
-<text x="960" y="472" class="b pu" font-size="20">Application</text>
-<text x="960" y="498" font-size="14">= OSI L7 + L6 + L5</text>
-<text x="960" y="522" class="g" font-size="13.5">HTTP · gRPC · WebSocket · DNS · TLS</text>
-<text x="960" y="607" class="b bl" font-size="17">Transport</text><text x="960" y="628" font-size="13.5">= OSI L4 · TCP, UDP</text>
-<text x="960" y="669" class="b gr" font-size="17">Internet</text><text x="960" y="690" font-size="13.5">= OSI L3 · IPv4, IPv6, ICMP</text>
-<text x="960" y="750" class="b or" font-size="20">Link</text>
-<text x="960" y="774" font-size="13.5">(Network Access)</text>
-<text x="960" y="798" font-size="13.5">= OSI L2 + L1 · Ethernet, MAC, ARP</text>
+<g class="rd" font-size="12">
+<text x="64" y="1280">→ MTU mismatch (1500 vs 9001)</text><text x="64" y="1338">→ interface errors, flapping link</text>
+<text x="449" y="1280">→ no route, SG/NACL drops silently</text><text x="449" y="1338">→ extra hops, cross-AZ/region RTT</text>
+<text x="834" y="1280">→ RST: nothing listening on port</text><text x="834" y="1338">→ firewall drop or full SYN backlog</text>
+<text x="1219" y="1280">→ backend crashed or too slow</text><text x="1219" y="1338">→ expired cert, wrong SNI or Host</text>
 </g>
-</g>
-
-<g transform="translate(0,-200)">
-<!-- ========== ENCAPSULATION ========== -->
-<rect x="30" y="900" width="1540" height="396" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="886" width="400" height="30" rx="6" fill="#475569"/><text x="245" y="907" class="c w">SEE THE DIFFERENCE: ENCAPSULATION</text>
-<text x="50" y="946"><tspan class="b bl">Sending ↓</tspan> each layer wraps the data in its own header.   <tspan class="b gr">Receiving ↑</tspan> each layer strips its own header.</text>
-<g class="b" font-size="14.5"><text x="60" y="988" class="pu">L7 Application</text><text x="60" y="1036" class="bl">L4 Transport</text><text x="60" y="1084" class="gr">L3 Network</text><text x="60" y="1132" class="or">L2 Data Link</text><text x="60" y="1180" class="or">L1 Physical</text></g>
-<path d="M330 968V1186" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/>
-<path d="M370 1190V972" stroke="#2f855a" stroke-width="2.5" marker-end="url(#ak)"/>
-<g stroke-opacity=".6" stroke-width="1.5">
-<g fill="#f4f0fb" stroke="#7c5cbf"><rect x="900" y="964" width="270" height="36" rx="5"/><rect x="900" y="1012" width="270" height="36" rx="5"/><rect x="900" y="1060" width="270" height="36" rx="5"/><rect x="900" y="1108" width="270" height="36" rx="5"/></g>
-<g fill="#eef3fc" stroke="#3b65c4"><rect x="750" y="1012" width="150" height="36" rx="5"/><rect x="750" y="1060" width="150" height="36" rx="5"/><rect x="750" y="1108" width="150" height="36" rx="5"/></g>
-<g fill="#eef7f1" stroke="#2f855a"><rect x="600" y="1060" width="150" height="36" rx="5"/><rect x="600" y="1108" width="150" height="36" rx="5"/></g>
-<g fill="#fdf4e8" stroke="#b8741f"><rect x="450" y="1108" width="150" height="36" rx="5"/><rect x="1170" y="1108" width="90" height="36" rx="5"/></g>
-</g>
-<g class="c" font-size="14">
-<text x="1035" y="988">DATA (HTTP request)</text>
-<text x="825" y="1036">TCP · ports</text><text x="1035" y="1036">DATA</text>
-<text x="675" y="1084">IP · addrs</text><text x="825" y="1084">TCP</text><text x="1035" y="1084">DATA</text>
-<text x="525" y="1132">Eth · MACs</text><text x="675" y="1132">IP</text><text x="825" y="1132">TCP</text><text x="1035" y="1132">DATA</text><text x="1215" y="1132">FCS</text>
-<text x="855" y="1180" class="m or" font-size="15">0110 1001 0011 1010 0101 1100 0110 1011 0010 1101 1001 0110 1110 0001 0101 1010</text>
-</g>
-<g class="b" font-size="15"><text x="1300" y="988" class="pu">📦 Data</text><text x="1300" y="1036" class="bl">📦 Segment</text><text x="1300" y="1084" class="gr">📦 Packet</text><text x="1300" y="1132" class="or">📦 Frame</text><text x="1300" y="1180" class="or">⚡ Bits</text></g>
-<rect x="50" y="1212" width="1500" height="40" rx="8" fill="#f8fafc"/>
-<text x="800" y="1238" class="c dk">🔀 switch reads <tspan class="b or">L2 (MAC)</tspan>  ·  🧭 router reads <tspan class="b gr">L3 (IP)</tspan>  ·  ⚡ L4 LB reads <tspan class="b bl">ports</tspan>  ·  🧠 L7 LB reads <tspan class="b pu">HTTP</tspan></text>
-<text x="800" y="1276" class="c g" font-size="12.5">headers not to scale · FCS = frame checksum</text>
-</g>
-
-<!-- ========== CHEAT SHEET (beside tip) ========== -->
-<rect x="30" y="1146" width="980" height="504" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1132" width="300" height="30" rx="6" fill="#3b65c4"/><text x="195" y="1153" class="c w">OSI ↔ TCP/IP CHEAT SHEET</text>
-<rect x="50" y="1172" width="940" height="40" rx="6" fill="#eef3fc"/>
-<g class="b dk"><text x="70" y="1198">OSI layer</text><text x="290" y="1198">TCP/IP layer</text><text x="470" y="1198">Key protocols / tech</text><text x="700" y="1198">HLD / debugging relevance</text></g>
-<path d="M50 1312H990M50 1412H990M50 1512H990M270 1172V1612M450 1172V1612M680 1172V1612" stroke="#e2e8f0" stroke-width="1.2"/>
-<text x="70" y="1247" class="b pu">L7 Application /</text><text x="70" y="1267" class="b pu">L6 Presentation /</text><text x="70" y="1287" class="b pu">L5 Session</text>
-<text x="290" y="1267" class="b pu">Application</text>
-<text x="470" y="1257">HTTP, gRPC, WebSocket,</text><text x="470" y="1277">DNS, TLS</text>
-<text x="700" y="1257">L7 load balancers, path/header</text><text x="700" y="1277">routing, retries, auth, payload size</text>
-<text x="70" y="1367" class="b bl">L4 Transport</text>
-<text x="290" y="1367" class="b bl">Transport</text>
-<text x="470" y="1367">TCP, UDP</text>
-<text x="700" y="1357">L4 load balancers (NLB), connection</text><text x="700" y="1377">pooling, TCP handshakes / SYN backlog</text>
-<text x="70" y="1467" class="b gr">L3 Network</text>
-<text x="290" y="1467" class="b gr">Internet</text>
-<text x="470" y="1457">IPv4, IPv6, CIDR,</text><text x="470" y="1477">NAT, ICMP</text>
-<text x="700" y="1457">Routing tables, subnets, security</text><text x="700" y="1477">groups/ACLs, cross-AZ / region hops</text>
-<text x="70" y="1557" class="b or">L2 Data Link /</text><text x="70" y="1577" class="b or">L1 Physical</text>
-<text x="290" y="1557" class="b or">Link</text><text x="290" y="1577" class="b or">(Network Access)</text>
-<text x="470" y="1557">Ethernet, MAC, ARP,</text><text x="470" y="1577">fiber / NICs</text>
-<text x="700" y="1557">Local switch / rack limits, MTU /</text><text x="700" y="1577">fragmentation, physical link drops</text>
-
-<!-- ========== INTERVIEW TIP (beside cheat sheet) ========== -->
-<rect x="1030" y="1146" width="540" height="504" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1045" y="1132" width="330" height="30" rx="6" fill="#c0504d"/><text x="1210" y="1153" class="c w">💡 INTERVIEW TIP: L4 vs L7</text>
-<rect x="1050" y="1176" width="500" height="190" rx="12" fill="#eef3fc"/>
-<text x="1070" y="1206" class="b bl" font-size="16">⚡ L4 load balancer (e.g. NLB)</text>
-<rect x="1070" y="1224" width="120" height="44" rx="5" fill="#fff" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.5"/><text x="1130" y="1252" class="c b m bl" font-size="14">IP : port</text>
-<rect x="1190" y="1224" width="140" height="44" rx="5" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/><text x="1260" y="1252" class="c g" font-size="14">🔒 payload</text>
-<text x="1350" y="1242">sees only IP + port,</text>
-<text x="1350" y="1262">does <tspan class="b">NOT</tspan> inspect payload</text>
-<text x="1070" y="1300">Routes TCP/UDP connections / packets fast.</text>
-<text x="1070" y="1334"><tspan class="b gr">✅ very fast, any protocol</tspan>     <tspan class="b rd">⚠️ no URL / header smarts</tspan></text>
-
-<rect x="1050" y="1380" width="500" height="196" rx="12" fill="#f4f0fb"/>
-<text x="1070" y="1410" class="b pu" font-size="16">🧠 L7 load balancer (e.g. ALB / API gateway)</text>
-<text x="1070" y="1438">Terminates / parses HTTP &amp; gRPC, so it can route by:</text>
-<g class="c pu" font-size="13.5">
-<rect x="1070" y="1450" width="100" height="28" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55"/><text x="1120" y="1469">URL path</text>
-<rect x="1180" y="1450" width="92" height="28" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55"/><text x="1226" y="1469">headers</text>
-<rect x="1282" y="1450" width="88" height="28" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55"/><text x="1326" y="1469">cookies</text>
-<rect x="1380" y="1450" width="112" height="28" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55"/><text x="1436" y="1469">JWT claims</text>
-</g>
-<text x="1070" y="1502" class="m" font-size="14">GET /api/orders → orders-svc</text>
-<text x="1070" y="1530" class="b gr">✅ smart routing, retries, auth</text>
-<text x="1070" y="1554" class="b rd">⚠️ more CPU (TLS + parsing)</text>
-<text x="1300" y="1606" class="c b dk" font-size="16">Say it: “L4 = fast connection routing.</text>
-<text x="1300" y="1628" class="c b dk" font-size="16">L7 = content-aware routing.”</text>
-
-<text x="800" y="1714" class="c dk" font-size="18" font-weight="600">“Name the layer, and you've named the tool, the bottleneck and the fix.”</text>
+<rect x="50" y="1364" width="1500" height="34" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="800" y="1386" class="c b wt" font-size="13" style="fill:#52708f">💡 refused (fast RST) = host reached, port closed  ·  timeout (silence) = packets dropped on the way</text>
 </svg>

@@ -1,88 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1224" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" width="1600" height="960" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.z3{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.v{font-size:22px;font-weight:700}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke:#94a3b8;stroke-width:1.4;marker-end:url(#a)}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#5b8a7a}.s21{stroke:#5b8a7a;marker-end:url(#a-s2)}.s3{fill:#76689a}.s31{stroke:#76689a;marker-end:url(#a-s3)}.s4{fill:#a0804e}.s41{stroke:#a0804e;marker-end:url(#a-s4)}.s5{fill:#a06a7c}.s51{stroke:#a06a7c;marker-end:url(#a-s5)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
 <defs>
-<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
-<g id="sx"><rect width="60" height="70" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-width="2" stroke-dasharray="6 4"/><text x="30" y="42" text-anchor="middle" font-weight="700" font-size="18" fill="#2f855a">+1</text></g>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
 </defs>
-<rect width="1600" height="1224" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🖥️ 🧮 Number of Servers Needed</text>
-<text x="30" y="94" class="g" font-size="15.5"><tspan class="bl b">Peak load</tspan> ÷ <tspan class="gr b">safe capacity</tspan> + <tspan class="pu b">redundancy</tspan></text>
-
-<!-- ========== FORMULA (left, wide) ========== -->
-<rect x="30" y="140" width="980" height="230" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="380" height="30" rx="6" fill="#3b65c4"/><text x="235" y="147" class="c w">🧮 CAPACITY-DRIVEN SERVER COUNT</text>
-<text x="50" y="182" class="dk">Size compute instances by dividing <tspan class="b bl">peak workload</tspan> by <tspan class="b gr">safe single-server capacity</tspan>,</text>
-<text x="50" y="204" class="dk">then add <tspan class="b">headroom</tspan> and <tspan class="b pu">redundancy</tspan>.</text>
-<rect x="50" y="222" width="940" height="124" rx="10" fill="#eef3fc"/>
-<text x="70" y="291" class="b bl" font-size="21">Servers Needed =</text>
-<path d="M332 242H320V318M788 242H800V318" stroke="#334155" stroke-width="2.2" fill="none"/>
-<text x="560" y="268" class="c b bl" font-size="18">Peak Load</text>
-<path d="M336 280H784" stroke="#334155" stroke-width="1.8"/>
-<text x="560" y="308" class="c b gr" font-size="16.5">Safe Capacity per Server × Target Utilization</text>
-<text x="820" y="291" class="b pu" font-size="21">+ Redundancy</text>
-<text x="976" y="336" class="e g" font-size="12.5">⌈ ⌉ = round up</text>
-
-<!-- ========== HLD RECIPE (right, narrow) ========== -->
-<rect x="1030" y="140" width="540" height="230" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1045" y="126" width="200" height="30" rx="6" fill="#7c5cbf"/><text x="1145" y="147" class="c w">🪜 HLD RECIPE</text>
-<g fill="#f4f0fb"><rect x="1050" y="164" width="500" height="34" rx="8"/><rect x="1050" y="204" width="500" height="34" rx="8"/><rect x="1050" y="244" width="500" height="34" rx="8"/><rect x="1050" y="284" width="500" height="34" rx="8"/><rect x="1050" y="324" width="500" height="34" rx="8"/></g>
-<g><text x="1066" y="186"><tspan class="b pu">1️⃣ 📈 Find</tspan> peak load</text><text x="1066" y="226"><tspan class="b pu">2️⃣ 🔍 Size each</tspan> bottleneck</text><text x="1066" y="266"><tspan class="b pu">3️⃣ ➗ Divide by</tspan> safe cap × target util</text><text x="1066" y="306"><tspan class="b pu">4️⃣ ⬆️ Round up</tspan> take the max</text><text x="1066" y="346"><tspan class="b pu">5️⃣ ➕ Add</tspan> redundancy (N+1 / AZ)</text></g>
-
-<g transform="translate(0,30)">
-<!-- ========== BOTTLENECK-FIRST ========== -->
-<rect x="30" y="390" width="760" height="310" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="376" width="320" height="30" rx="6" fill="#b8741f"/><text x="205" y="397" class="c w">🔍 BOTTLENECK-FIRST SIZING</text>
-<text x="50" y="430">A single server can be bounded by any of these →</text>
-<text x="50" y="452">calculate per bottleneck and take the <tspan class="b or">maximum</tspan> count.</text>
-<g class="b"><text x="50" y="497">⚙️ CPU / QPS</text><text x="50" y="535">🧠 Memory (RAM)</text><text x="50" y="573">🌐 Network bandwidth</text><text x="50" y="611">💽 Disk / connections</text></g>
-<rect x="290" y="479" width="400" height="26" rx="5" fill="#c0504d"/><text x="700" y="497" class="b rd">10 ← max</text>
-<g fill="#ebcfa9"><rect x="290" y="517" width="240" height="26" rx="5"/><rect x="290" y="555" width="160" height="26" rx="5"/><rect x="290" y="593" width="120" height="26" rx="5"/></g>
-<g class="g b"><text x="540" y="535">6</text><text x="460" y="573">4</text><text x="420" y="611">3</text></g>
-<rect x="50" y="636" width="720" height="44" rx="10" fill="#fdf4e8"/>
-<text x="410" y="664" class="c"><tspan class="b or">max(10, 6, 4, 3) = 10 servers</tspan> <tspan class="g" font-size="13">(illustrative)</tspan></text>
-
-<!-- ========== TARGET UTILIZATION ========== -->
-<rect x="810" y="390" width="760" height="310" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="376" width="340" height="30" rx="6" fill="#2f855a"/><text x="995" y="397" class="c w">🎯 TARGET UTILIZATION ~60–75%</text>
-<text x="830" y="436">Never run stateless or worker fleets at <tspan class="b rd">100%</tspan> average utilization → leaves room for:</text>
-<rect x="830" y="452" width="504" height="38" rx="6" fill="#2f855a"/><text x="1082" y="477" class="c b" fill="#fff">🟢 ~70% average load</text>
-<rect x="1334" y="452" width="216" height="38" rx="6" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5" stroke-dasharray="6 4"/><text x="1442" y="477" class="c b or">headroom</text>
-<rect x="1262" y="496" width="108" height="6" rx="3" fill="#2f855a" opacity=".5"/>
-<g class="c g" font-size="12.5"><text x="1262" y="518">60%</text><text x="1370" y="518">75%</text></g><text x="1550" y="518" class="e rd" font-size="12.5">100% ❌</text>
-<g fill="#eef7f1"><rect x="830" y="534" width="352" height="50" rx="10"/><rect x="1198" y="534" width="352" height="50" rx="10"/><rect x="830" y="596" width="352" height="50" rx="10"/><rect x="1198" y="596" width="352" height="50" rx="10"/></g>
-<g class="c b gr"><text x="1006" y="564">📈 Traffic spikes</text><text x="1374" y="564">🗑️ Garbage collection</text><text x="1006" y="626">🚀 Rolling deploys</text><text x="1374" y="626">💀 Node loss</text></g>
+<rect width="1600" height="960" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">🖥️ Number of <tspan class="c1">Servers Needed</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Servers = peak QPS ÷ what one server handles at a safe utilization, then multiply for failure headroom. One example runs through every panel.</text>
+<rect x="30" y="140" width="1540" height="225" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="1520" height="189" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="320" height="30" rx="6" fill="#52708f"/><text x="210" y="147" class="c w">🧮 FROM PEAK QPS TO A FLEET</text>
+<g class="z3">
+<rect x="50" y="172" width="270" height="120" rx="10" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="185" y="198" class="c b gr">1. 📈 peak QPS</text><text x="185" y="238" class="c v dk">50,000 req/s</text><text x="185" y="264" class="c g z5">≈ 24K average × 2 peak factor</text><text x="185" y="280" class="c g z5">DAU × reqs/user ÷ 86,400</text>
+<path d="M322 232H350" class="A"/>
+<rect x="352" y="172" width="270" height="120" rx="10" fill="#f7f2ea" stroke="#a0804e" class="o" stroke-opacity=".5"/><text x="487" y="198" class="c b c4">2. ⚙️ per-server capacity</text><text x="487" y="238" class="c v dk">400 req/s</text><text x="487" y="264" class="c g z5">the tightest resource limit</text><text x="487" y="280" class="c g z5">here: CPU (see below)</text>
+<path d="M624 232H652" class="A"/>
+<rect x="654" y="172" width="270" height="120" rx="10" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="789" y="198" class="c b c1">3. ➗ raw servers</text><text x="789" y="238" class="c v dk">125</text><text x="789" y="264" class="c g z5">50,000 ÷ 400</text><text x="789" y="280" class="c g z5">at 100% busy: never plan this</text>
+<path d="M926 232H954" class="A"/>
+<rect x="956" y="172" width="270" height="120" rx="10" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/><text x="1091" y="198" class="c b c2">4. 🌡️ target 70% busy</text><text x="1091" y="238" class="c v dk">179</text><text x="1091" y="264" class="c g z5">125 ÷ 0.7</text><text x="1091" y="280" class="c g z5">room for spikes, GC, deploys</text>
+<path d="M1228 232H1256" class="A"/>
+<rect x="1258" y="172" width="292" height="120" rx="10" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/><text x="1404" y="198" class="c b rd">5. 🛡️ survive losing 1 of 3 AZs</text><text x="1404" y="238" class="c v dk">270</text><text x="1404" y="264" class="c g z5">179 ÷ 2 ≈ 90 per AZ × 3 AZs</text><text x="1404" y="280" class="c g z5">any 2 AZs can carry the peak</text>
 </g>
-
-<!-- ========== SEE IT: 12 SERVERS, 3 AZs (left, wide) ========== -->
-<rect x="30" y="780" width="900" height="340" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="766" width="340" height="30" rx="6" fill="#475569"/><text x="215" y="787" class="c w">👀 SEE IT: 12 SERVERS, 3 AZs</text>
-<text x="910" y="810" class="e g" font-size="13">illustrative · assumes even load balancing</text>
-<g fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"><rect x="50" y="826" width="276" height="160" rx="12"/><rect x="342" y="826" width="276" height="160" rx="12"/><rect x="634" y="826" width="276" height="160" rx="12"/></g>
-<g class="c b dk"><text x="188" y="852">🏢 AZ-1</text><text x="480" y="852">🏢 AZ-2</text><text x="772" y="852">🏢 AZ-3</text></g>
-<use href="#sb" transform="translate(80,866) scale(.8)"/><use href="#sb" transform="translate(136,866) scale(.8)"/><use href="#sb" transform="translate(192,866) scale(.8)"/><use href="#sx" transform="translate(248,866) scale(.8)"/>
-<use href="#sb" transform="translate(372,866) scale(.8)"/><use href="#sb" transform="translate(428,866) scale(.8)"/><use href="#sb" transform="translate(484,866) scale(.8)"/><use href="#sx" transform="translate(540,866) scale(.8)"/>
-<use href="#sb" transform="translate(664,866) scale(.8)"/><use href="#sb" transform="translate(720,866) scale(.8)"/><use href="#sb" transform="translate(776,866) scale(.8)"/><use href="#sb" transform="translate(832,866) scale(.8)"/>
-<g class="c g" font-size="13"><text x="188" y="960">3 base + 1 spare</text><text x="480" y="960">3 base + 1 spare</text><text x="772" y="960">4 base</text></g>
-<rect x="50" y="1006" width="276" height="94" rx="10" fill="#eef7f1"/><rect x="342" y="1006" width="276" height="94" rx="10" fill="#eef7f1"/><rect x="634" y="1006" width="276" height="94" rx="10" fill="#fdf4e8"/>
-<text x="188" y="1034" class="c b gr" font-size="16">✅ Normal · 12 up</text><text x="188" y="1060" class="c">10,000 ÷ 12 ≈ 833 QPS each</text><text x="188" y="1082" class="c g" font-size="13">≈ 56% of 1,500 → comfy</text>
-<text x="480" y="1034" class="c b gr" font-size="16">✅ Lose 1 node · 11 up</text><text x="480" y="1060" class="c">10,000 ÷ 11 ≈ 909 QPS each</text><text x="480" y="1082" class="c g" font-size="13">≈ 61% → still under 70% target</text>
-<text x="772" y="1034" class="c b or" font-size="16">⚠️ Lose a whole AZ · 8 up</text><text x="772" y="1060" class="c">10,000 ÷ 8 = 1,250 QPS each</text><text x="772" y="1082" class="c g" font-size="13">≈ 83% → survives, but above target</text>
-
-<!-- ========== WORKED EXAMPLE (right, narrow) ========== -->
-<rect x="950" y="780" width="620" height="340" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="965" y="766" width="240" height="30" rx="6" fill="#3b65c4"/><text x="1085" y="787" class="c w">📋 WORKED EXAMPLE</text>
-<text x="1260" y="818" class="c g" font-size="14">10,000 Peak QPS · each server safely handles 1,500 QPS @ 70% target</text>
-<rect x="970" y="834" width="580" height="40" rx="6" fill="#eef3fc"/>
-<g class="b bl" font-size="14"><text x="986" y="860">Bottleneck Factor</text><text x="1146" y="860">Formula</text><text x="1346" y="860">Example</text></g>
-<path d="M970 950H1550M970 1026H1550M1130 834V1100M1330 834V1100" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="b" font-size="14"><text x="986" y="905" class="gr">Effective QPS /</text><text x="986" y="925" class="gr">Server</text><text x="986" y="993" class="bl">Base Server Count</text><text x="986" y="1056" class="pu">With N+1 / AZ</text><text x="986" y="1076" class="pu">Buffer</text></g>
-<g font-size="14"><text x="1146" y="917">1,500 × 0.70</text><text x="1146" y="981">Peak QPS ÷ Effective</text><text x="1146" y="1001">QPS / Server</text><text x="1146" y="1056">Add failover/AZ</text><text x="1146" y="1076">headroom (+2 servers)</text>
-<text x="1346" y="917" class="b gr">1,050 QPS / server</text>
-<text x="1346" y="981">10,000 ÷ 1,050 ≈ 9.5 →</text><text x="1346" y="1001" class="b bl">10 servers</text>
-<text x="1346" y="1056"><tspan class="b pu">12 servers</tspan> (spread across</text><text x="1346" y="1076">Availability Zones)</text></g>
-
-<text x="800" y="1180" class="c dk" font-size="18" font-weight="600">“Size for the tightest bottleneck at peak, run at ~70%, then add spares.”</text>
+<rect x="50" y="308" width="1500" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<text x="800" y="333" class="c m b dk z3">servers = ⌈ peak QPS ÷ (per-server QPS × target utilization) ⌉ × failure-headroom factor</text>
+<g transform="translate(0,-35)">
+<rect x="30" y="440" width="760" height="280" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="466" width="740" height="244" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="426" width="420" height="30" rx="6" fill="#5b8a7a"/><text x="260" y="447" class="c w">🔍 PER-SERVER CAPACITY = TIGHTEST LIMIT</text>
+<text x="50" y="482" class="g z5">one server: 8 vCPU · 32 GB · 200 threads · 10 Gbps · per req: 20 ms CPU, 100 ms total, 50 KB</text>
+<g class="b g z5"><text x="50" y="508">LIMIT</text><text x="200" y="508">FORMULA</text><text x="480" y="508">REQ/S · LOG SCALE</text><text x="770" y="508" class="e">MAX REQ/S</text></g>
+<path d="M50 516H770" stroke-width="1" stroke="#e2e8f0" stroke-opacity=".5"/>
+<rect x="44" y="522" width="732" height="26" rx="6" fill="#f8eeee"/>
+<g class="z3">
+<text x="50" y="539" class="b rd">🧠 CPU</text><text x="200" y="539" class="m dk z5">8 cores × 1,000 ms ÷ 20 ms</text><rect x="480" y="528" width="30" height="14" rx="3" fill="#b65a5a" fill-opacity=".55"/><text x="518" y="539" class="b rd z5">⬅ bottleneck</text><text x="770" y="539" class="e m b rd">400</text>
+<text x="50" y="579" class="b c2">🧵 threads</text><text x="200" y="579" class="m dk z5">200 threads ÷ 0.1 s each</text><rect x="480" y="568" width="65" height="14" rx="3" fill="#76689a" fill-opacity=".55"/><text x="770" y="579" class="e m b dk">2,000</text>
+<text x="50" y="619" class="b c3">📡 network</text><text x="200" y="619" class="m dk z5">1.25 GB/s ÷ 50 KB</text><rect x="480" y="608" width="120" height="14" rx="3" fill="#5b8a7a" fill-opacity=".55"/><text x="770" y="619" class="e m b dk">25,000</text>
+<text x="50" y="659" class="b c1">🧮 memory</text><text x="200" y="659" class="m dk z5">32 GB ÷ 2 MB = 16K in flight ÷ 0.1 s</text><rect x="480" y="648" width="160" height="14" rx="3" fill="#52708f" fill-opacity=".55"/><text x="770" y="659" class="e m b dk">160,000</text>
+</g>
+<path d="M50 672H770" stroke-width="1" stroke="#e2e8f0" stroke-opacity=".5"/>
+<text x="50" y="700" class="b dk z3">➡️ capacity = min(400, 2,000, 25,000, 160,000) = <tspan class="rd">400 req/s</tspan> · CPU-bound</text>
+<rect x="810" y="440" width="760" height="280" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="466" width="740" height="244" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="426" width="380" height="30" rx="6" fill="#76689a"/><text x="1020" y="447" class="c w">⏳ LITTLE'S LAW · CHECK CONCURRENCY</text>
+<rect x="830" y="474" width="230" height="86" rx="10" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="945" y="514" class="c b c1" font-size="28">L = λ × W</text><text x="945" y="542" class="c g z5">in flight = rate × time</text>
+<g class="z3">
+<text x="1080" y="494" class="dk">fleet: 50,000 req/s × 0.1 s</text><text x="1550" y="494" class="e b dk">5,000 in flight</text>
+<text x="1080" y="522" class="dk">per server: 400 req/s × 0.1 s</text><text x="1550" y="522" class="e b gr">40 of 200 threads ✅</text>
+<text x="1080" y="550" class="dk">DB slows, W = 0.5 s: 400 × 0.5</text><text x="1550" y="550" class="e b c4">200 of 200 threads ⚠️</text>
+</g>
+<text x="830" y="596" class="rd z3">❌ W = 1 s: 200 threads ÷ 1 s = 200 req/s → thread-bound, fleet ~540</text>
+<rect x="30" y="760" width="760" height="210" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="786" width="740" height="174" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="746" width="300" height="30" rx="6" fill="#a0804e"/><text x="200" y="767" class="c w">🛡️ HEADROOM FOR FAILURES</text>
+<g class="z3">
+<rect x="50" y="788" width="150" height="112" rx="10" fill="#fff" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="125" y="808" class="c b c1">AZ-1 · 90</text><use href="#srv" x="125" y="846" color="#52708f"/><text x="125" y="890" class="c gr z5">✅ takes +45</text>
+<rect x="210" y="788" width="150" height="112" rx="10" fill="#fff" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="285" y="808" class="c b c1">AZ-2 · 90</text><use href="#srv" x="285" y="846" color="#52708f"/><text x="285" y="890" class="c gr z5">✅ takes +45</text>
+<rect x="370" y="788" width="150" height="112" rx="10" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/><text x="445" y="808" class="c b rd">AZ-3 · 90</text><use href="#srv" x="445" y="846" color="#b65a5a"/><path d="M425 826L465 866M465 826L425 866" stroke="#b65a5a" stroke-width="1.3" stroke-linecap="round" stroke-opacity=".65"/><text x="445" y="890" class="c rd z5">❌ AZ down</text>
+<text x="545" y="808" class="dk">🔹 <tspan class="b">N+1</tspan> · lose one server</text>
+<text x="545" y="834" class="dk">🔹 <tspan class="b">N+2</tspan> · failure during a deploy</text>
+<text x="545" y="860" class="dk">🔹 <tspan class="b">3 AZs</tspan> · each holds 50% · ×1.5</text>
+<text x="545" y="886" class="dk">🔹 <tspan class="b">2 regions</tspan> active-active · ×2</text>
+</g>
+<text x="50" y="928" class="gr z3">✅ AZ-3 down → 180 × 400 = 72K req/s ≥ 50K peak (69% busy)</text>
+<text x="50" y="952" class="rd z3">❌ no headroom (179 = 60/60/59): lose an AZ → 119 servers at 105% load</text>
+<rect x="810" y="760" width="760" height="210" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="786" width="740" height="174" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="746" width="300" height="30" rx="6" fill="#a06a7c"/><text x="980" y="767" class="c w">📏 ROUGH PER-NODE CAPACITY</text>
+<g class="z3">
+<rect x="830" y="790" width="355" height="56" rx="8" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="845" y="813" class="b c1">🌐 web / API server</text><text x="845" y="834" class="dk">~1K–10K req/s for simple handlers</text>
+<rect x="1195" y="790" width="355" height="56" rx="8" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/><text x="1210" y="813" class="b rd">🐘 SQL database</text><text x="1210" y="834" class="dk">~1K–10K indexed queries/s</text>
+<rect x="830" y="856" width="355" height="56" rx="8" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="845" y="879" class="b gr">⚡ Redis / Memcached</text><text x="845" y="900" class="dk">~100K ops/s per node</text>
+<rect x="1195" y="856" width="355" height="56" rx="8" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/><text x="1210" y="879" class="b c2">📨 Kafka broker</text><text x="1210" y="900" class="dk">~100s of MB/s of messages</text>
+</g>
+<text x="830" y="934" class="c4 z3">⚠️ Order-of-magnitude starting points only: load-test your own service.</text>
+</g>
 </svg>

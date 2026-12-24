@@ -1,148 +1,189 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1446" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1650" width="1600" height="1650" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
-<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cbf"/></marker>
-<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0504d"/></marker>
-<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
-<g id="dbr"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#fbefee" stroke="#c0504d" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#c0504d" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#c0504d" stroke-opacity=".5" stroke-width="1.5"/></g>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-c1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-c4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-c2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
 </defs>
-<rect width="1600" height="1446" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#2b8a87"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🩺 💓 Health Checks: <tspan class="bl">Active Probes</tspan> vs <tspan class="pu">Passive Outlier Detection</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">How a load balancer decides which backends get traffic: synthetic probes on a schedule, or watching how real requests behave.</text>
-
-<!-- ========== ACTIVE ========== -->
-<rect x="30" y="140" width="760" height="670" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="290" height="30" rx="6" fill="#3b65c4"/><text x="190" y="147" class="c w">📡 ACTIVE HEALTH CHECKS</text>
-<text x="50" y="186">The load balancer <tspan class="b bl">periodically sends probe requests</tspan> (such as HTTP <tspan class="m" font-size="14">GET /healthz</tspan>,</text>
-<text x="50" y="208">a TCP handshake, or a gRPC health check) to each backend instance on a set schedule.</text>
-<rect x="60" y="236" width="180" height="216" rx="10" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.5"/>
-<text x="150" y="268" class="c b">Load balancer</text><text x="150" y="288" class="c g" font-size="12">📡 health prober</text>
-<g class="c" font-size="12"><text x="150" y="320">every interval:</text><text x="150" y="338">probe each backend</text><text x="150" y="370">⌛ wait ≤ timeout</text><text x="150" y="390">🔢 count passes / fails</text></g>
-<text x="150" y="422" class="c b bl" font-size="12.5">→ healthy / unhealthy</text>
-<g stroke="#3b65c4" stroke-width="2"><path d="M244 264H612" marker-start="url(#ab)" marker-end="url(#ab)"/><path d="M244 344H612" marker-start="url(#ab)" marker-end="url(#ab)"/><path d="M244 424H612" marker-end="url(#ab)"/></g>
-<g class="c" font-size="12.5"><text x="428" y="254">🌐 HTTP <tspan class="m">GET /healthz</tspan> → 200 OK</text><text x="428" y="334">🔌 TCP handshake → connected</text><text x="428" y="414">🧩 gRPC health check → <tspan class="b rd">⏱️ no reply</tspan></text></g>
-<use href="#sb" transform="translate(620,240) scale(.7)"/><use href="#sb" transform="translate(620,320) scale(.7)"/><use href="#sb" transform="translate(620,400) scale(.7)"/>
-<rect x="620" y="400" width="42" height="49" rx="4" fill="#c0504d" fill-opacity=".18"/>
-<g class="b" font-size="13"><text x="672" y="262">A</text><text x="672" y="342">B</text><text x="672" y="422" class="rd">C</text></g>
-<g font-size="12"><text x="672" y="280" class="gr">✅ pass</text><text x="672" y="360" class="gr">✅ pass</text><text x="672" y="440" class="rd">❌ fail</text></g>
-<text x="50" y="486" class="b dk" font-size="14">⏱️ Probe timeline for instance C</text><text x="770" y="486" class="e g" font-size="12">thresholds illustrative</text>
-<path d="M140 516V510H206V516" fill="none" stroke="#64748b" stroke-width="1.2"/><text x="173" y="504" class="c g" font-size="11">interval</text>
-<g font-size="12" class="g"><text x="50" y="534">probes</text><text x="50" y="566">traffic</text></g>
-<g fill="#2f855a"><circle cx="140" cy="530" r="9"/><circle cx="206" cy="530" r="9"/><circle cx="536" cy="530" r="9"/><circle cx="602" cy="530" r="9"/><circle cx="668" cy="530" r="9"/><circle cx="734" cy="530" r="9"/></g>
-<g fill="#c0504d"><circle cx="272" cy="530" r="9"/><circle cx="338" cy="530" r="9"/><circle cx="404" cy="530" r="9"/><circle cx="470" cy="530" r="9"/></g>
-<g class="c b" font-size="11" fill="#fff"><text x="140" y="534">✓</text><text x="206" y="534">✓</text><text x="272" y="534">✗</text><text x="338" y="534">✗</text><text x="404" y="534">✗</text><text x="470" y="534">✗</text><text x="536" y="534">✓</text><text x="602" y="534">✓</text><text x="668" y="534">✓</text><text x="734" y="534">✓</text></g>
-<rect x="130" y="552" width="291" height="18" fill="#2f855a"/><rect x="421" y="552" width="198" height="18" fill="#fbefee" stroke="#c0504d" stroke-opacity=".6"/><rect x="619" y="552" width="125" height="18" fill="#2f855a"/>
-<g class="c b" font-size="11.5"><text x="275" y="565" fill="#fff">✅ routed</text><text x="520" y="565" class="rd">🚫 no traffic</text><text x="681" y="565" fill="#fff">✅ routed</text></g>
-<path d="M421 514V576" stroke="#c0504d" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M619 514V576" stroke="#2f855a" stroke-width="1.5" stroke-dasharray="4 3"/>
-<g class="c" font-size="12"><text x="421" y="592" class="rd">❌ 3 fails in a row → unhealthy</text><text x="619" y="592" class="gr">✅ 2 passes → healthy</text></g>
-<g font-size="13.5"><text x="50" y="636">⚙️ <tspan class="b">How it works:</tspan> pass or fail a configured number of consecutive probes (within a</text><text x="50" y="658">timeout and interval) → marked healthy / unhealthy; no traffic to unhealthy nodes until they recover.</text></g>
-<rect x="50" y="678" width="345" height="112" rx="10" fill="#eef7f1"/><rect x="410" y="678" width="360" height="112" rx="10" fill="#fbefee"/>
-<g font-size="13.5"><text x="66" y="702" class="b gr" font-size="14">✅ Best for</text><text x="66" y="728">Catching crashed processes or</text><text x="66" y="750">deadlocked servers early</text>
-<text x="426" y="702" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="426" y="728">Shallow /healthz can miss a dead DB / queue;</text><text x="426" y="750">heavy dependency checks on every probe can</text><text x="426" y="772">overload shared systems (see 🔍 below)</text></g>
-
-<!-- ========== PASSIVE ========== -->
-<rect x="810" y="140" width="760" height="670" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="126" width="340" height="30" rx="6" fill="#7c5cbf"/><text x="995" y="147" class="c w">👀 PASSIVE (OUTLIER DETECTION)</text>
-<text x="830" y="186">Tracks how <tspan class="b pu">real user or client requests</tspan> behave on each backend (such as</text>
-<text x="830" y="208"><tspan class="m" font-size="14">5xx</tspan> errors, timeouts, or connection resets) without sending extra synthetic probes.</text>
-<g fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"><rect x="840" y="270" width="120" height="40" rx="8"/><rect x="840" y="350" width="120" height="40" rx="8"/></g>
-<g class="c b" font-size="14"><text x="900" y="295">👤 Users</text><text x="900" y="375">💻 Clients</text></g>
-<g stroke="#7c5cbf" stroke-width="2"><path d="M962 290L1026 305" marker-end="url(#ap)"/><path d="M962 370L1026 345" marker-end="url(#ap)"/></g>
-<text x="995" y="332" class="c" font-size="12">real requests</text>
-<rect x="1030" y="250" width="180" height="150" rx="10" fill="#f3effa" stroke="#7c5cbf" stroke-width="1.5"/>
-<text x="1120" y="276" class="c b">Load balancer</text><text x="1120" y="296" class="c g" font-size="12">no synthetic probes</text>
-<g class="c" font-size="12"><text x="1120" y="324">📊 tracks per backend:</text><text x="1120" y="344">5xx · timeouts · resets</text><text x="1120" y="364">over a sliding window</text></g>
-<g stroke="#7c5cbf" stroke-width="2"><path d="M1212 290L1434 266" marker-end="url(#ap)"/><path d="M1212 325L1434 344" marker-end="url(#ap)"/></g>
-<path d="M1212 360L1434 424" stroke="#c0504d" stroke-width="2" marker-end="url(#ar)"/>
-<g class="c" font-size="12"><text x="1320" y="268" class="gr">✅ 200 OK</text><text x="1320" y="323" class="gr">✅ 200 OK</text><text x="1320" y="440" class="rd">❌ 5xx · ⏱️ timeout · 🔌 reset</text></g>
-<use href="#sb" transform="translate(1440,240) scale(.7)"/><use href="#sb" transform="translate(1440,320) scale(.7)"/><use href="#sb" transform="translate(1440,400) scale(.7)"/>
-<rect x="1440" y="400" width="42" height="49" rx="4" fill="#c0504d" fill-opacity=".18"/>
-<g class="b" font-size="13"><text x="1492" y="270">A</text><text x="1492" y="350">B</text><text x="1492" y="430" class="rd">C</text></g>
-<text x="1461" y="468" class="c rd" font-size="12">🚫 ejected</text>
-<text x="830" y="486" class="b dk" font-size="14">📈 Instance C over a sliding window</text><text x="1550" y="486" class="e g" font-size="12">thresholds &amp; % illustrative</text>
-<g font-size="12" class="g"><text x="830" y="524">errors</text><text x="830" y="566">traffic</text></g>
-<path d="M880 512H1540" stroke="#c0504d" stroke-width="1.2" stroke-dasharray="4 4"/><text x="1540" y="506" class="e rd" font-size="11">failure threshold</text>
-<polyline points="880,538 930,537 980,535 1020,531 1050,524 1075,513 1098,500" fill="none" stroke="#7c5cbf" stroke-width="2.2"/>
-<rect x="880" y="552" width="220" height="18" fill="#2f855a"/><rect x="1100" y="552" width="200" height="18" fill="#fbefee" stroke="#c0504d" stroke-opacity=".6"/>
-<g fill="#2f855a"><rect x="1302" y="565" width="58" height="5" fill-opacity=".4"/><rect x="1362" y="561" width="58" height="9" fill-opacity=".6"/><rect x="1422" y="556" width="58" height="14" fill-opacity=".8"/><rect x="1482" y="552" width="58" height="18"/></g>
-<g class="c b" font-size="11.5"><text x="990" y="565" fill="#fff">✅ in pool</text><text x="1200" y="565" class="rd">🚫 ejected · ⏳ cool-down</text></g>
-<g class="c g" font-size="11"><text x="1331" y="586">25%</text><text x="1391" y="586">50%</text><text x="1451" y="586">75%</text><text x="1511" y="586">100%</text></g>
-<path d="M1100 496V576" stroke="#c0504d" stroke-width="1.5" stroke-dasharray="4 3"/>
-<g class="c" font-size="12"><text x="1100" y="606" class="rd">❌ threshold crossed → ejected</text><text x="1421" y="606" class="gr">🔁 let back in gradually</text></g>
-<g font-size="13.5"><text x="830" y="636">⚙️ <tspan class="b">How it works:</tspan> when a backend crosses a failure threshold over a window, the LB</text><text x="830" y="658">temporarily removes (“ejects”) it for a cool-down period, then lets traffic back in gradually.</text></g>
-<rect x="830" y="678" width="345" height="112" rx="10" fill="#eef7f1"/><rect x="1190" y="678" width="360" height="112" rx="10" fill="#fbefee"/>
-<g font-size="13.5"><text x="846" y="702" class="b gr" font-size="14">✅ Best for</text><text x="846" y="728">Real-world issues periodic probes miss:</text><text x="846" y="750">overload under actual traffic, or</text><text x="846" y="772">specific bad queries</text>
-<text x="1206" y="702" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="1206" y="728">Needs tuned thresholds &amp; cool-down periods</text><text x="1206" y="750">so a brief spike does not eject too many</text><text x="1206" y="772">nodes at once</text></g>
-
-<!-- ========== ACTIVE vs PASSIVE ========== -->
-<rect x="30" y="860" width="1540" height="486" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="846" width="240" height="30" rx="6" fill="#475569"/><text x="165" y="867" class="c w">⚖️ ACTIVE vs PASSIVE</text>
-<text x="50" y="910" class="b dk" font-size="14">🔍 Probe depth trade-off (active checks)</text>
-<text x="50" y="956" class="b or" font-size="14">🟡 Shallow</text><text x="50" y="974" class="g" font-size="12">/healthz only</text>
-<rect x="170" y="936" width="80" height="40" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="210" y="961" class="c b">LB</text>
-<path d="M252 956H316" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/><text x="284" y="948" class="c g" font-size="11">probe</text>
-<rect x="320" y="931" width="150" height="50" rx="8" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/>
-<text x="395" y="952" class="c b" font-size="13">App /healthz</text><text x="395" y="970" class="c gr" font-size="12">✅ 200 OK</text>
-<path d="M472 956H536" stroke="#c0504d" stroke-width="1.5" stroke-dasharray="4 3"/><text x="504" y="946" class="c rd" font-size="10.5">not checked</text>
-<rect x="540" y="926" width="230" height="60" rx="8" fill="#fbefee" stroke="#c0504d" stroke-width="1.5" stroke-dasharray="5 4"/>
-<use href="#dbr" transform="translate(552,937) scale(.55)"/><text x="592" y="961" class="b rd" font-size="12">dead DB</text>
-<rect x="650" y="943" width="38" height="26" rx="4" fill="#fff" stroke="#c0504d" stroke-width="1.5"/>
-<g fill="#c0504d" fill-opacity=".35"><rect x="655" y="948" width="7" height="16"/><rect x="666" y="948" width="7" height="16"/><rect x="677" y="948" width="7" height="16"/></g>
-<text x="694" y="961" class="b rd" font-size="12">dead queue</text>
-<text x="50" y="1008" font-size="13">⚠️ Ignores broken dependencies (such as a dead DB or queue) → can keep routing traffic to a broken node.</text>
-<g transform="translate(0,-12)">
-<text x="50" y="1076" class="b rd" font-size="14">🔴 Heavy</text><text x="50" y="1094" class="g" font-size="12">deep dependency check</text>
-<rect x="170" y="1066" width="80" height="40" rx="8" fill="#eef3fc" stroke="#3b65c4" stroke-width="1.5"/><text x="210" y="1091" class="c b">LB</text>
-<g stroke="#3b65c4" stroke-width="1.6"><path d="M252 1080L316 1059" marker-end="url(#ab)"/><path d="M252 1086H316" marker-end="url(#ab)"/><path d="M252 1092L316 1113" marker-end="url(#ab)"/></g>
-<g fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.2"><rect x="320" y="1046" width="120" height="26" rx="6"/><rect x="320" y="1073" width="120" height="26" rx="6"/><rect x="320" y="1100" width="120" height="26" rx="6"/></g>
-<g class="c" font-size="12"><text x="380" y="1063">App 1 + DB check</text><text x="380" y="1090">App 2 + DB check</text><text x="380" y="1117">App 3 + DB check</text></g>
-<g stroke="#b8741f" stroke-width="2.5"><path d="M442 1059L554 1076" marker-end="url(#ao)"/><path d="M442 1086H554" marker-end="url(#ao)"/><path d="M442 1113L554 1096" marker-end="url(#ao)"/></g>
-<text x="498" y="1052" class="c or" font-size="11">⏱️ every probe</text>
-<use href="#dbr" transform="translate(560,1058) scale(.8)"/>
-<text x="620" y="1080" class="b rd" font-size="13">⚠️ shared DB</text><text x="620" y="1098" class="rd" font-size="12">overloaded</text>
-<text x="50" y="1150" font-size="13">⚠️ Heavy dependency checks on every probe can overload shared systems if intervals are too tight.</text>
-</g>
-<path d="M800 890V1150" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
-<text x="830" y="910" class="b dk" font-size="14">🔁 Backend lifecycle (both checks)</text>
-<rect x="850" y="950" width="200" height="56" rx="10" fill="#eef7f1" stroke="#2f855a" stroke-width="1.5"/>
-<text x="950" y="974" class="c b gr">✅ Healthy</text><text x="950" y="993" class="c g" font-size="12">in pool · gets traffic</text>
-<rect x="1330" y="950" width="200" height="56" rx="10" fill="#fbefee" stroke="#c0504d" stroke-width="1.5"/>
-<text x="1430" y="974" class="c b rd">❌ Unhealthy / ejected</text><text x="1430" y="993" class="c g" font-size="12">no traffic</text>
-<path d="M1052 968H1326" stroke="#c0504d" stroke-width="2" marker-end="url(#ar)"/>
-<g class="c" font-size="12"><text x="1189" y="958" class="bl">📡 active: N probe fails in a row</text><text x="1189" y="988" class="pu">👀 passive: errors cross threshold</text></g>
-<path d="M1380 1008V1040H1000V1010" fill="none" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
-<text x="1190" y="1062" class="c bl" font-size="12">📡 active: passes probes again → healthy</text>
-<rect x="1090" y="1090" width="200" height="50" rx="10" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5"/>
-<text x="1190" y="1111" class="c b or" font-size="14">🔁 Gradual re-entry</text><text x="1190" y="1129" class="c g" font-size="12">partial traffic share</text>
-<path d="M1460 1008V1115H1294" fill="none" stroke="#7c5cbf" stroke-width="2" marker-end="url(#ap)"/>
-<g class="pu" font-size="12"><text x="1470" y="1060">👀 cool-down</text><text x="1470" y="1076">ends</text></g>
-<path d="M1088 1115H950V1010" fill="none" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
-<text x="1020" y="1135" class="c gr" font-size="12">traffic ramps up</text>
-<rect x="50" y="1166" width="740" height="30" rx="6" fill="#f1f5f9"/><rect x="810" y="1166" width="740" height="30" rx="6" fill="#f1f5f9"/>
-<g class="b dk" font-size="13.5"><text x="62" y="1186">Aspect</text><text x="170" y="1186" class="bl">📡 Active</text><text x="480" y="1186" class="pu">👀 Passive</text><text x="822" y="1186">Aspect</text><text x="930" y="1186" class="bl">📡 Active</text><text x="1240" y="1186" class="pu">👀 Passive</text></g>
-<path d="M50 1242H790M50 1284H790M810 1242H1550M810 1284H1550" stroke="#e2e8f0" stroke-width="1.2"/>
-<path d="M162 1200V1326M472 1200V1326M922 1200V1326M1232 1200V1326" stroke="#f1f5f9" stroke-width="1.2"/>
-<g class="b" font-size="13"><text x="62" y="1226">Signal</text><text x="62" y="1268">Extra traffic</text><text x="62" y="1310">Trigger</text><text x="822" y="1226">What happens</text><text x="822" y="1268">Best for</text><text x="822" y="1310">Main risk</text></g>
-<g font-size="12.5">
-<text x="170" y="1218">synthetic probes: HTTP <tspan class="m" font-size="12">GET /healthz</tspan>,</text><text x="170" y="1234">TCP handshake, gRPC health check</text>
-<text x="480" y="1218">real user / client requests: 5xx,</text><text x="480" y="1234">timeouts, connection resets</text>
-<text x="170" y="1260">yes: a probe to every backend</text><text x="170" y="1276">on a set schedule</text>
-<text x="480" y="1268">none: no synthetic probes</text>
-<text x="170" y="1302">N consecutive probe fails / passes</text><text x="170" y="1318">(timeout + interval)</text>
-<text x="480" y="1302">failure threshold crossed</text><text x="480" y="1318">over a window</text>
-<text x="930" y="1218">marked unhealthy, no traffic</text><text x="930" y="1234">until it recovers</text>
-<text x="1240" y="1218">ejected for a cool-down, then</text><text x="1240" y="1234">let back in gradually</text>
-<text x="930" y="1260">crashed processes, deadlocked</text><text x="930" y="1276">servers, caught early</text>
-<text x="1240" y="1260">real-world issues: overload under</text><text x="1240" y="1276">actual traffic, bad queries</text>
-<text x="930" y="1302">shallow check misses dead deps;</text><text x="930" y="1318">heavy check overloads shared systems</text>
-<text x="1240" y="1302">untuned thresholds: a brief spike</text><text x="1240" y="1318">ejects too many nodes at once</text>
-</g>
-
-<text x="800" y="1406" class="c dk" font-size="18" font-weight="600">“Active probes catch dead nodes early; passive outlier detection catches what real traffic exposes, as long as its thresholds are tuned.”</text>
+<rect width="1600" height="1650" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#4f8a62" fill-opacity=".55"/>
+<text x="48" y="60" fill="#334155" font-size="30" font-weight="700">🩺 <tspan fill="#4f8a62">Health Checks · </tspan>Active Probes vs Passive Outlier Detection</text>
+<text x="30" y="94" fill="#64748b" font-size="15.5">The LB only sends traffic to servers that work: active asks on a timer, passive watches real responses.</text>
+<rect x="30" y="140" width="1540" height="520" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="1520" height="484" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="420" height="30" rx="6" fill="#52708f"/>
+<text x="260" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">📡 ACTIVE · THE LB SENDS PROBES</text>
+<text x="50" y="196" fill="#64748b" font-size="11.5">every 5 s: GET /healthz on each server · pass = 200 within 2 s</text>
+<rect x="60" y="360" width="130" height="60" rx="30" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="125" y="386" fill="#52708f" font-size="12" font-weight="600" text-anchor="middle">⚖️ load</text>
+<text x="125" y="404" fill="#52708f" font-size="12" font-weight="600" text-anchor="middle">balancer</text>
+<text x="125" y="444" fill="#64748b" font-size="11" text-anchor="middle">VIP 203.0.113.20</text>
+<use href="#srv" transform="translate(500,250) scale(0.8)" color="#4f8a62"/>
+<line x1="192" y1="385" x2="462" y2="250" stroke="#76689a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-c2)"/>
+<text x="540" y="246" fill="#4f8a62" font-size="12.5" font-weight="600">🖥️ app-1</text>
+<text x="540" y="264" fill="#4f8a62" font-size="11.5">✅ 200 OK · 12 ms</text>
+<use href="#srv" transform="translate(500,338) scale(0.8)" color="#4f8a62"/>
+<line x1="192" y1="385" x2="462" y2="338" stroke="#76689a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-c2)"/>
+<text x="540" y="334" fill="#4f8a62" font-size="12.5" font-weight="600">🖥️ app-2</text>
+<text x="540" y="352" fill="#4f8a62" font-size="11.5">✅ 200 OK · 14 ms</text>
+<use href="#srv" transform="translate(500,426) scale(0.8)" color="#4f8a62"/>
+<line x1="192" y1="385" x2="462" y2="426" stroke="#76689a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-c2)"/>
+<text x="540" y="422" fill="#4f8a62" font-size="12.5" font-weight="600">🖥️ app-3</text>
+<text x="540" y="440" fill="#4f8a62" font-size="11.5">✅ 200 OK · 11 ms</text>
+<use href="#srv" transform="translate(500,514) scale(0.8)" color="#b65a5a"/>
+<line x1="192" y1="385" x2="462" y2="514" stroke="#76689a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-c2)"/>
+<text x="540" y="510" fill="#b65a5a" font-size="12.5" font-weight="600">🖥️ app-4</text>
+<text x="540" y="528" fill="#b65a5a" font-size="11.5">❌ no reply in 2 s</text>
+<text x="60" y="262" fill="#76689a" font-size="11.5" font-weight="600">1. GET /healthz · every 5 s</text>
+<text x="50" y="570" fill="#4f8a62" font-size="11.5">🔬 catches crashed or frozen servers, even with zero user traffic</text>
+<rect x="50" y="590" width="365" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="232.5" y="607" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ shallow /healthz can say 200 while the DB is dead</text>
+<rect x="50" y="622" width="424" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="262" y="639" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ deep checks × many LBs × short intervals hammer shared DBs</text>
+<text x="830" y="196" fill="#334155" font-size="12.5" font-weight="600">🖥️ app-4 · PROBE TIMELINE · interval 5 s · timeout 2 s</text>
+<rect x="830" y="240" width="60" height="40" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="860" y="265" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">200</text>
+<text x="860" y="300" fill="#64748b" font-size="11" text-anchor="middle">0 s</text>
+<rect x="902" y="240" width="60" height="40" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="932" y="265" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">200</text>
+<text x="932" y="300" fill="#64748b" font-size="11" text-anchor="middle">5 s</text>
+<rect x="974" y="240" width="60" height="40" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1004" y="265" fill="#b65a5a" font-size="12" font-weight="600" text-anchor="middle">T/O</text>
+<text x="1004" y="300" fill="#64748b" font-size="11" text-anchor="middle">10 s</text>
+<text x="1004" y="232" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">fail 1/3</text>
+<rect x="1046" y="240" width="60" height="40" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1076" y="265" fill="#b65a5a" font-size="12" font-weight="600" text-anchor="middle">T/O</text>
+<text x="1076" y="300" fill="#64748b" font-size="11" text-anchor="middle">15 s</text>
+<text x="1076" y="232" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">2/3</text>
+<rect x="1118" y="240" width="60" height="40" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1148" y="265" fill="#b65a5a" font-size="12" font-weight="600" text-anchor="middle">T/O</text>
+<text x="1148" y="300" fill="#64748b" font-size="11" text-anchor="middle">20 s</text>
+<text x="1148" y="232" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">3/3</text>
+<rect x="1190" y="240" width="60" height="40" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1220" y="265" fill="#b65a5a" font-size="12" font-weight="600" text-anchor="middle">T/O</text>
+<text x="1220" y="300" fill="#64748b" font-size="11" text-anchor="middle">25 s</text>
+<rect x="1262" y="240" width="60" height="40" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1292" y="265" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">200</text>
+<text x="1292" y="300" fill="#64748b" font-size="11" text-anchor="middle">30 s</text>
+<text x="1292" y="232" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">pass 1/2</text>
+<rect x="1334" y="240" width="60" height="40" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1364" y="265" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">200</text>
+<text x="1364" y="300" fill="#64748b" font-size="11" text-anchor="middle">35 s</text>
+<text x="1364" y="232" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">2/2</text>
+<rect x="1406" y="240" width="60" height="40" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1436" y="265" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">200</text>
+<text x="1436" y="300" fill="#64748b" font-size="11" text-anchor="middle">40 s</text>
+<rect x="1478" y="240" width="60" height="40" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1508" y="265" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">200</text>
+<text x="1508" y="300" fill="#64748b" font-size="11" text-anchor="middle">45 s</text>
+<rect x="830" y="322" width="284" height="34" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="972" y="344" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ IN POOL · gets traffic on fails 1-2</text>
+<rect x="1118" y="322" width="284" height="34" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1260" y="344" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">🚫 OUT OF POOL · 0 req/s</text>
+<rect x="1406" y="322" width="140" height="34" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1476" y="344" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">🔁 BACK IN</text>
+<text x="830" y="398" fill="#334155" font-size="11.5" font-weight="600">⏱️ worst-case detection ≈ interval × unhealthy_threshold + timeout</text>
+<text x="830" y="418" fill="#334155" font-size="11.5" font-weight="600">= 5 × 3 + 2 = 17 s</text>
+<text x="830" y="446" fill="#64748b" font-size="11.5">📊 while app-4 is out: 9,000 req/s over app-1..3 → 3,000 each (was 2,250)</text>
+<rect x="830" y="470" width="160" height="26" rx="13" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="910" y="487" fill="#52708f" font-size="11" font-weight="600" text-anchor="middle">unhealthy_threshold 3</text>
+<rect x="998" y="470" width="147" height="26" rx="13" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1071.5" y="487" fill="#52708f" font-size="11" font-weight="600" text-anchor="middle">healthy_threshold 2</text>
+<rect x="830" y="504" width="206" height="26" rx="13" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="933" y="521" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">two thresholds stop flapping</text>
+<text x="830" y="570" fill="#64748b" font-size="11">probe types: TCP connect (L4) · HTTP GET /healthz (L7) · gRPC health service</text>
+<rect x="30" y="700" width="1540" height="520" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="726" width="1520" height="484" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="686" width="500" height="30" rx="6" fill="#76689a"/>
+<text x="300" y="707" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">👀 PASSIVE · OUTLIER DETECTION ON REAL TRAFFIC</text>
+<text x="50" y="756" fill="#64748b" font-size="11.5">no extra probes: the LB counts errors in real replies · app-3 passes /healthz but its DB pool is exhausted</text>
+<text x="70" y="960" fill="#334155" font-size="28" text-anchor="middle">👥</text>
+<text x="70" y="982" fill="#64748b" font-size="11" text-anchor="middle">users</text>
+<line x1="92" y1="950" x2="168" y2="950" stroke="#52708f" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c1)"/>
+<text x="130" y="942" fill="#52708f" font-size="11" font-weight="600" text-anchor="middle">9,000 req/s</text>
+<rect x="170" y="925" width="60" height="50" rx="25" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="200" y="956" fill="#52708f" font-size="20" text-anchor="middle">⚖️</text>
+<text x="200" y="994" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">LB</text>
+<use href="#srv" transform="translate(500,820) scale(0.8)" color="#4f8a62"/>
+<line x1="232" y1="950" x2="462" y2="820" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="540" y="816" fill="#4f8a62" font-size="12.5" font-weight="600">🖥️ app-1</text>
+<text x="540" y="834" fill="#64748b" font-size="11">2,250 req/s · 0.2% 5xx</text>
+<use href="#srv" transform="translate(500,900) scale(0.8)" color="#4f8a62"/>
+<line x1="232" y1="950" x2="462" y2="900" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="540" y="896" fill="#4f8a62" font-size="12.5" font-weight="600">🖥️ app-2</text>
+<text x="540" y="914" fill="#64748b" font-size="11">2,250 req/s · 0.2% 5xx</text>
+<use href="#srv" transform="translate(500,980) scale(0.8)" color="#b65a5a"/>
+<line x1="232" y1="950" x2="462" y2="980" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-rd)"/>
+<text x="540" y="976" fill="#b65a5a" font-size="12.5" font-weight="600">🖥️ app-3</text>
+<text x="540" y="994" fill="#b65a5a" font-size="11">41% of replies are 503 → ejected</text>
+<use href="#srv" transform="translate(500,1060) scale(0.8)" color="#4f8a62"/>
+<line x1="232" y1="950" x2="462" y2="1060" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="540" y="1056" fill="#4f8a62" font-size="12.5" font-weight="600">🖥️ app-4</text>
+<text x="540" y="1074" fill="#64748b" font-size="11">2,250 req/s · 0.2% 5xx</text>
+<text x="50" y="1150" fill="#64748b" font-size="11.5">⚖️ after ejection: app-1, 2, 4 take 3,000 req/s each</text>
+<rect x="50" y="1166" width="259" height="26" rx="13" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="179.5" y="1183" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">✅ catches real 5xx, timeouts, resets</text>
+<rect x="370" y="1166" width="127" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="433.5" y="1183" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ needs traffic</text>
+<rect x="505" y="1166" width="305" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="657.5" y="1183" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⚠️ too tight → cap: max_ejection_percent 50</text>
+<text x="830" y="756" fill="#334155" font-size="12.5" font-weight="600">📉 app-3 · TRAFFIC + 5xx RATE</text>
+<line x1="850" y1="1100" x2="1540" y2="1100" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/>
+<rect x="850" y="920" width="200" height="180" rx="0" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="950" y="1020" fill="#52708f" font-size="12" font-weight="600" text-anchor="middle">2,250 req/s</text>
+<rect x="1050" y="920" width="240" height="180" rx="0" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1170" y="1020" fill="#b65a5a" font-size="12" font-weight="600" text-anchor="middle">0 req/s</text>
+<text x="1170" y="946" fill="#b65a5a" font-size="12" font-weight="600" text-anchor="middle">🚫 EJECTED · 30 s</text>
+<path d="M1290 1100L1450 920" fill="none" stroke="#52708f" stroke-width="1.3" stroke-opacity=".65"/>
+<text x="1330" y="972" fill="#76689a" font-size="11" font-weight="600" text-anchor="middle">🐢 slow start</text>
+<text x="1330" y="988" fill="#64748b" font-size="10.5" text-anchor="middle">0 → 2,250 in 20 s</text>
+<line x1="850" y1="850" x2="1050" y2="850" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="5 4"/>
+<text x="1060" y="854" fill="#b65a5a" font-size="10.5">threshold 10% over 10 s</text>
+<path d="M850 878L994 878L1002 800L1050 800" fill="none" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".65"/>
+<text x="1060" y="806" fill="#b65a5a" font-size="11.5" font-weight="600">💥 5xx 41% → ejected</text>
+<text x="854" y="790" fill="#64748b" font-size="11" font-weight="600">📈 5xx rate</text>
+<text x="850" y="1118" fill="#64748b" font-size="11" text-anchor="middle">0 s</text>
+<text x="850" y="1134" fill="#64748b" font-size="11" text-anchor="middle"></text>
+<text x="1050" y="1118" fill="#64748b" font-size="11" text-anchor="middle">25 s</text>
+<text x="1050" y="1134" fill="#64748b" font-size="11" text-anchor="middle">eject</text>
+<text x="1290" y="1118" fill="#64748b" font-size="11" text-anchor="middle">55 s</text>
+<text x="1290" y="1134" fill="#64748b" font-size="11" text-anchor="middle">re-admit</text>
+<text x="1450" y="1118" fill="#64748b" font-size="11" text-anchor="middle">75 s</text>
+<text x="1450" y="1134" fill="#64748b" font-size="11" text-anchor="middle">full weight</text>
+<text x="1010" y="1118" fill="#64748b" font-size="12.5"></text>
+<rect x="830" y="1170" width="187" height="26" rx="13" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="923.5" y="1187" fill="#475569" font-size="11" font-weight="600" text-anchor="middle">🛡️ base_ejection_time 30s</text>
+<rect x="1025" y="1170" width="173" height="26" rx="13" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1111.5" y="1187" fill="#475569" font-size="11" font-weight="600" text-anchor="middle">max_ejection_percent 50</text>
+<rect x="1206" y="1170" width="114" height="26" rx="13" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1263" y="1187" fill="#475569" font-size="11" font-weight="600" text-anchor="middle">slow_start 20s</text>
+<rect x="30" y="1260" width="1540" height="350" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1286" width="1520" height="314" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1246" width="420" height="30" rx="6" fill="#a0804e"/>
+<text x="260" y="1267" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🔬 WHAT TO CHECK + USE BOTH</text>
+<text x="50" y="1316" fill="#64748b" font-size="11.5">same server, two endpoints · the orders DB behind app-3 just went down</text>
+<text x="80" y="1420" fill="#52708f" font-size="34" text-anchor="middle">⚖️</text>
+<text x="80" y="1450" fill="#52708f" font-size="12" font-weight="600" text-anchor="middle">LB</text>
+<rect x="310" y="1340" width="230" height="150" rx="10" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="425" y="1362" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">🖥️ app-3 · process up</text>
+<use href="#srv" transform="translate(425,1420) scale(0.8)" color="#5b8a7a"/>
+<line x1="110" y1="1400" x2="308" y2="1400" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="210" y="1392" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">1. GET /healthz → 200 ✅</text>
+<line x1="110" y1="1440" x2="308" y2="1440" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-c4)"/>
+<text x="210" y="1432" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">2. GET /ready → 503 ❌</text>
+<line x1="542" y1="1420" x2="720" y2="1420" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-rd)"/>
+<text x="630" y="1412" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">SELECT 1 ✗</text>
+<use href="#db" transform="translate(760,1420) scale(0.9)" color="#b65a5a"/>
+<text x="760" y="1470" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">🛢️ orders DB · down</text>
+<rect x="50" y="1510" width="477" height="26" rx="13" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="288.5" y="1527" fill="#4f8a62" font-size="11" font-weight="600" text-anchor="middle">🟢 shallow /healthz: process up → stays green while user requests fail</text>
+<rect x="50" y="1544" width="451" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="275.5" y="1561" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">🟠 deep /ready: pings DB, cache, queue → pulls app-3 from the pool</text>
+<rect x="50" y="1578" width="470" height="26" rx="13" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="285" y="1595" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">⚠️ shared-DB blip fails every deep check → panic mode: LB fails open</text>
+<rect x="900" y="1340" width="650" height="100" rx="10" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1225" y="1372" fill="#4f8a62" font-size="14" font-weight="600" text-anchor="middle">🤝 Use both</text>
+<text x="1225" y="1398" fill="#334155" font-size="12" font-weight="600" text-anchor="middle">active finds dead servers · passive finds sick ones</text>
+<text x="1225" y="1422" fill="#64748b" font-size="11" text-anchor="middle">Envoy · HAProxy · Nginx Plus ship both together</text>
+<rect x="900" y="1460" width="650" height="100" rx="10" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1225" y="1490" fill="#52708f" font-size="13" font-weight="600" text-anchor="middle">☸️ Kubernetes</text>
+<text x="1225" y="1516" fill="#334155" font-size="11.5" text-anchor="middle">liveness probe → restarts the pod</text>
+<text x="1225" y="1538" fill="#334155" font-size="11.5" text-anchor="middle">readiness probe → takes it out of the Service</text>
 </svg>

@@ -1,132 +1,187 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1143" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
-<rect width="1600" height="1143" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🚚 🚀 HTTP/1.0 <tspan class="g" font-size="22" font-weight="600">vs</tspan> 1.1 <tspan class="g" font-size="22" font-weight="600">vs</tspan> HTTP/2 <tspan class="g" font-size="22" font-weight="600">vs</tspan> HTTP/3</text>
-<text x="30" y="94" class="g" font-size="15.5">Each version attacks the previous one's head-of-line bottleneck.</text>
-
-
-<!-- ========== TABLE (with Loading A, B, C rows merged in) ========== -->
-<rect x="30" y="140" width="1540" height="660" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="240" height="30" rx="6" fill="#3b65c4"/><text x="165" y="147" class="c w">FEATURE BY FEATURE</text>
-<rect x="50" y="160" width="1500" height="40" rx="6" fill="#eef3fc"/>
-<text x="70" y="185" class="b dk" font-size="14">Feature</text>
-<g class="c b" fill="#fff" font-size="13.5">
-<rect x="347" y="167" width="130" height="26" rx="7" fill="#475569"/><text x="412" y="185">HTTP/1.0</text>
-<rect x="672" y="167" width="130" height="26" rx="7" fill="#3b65c4"/><text x="737" y="185">HTTP/1.1</text>
-<rect x="997" y="167" width="130" height="26" rx="7" fill="#7c5cbf"/><text x="1062" y="185">HTTP/2</text>
-<rect x="1322" y="167" width="130" height="26" rx="7" fill="#b8741f"/><text x="1387" y="185">HTTP/3</text>
-</g>
-<g stroke="#e2e8f0" stroke-width="1.2"><path d="M50 300H1550M50 400H1550M50 464H1550M50 528H1550M50 612H1550M50 676H1550M250 200V740M575 200V740M900 200V740M1225 200V740"/></g>
-
-<!-- row: loading files A, B, C -->
-<text x="70" y="236" class="b dk" font-size="14">Loading files A, B, C</text>
-<text x="70" y="256" class="g" font-size="13">(timing shapes are</text><text x="70" y="274" class="g" font-size="13">illustrative)</text>
-<g class="g" font-size="13"><text x="270" y="224">new TCP conn per request</text><text x="595" y="224">keep-alive (+ pipelining)</text><text x="920" y="224">1 TCP conn, multiplexed</text><text x="1245" y="224">QUIC streams over UDP</text></g>
-<!-- handshakes -->
-<g fill="#cbd5e1"><rect x="270" y="236" width="30" height="36" rx="5"/><rect x="367" y="236" width="30" height="36" rx="5"/><rect x="464" y="236" width="30" height="36" rx="5"/><rect x="595" y="236" width="34" height="36" rx="5"/><rect x="920" y="236" width="34" height="36" rx="5"/><rect x="1245" y="236" width="34" height="50" rx="5"/></g>
-<g class="c" font-size="15"><text x="285" y="260">🤝</text><text x="382" y="260">🤝</text><text x="479" y="260">🤝</text><text x="612" y="260">🤝</text><text x="937" y="260">🤝</text><text x="1262" y="267">🤝</text></g>
-<!-- HTTP/1.0 -->
-<rect x="303" y="236" width="58" height="36" rx="5" fill="#3b65c4"/><rect x="400" y="236" width="58" height="36" rx="5" fill="#2f855a"/><rect x="497" y="236" width="58" height="36" rx="5" fill="#7c5cbf"/>
-<g class="c b" fill="#fff" font-size="14"><text x="332" y="259">A</text><text x="429" y="259">B</text><text x="526" y="259">C</text></g>
-<!-- HTTP/1.1 -->
-<rect x="632" y="236" width="120" height="36" rx="5" fill="#3b65c4"/><rect x="755" y="236" width="60" height="36" rx="5" fill="#2f855a"/><rect x="818" y="236" width="60" height="36" rx="5" fill="#7c5cbf"/>
-<g class="c b" fill="#fff" font-size="14"><text x="692" y="259">A (slow)</text><text x="785" y="259">B</text><text x="848" y="259">C</text></g>
-<!-- HTTP/2 -->
-<g>
-<rect x="957" y="236" width="18" height="36" fill="#3b65c4"/><rect x="978" y="236" width="18" height="36" fill="#2f855a"/><rect x="999" y="236" width="18" height="36" fill="#7c5cbf"/><rect x="1020" y="236" width="18" height="36" fill="#3b65c4"/>
-<rect x="1041" y="236" width="60" height="36" fill="#fbefee" stroke="#c0504d" stroke-dasharray="4 3"/>
-<rect x="1104" y="236" width="18" height="36" fill="#2f855a"/><rect x="1125" y="236" width="18" height="36" fill="#7c5cbf"/><rect x="1146" y="236" width="18" height="36" fill="#3b65c4"/><rect x="1167" y="236" width="18" height="36" fill="#2f855a"/><rect x="1188" y="236" width="18" height="36" fill="#7c5cbf"/>
-</g>
-<text x="1071" y="259" class="c b rd" font-size="13">❌ wait</text>
-<!-- HTTP/3 -->
-<rect x="1282" y="236" width="52" height="14" fill="#3b65c4"/><rect x="1337" y="236" width="36" height="14" fill="#fbefee" stroke="#c0504d" stroke-dasharray="3 2"/><rect x="1376" y="236" width="52" height="14" fill="#3b65c4"/>
-<rect x="1282" y="254" width="146" height="14" fill="#2f855a"/>
-<rect x="1282" y="272" width="146" height="14" fill="#7c5cbf"/>
-<text x="1436" y="248" class="b rd" font-size="13">❌ only A waits</text>
-
-<!-- row: what blocks what? -->
-<g font-size="14">
-<text x="70" y="324" class="b dk">What blocks what?</text>
-<text x="270" y="324" class="rd">3 connections · 3 handshakes ·</text><text x="270" y="344" class="rd">strictly one at a time</text>
-<text x="595" y="324" class="gr">✅ 1 handshake, connection reused</text>
-<text x="595" y="344" class="rd">❌ FIFO responses: slow A blocks</text><text x="595" y="364" class="rd">B and C (HoL)</text>
-<text x="920" y="324" class="gr">✅ A, B, C interleaved as frames</text><text x="920" y="344" class="gr">on one connection</text>
-<text x="920" y="364" class="rd">❌ one lost TCP packet stalls</text><text x="920" y="384" class="rd">ALL streams</text>
-<text x="1245" y="324" class="gr">✅ loss on one stream does not</text><text x="1245" y="344" class="gr">block the others</text>
-<text x="1245" y="364" class="gr">✅ handshake = transport + TLS</text><text x="1245" y="384" class="gr">in 1 RTT</text>
-</g>
-
-<!-- original feature rows -->
-<g transform="translate(0,-280)">
-<g font-size="14">
-<!-- transport -->
-<text x="70" y="706" class="b dk">Transport protocol</text>
-<text x="270" y="706">TCP</text><text x="270" y="726" class="g">(typically one connection per request)</text>
-<text x="595" y="706">TCP</text>
-<text x="920" y="706">TCP</text>
-<text x="1245" y="706" class="b or">QUIC (built over UDP)</text>
-<!-- reuse -->
-<text x="70" y="770" class="b dk">Connection reuse</text>
-<text x="270" y="770" class="rd">No by default</text>
-<text x="595" y="770"><tspan class="b">Keep-alive</tspan> persistent connections</text><text x="595" y="790" class="m" font-size="13">(Connection: keep-alive)</text>
-<text x="920" y="770">Persistent multiplexed connection</text>
-<text x="1245" y="770">Persistent connection with <tspan class="b">Connection ID</tspan></text><text x="1245" y="790">(survives IP / network switch)</text>
-<!-- HoL -->
-<text x="70" y="832" class="b dk">Concurrency /</text><text x="70" y="852" class="b dk">Head-of-Line (HoL)</text>
-<text x="270" y="832">Sequential per connection</text>
-<text x="595" y="832"><tspan class="b">Pipelining</tspan> (rarely used → strict FIFO</text><text x="595" y="852">response order <tspan class="rd">causes HoL blocking</tspan>)</text>
-<text x="920" y="832"><tspan class="b">Stream multiplexing</tspan> (concurrent frames</text><text x="920" y="852">over 1 TCP conn; <tspan class="rd">TCP packet loss still</tspan></text><text x="920" y="872"><tspan class="rd">blocks all streams</tspan>)</text>
-<text x="1245" y="832"><tspan class="b">Independent QUIC streams</tspan> → packet loss</text><text x="1245" y="852">on one stream <tspan class="gr b">does not block others</tspan></text>
-<!-- headers -->
-<text x="70" y="918" class="b dk">Header format</text><text x="70" y="938" class="b dk">&amp; compression</text>
-<text x="270" y="918">Plain text</text>
-<text x="595" y="918">Plain text (repetitive</text><text x="595" y="938">headers per request)</text>
-<text x="920" y="918">Binary framing + <tspan class="b">HPACK</tspan> compression</text>
-<text x="1245" y="918">Binary framing + <tspan class="b">QPACK</tspan> compression</text>
-<!-- push -->
-<text x="70" y="982" class="b dk">Server push</text>
-<text x="270" y="982">No</text>
-<text x="595" y="982">No</text>
-<text x="920" y="982">Defined in spec, but widely deprecated /</text><text x="920" y="1002">disabled in browsers (cache/waste issues)</text>
-<text x="1245" y="982">Dropped / deprecated in favor of</text><text x="1245" y="1002">preload hints / app push</text>
-</g>
-</g>
-
-<!-- legend -->
-<g transform="translate(0,234)">
-<rect x="50" y="522" width="1500" height="32" rx="8" fill="#f8fafc"/>
-<g font-size="13.5"><text x="66" y="543" class="g">Legend:</text>
-<rect x="130" y="531" width="14" height="14" rx="2" fill="#3b65c4"/><text x="150" y="543">A</text>
-<rect x="178" y="531" width="14" height="14" rx="2" fill="#2f855a"/><text x="198" y="543">B</text>
-<rect x="226" y="531" width="14" height="14" rx="2" fill="#7c5cbf"/><text x="246" y="543">C</text>
-<text x="284" y="543">🤝 handshake</text>
-<rect x="400" y="531" width="22" height="14" fill="#fbefee" stroke="#c0504d" stroke-dasharray="3 2"/><text x="430" y="543">❌ lost packet → waiting for retransmit</text></g>
-</g>
-
-<g transform="translate(0,-199)">
-<!-- ========== TAKEAWAY + NOTE (side by side) ========== -->
-<rect x="30" y="1049" width="1000" height="180" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1035" width="190" height="30" rx="6" fill="#2f855a"/><text x="140" y="1056" class="c w">HLD TAKEAWAY</text>
-<text x="50" y="1097">🌐 <tspan class="b">HTTP/2</tspan> reduces TCP connections and header overhead between browsers, CDNs, and API gateways / services,</text>
-<text x="50" y="1121">but shares one TCP stream → lossy mobile / edge networks benefit from <tspan class="b or">HTTP/3 (QUIC)</tspan>,</text>
-<text x="50" y="1145">which also cuts connection setup (<tspan class="b">0-RTT</tspan> resumption on known origins).</text>
-<g class="c" font-size="14">
-<rect x="50" y="1169" width="300" height="36" rx="18" fill="#fdf4e8"/><text x="200" y="1192" class="or">📱 mobile / lossy networks → <tspan class="b">HTTP/3</tspan></text>
-<rect x="380" y="1169" width="300" height="36" rx="18" fill="#f4f0fb"/><text x="530" y="1192" class="pu">🌐 browser ⇄ CDN → <tspan class="b">HTTP/2 or HTTP/3</tspan></text>
-<rect x="710" y="1169" width="300" height="36" rx="18" fill="#eef3fc"/><text x="860" y="1192" class="bl">🔧 service ⇄ service → <tspan class="b">HTTP/2 (gRPC)</tspan></text>
-</g>
-
-<rect x="1050" y="1049" width="520" height="180" rx="12" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".45" stroke-width="1.5"/>
-<g font-size="14.5">
-<text x="1070" y="1104">📝 <tspan class="b or">Note on push:</tspan> the HTTP/3 spec (RFC 9114) still defines</text>
-<text x="1070" y="1130">server push, but browsers never shipped it for HTTP/3</text>
-<text x="1070" y="1156">and removed it from HTTP/2 → in practice, use</text>
-<text x="1070" y="1182"><tspan class="m b">103 Early Hints</tspan> + <tspan class="m b">&lt;link rel=preload&gt;</tspan> instead.</text>
-</g>
-</g>
-
-<text x="800" y="1090" class="c dk" font-size="18" font-weight="600">“HoL blocking moved: per connection → per TCP stream → per QUIC stream.”</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1050" width="1600" height="1050" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#76689a}.s21{stroke:#76689a;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
+</defs>
+<rect width="1600" height="1050" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" fill="#334155" font-size="30" font-weight="700">🚄 <tspan fill="#52708f">HTTP/1.0 vs 1.1 vs </tspan>HTTP/2 vs HTTP/3</text>
+<text x="30" y="94" fill="#64748b" font-size="15.5">One page, 3 files, RTT = 50 ms, TLS 1.3 everywhere: each version removes a round trip or a blocking point.</text>
+<rect x="30" y="140" width="1540" height="420" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="1520" height="384" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#52708f"/>
+<text x="240.0" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">⏱️ LOADING 3 FILES · 1 RTT = 50 MS</text>
+<line x1="330" y1="190" x2="330" y2="500" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5" stroke-dasharray="3 4"/>
+<text x="330" y="184" fill="#64748b" font-size="11" text-anchor="middle">0</text>
+<line x1="430" y1="190" x2="430" y2="500" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5" stroke-dasharray="3 4"/>
+<text x="430" y="184" fill="#64748b" font-size="11" text-anchor="middle">50</text>
+<line x1="530" y1="190" x2="530" y2="500" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5" stroke-dasharray="3 4"/>
+<text x="530" y="184" fill="#64748b" font-size="11" text-anchor="middle">100</text>
+<line x1="630" y1="190" x2="630" y2="500" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5" stroke-dasharray="3 4"/>
+<text x="630" y="184" fill="#64748b" font-size="11" text-anchor="middle">150</text>
+<line x1="730" y1="190" x2="730" y2="500" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5" stroke-dasharray="3 4"/>
+<text x="730" y="184" fill="#64748b" font-size="11" text-anchor="middle">200</text>
+<line x1="830" y1="190" x2="830" y2="500" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5" stroke-dasharray="3 4"/>
+<text x="830" y="184" fill="#64748b" font-size="11" text-anchor="middle">250</text>
+<line x1="930" y1="190" x2="930" y2="500" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5" stroke-dasharray="3 4"/>
+<text x="930" y="184" fill="#64748b" font-size="11" text-anchor="middle">300</text>
+<line x1="1030" y1="190" x2="1030" y2="500" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5" stroke-dasharray="3 4"/>
+<text x="1030" y="184" fill="#64748b" font-size="11" text-anchor="middle">350</text>
+<line x1="1130" y1="190" x2="1130" y2="500" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5" stroke-dasharray="3 4"/>
+<text x="1130" y="184" fill="#64748b" font-size="11" text-anchor="middle">400</text>
+<line x1="1230" y1="190" x2="1230" y2="500" stroke="#cbd5e1" stroke-width="1" stroke-opacity=".5" stroke-dasharray="3 4"/>
+<text x="1230" y="184" fill="#64748b" font-size="11" text-anchor="middle">450 ms</text>
+<text x="50" y="218" fill="#334155" font-size="13" font-weight="600">🐢 HTTP/1.0</text>
+<text x="50" y="236" fill="#64748b" font-size="11">new connection per file</text>
+<rect x="330" y="202" width="100" height="34" rx="5" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="380.0" y="224" fill="#5b8a7a" font-size="12" font-weight="600" text-anchor="middle">TCP</text>
+<rect x="430" y="202" width="100" height="34" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="480.0" y="224" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">TLS</text>
+<rect x="530" y="202" width="100" height="34" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="580.0" y="224" fill="#a0804e" font-size="12" font-weight="600" text-anchor="middle">file A</text>
+<rect x="630" y="202" width="100" height="34" rx="5" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="680.0" y="224" fill="#5b8a7a" font-size="12" font-weight="600" text-anchor="middle">TCP</text>
+<rect x="730" y="202" width="100" height="34" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="780.0" y="224" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">TLS</text>
+<rect x="830" y="202" width="100" height="34" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="880.0" y="224" fill="#52708f" font-size="12" font-weight="600" text-anchor="middle">file B</text>
+<rect x="930" y="202" width="100" height="34" rx="5" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="980.0" y="224" fill="#5b8a7a" font-size="12" font-weight="600" text-anchor="middle">TCP</text>
+<rect x="1030" y="202" width="100" height="34" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1080.0" y="224" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">TLS</text>
+<rect x="1130" y="202" width="100" height="34" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1180.0" y="224" fill="#b65a5a" font-size="12" font-weight="600" text-anchor="middle">file C</text>
+<text x="1244" y="224" fill="#b65a5a" font-size="12" font-weight="600">450 ms · 9 RTT</text>
+<text x="50" y="278" fill="#334155" font-size="13" font-weight="600">🔁 HTTP/1.1</text>
+<text x="50" y="296" fill="#64748b" font-size="11">keep-alive, one file at a time</text>
+<rect x="330" y="262" width="100" height="34" rx="5" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="380.0" y="284" fill="#5b8a7a" font-size="12" font-weight="600" text-anchor="middle">TCP</text>
+<rect x="430" y="262" width="100" height="34" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="480.0" y="284" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">TLS</text>
+<rect x="530" y="262" width="100" height="34" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="580.0" y="284" fill="#a0804e" font-size="12" font-weight="600" text-anchor="middle">file A</text>
+<rect x="630" y="262" width="100" height="34" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="680.0" y="284" fill="#52708f" font-size="12" font-weight="600" text-anchor="middle">file B</text>
+<rect x="730" y="262" width="100" height="34" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="780.0" y="284" fill="#b65a5a" font-size="12" font-weight="600" text-anchor="middle">file C</text>
+<text x="844" y="284" fill="#a0804e" font-size="12" font-weight="600">250 ms · 5 RTT</text>
+<text x="50" y="338" fill="#334155" font-size="13" font-weight="600">🧵 HTTP/2</text>
+<text x="50" y="356" fill="#64748b" font-size="11">3 streams on 1 TCP</text>
+<rect x="330" y="322" width="100" height="34" rx="5" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="380.0" y="344" fill="#5b8a7a" font-size="12" font-weight="600" text-anchor="middle">TCP</text>
+<rect x="430" y="322" width="100" height="34" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="480.0" y="344" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">TLS</text>
+<rect x="530" y="322" width="100" height="34" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="580.0" y="344" fill="#a0804e" font-size="12" font-weight="600" text-anchor="middle">A·B·C</text>
+<text x="644" y="344" fill="#52708f" font-size="12" font-weight="600">150 ms · 3 RTT</text>
+<text x="50" y="398" fill="#334155" font-size="13" font-weight="600">🚀 HTTP/3</text>
+<text x="50" y="416" fill="#64748b" font-size="11">QUIC over UDP · first visit</text>
+<rect x="330" y="382" width="100" height="34" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="380.0" y="404" fill="#76689a" font-size="12" font-weight="600" text-anchor="middle">QUIC+TLS</text>
+<rect x="430" y="382" width="100" height="34" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="480.0" y="404" fill="#a0804e" font-size="12" font-weight="600" text-anchor="middle">A·B·C</text>
+<text x="544" y="404" fill="#4f8a62" font-size="12" font-weight="600">100 ms · 2 RTT</text>
+<text x="50" y="458" fill="#334155" font-size="13" font-weight="600">⚡ HTTP/3 repeat</text>
+<text x="50" y="476" fill="#64748b" font-size="11">0-RTT resumption</text>
+<rect x="330" y="442" width="100" height="34" rx="5" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="380.0" y="464" fill="#a0804e" font-size="12" font-weight="600" text-anchor="middle">A·B·C</text>
+<text x="444" y="464" fill="#4f8a62" font-size="12" font-weight="600">50 ms · 1 RTT</text>
+<rect x="1270" y="300" width="14" height="14" rx="3" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1292" y="312" fill="#334155" font-size="11.5">TCP handshake</text>
+<rect x="1270" y="326" width="14" height="14" rx="3" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1292" y="338" fill="#334155" font-size="11.5">TLS handshake</text>
+<rect x="1270" y="352" width="14" height="14" rx="3" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1292" y="364" fill="#334155" font-size="11.5">QUIC: transport + TLS in one</text>
+<rect x="1270" y="378" width="14" height="14" rx="3" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1292" y="390" fill="#334155" font-size="11.5">request + response</text>
+<text x="50" y="534" fill="#64748b" font-size="11.5">🧵 HTTP/2 and 3 send all files at once over one connection (multiplexing)</text>
+<rect x="30" y="610" width="760" height="400" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="636" width="740" height="364" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="596" width="320" height="30" rx="6" fill="#76689a"/>
+<text x="210.0" y="617" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🚧 HEAD-OF-LINE BLOCKING</text>
+<rect x="810" y="610" width="760" height="400" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="636" width="740" height="364" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="596" width="330" height="30" rx="6" fill="#5b8a7a"/>
+<text x="995.0" y="617" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">📱 CONNECTION MIGRATION</text>
+<text x="50" y="666" fill="#334155" font-size="12.5"></text>
+<text x="50" y="690" fill="#334155" font-size="12.5" font-weight="600">HTTP/1.1 pipelining · replies must return in order</text>
+<text x="56" y="730" fill="#334155" font-size="22">💻</text>
+<rect x="100" y="702" width="380" height="38" rx="19" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="112" y="708" width="50" height="26" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="137.0" y="726" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">C</text>
+<rect x="168" y="708" width="50" height="26" rx="4" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="193.0" y="726" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">B</text>
+<rect x="224" y="708" width="248" height="26" rx="4" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="348.0" y="726" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">A · slow DB query</text>
+<use href="#srv" transform="translate(540,720) scale(0.7)" color="#5b8a7a"/>
+<text x="580" y="712" fill="#b65a5a" font-size="11.5" font-weight="600">❌ one slow reply</text>
+<text x="580" y="730" fill="#64748b" font-size="11.5">blocks all behind it</text>
+<text x="580" y="748" fill="#64748b" font-size="11.5">so pipelining is rare</text>
+<text x="130" y="758" fill="#b65a5a" font-size="11.5">🐢 B and C are ready, but wait</text>
+<text x="50" y="804" fill="#334155" font-size="12.5" font-weight="600">HTTP/2 over TCP · one packet lost</text>
+<text x="56" y="844" fill="#334155" font-size="22">💻</text>
+<rect x="100" y="816" width="380" height="38" rx="19" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="112" y="822" width="44" height="26" rx="4" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="134.0" y="840" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">A1</text>
+<rect x="160" y="822" width="44" height="26" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<text x="182.0" y="840" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">❌B1</text>
+<rect x="208" y="822" width="44" height="26" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="230.0" y="840" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">C1</text>
+<rect x="256" y="822" width="44" height="26" rx="4" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="278.0" y="840" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">A2</text>
+<rect x="304" y="822" width="44" height="26" rx="4" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="326.0" y="840" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">B2</text>
+<rect x="352" y="822" width="44" height="26" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="374.0" y="840" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">C2</text>
+<use href="#srv" transform="translate(540,834) scale(0.7)" color="#5b8a7a"/>
+<text x="580" y="826" fill="#b65a5a" font-size="11.5" font-weight="600">❌ one lost packet</text>
+<text x="580" y="844" fill="#64748b" font-size="11.5">stalls every stream</text>
+<text x="580" y="862" fill="#64748b" font-size="11.5">TCP delivers in order</text>
+<text x="130" y="872" fill="#b65a5a" font-size="11.5">⏳ TCP holds C1 A2 B2 C2 until B1 is resent</text>
+<text x="50" y="918" fill="#334155" font-size="12.5" font-weight="600">HTTP/3 over QUIC · same packet lost</text>
+<text x="56" y="958" fill="#334155" font-size="22">💻</text>
+<rect x="100" y="930" width="380" height="38" rx="19" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="112" y="936" width="44" height="26" rx="4" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="134.0" y="954" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">A1</text>
+<rect x="160" y="936" width="44" height="26" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<text x="182.0" y="954" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">❌B1</text>
+<rect x="208" y="936" width="44" height="26" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="230.0" y="954" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">C1</text>
+<rect x="256" y="936" width="44" height="26" rx="4" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="278.0" y="954" fill="#a0804e" font-size="11.5" font-weight="600" text-anchor="middle">A2</text>
+<rect x="304" y="936" width="44" height="26" rx="4" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="326.0" y="954" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">B2</text>
+<rect x="352" y="936" width="44" height="26" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="374.0" y="954" fill="#b65a5a" font-size="11.5" font-weight="600" text-anchor="middle">C2</text>
+<use href="#srv" transform="translate(540,948) scale(0.7)" color="#5b8a7a"/>
+<text x="580" y="940" fill="#4f8a62" font-size="11.5" font-weight="600">✅ loss in stream B</text>
+<text x="580" y="958" fill="#64748b" font-size="11.5">delays only stream B</text>
+<text x="580" y="976" fill="#64748b" font-size="11.5">QUIC orders per stream</text>
+<text x="130" y="986" fill="#4f8a62" font-size="11.5">✅ A and C keep flowing; only B waits</text>
+<text x="830" y="666" fill="#334155" font-size="12.5" font-weight="600">📱 phone moves from Wi-Fi to 4G · IP 10.0.0.5 → 100.64.3.9</text>
+<text x="830" y="710" fill="#b65a5a" font-size="13" font-weight="600">HTTP/2 over TCP · new IP = new connection</text>
+<rect x="840.0" y="722" width="120" height="36" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="900" y="745" fill="#52708f" font-size="12.5" font-weight="600" text-anchor="middle">📱 10.0.0.5</text>
+<line x1="962" y1="745" x2="1040" y2="745" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="1000" y="737" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">✂️ breaks</text>
+<rect x="1065.0" y="722" width="130" height="36" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1130" y="745" fill="#52708f" font-size="12.5" font-weight="600" text-anchor="middle">📱 100.64.3.9</text>
+<line x1="1198" y1="745" x2="1260" y2="745" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-rd)"/>
+<rect x="1275.0" y="722" width="110" height="36" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1330" y="745" fill="#b65a5a" font-size="12.5" font-weight="600" text-anchor="middle">🔁 TCP+TLS</text>
+<use href="#srv" transform="translate(1480,745) scale(0.7)" color="#5b8a7a"/>
+<line x1="1388" y1="745" x2="1448" y2="745" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-rd)"/>
+<text x="830" y="800" fill="#b65a5a" font-size="11.5">⏳ +2 RTT ≈ +100 ms · in-flight requests fail</text>
+<text x="830" y="860" fill="#4f8a62" font-size="13" font-weight="600">HTTP/3 over QUIC · same Connection ID</text>
+<rect x="840.0" y="872" width="120" height="36" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="900" y="895" fill="#52708f" font-size="12.5" font-weight="600" text-anchor="middle">📱 10.0.0.5</text>
+<line x1="962" y1="895" x2="1040" y2="895" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="1000" y="887" fill="#64748b" font-size="11" font-weight="600" text-anchor="middle">📶 moves</text>
+<rect x="1065.0" y="872" width="130" height="36" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="1130" y="895" fill="#52708f" font-size="12.5" font-weight="600" text-anchor="middle">📱 100.64.3.9</text>
+<line x1="1198" y1="895" x2="1448" y2="895" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="1320" y="887" fill="#4f8a62" font-size="11.5" font-weight="600" text-anchor="middle">🔑 same Connection ID</text>
+<use href="#srv" transform="translate(1480,895) scale(0.7)" color="#5b8a7a"/>
+<text x="830" y="950" fill="#4f8a62" font-size="11.5">✅ the connection survives · streams keep going</text>
 </svg>

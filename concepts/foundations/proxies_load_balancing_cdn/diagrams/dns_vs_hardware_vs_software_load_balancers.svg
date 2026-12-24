@@ -1,143 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1388" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.tl{fill:#2b8a87}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 810" width="1600" height="810" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
 <defs>
-<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b65c4"/></marker>
-<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
-<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker>
-<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b8741f"/></marker>
-<g id="sb"><rect width="60" height="70" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-width="2"/><g fill="#fff" stroke="#3b65c4" stroke-opacity=".6"><rect x="8" y="9" width="44" height="12" rx="2"/><rect x="8" y="29" width="44" height="12" rx="2"/><rect x="8" y="49" width="44" height="12" rx="2"/></g><g fill="#2f855a"><circle cx="45" cy="15" r="2.5"/><circle cx="45" cy="35" r="2.5"/><circle cx="45" cy="55" r="2.5"/></g></g>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="srv"><rect x="-22" y="-26" width="44" height="52" rx="5" fill="#fff"/><rect x="-22" y="-26" width="44" height="52" rx="5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><rect x="-16" y="-19.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="-4.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><rect x="-16" y="10.5" width="32" height="9" rx="1.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="-15" r="2.2" fill="#4f8a62"/><circle cx="11" cy="0" r="2.2" fill="#4f8a62"/><circle cx="11" cy="15" r="2.2" fill="#4f8a62"/></g>
+<g id="db"><path d="M-22 -18V18A22 7 0 0 0 22 18V-18" fill="#fff" stroke="currentColor" stroke-width="2"/><ellipse cy="-18" rx="22" ry="7" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M-22 -5A22 7 0 0 0 22 -5M-22 8A22 7 0 0 0 22 8" fill="none" stroke="currentColor" stroke-width="1.3"/></g>
 </defs>
-<rect width="1600" height="1388" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🌐 🧱 Load Balancer Types: <tspan class="bl">DNS</tspan> vs <tspan class="or">Hardware</tspan> vs <tspan class="gr">Software &amp; Cloud</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">Where the balancing happens: in name resolution, in a dedicated appliance, or in software / managed cloud (Nginx, HAProxy, Envoy, AWS ALB/NLB).</text>
-
-<!-- ========== DNS ========== -->
-<rect x="30" y="140" width="486" height="628" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="230" height="30" rx="6" fill="#3b65c4"/><text x="160" y="147" class="c w">🌐 DNS LOAD BALANCING</text>
-<text x="50" y="186">Distributes traffic by returning multiple <tspan class="m b bl" font-size="14">A</tspan> or <tspan class="m b bl" font-size="14">AAAA</tspan></text>
-<text x="50" y="208">IP records (or rotating order or geographical answers</text>
-<text x="50" y="230">via <tspan class="b bl">round-robin DNS</tspan> or <tspan class="b bl">GeoDNS</tspan>) for a hostname.</text>
-<rect x="50" y="264" width="110" height="80" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<text x="105" y="298" class="c b" font-size="13.5">💻 Client /</text><text x="105" y="318" class="c b" font-size="13.5">resolver</text>
-<use href="#sb" transform="translate(420,260) scale(.6)"/>
-<text x="462" y="278" class="b" font-size="13">DNS</text><text x="462" y="292" class="g" font-size="11">server</text>
-<path d="M162 274H414" stroke="#3b65c4" stroke-width="2" marker-end="url(#ab)"/>
-<path d="M414 296H164" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ad)"/>
-<text x="288" y="266" class="c" font-size="12">1️⃣ resolve <tspan class="m">api.example.com</tspan></text>
-<text x="288" y="314" class="c g" font-size="11.5">2️⃣ A / AAAA: <tspan class="m">203.0.113.10, .20</tspan></text>
-<use href="#sb" transform="translate(300,354) scale(.6)"/><use href="#sb" transform="translate(380,354) scale(.6)"/>
-<g class="c g" font-size="11"><text x="318" y="412">A · .10</text><text x="398" y="412">B · .20</text></g>
-<path d="M162 329L294 369" stroke="#3b65c4" stroke-width="2.5" marker-end="url(#ab)"/>
-<text x="190" y="392" class="c b bl" font-size="12">3️⃣ connect directly · no proxy hop</text>
-<text x="50" y="436" class="g" font-size="12">🔄 round-robin rotates the order · 🗺️ GeoDNS answers by region</text>
-<g font-size="13.5"><text x="50" y="466">⚙️ <tspan class="b">How it works:</tspan> DNS resolvers and clients receive one</text><text x="50" y="488">or more target IPs and connect to them directly,</text><text x="50" y="510">without a central proxy hop.</text></g>
-<rect x="50" y="548" width="446" height="84" rx="10" fill="#eef7f1"/><rect x="50" y="644" width="446" height="104" rx="10" fill="#fbefee"/>
-<g font-size="13.5"><text x="66" y="570" class="b gr" font-size="14">✅ Best for</text><text x="66" y="594">Low cost and straightforward global or</text><text x="66" y="616">multi-region steering</text>
-<text x="66" y="666" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="66" y="690"><tspan class="b">DNS caching (TTL)</tspan> can delay failover or updates;</text><text x="66" y="712">health awareness is coarser; HTTP paths or</text><text x="66" y="734">headers cannot be inspected</text></g>
-
-<!-- ========== HARDWARE ========== -->
-<rect x="557" y="140" width="486" height="628" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="572" y="126" width="250" height="30" rx="6" fill="#b8741f"/><text x="697" y="147" class="c w">🧱 HARDWARE APPLIANCE</text>
-<text x="577" y="186"><tspan class="b or">Dedicated physical network appliances</tspan> (such as</text>
-<text x="577" y="208">F5 or Citrix NetScaler) built for high-throughput</text>
-<text x="577" y="230">traffic management.</text>
-<rect x="577" y="256" width="446" height="174" rx="10" fill="#fbfaf7" stroke="#b8741f" stroke-opacity=".5" stroke-width="1.2" stroke-dasharray="6 4"/>
-<text x="589" y="276" class="g" font-size="11.5">🏢 on-premises / data center</text>
-<rect x="590" y="310" width="90" height="40" rx="8" fill="#f1f5f9" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/><text x="635" y="335" class="c b" font-size="13">👥 Clients</text>
-<path d="M682 330H714" stroke="#b8741f" stroke-width="3.5" marker-end="url(#ao)"/>
-<rect x="720" y="296" width="150" height="68" rx="6" fill="#fdf4e8" stroke="#b8741f" stroke-width="2"/>
-<g fill="#2f855a"><circle cx="850" cy="306" r="3"/><circle cx="860" cy="306" r="3"/></g>
-<text x="795" y="322" class="c b" font-size="12.5">F5 / NetScaler</text><text x="795" y="338" class="c g" font-size="11">⚡ HW acceleration</text>
-<g fill="#b8741f" fill-opacity=".5"><rect x="738" y="346" width="10" height="8" rx="1"/><rect x="752" y="346" width="10" height="8" rx="1"/><rect x="766" y="346" width="10" height="8" rx="1"/><rect x="780" y="346" width="10" height="8" rx="1"/><rect x="794" y="346" width="10" height="8" rx="1"/><rect x="808" y="346" width="10" height="8" rx="1"/><rect x="822" y="346" width="10" height="8" rx="1"/><rect x="836" y="346" width="10" height="8" rx="1"/></g>
-<text x="795" y="390" class="c" font-size="11.5">🔐 TLS · 🛡️ security · 🛣️ routing</text>
-<text x="795" y="410" class="c g" font-size="11">terminate or forward connections</text>
-<g stroke="#b8741f" stroke-width="2"><path d="M872 318L924 290" marker-end="url(#ao)"/><path d="M872 330H924" marker-end="url(#ao)"/><path d="M872 342L924 382" marker-end="url(#ao)"/></g>
-<use href="#sb" transform="translate(930,270) scale(.55)"/><use href="#sb" transform="translate(930,311) scale(.55)"/><use href="#sb" transform="translate(930,364) scale(.55)"/>
-<g font-size="13.5"><text x="577" y="466">⚙️ <tspan class="b">How it works:</tspan> purpose-built appliances terminate</text><text x="577" y="488">or forward connections and enforce routing, TLS and</text><text x="577" y="510">security policies in on-premises or data-center</text><text x="577" y="532">environments.</text></g>
-<rect x="577" y="548" width="446" height="84" rx="10" fill="#eef7f1"/><rect x="577" y="644" width="446" height="104" rx="10" fill="#fbefee"/>
-<g font-size="13.5"><text x="593" y="570" class="b gr" font-size="14">✅ Best for</text><text x="593" y="594">Strong sustained throughput and specialized</text><text x="593" y="616">hardware acceleration in data centers</text>
-<text x="593" y="666" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="593" y="690">High upfront or licensing costs, less elastic</text><text x="593" y="712">scaling, and slower provisioning than software</text><text x="593" y="734">or cloud options</text></g>
-
-<!-- ========== SOFTWARE & CLOUD ========== -->
-<rect x="1084" y="140" width="486" height="628" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1099" y="126" width="270" height="30" rx="6" fill="#2f855a"/><text x="1234" y="147" class="c w">☁️ SOFTWARE &amp; CLOUD</text>
-<text x="1104" y="186">Run on <tspan class="b gr">standard compute instances, containers</tspan>, or</text>
-<text x="1104" y="208">managed cloud infrastructure to balance traffic at</text>
-<text x="1104" y="230"><tspan class="b">L4</tspan> or <tspan class="b">L7</tspan>.</text>
-<text x="1104" y="272" class="b" font-size="12.5">🛠️ Self-managed (VMs · containers · nodes)</text>
-<g fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.2"><rect x="1104" y="282" width="136" height="40" rx="8"/><rect x="1252" y="282" width="136" height="40" rx="8"/><rect x="1400" y="282" width="136" height="40" rx="8"/></g>
-<g class="c b" font-size="12.5"><text x="1172" y="299">📦 Nginx</text><text x="1320" y="299">📦 HAProxy</text><text x="1468" y="299">📦 Envoy</text></g>
-<g class="c g" font-size="11"><text x="1172" y="315">on a VM</text><text x="1320" y="315">in a container</text><text x="1468" y="315">on a node</text></g>
-<text x="1104" y="360" class="b" font-size="12.5">☁️ Managed cloud endpoint</text>
-<rect x="1104" y="372" width="150" height="40" rx="20" fill="#2f855a"/><text x="1179" y="397" class="c b" font-size="12.5" fill="#fff">AWS ALB / NLB</text>
-<path d="M1256 392H1286" stroke="#2f855a" stroke-width="2" marker-end="url(#ak)"/>
-<rect x="1290" y="368" width="260" height="60" rx="10" fill="#fff" stroke="#2f855a" stroke-width="1.5" stroke-dasharray="5 4"/>
-<g fill="#eef7f1"><rect x="1300" y="376" width="115" height="44" rx="6"/><rect x="1425" y="376" width="115" height="44" rx="6"/></g>
-<g class="b" font-size="11.5"><text x="1310" y="402">AZ-a</text><text x="1435" y="402">AZ-b</text></g>
-<use href="#sb" transform="translate(1352,386) scale(.35)"/><use href="#sb" transform="translate(1382,386) scale(.35)"/><use href="#sb" transform="translate(1477,386) scale(.35)"/><use href="#sb" transform="translate(1507,386) scale(.35)"/>
-<text x="1104" y="446" class="g" font-size="11.5">managed: provisioning, scaling &amp; multi-AZ availability handled for you</text>
-<g font-size="13.5"><text x="1104" y="466">⚙️ <tspan class="b">How it works:</tspan> software proxies or balancers run on</text><text x="1104" y="488">VMs, containers, or nodes, while managed cloud balancers</text><text x="1104" y="510">abstract provisioning, scaling, and multi-AZ availability</text><text x="1104" y="532">behind a cloud endpoint.</text></g>
-<rect x="1104" y="548" width="446" height="84" rx="10" fill="#eef7f1"/><rect x="1104" y="644" width="446" height="104" rx="10" fill="#fbefee"/>
-<g font-size="13.5"><text x="1120" y="570" class="b gr" font-size="14">✅ Best for</text><text x="1120" y="594">Flexibility, cost efficiency, and fast</text><text x="1120" y="616">automation or scaling</text>
-<text x="1120" y="666" class="b rd" font-size="14">⚠️ Watch-outs</text><text x="1120" y="690">Self-managed software requires operational</text><text x="1120" y="712">tuning and upgrade or capacity management</text></g>
-
-<!-- ========== OPTIONS ========== -->
-<rect x="30" y="818" width="760" height="470" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="804" width="330" height="30" rx="6" fill="#2b8a87"/><text x="210" y="825" class="c w">🧰 SOFTWARE &amp; CLOUD OPTIONS</text>
-<text x="50" y="860" class="b tl" font-size="13">🛠️ Self-managed software</text>
-<path d="M50 874V868H770V874" fill="none" stroke="#2b8a87" stroke-width="1.5"/>
-<rect x="50" y="880" width="232" height="190" rx="10" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/><rect x="50" y="880" width="232" height="36" rx="10" fill="#eef7f1"/>
-<rect x="294" y="880" width="232" height="190" rx="10" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/><rect x="294" y="880" width="232" height="36" rx="10" fill="#eef3fc"/>
-<rect x="538" y="880" width="232" height="190" rx="10" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/><rect x="538" y="880" width="232" height="36" rx="10" fill="#f3effa"/>
-<g class="b dk" font-size="14.5"><text x="64" y="904">Nginx</text><text x="308" y="904">HAProxy</text><text x="552" y="904">Envoy</text></g>
-<g fill="#2f855a"><rect x="204" y="888" width="32" height="20" rx="10"/><rect x="242" y="888" width="32" height="20" rx="10"/></g>
-<g fill="#3b65c4"><rect x="448" y="888" width="32" height="20" rx="10"/><rect x="486" y="888" width="32" height="20" rx="10"/></g>
-<g fill="#7c5cbf"><rect x="692" y="888" width="32" height="20" rx="10"/><rect x="730" y="888" width="32" height="20" rx="10"/></g>
-<g class="c b" font-size="11" fill="#fff"><text x="220" y="902">L7</text><text x="258" y="902">L4</text><text x="464" y="902">L4</text><text x="502" y="902">L7</text><text x="708" y="902">L4</text><text x="746" y="902">L7</text></g>
-<g font-size="12"><text x="62" y="938">· Widely used HTTP reverse proxy</text><text x="62" y="956">· L7 or L4 load balancer</text><text x="62" y="974">· Strong static content delivery</text><text x="62" y="992">· Flexible HTTP routing</text><text x="62" y="1010">· Open-source core vs. commercial</text><text x="62" y="1028">  or enterprise features</text>
-<text x="306" y="938">· High-performance TCP or HTTP</text><text x="306" y="956">  (L4 or L7) load balancer</text><text x="306" y="974">· Known for low latency</text><text x="306" y="992">· Detailed connection &amp; health</text><text x="306" y="1010">  controls</text><text x="306" y="1028">· Built-in metrics / status</text><text x="306" y="1046">  reporting</text>
-<text x="550" y="938">· Cloud-native L4 or L7 proxy</text><text x="550" y="956">· Common in microservices,</text><text x="550" y="974">  service meshes, API gateways</text><text x="550" y="992">· Dynamic xDS configuration</text><text x="550" y="1010">· Rich observability</text><text x="550" y="1028">· Strong HTTP/2 and gRPC support</text></g>
-<text x="50" y="1098" class="b or" font-size="13">☁️ Managed cloud (AWS)</text>
-<path d="M50 1112V1106H770V1112" fill="none" stroke="#b8741f" stroke-width="1.5"/>
-<rect x="50" y="1118" width="354" height="150" rx="10" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/><rect x="50" y="1118" width="354" height="36" rx="10" fill="#fdf4e8"/>
-<rect x="416" y="1118" width="354" height="150" rx="10" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/><rect x="416" y="1118" width="354" height="36" rx="10" fill="#e8f5f4"/>
-<g class="b dk" font-size="14.5"><text x="64" y="1142">AWS ALB</text><text x="430" y="1142">AWS NLB</text></g>
-<rect x="360" y="1126" width="32" height="20" rx="10" fill="#b8741f"/><rect x="726" y="1126" width="32" height="20" rx="10" fill="#2b8a87"/>
-<g class="c b" font-size="11" fill="#fff"><text x="376" y="1140">L7</text><text x="742" y="1140">L4</text></g>
-<g font-size="12.5"><text x="64" y="1176">· Application Load Balancer, managed</text><text x="64" y="1194">· <tspan class="b">L7</tspan>: HTTP, HTTPS or gRPC</text><text x="64" y="1212">· Path or host-based routing</text><text x="64" y="1230">· Target groups · WebSockets</text><text x="64" y="1248">· AWS WAF or Cognito integration</text>
-<text x="430" y="1176">· Network Load Balancer, managed</text><text x="430" y="1194">· <tspan class="b">L4</tspan>: TCP, UDP or TLS</text><text x="430" y="1212">· High throughput, low latency</text><text x="430" y="1230">· Static or zonal IPs</text><text x="430" y="1248">· High concurrent connection counts</text></g>
-
-<!-- ========== AT A GLANCE ========== -->
-<rect x="810" y="818" width="760" height="470" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="825" y="804" width="200" height="30" rx="6" fill="#475569"/><text x="925" y="825" class="c w">⚖️ AT A GLANCE</text>
-<rect x="830" y="848" width="720" height="36" rx="6" fill="#f1f5f9"/>
-<g class="b dk" font-size="13.5"><text x="846" y="871">Aspect</text><text x="986" y="871" class="bl">🌐 DNS</text><text x="1176" y="871" class="or">🧱 Hardware</text><text x="1366" y="871" class="gr">☁️ Software &amp; cloud</text></g>
-<path d="M830 952H1550M830 1014H1550M830 1076H1550M830 1138H1550M830 1200H1550" stroke="#e2e8f0" stroke-width="1.2"/>
-<path d="M976 892V1254M1166 892V1254M1356 892V1254" stroke="#f1f5f9" stroke-width="1.2"/>
-<g class="b" font-size="13"><text x="846" y="925">Where it runs</text><text x="846" y="987">Traffic path</text><text x="846" y="1049">Layer / inspection</text><text x="846" y="1111">Cost</text><text x="846" y="1173">Best for</text><text x="846" y="1235">Watch-outs</text></g>
-<g font-size="12.5">
-<text x="986" y="916">DNS answers</text><text x="986" y="934">(round-robin / GeoDNS)</text>
-<text x="1176" y="916">physical appliance</text><text x="1176" y="934">(F5, NetScaler), on-prem</text>
-<text x="1366" y="916">VMs, containers, nodes</text><text x="1366" y="934">or managed cloud</text>
-<text x="986" y="978">client → server directly,</text><text x="986" y="996">no proxy hop</text>
-<text x="1176" y="987">client → appliance → server</text>
-<text x="1366" y="978">client → proxy / cloud</text><text x="1366" y="996">endpoint → target</text>
-<text x="986" y="1040">IP answers only; no HTTP</text><text x="986" y="1058">path / header view</text>
-<text x="1176" y="1040">terminate / forward;</text><text x="1176" y="1058">routing, TLS, security</text>
-<text x="1366" y="1040">L4 or L7 (Nginx, HAProxy,</text><text x="1366" y="1058">Envoy, ALB, NLB)</text>
-<text x="986" y="1111">low</text>
-<text x="1176" y="1102">high upfront or</text><text x="1176" y="1120">licensing costs</text>
-<text x="1366" y="1111">cost-efficient</text>
-<text x="986" y="1164">global or multi-region</text><text x="986" y="1182">steering</text>
-<text x="1176" y="1164">sustained throughput,</text><text x="1176" y="1182">HW acceleration</text>
-<text x="1366" y="1164">flexibility, fast</text><text x="1366" y="1182">automation or scaling</text>
-<text x="986" y="1226">TTL caching, coarser</text><text x="986" y="1244">health awareness</text>
-<text x="1176" y="1226">less elastic, slower</text><text x="1176" y="1244">provisioning</text>
-<text x="1366" y="1226">self-managed: tuning,</text><text x="1366" y="1244">upgrades, capacity</text>
-</g>
-
-<text x="800" y="1348" class="c dk" font-size="18" font-weight="600">“DNS steers cheaply but only sees IPs, hardware pushes raw throughput, and software or cloud balancers trade some tuning for flexibility.”</text>
+<rect width="1600" height="810" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a0804e" fill-opacity=".55"/>
+<text x="48" y="60" fill="#334155" font-size="30" font-weight="700">🧰 <tspan fill="#5b8a7a">DNS vs Hardware vs </tspan>Software Load Balancers</text>
+<text x="30" y="94" fill="#64748b" font-size="15.5">Three ways to spread traffic: DNS hands out IPs, a dedicated appliance, or a proxy you run or rent.</text>
+<rect x="30" y="140" width="500" height="440" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="480" height="404" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="300" height="30" rx="6" fill="#52708f"/>
+<text x="200" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🌐 DNS LOAD BALANCING</text>
+<rect x="550" y="140" width="500" height="440" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="560" y="166" width="480" height="404" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="570" y="126" width="310" height="30" rx="6" fill="#76689a"/>
+<text x="725" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🏭 HARDWARE APPLIANCE</text>
+<rect x="1070" y="140" width="500" height="440" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="1080" y="166" width="480" height="404" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="1090" y="126" width="280" height="30" rx="6" fill="#a0804e"/>
+<text x="1230" y="147" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">💻 SOFTWARE + CLOUD</text>
+<text x="50" y="196" fill="#64748b" font-size="11.5">DNS returns several A records; the client picks one</text>
+<rect x="50" y="210" width="460" height="98" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="64" y="232" fill="#334155" font-size="11.5" font-weight="600">$ dig api.example.com</text>
+<text x="64" y="254" fill="#334155" font-size="11">api.example.com. 300 IN A 203.0.113.21</text>
+<text x="64" y="274" fill="#334155" font-size="11">api.example.com. 300 IN A 203.0.113.22</text>
+<text x="64" y="294" fill="#334155" font-size="11">api.example.com. 300 IN A 203.0.113.23</text>
+<rect x="50" y="320" width="246" height="26" rx="13" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="173" y="337" fill="#a0804e" font-size="11" font-weight="600" text-anchor="middle">⏰ 300 = TTL: resolvers cache 5 min</text>
+<text x="80" y="462" fill="#334155" font-size="30" text-anchor="middle">👤</text>
+<text x="80" y="486" fill="#64748b" font-size="11" text-anchor="middle">client</text>
+<use href="#srv" transform="translate(360,395) scale(0.8)" color="#4f8a62"/>
+<line x1="110" y1="455" x2="325" y2="395" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="395" y="399" fill="#334155" font-size="11.5">.21</text>
+<use href="#srv" transform="translate(360,450) scale(0.8)" color="#b65a5a"/>
+<line x1="110" y1="455" x2="325" y2="450" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-rd)"/>
+<text x="395" y="454" fill="#b65a5a" font-size="11.5" font-weight="600">.22 ✗ dead</text>
+<use href="#srv" transform="translate(360,505) scale(0.8)" color="#4f8a62"/>
+<line x1="110" y1="455" x2="325" y2="505" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<text x="395" y="509" fill="#334155" font-size="11.5">.23</text>
+<text x="50" y="556" fill="#64748b" font-size="11">🚫 no proxy hop: client connects straight to the server</text>
+<rect x="570" y="200" width="460" height="66" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="590" y="226" fill="#334155" font-size="12.5" font-weight="600">🗄️ F5 BIG-IP · NetScaler ADC</text>
+<text x="590" y="248" fill="#64748b" font-size="11.5">TLS ASICs · 100+ Gbps · 1U-2U rack</text>
+<text x="600" y="330" fill="#334155" font-size="36" text-anchor="middle">☁️</text>
+<text x="600" y="360" fill="#64748b" font-size="11" text-anchor="middle">internet</text>
+<line x1="630" y1="325" x2="700" y2="345" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<rect x="705" y="320" width="150" height="44" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="780" y="347" fill="#52708f" font-size="11.5" font-weight="600" text-anchor="middle">⚖️ BIG-IP 1 · active</text>
+<rect x="695" y="392" width="170" height="38" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".75" stroke-dasharray="4 3"/>
+<text x="780" y="416" fill="#64748b" font-size="11.5" font-weight="600" text-anchor="middle">⚖️ BIG-IP 2 standby</text>
+<line x1="780" y1="364" x2="780" y2="392" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="3 3"/>
+<use href="#srv" transform="translate(960,320) scale(0.7)" color="#5b8a7a"/>
+<line x1="858" y1="342" x2="935" y2="320" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<use href="#srv" transform="translate(960,385) scale(0.7)" color="#5b8a7a"/>
+<line x1="858" y1="342" x2="935" y2="385" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<use href="#srv" transform="translate(960,450) scale(0.7)" color="#5b8a7a"/>
+<line x1="858" y1="342" x2="935" y2="450" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/>
+<rect x="570" y="500" width="187" height="26" rx="13" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="663.5" y="517" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">💰 high upfront + licenses</text>
+<rect x="765" y="500" width="127" height="26" rx="13" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="828.5" y="517" fill="#b65a5a" font-size="11" font-weight="600" text-anchor="middle">📦 capacity fixed</text>
+<text x="570" y="550" fill="#64748b" font-size="11">F5 BIG-IP · Citrix NetScaler · A10</text>
+<rect x="1090" y="190" width="460" height="110" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1106" y="214" fill="#334155" font-size="12" font-weight="600">🛠️ SELF-MANAGED · you run and tune it</text>
+<rect x="1106" y="230" width="132" height="30" rx="15" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1172" y="250" fill="#4f8a62" font-size="12" font-weight="600" text-anchor="middle">Nginx</text>
+<rect x="1252" y="230" width="132" height="30" rx="15" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1318" y="250" fill="#52708f" font-size="12" font-weight="600" text-anchor="middle">HAProxy</text>
+<rect x="1398" y="230" width="132" height="30" rx="15" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1464" y="250" fill="#76689a" font-size="12" font-weight="600" text-anchor="middle">Envoy</text>
+<text x="1106" y="284" fill="#a0804e" font-size="11">⚠️ you patch, scale, tune, monitor</text>
+<rect x="1090" y="312" width="460" height="110" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1106" y="336" fill="#334155" font-size="12" font-weight="600">☁️ MANAGED CLOUD · the provider runs it</text>
+<rect x="1106" y="352" width="200" height="30" rx="15" fill="#f7f2ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1206" y="372" fill="#a0804e" font-size="12" font-weight="600" text-anchor="middle">AWS ALB · L7</text>
+<rect x="1326" y="352" width="200" height="30" rx="15" fill="#ecf3f1" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1426" y="372" fill="#5b8a7a" font-size="12" font-weight="600" text-anchor="middle">AWS NLB · L4</text>
+<text x="1106" y="406" fill="#4f8a62" font-size="11">📈 auto-scales, multi-AZ, pay per use</text>
+<rect x="1110" y="444" width="100" height="40" rx="8" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1160" y="469" fill="#76689a" font-size="12" font-weight="600" text-anchor="middle">⚖️ proxy</text>
+<use href="#srv" transform="translate(1330,444) scale(0.6)" color="#5b8a7a"/>
+<line x1="1212" y1="464" x2="1305" y2="444" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<use href="#srv" transform="translate(1330,486) scale(0.6)" color="#5b8a7a"/>
+<line x1="1212" y1="464" x2="1305" y2="486" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<use href="#srv" transform="translate(1330,528) scale(0.6)" color="#5b8a7a"/>
+<line x1="1212" y1="464" x2="1305" y2="528" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="1360" y="530" fill="#64748b" font-size="11">➕ scale out: add instances</text>
+<text x="1110" y="520" fill="#64748b" font-size="11">config lives in code (IaC)</text>
+<text x="1090" y="566" fill="#64748b" font-size="11">+ GCP LB · Azure LB · Cloudflare LB</text>
+<rect x="30" y="620" width="1540" height="150" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="646" width="1520" height="114" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="606" width="420" height="30" rx="6" fill="#5b8a7a"/>
+<text x="260" y="627" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" letter-spacing=".3">🧱 COMMON STACK · all three together</text>
+<rect x="60" y="676" width="300" height="60" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="210" y="702" fill="#52708f" font-size="13" font-weight="600" text-anchor="middle">🌐 DNS / GSLB</text>
+<text x="210" y="722" fill="#64748b" font-size="11" text-anchor="middle">picks the region</text>
+<rect x="430" y="676" width="300" height="60" rx="8" fill="#ecf3f1" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="580" y="702" fill="#5b8a7a" font-size="13" font-weight="600" text-anchor="middle">⚖️ NLB (L4)</text>
+<text x="580" y="722" fill="#64748b" font-size="11" text-anchor="middle">spreads connections</text>
+<rect x="830" y="676" width="300" height="60" rx="8" fill="#f3f1f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="980" y="702" fill="#76689a" font-size="13" font-weight="600" text-anchor="middle">🧠 Envoy / ALB (L7)</text>
+<text x="980" y="722" fill="#64748b" font-size="11" text-anchor="middle">routes by path + host</text>
+<rect x="1200" y="676" width="300" height="60" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".75"/>
+<text x="1350" y="702" fill="#4f8a62" font-size="13" font-weight="600" text-anchor="middle">🖥️ services</text>
+<text x="1350" y="722" fill="#64748b" font-size="11" text-anchor="middle">app instances</text>
+<line x1="362" y1="706" x2="428" y2="706" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<line x1="732" y1="706" x2="828" y2="706" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<line x1="1132" y1="706" x2="1198" y2="706" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
 </svg>

@@ -1,145 +1,143 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1130" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.or{fill:#b8741f}.rd{fill:#c0504d}.pu{fill:#7c5cbf}.tl{fill:#2b8a87}.d{fill:#475569}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
-<rect width="1600" height="1130" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧱 Normalisation: <tspan class="bl">one fact, one place</tspan></text>
-<text x="30" y="94" class="g" font-size="15.5">Organize tables cleanly so the same fact is not repeated across multiple places where it can quietly go out of sync. Each form builds on the one before.</text>
-
-<!-- ========== 1NF ========== -->
-<rect x="30" y="140" width="373" height="380" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="250" height="30" rx="6" fill="#3b65c4"/><text x="170" y="147" class="c w">1️⃣ 1NF · ATOMIC CELLS</text>
-<g font-size="12.5"><text x="46" y="180">Each cell holds <tspan class="b bl">one atomic value</tspan>: no comma lists</text><text x="46" y="198">(<tspan class="m" font-size="11.5">tags = "a,b,c"</tspan>) or <tspan class="m" font-size="11.5">item1, item2…</tspan> columns.</text><text x="46" y="216">Every row gets a <tspan class="b">unique identifier</tspan>.</text></g>
-<rect x="40" y="230" width="353" height="118" rx="10" fill="#fbefee"/><rect x="40" y="358" width="353" height="150" rx="10" fill="#eef7f1"/>
-<text x="50" y="248" class="b rd" font-size="12">❌ Before</text><text x="50" y="376" class="b gr" font-size="12">✅ After</text>
-<text x="50" y="340" class="rd" font-size="11">also ❌ repeating columns: item1, item2, item3</text><text x="50" y="498" class="gr" font-size="11">one value per cell · a primary key on every row</text>
-<rect x="46" y="271" width="341" height="18" rx="3" fill="#e2e8f0"/><text x="52" y="284" class="m b" font-size="11">id │ title   │ tags</text>
-<text x="52" y="302" class="m" font-size="11">1  │ Intro   │ <tspan class="b rd">"sql,db"</tspan></text>
-<text x="52" y="318" class="m" font-size="11">2  │ Indexes │ "db"</text>
-<text x="46" y="394" class="b d" font-size="11.5">posts</text>
-<rect x="46" y="399" width="150" height="18" rx="3" fill="#e2e8f0"/><text x="52" y="412" class="m b" font-size="11">id │ title</text>
-<text x="52" y="430" class="m" font-size="11">1  │ Intro</text>
-<text x="52" y="446" class="m" font-size="11">2  │ Indexes</text>
-<text x="212" y="394" class="b d" font-size="11.5">post_tags</text>
-<rect x="212" y="399" width="160" height="18" rx="3" fill="#e2e8f0"/><text x="218" y="412" class="m b" font-size="11">post_id │ tag</text>
-<text x="218" y="430" class="m" font-size="11">1       │ sql</text>
-<text x="218" y="446" class="m" font-size="11">1       │ db</text>
-<text x="218" y="462" class="m" font-size="11">2       │ db</text>
-
-<!-- ========== 2NF ========== -->
-<rect x="419" y="140" width="373" height="380" rx="14" fill="#fff" stroke="#2b8a87" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="434" y="126" width="220" height="30" rx="6" fill="#2b8a87"/><text x="544" y="147" class="c w">2️⃣ 2NF · WHOLE KEY</text>
-<g font-size="12.5"><text x="435" y="180">Already 1NF; with a <tspan class="b tl">composite key</tspan>, every non-key</text><text x="435" y="198">column depends on the <tspan class="b">whole</tspan> key, not just part.</text><text x="435" y="216"><tspan class="g">(Single-column keys already satisfy 2NF.)</tspan></text></g>
-<rect x="429" y="230" width="353" height="118" rx="10" fill="#fbefee"/><rect x="429" y="358" width="353" height="150" rx="10" fill="#eef7f1"/>
-<text x="439" y="248" class="b rd" font-size="12">❌ Before</text><text x="439" y="376" class="b gr" font-size="12">✅ After</text>
-<text x="439" y="340" class="rd" font-size="11">product_name depends on product_id only (part of key)</text><text x="439" y="498" class="gr" font-size="11">the name is stored once, under the key it depends on</text>
-<rect x="435" y="271" width="341" height="18" rx="3" fill="#e2e8f0"/><text x="441" y="284" class="m b" font-size="11"><tspan text-decoration="underline">order_id</tspan> <tspan text-decoration="underline">product_id</tspan> │ qty │ product_name</text>
-<text x="441" y="302" class="m" font-size="11">101      7          │ 2   │ <tspan class="b rd">Mouse</tspan></text>
-<text x="441" y="318" class="m" font-size="11">102      7          │ 1   │ <tspan class="b rd">Mouse</tspan></text>
-<text x="435" y="394" class="b d" font-size="11.5">order_items</text>
-<rect x="435" y="399" width="190" height="18" rx="3" fill="#e2e8f0"/><text x="441" y="412" class="m b" font-size="11">order_id │ prod_id │ qty</text>
-<text x="441" y="430" class="m" font-size="11">101      │ 7       │ 2</text>
-<text x="441" y="446" class="m" font-size="11">102      │ 7       │ 1</text>
-<text x="641" y="394" class="b d" font-size="11.5">products</text>
-<rect x="641" y="399" width="135" height="18" rx="3" fill="#e2e8f0"/><text x="647" y="412" class="m b" font-size="11">prod_id │ name</text>
-<text x="647" y="430" class="m" font-size="11">7       │ Mouse</text>
-
-<!-- ========== 3NF ========== -->
-<rect x="808" y="140" width="373" height="380" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="823" y="126" width="300" height="30" rx="6" fill="#7c5cbf"/><text x="973" y="147" class="c w">3️⃣ 3NF · NO TRANSITIVE DEPS</text>
-<g font-size="12.5"><text x="824" y="180">Already 2NF; non-key columns must not depend on</text><text x="824" y="198"><tspan class="b pu">other non-key columns</tspan>. Don't keep city and</text><text x="824" y="216">state in <tspan class="m" font-size="11.5">orders</tspan> when <tspan class="m" font-size="11.5">zip_code</tspan> decides them.</text></g>
-<rect x="818" y="230" width="353" height="118" rx="10" fill="#fbefee"/><rect x="818" y="358" width="353" height="150" rx="10" fill="#eef7f1"/>
-<text x="828" y="248" class="b rd" font-size="12">❌ Before</text><text x="828" y="376" class="b gr" font-size="12">✅ After</text>
-<text x="828" y="340" class="rd" font-size="11">zip_code → city, state (non-key → non-key)</text><text x="828" y="498" class="gr" font-size="11">city / state stored once per zip code</text>
-<rect x="824" y="271" width="341" height="18" rx="3" fill="#e2e8f0"/><text x="830" y="284" class="m b" font-size="11">id │ customer │ zip   │ city │ state</text>
-<text x="830" y="302" class="m" font-size="11">1  │ Ann      │ 94107 │ <tspan class="b rd">SF   │ CA</tspan></text>
-<text x="830" y="318" class="m" font-size="11">2  │ Bo       │ 94107 │ <tspan class="b rd">SF   │ CA</tspan></text>
-<text x="824" y="394" class="b d" font-size="11.5">orders</text>
-<rect x="824" y="399" width="190" height="18" rx="3" fill="#e2e8f0"/><text x="830" y="412" class="m b" font-size="11">id │ customer │ zip</text>
-<text x="830" y="430" class="m" font-size="11">1  │ Ann      │ 94107</text>
-<text x="830" y="446" class="m" font-size="11">2  │ Bo       │ 94107</text>
-<text x="1030" y="394" class="b d" font-size="11.5">zip_codes</text>
-<rect x="1030" y="399" width="135" height="18" rx="3" fill="#e2e8f0"/><text x="1036" y="412" class="m b" font-size="11">zip   │ city │ st</text>
-<text x="1036" y="430" class="m" font-size="11">94107 │ SF   │ CA</text>
-
-<!-- ========== BCNF ========== -->
-<rect x="1197" y="140" width="373" height="380" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1212" y="126" width="340" height="30" rx="6" fill="#b8741f"/><text x="1382" y="147" class="c w">🅱️ BCNF · DETERMINANTS = KEYS</text>
-<g font-size="12.5"><text x="1213" y="180">Stricter 3NF for <tspan class="b or">overlapping candidate keys</tspan>: any</text><text x="1213" y="198">column(s) that determine another value must be a</text><text x="1213" y="216">candidate key. Each professor teaches one course.</text></g>
-<rect x="1207" y="230" width="353" height="118" rx="10" fill="#fbefee"/><rect x="1207" y="358" width="353" height="150" rx="10" fill="#eef7f1"/>
-<text x="1217" y="248" class="b rd" font-size="12">❌ Before</text><text x="1217" y="376" class="b gr" font-size="12">✅ After</text>
-<text x="1217" y="340" class="rd" font-size="11">professor → course, but professor is not a key</text><text x="1217" y="498" class="gr" font-size="11">every determinant is now a key of its table</text>
-<rect x="1213" y="261" width="341" height="18" rx="3" fill="#e2e8f0"/><text x="1219" y="274" class="m b" font-size="11">student │ course │ professor</text>
-<text x="1219" y="292" class="m" font-size="11">Ann     │ DB101  │ Codd</text>
-<text x="1219" y="308" class="m" font-size="11">Bo      │ DB101  │ Codd</text>
-<text x="1219" y="324" class="m" font-size="11">Ann     │ OS201  │ Ritchie</text>
-<text x="1213" y="394" class="b d" font-size="11.5">teaches</text>
-<rect x="1213" y="399" width="170" height="18" rx="3" fill="#e2e8f0"/><text x="1219" y="412" class="m b" font-size="11">professor │ course</text>
-<text x="1219" y="430" class="m" font-size="11">Codd      │ DB101</text>
-<text x="1219" y="446" class="m" font-size="11">Ritchie   │ OS201</text>
-<text x="1399" y="394" class="b d" font-size="11.5">enrolments</text>
-<rect x="1399" y="399" width="155" height="18" rx="3" fill="#e2e8f0"/><text x="1405" y="412" class="m b" font-size="11">student │ professor</text>
-<text x="1405" y="430" class="m" font-size="11">Ann     │ Codd</text>
-<text x="1405" y="446" class="m" font-size="11">Bo      │ Codd</text>
-<text x="1405" y="462" class="m" font-size="11">Ann     │ Ritchie</text>
-
-<!-- ========== ANOMALIES ========== -->
-<rect x="30" y="570" width="1030" height="230" rx="14" fill="#fff" stroke="#c0504d" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="556" width="350" height="30" rx="6" fill="#c0504d"/><text x="220" y="577" class="c w">🧨 WHY IT MATTERS: 3 ANOMALIES</text>
-<g fill="#fbefee"><rect x="46" y="594" width="326" height="190" rx="10"/><rect x="380" y="594" width="326" height="190" rx="10"/><rect x="714" y="594" width="330" height="190" rx="10"/></g>
-<g class="b rd" font-size="13.5"><text x="60" y="616">➕ Insert anomaly</text><text x="394" y="616">✏️ Update anomaly</text><text x="728" y="616">🗑️ Delete anomaly</text></g>
-<g font-size="12"><text x="60" y="636">Can't add a new department or tax tier</text><text x="60" y="653">without a placeholder employee / order row.</text>
-<text x="394" y="636">A customer moves, only some duplicated</text><text x="394" y="653">rows get updated → conflicting values.</text>
-<text x="728" y="636">Deleting a customer's last order also</text><text x="728" y="653">removes their contact details.</text></g>
-<rect x="60" y="667" width="298" height="18" rx="3" fill="#e2e8f0"/><text x="66" y="680" class="m b" font-size="11">emp  │ dept</text>
-<text x="66" y="698" class="m" font-size="11">Ann  │ Sales</text>
-<text x="66" y="714" class="m" font-size="11"><tspan class="b rd">NULL │ Research  ← fake row ⚠️</tspan></text>
-<rect x="394" y="667" width="298" height="18" rx="3" fill="#e2e8f0"/><text x="400" y="680" class="m b" font-size="11">order │ customer │ address</text>
-<text x="400" y="698" class="m" font-size="11">1     │ Ann      │ 12 Oak St</text>
-<text x="400" y="714" class="m" font-size="11">2     │ Ann      │ <tspan class="b rd">9 Elm Rd ⚠️</tspan></text>
-<rect x="728" y="667" width="302" height="18" rx="3" fill="#e2e8f0"/><text x="734" y="680" class="m b" font-size="11">order │ customer │ phone</text>
-<text x="734" y="698" class="m" font-size="11">6     │ Ann      │ 555-0142</text>
-<text x="734" y="714" class="m" font-size="11"><tspan class="rd">7     │ Bo       │ 555-0199</tspan></text>
-<path d="M732 710H914" stroke="#c0504d" stroke-width="1.6"/>
-<text x="922" y="714" class="b rd" font-size="11">← Bo is gone</text>
-<g class="gr" font-size="11.5"><text x="60" y="766">✅ fix: departments get their own table</text><text x="394" y="766">✅ fix: address lives once, in customers</text><text x="728" y="766">✅ fix: customers separate from orders</text></g>
-
-<!-- ========== 4NF / 5NF ========== -->
-<rect x="1080" y="570" width="490" height="230" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="1095" y="556" width="290" height="30" rx="6" fill="#475569"/><text x="1240" y="577" class="c w">🎓 4NF &amp; 5NF · GOOD TO KNOW</text>
-<rect x="1096" y="594" width="458" height="110" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="1110" y="614" class="b" font-size="13">4NF · keep independent multi-value facts apart</text>
-<text x="1110" y="633" class="g" font-size="11.5">Roles and regions are unrelated: don't store every combination.</text>
-<g font-size="12"><text x="1110" y="656"><tspan class="b rd">❌</tspan> <tspan class="m" font-size="11">(user, role, region)</tspan>: 2 roles × 3 regions = <tspan class="b rd">6 rows</tspan></text>
-<text x="1110" y="678"><tspan class="b gr">✅</tspan> <tspan class="m" font-size="11">user_roles</tspan> (2 rows) + <tspan class="m" font-size="11">user_regions</tspan> (3 rows) = <tspan class="b gr">5 rows</tspan></text>
-<text x="1110" y="696" class="g" font-size="11">and adding a 4th region is 1 row, not 2</text></g>
-<rect x="1096" y="712" width="458" height="72" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-<text x="1110" y="732" class="b" font-size="13">5NF · split only if the join is lossless</text>
-<g font-size="11.5"><text x="1110" y="751">Split tables only when joining them back cannot produce</text><text x="1110" y="768">extra, unintended rows. <tspan class="g">Mostly theoretical in app databases.</tspan></text></g>
-
-<!-- ========== PRACTICE ========== -->
-<rect x="30" y="850" width="1540" height="180" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="836" width="300" height="30" rx="6" fill="#2f855a"/><text x="195" y="857" class="c w">🛠️ APPLYING IT IN PRACTICE</text>
-<rect x="46" y="874" width="368" height="140" rx="10" fill="#eef3fc"/><rect x="426" y="874" width="368" height="140" rx="10" fill="#eef7f1"/><rect x="806" y="874" width="368" height="140" rx="10" fill="#fbefee"/><rect x="1186" y="874" width="368" height="140" rx="10" fill="#fdf4e8"/>
-<g class="b" font-size="13.5"><text x="62" y="896" class="bl">⚙️ How it works</text><text x="442" y="896" class="gr">✅ Pros</text><text x="822" y="896" class="rd">❌ Cons</text><text x="1202" y="896" class="or">⚠️ Watch-outs</text></g>
-<g font-size="12.5">
-<text x="62" y="922">① Keep core transactional tables ~3NF / BCNF</text>
-<text x="62" y="946">② Enforce foreign keys, uniqueness, CHECKs</text>
-<text x="62" y="970">③ Check join counts and index coverage</text>
-<text x="80" y="988" class="g" font-size="11.5">on the hot queries</text>
-<text x="442" y="922">🎯 Single source of truth</text>
-<text x="442" y="946">🛡️ Safer updates</text>
-<text x="442" y="970">🧩 Fewer conflicting copies</text>
-<text x="442" y="994">✍️ Smaller transactional writes</text>
-<text x="822" y="922">🔗 More joins can raise read latency</text>
-<text x="822" y="946">🧮 Ad-hoc queries get more complex</text>
-<text x="822" y="970">🔒 Can add lock contention across tables</text>
-<text x="1202" y="922">🧪 Avoid over-normalising into tiny tables</text>
-<text x="1202" y="940">just for textbook purity.</text>
-<text x="1202" y="964">🎯 Aim for clear boundaries, data integrity</text>
-<text x="1202" y="982">and measured query performance.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1005" width="1600" height="1005" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.z1{font-size:13px}.z2{font-size:12px}.z3{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.gr1{stroke:#4f8a62;marker-end:url(#a-gr)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#76689a}.s21{stroke:#76689a;marker-end:url(#a-s2)}.s3{fill:#a06a7c}.s31{stroke:#a06a7c;marker-end:url(#a-s3)}.s4{fill:#5b8a7a}.s41{stroke:#5b8a7a;marker-end:url(#a-s4)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1005" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">🧩 <tspan class="s1">Normalisation</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Organise tables so each fact is stored once. When the same fact sits in many rows, those copies quietly drift out of sync.</text>
+<rect x="30" y="140" width="1540" height="340" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="340" height="30" rx="6" fill="#52708f"/><text x="220" y="147" class="c w">🔀 ONE FLAT TABLE → 3NF</text>
+<g transform="translate(50,170)">
+<rect width="735" height="290" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="240" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">❌ orders_flat</text><text x="719" y="24" class="e g z2">everything in one table</text>
+<rect x="450" y="74" width="150" height="24" fill="#52708f" fill-opacity=".12"/><rect x="600" y="74" width="115" height="24" fill="#52708f" fill-opacity=".12"/><rect x="450" y="146" width="150" height="24" fill="#52708f" fill-opacity=".12"/>
+<rect x="170" y="98" width="130" height="24" fill="#b65a5a" fill-opacity=".14"/>
+<rect x="360" y="146" width="90" height="24" fill="#52708f" fill-opacity=".18"/>
+<rect x="20" y="50" width="695" height="120" rx="6" fill="none" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/>
+<rect x="20" y="50" width="695" height="24" rx="6" fill="#f1f5f9"/>
+<path d="M20 74H715M20 98H715M20 122H715M20 146H715M90 50V170M170 50V170M300 50V170M360 50V170M450 50V170M600 50V170" fill="none" stroke-width="1" stroke="#e2e8f0" stroke-opacity=".5"/>
+<g class="m z5">
+<text x="28" y="66" class="b sl">order_id</text><text x="98" y="66" class="b sl">customer</text><text x="178" y="66" class="b sl">email</text><text x="308" y="66" class="b sl">zip</text><text x="368" y="66" class="b sl">city</text><text x="458" y="66" class="b sl">items</text><text x="608" y="66" class="b sl">tags</text>
+<text x="28" y="90" class="dk">101</text><text x="98" y="90" class="dk">Asha</text><text x="178" y="90" class="dk">asha@x.io</text><text x="308" y="90" class="dk">94107</text><text x="368" y="90" class="dk">SF</text><text x="458" y="90" class="s1">"pen, ink"</text><text x="608" y="90" class="s1">"gift,new"</text>
+<text x="28" y="114" class="dk">102</text><text x="98" y="114" class="dk">Asha</text><text x="178" y="114" class="rd b">asha@y.io ❗</text><text x="308" y="114" class="dk">94107</text><text x="368" y="114" class="dk">SF</text><text x="458" y="114" class="dk">"paper"</text><text x="608" y="114" class="g">""</text>
+<text x="28" y="138" class="dk">103</text><text x="98" y="138" class="dk">Ravi</text><text x="178" y="138" class="dk">ravi@x.io</text><text x="308" y="138" class="dk">10001</text><text x="368" y="138" class="dk">NYC</text><text x="458" y="138" class="dk">"pen"</text><text x="608" y="138" class="dk">"sale"</text>
+<text x="28" y="162" class="dk">104</text><text x="98" y="162" class="dk">Ravi</text><text x="178" y="162" class="dk">ravi@x.io</text><text x="308" y="162" class="dk">10001</text><text x="368" y="162" class="s1 b">New York</text><text x="458" y="162" class="s1">"ink, pad"</text><text x="608" y="162" class="g">""</text>
 </g>
-
-<text x="800" y="1090" class="c dk" font-size="18" font-weight="600">“Normalise until every fact lives in one place, then stop before the joins hurt more than the duplicates did.”</text>
+<g class="z5">
+<text x="32" y="200" class="b s1">1. items, tags hold lists → breaks 1NF</text>
+<text x="32" y="230" class="b s1">2. email repeats per order → rows 101, 102 disagree</text>
+<text x="32" y="260" class="b s1">3. zip → city (non-key → non-key) → breaks 3NF</text>
+</g>
+</g>
+<g transform="translate(815,170)">
+<rect width="735" height="290" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="240" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">✅ Normalised to 3NF</text><text x="719" y="24" class="e g z2">each fact has one home</text>
+<g class="z5">
+<rect x="20" y="56" width="150" height="96" rx="6" fill="#fff" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><rect x="20" y="56" width="150" height="22" rx="6" fill="#eef2f7"/><text x="95" y="71" class="c b s1">customers</text>
+<text x="30" y="94" class="m dk">🔑 id</text><text x="30" y="110" class="m dk">name</text><text x="30" y="126" class="m dk">email UNIQUE</text><text x="30" y="142" class="m s1">🔗 zip</text>
+<rect x="205" y="56" width="150" height="80" rx="6" fill="#fff" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><rect x="205" y="56" width="150" height="22" rx="6" fill="#eef2f7"/><text x="280" y="71" class="c b s1">orders</text>
+<text x="215" y="94" class="m dk">🔑 id</text><text x="215" y="110" class="m s1">🔗 customer_id</text><text x="215" y="126" class="m dk">created_at</text>
+<rect x="390" y="56" width="150" height="96" rx="6" fill="#fff" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><rect x="390" y="56" width="150" height="22" rx="6" fill="#eef2f7"/><text x="465" y="71" class="c b s1">order_items</text>
+<text x="400" y="94" class="m s1">🔑🔗 order_id</text><text x="400" y="110" class="m s1">🔑🔗 product_id</text><text x="400" y="126" class="m dk">qty</text><text x="400" y="142" class="m dk">unit_price</text>
+<rect x="575" y="56" width="140" height="80" rx="6" fill="#fff" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><rect x="575" y="56" width="140" height="22" rx="6" fill="#eef2f7"/><text x="645" y="71" class="c b s1">products</text>
+<text x="585" y="94" class="m dk">🔑 id</text><text x="585" y="110" class="m dk">name</text><text x="585" y="126" class="m dk">price</text>
+<rect x="20" y="190" width="150" height="80" rx="6" fill="#fff" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><rect x="20" y="190" width="150" height="22" rx="6" fill="#eef2f7"/><text x="95" y="205" class="c b s1">zip_codes</text>
+<text x="30" y="228" class="m dk">🔑 zip</text><text x="30" y="244" class="m dk">city</text><text x="30" y="260" class="m dk">state</text>
+<rect x="205" y="190" width="150" height="64" rx="6" fill="#fff" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><rect x="205" y="190" width="150" height="22" rx="6" fill="#eef2f7"/><text x="280" y="205" class="c b s1">order_tags</text>
+<text x="215" y="228" class="m s1">🔑🔗 order_id</text><text x="215" y="244" class="m dk">🔑 tag</text>
+</g>
+<path d="M205 106H172" class="A s11"/><path d="M390 90H357" class="A s11"/><path d="M540 106H573" class="A s11"/><path d="M95 152V188" class="A s11"/><path d="M280 190V138" class="A s11"/>
+<g class="g z5"><text x="188" y="100" class="c">N:1</text><text x="373" y="84" class="c">N:1</text><text x="557" y="100" class="c">N:1</text><text x="102" y="174">N:1</text><text x="287" y="166">N:1</text></g>
+<text x="404" y="200" class="g z5">🔗 FK = foreign key · 🔑 = primary key</text>
+</g>
+<rect x="30" y="520" width="1540" height="235" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="506" width="300" height="30" rx="6" fill="#76689a"/><text x="200" y="527" class="c w">🪜 NORMAL FORMS, STEP BY STEP</text>
+<g transform="translate(50,550)">
+<rect width="365" height="185" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="345" height="135" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">1NF · atomic</text><text x="349" y="24" class="e g z2">one value per cell</text>
+<rect x="15" y="52" width="155" height="60" rx="6" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/>
+<text x="25" y="70" class="b rd z5">❌ posts</text><text x="25" y="86" class="m dk z5">id │ tags</text><text x="25" y="102" class="m rd z5" xml:space="preserve">7  │ "sql,db,perf"</text>
+<path d="M172 82H195" class="A gr1"/>
+<rect x="197" y="46" width="153" height="96" rx="6" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/>
+<text x="207" y="64" class="b gr z5">✅ post_tags</text>
+<g class="m z5"><text x="207" y="82" class="sl b">post_id │ tag</text><text x="207" y="98" class="dk" xml:space="preserve">7       │ sql</text><text x="207" y="114" class="dk" xml:space="preserve">7       │ db</text><text x="207" y="130" class="dk" xml:space="preserve">7       │ perf</text></g>
+</g>
+<g transform="translate(427,550)">
+<rect width="365" height="185" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="345" height="135" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">2NF · whole key</text><text x="349" y="24" class="e g z2">composite keys only</text>
+<g class="c m z5">
+<rect x="15" y="52" width="182" height="28" rx="6" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="106" y="70" class="b s2">(order_id, product_id)</text>
+<rect x="250" y="52" width="100" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="300" y="70" class="gr">qty</text>
+<rect x="112" y="110" width="85" height="26" rx="6" fill="#fff" stroke="#76689a" class="o" stroke-opacity=".5"/><text x="154" y="127" class="s2">product_id</text>
+<rect x="250" y="110" width="100" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/><text x="300" y="127" class="rd">product_name</text>
+</g>
+<path d="M199 66H248" class="A gr1"/><path d="M199 123H248" class="A rd1"/><path d="M154 82V108" fill="none" stroke-width="1.3" stroke="#76689a" stroke-dasharray="3 3" stroke-opacity=".5"/>
+<text x="224" y="98" class="c gr z5">whole key ✅</text><text x="224" y="150" class="c rd z5">part of key ❌</text>
+<text x="15" y="172" class="gr z5">🛠️ move product_name to products(id, name)</text>
+</g>
+<g transform="translate(804,550)">
+<rect width="365" height="185" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="345" height="135" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">3NF · no transitive</text><text x="349" y="24" class="e g z2">non-key ↛ non-key</text>
+<g class="c m z5">
+<rect x="15" y="56" width="90" height="28" rx="6" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="60" y="74" class="b s2">order_id</text>
+<rect x="140" y="56" width="80" height="28" rx="6" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="180" y="74" class="s2">zip</text>
+<rect x="255" y="56" width="95" height="28" rx="6" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/><text x="302" y="74" class="rd">city, state</text>
+</g>
+<path d="M107 70H138" class="A g1"/><path d="M222 70H253" class="A rd1"/>
+<text x="122" y="98" class="c gr z5">key ✅</text><text x="237" y="98" class="c rd z5">non-key ❌</text>
+<rect x="15" y="108" width="335" height="48" rx="6" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/>
+<text x="25" y="127" class="m b gr z5">orders(id, zip) · zip_codes(zip, city)</text>
+</g>
+<g transform="translate(1181,550)">
+<rect width="365" height="185" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="345" height="135" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">BCNF · strict 3NF</text><text x="349" y="24" class="e g z2">overlapping keys</text>
+<rect x="15" y="48" width="335" height="40" rx="6" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/>
+<text x="25" y="65" class="m dk z5">(student, course, professor)</text><text x="25" y="81" class="g z5">rule: each professor teaches only one course</text>
+<text x="15" y="106" class="rd z5">professor → course, not a key ❌</text>
+<g class="z5">
+<rect x="15" y="118" width="160" height="44" rx="6" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="95" y="136" class="c b gr">teaches</text><text x="95" y="153" class="c m dk">🔑 professor │ course</text>
+<rect x="190" y="118" width="160" height="44" rx="6" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="270" y="136" class="c b gr">enrolments</text><text x="270" y="153" class="c m dk">🔑 student, professor</text>
+</g>
+</g>
+<g transform="translate(0,-175)">
+<rect x="30" y="970" width="760" height="180" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="991" width="740" height="153" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="956" width="300" height="30" rx="6" fill="#a06a7c"/><text x="200" y="977" class="c w">⚠️ THE 3 ANOMALIES</text>
+<text x="50" y="1010" class="b s3 z3">➕ Insert</text>
+<rect x="50" y="1018" width="228" height="72" rx="6" fill="#fff" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/><rect x="50" y="1018" width="228" height="22" rx="6" fill="#f1f5f9"/>
+<g class="m z5"><text x="58" y="1033" class="b sl" xml:space="preserve">emp  │ dept  │ phone</text><text x="58" y="1057" class="dk">Asha │ Sales │ 555-01</text><text x="58" y="1079" class="rd">NULL │ Legal │ 555-09</text></g>
+<rect x="54" y="1066" width="220" height="20" rx="4" fill="none" stroke-width="1.3" stroke="#b65a5a" stroke-dasharray="4 3" stroke-opacity=".5"/>
+<text x="50" y="1108" class="dk z5">❌ Legal can’t exist alone</text>
+<text x="296" y="1010" class="b s3 z3">✏️ Update</text>
+<rect x="296" y="1018" width="228" height="72" rx="6" fill="#fff" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/><rect x="296" y="1018" width="228" height="22" rx="6" fill="#f1f5f9"/>
+<g class="m z5"><text x="304" y="1033" class="b sl">ord │ cust │ address</text><text x="304" y="1057" class="gr">101 │ Asha │ 12 Oak St ✓</text><text x="304" y="1079" class="rd">102 │ Asha │ 9 Elm Rd ✗</text></g>
+<text x="296" y="1108" class="dk z5">❌ 2 truths, one address</text>
+<text x="542" y="1010" class="b s3 z3">🗑️ Delete</text>
+<rect x="542" y="1018" width="228" height="72" rx="6" fill="#fff" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/><rect x="542" y="1018" width="228" height="22" rx="6" fill="#f1f5f9"/>
+<g class="m z5"><text x="550" y="1033" class="b sl">ord │ cust │ phone</text><text x="550" y="1057" class="dk">101 │ Asha │ 555-12</text><text x="550" y="1079" class="rd">103 │ Ravi │ 555-77</text></g>
+<path d="M548 1075H764" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".5"/>
+<text x="542" y="1108" class="dk z5">❌ Ravi’s phone lost too</text>
+<rect x="810" y="970" width="760" height="180" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="991" width="740" height="153" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="956" width="320" height="30" rx="6" fill="#5b8a7a"/><text x="990" y="977" class="c w">🧭 IN PRACTICE · 4NF / 5NF</text>
+<g class="c z5">
+<rect x="830" y="996" width="220" height="44" rx="8" fill="#eef5f2" stroke="#5b8a7a" class="o" stroke-opacity=".5"/><text x="940" y="1014" class="b s4">1. core tables ~3NF / BCNF</text><text x="940" y="1031" class="g">orders, payments, users</text>
+<path d="M1052 1018H1078" class="A g1"/>
+<rect x="1080" y="996" width="220" height="44" rx="8" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="1190" y="1014" class="b gr">2. enforce with constraints</text><text x="1190" y="1031" class="m dk">FK · UNIQUE · CHECK</text>
+<path d="M1302 1018H1328" class="A g1"/>
+<rect x="1330" y="996" width="220" height="44" rx="8" fill="#eef5f2" stroke="#5b8a7a" class="o" stroke-opacity=".5"/><text x="1440" y="1014" class="b s4">3. measure hot queries</text><text x="1440" y="1031" class="g">join count · index coverage</text>
+</g>
+<text x="830" y="1066" class="b s4 z3">4NF · keep independent multi-values apart</text>
+<rect x="830" y="1076" width="260" height="66" rx="6" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/>
+<g class="m z5"><text x="842" y="1094" class="b sl" xml:space="preserve">user │ role   │ region</text><text x="842" y="1112" class="dk" xml:space="preserve">7    │ admin  │ EU</text><text x="842" y="1132" class="rd">… 2 roles × 3 regions = 6 rows</text></g>
+<path d="M1092 1109H1128" class="A gr1"/>
+<rect x="1130" y="1076" width="200" height="66" rx="6" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="1230" y="1100" class="c b gr z5">user_roles</text><text x="1230" y="1120" class="c m dk z5">2 rows</text>
+<rect x="1346" y="1076" width="204" height="66" rx="6" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="1448" y="1100" class="c b gr z5">user_regions</text><text x="1448" y="1120" class="c m dk z5">3 rows · 5 total, not 6+</text>
+</g>
 </svg>

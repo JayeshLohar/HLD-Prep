@@ -1,94 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1244" font-family="Inter,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#334155">
-<style>.b{font-weight:600}.bl{fill:#3b65c4}.gr{fill:#2f855a}.pu{fill:#7c5cbf}.or{fill:#b8741f}.rd{fill:#c0504d}.w{fill:#fff;font-weight:600;font-size:16px;letter-spacing:.6px}.dk{fill:#1e293b}.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}</style>
-<defs>
-<marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
-<g id="dbg"><path d="M0 10 A30 10 0 0 0 60 10 V60 A30 10 0 0 1 0 60 Z" fill="#eef7f1" stroke="#2f855a" stroke-width="2"/><ellipse cx="30" cy="10" rx="30" ry="10" fill="#fff" stroke="#2f855a" stroke-width="2"/><path d="M0 28 A30 10 0 0 0 60 28 M0 44 A30 10 0 0 0 60 44" fill="none" stroke="#2f855a" stroke-opacity=".5" stroke-width="1.5"/></g>
-</defs>
-<rect width="1600" height="1244" fill="#f6f7f9"/>
-
-<!-- Header -->
-<rect x="30" y="30" width="6" height="36" rx="3" fill="#3b65c4"/>
-<text x="48" y="60" class="dk" font-size="30" font-weight="700">💾 📦 Storage Estimation</text>
-<text x="30" y="94" class="g" font-size="15.5"><tspan class="bl b">per Day / Year</tspan> · <tspan class="gr b">with Replication Factor</tspan></text>
-
-<!-- ========== RAW / DAY ========== -->
-<rect x="30" y="140" width="760" height="260" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="126" width="260" height="30" rx="6" fill="#3b65c4"/><text x="175" y="147" class="c w">📥 RAW STORAGE / DAY</text>
-<rect x="50" y="166" width="720" height="48" rx="10" fill="#eef3fc"/>
-<text x="410" y="196" class="c b bl" font-size="16">Raw Storage / Day = Daily Writes × Avg Record / Payload Size</text>
-<text x="50" y="240">⚠️ Remember to include <tspan class="b">metadata, indexes, tombstones/versions, or overhead</tspan></text>
-<text x="50" y="262">when relevant (<tspan class="b or">~10%–30% extra</tspan> depending on engine).</text>
-<text x="50" y="296" class="g" font-size="13">What one record really costs on disk (illustrative)</text>
-<rect x="50" y="306" width="560" height="36" rx="6" fill="#eef3fc" stroke="#3b65c4" stroke-opacity=".6" stroke-width="1.5"/><text x="330" y="329" class="c b bl">📄 payload (e.g., 2 KB)</text>
-<rect x="610" y="306" width="160" height="36" rx="6" fill="#fdf4e8" stroke="#b8741f" stroke-opacity=".6" stroke-width="1.5"/><text x="690" y="329" class="c b or">+10–30%</text>
-<text x="410" y="370" class="c g" font-size="13">overhead = metadata · indexes · tombstones/versions</text>
-
-<!-- ========== STORAGE / YEAR ========== -->
-<rect x="810" y="140" width="760" height="260" rx="14" fill="#fff" stroke="#2f855a" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="825" y="126" width="240" height="30" rx="6" fill="#2f855a"/><text x="945" y="147" class="c w">📆 STORAGE / YEAR</text>
-<rect x="830" y="166" width="720" height="48" rx="10" fill="#eef7f1"/>
-<text x="1190" y="196" class="c b gr" font-size="16">Storage / Year = Raw / Day × 365 × Replication Factor</text>
-<text x="830" y="240"><tspan class="b gr">🧬 Replication Factor (RF):</tspan> number of copies kept for durability and availability</text>
-<text x="830" y="262">(e.g., RF = 3 across availability zones or replicas).</text>
-<text x="850" y="318" class="b gr" font-size="16">RF = 3 →</text>
-<use href="#dbg" transform="translate(960,284) scale(.6)"/><use href="#dbg" transform="translate(1120,284) scale(.6)"/><use href="#dbg" transform="translate(1280,284) scale(.6)"/>
-<g class="c g" font-size="13"><text x="978" y="346">copy 1 · AZ-1</text><text x="1138" y="346">copy 2 · AZ-2</text><text x="1298" y="346">copy 3 · AZ-3</text></g>
-<text x="1138" y="376" class="c b gr" font-size="14">= 3× the raw storage on disk</text>
-
-<!-- ========== WRITES → 5-YEAR (left, wide) ========== -->
-<rect x="30" y="450" width="1060" height="360" rx="14" fill="#fff" stroke="#475569" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="45" y="436" width="380" height="30" rx="6" fill="#475569"/><text x="235" y="457" class="c w">FROM WRITES TO 5-YEAR STORAGE</text>
-<g stroke-opacity=".6" stroke-width="1.5"><rect x="50" y="476" width="162" height="96" rx="12" fill="#f4f0fb" stroke="#7c5cbf"/><rect x="264" y="476" width="162" height="96" rx="12" fill="#eef3fc" stroke="#3b65c4"/><rect x="478" y="476" width="162" height="96" rx="12" fill="#eef3fc" stroke="#3b65c4"/><rect x="692" y="476" width="162" height="96" rx="12" fill="#eef7f1" stroke="#2f855a"/><rect x="906" y="476" width="162" height="96" rx="12" fill="#fbefee" stroke="#c0504d"/></g>
-<g class="c b" font-size="14"><text x="131" y="500" class="pu">📝 New items</text><text x="345" y="500" class="bl">📥 Raw / day</text><text x="559" y="500" class="bl">📆 Raw / year</text><text x="773" y="500" class="gr">🧬 Replicated / yr</text><text x="987" y="500" class="rd">🗓️ 5 years</text></g>
-<g class="c b" font-size="24"><text x="131" y="536" class="pu">1M</text><text x="345" y="536" class="bl">2 GB</text><text x="559" y="536" class="bl">730 GB</text><text x="773" y="536" class="gr">2.19 TB</text><text x="987" y="536" class="rd">~10.95 TB</text></g>
-<g class="c g" font-size="13"><text x="131" y="558">per day</text><text x="345" y="558">1M × 2 KB</text><text x="559" y="558">~0.73 TB / yr</text><text x="773" y="558">2,190 GB / yr</text><text x="987" y="558">before overhead</text></g>
-<g stroke="#64748b" stroke-width="2.5" marker-end="url(#ad)"><path d="M214 530H260"/><path d="M428 530H474"/><path d="M642 530H688"/><path d="M856 530H902"/></g>
-<g class="c b dk" font-size="12.5"><text x="238" y="518">× 2 KB</text><text x="452" y="518">× 365</text><text x="666" y="518">× 3 RF</text><text x="880" y="518">× 5 yrs</text></g>
-<text x="560" y="600" class="c g">Example: 1M new items/day · 2 KB/item · RF = 3</text>
-<text x="50" y="636" class="b gr">📈 Cumulative replicated storage (RF = 3)</text>
-<path d="M60 770H680" stroke="#64748b" stroke-width="1.5"/>
-<g fill="#cfe8d8" stroke="#2f855a" stroke-opacity=".7" stroke-width="1.5"><rect x="80" y="748" width="90" height="22"/><rect x="200" y="726" width="90" height="44"/><rect x="320" y="704" width="90" height="66"/><rect x="440" y="682" width="90" height="88"/><rect x="560" y="660" width="90" height="110"/></g>
-<g class="c b gr" font-size="13.5"><text x="125" y="740">2.19 TB</text><text x="245" y="718">4.38 TB</text><text x="365" y="696">6.57 TB</text><text x="485" y="674">8.76 TB</text><text x="605" y="652">10.95 TB</text></g>
-<g class="c g" font-size="13"><text x="125" y="790">Yr 1</text><text x="245" y="790">Yr 2</text><text x="365" y="790">Yr 3</text><text x="485" y="790">Yr 4</text><text x="605" y="790">Yr 5</text></g>
-<text x="730" y="694" class="b gr">📈 Linear growth:</text>
-<text x="730" y="718">+2.19 TB every year</text>
-<text x="730" y="742" class="g" font-size="13.5">(assumes flat traffic; real systems grow!)</text>
-
-<!-- ========== USABLE vs RAW (right, narrow) ========== -->
-<rect x="1110" y="450" width="460" height="360" rx="14" fill="#fff" stroke="#b8741f" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1125" y="436" width="330" height="30" rx="6" fill="#b8741f"/><text x="1290" y="457" class="c w">⚠️ USABLE vs RAW CAPACITY</text>
-<text x="1130" y="498">Always check <tspan class="b gr">usable capacity</tspan> vs. <tspan class="b">raw disk capacity</tspan></text>
-<text x="1130" y="520">plus <tspan class="b or">headroom</tspan> (20%–30% free space for compaction,</text>
-<text x="1130" y="542">rebalancing, and growth).</text>
-<rect x="1130" y="566" width="420" height="128" rx="6" fill="#eef7f1" stroke="#2f855a" stroke-opacity=".6" stroke-width="1.5"/><text x="1340" y="614" class="c b gr">💾 Data (≈ 70–80% of disk, max)</text>
-<text x="1340" y="644" class="c" font-size="13.5">e.g., 10.95 TB ÷ 0.7 ≈ <tspan class="b">~15.6 TB</tspan> raw disk</text>
-<text x="1340" y="664" class="c" font-size="13.5">to provision (illustrative)</text>
-<rect x="1130" y="694" width="420" height="56" rx="6" fill="#fdf4e8" stroke="#b8741f" stroke-width="1.5" stroke-dasharray="6 4"/><text x="1340" y="718" class="c b or">🫧 20–30% headroom</text>
-<text x="1340" y="738" class="c g" font-size="13">compaction · rebalancing · growth</text>
-
-<g transform="translate(0,-210)">
-<!-- ========== WORKED EXAMPLE (left, wide) ========== -->
-<rect x="30" y="1070" width="1000" height="280" rx="14" fill="#fff" stroke="#3b65c4" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="45" y="1056" width="240" height="30" rx="6" fill="#3b65c4"/><text x="165" y="1077" class="c w">📋 WORKED EXAMPLE</text>
-<text x="530" y="1102" class="c g">1M new items/day · 2 KB/item · RF = 3</text>
-<rect x="50" y="1114" width="960" height="40" rx="6" fill="#eef3fc"/>
-<g class="b bl"><text x="66" y="1140">Step</text><text x="316" y="1140">Formula</text><text x="576" y="1140">Example</text></g>
-<path d="M50 1198H1010M50 1242H1010M50 1286H1010M300 1114V1330M560 1114V1330" stroke="#e2e8f0" stroke-width="1.2"/>
-<g class="b"><text x="66" y="1182" class="bl">Raw / Day</text><text x="66" y="1226" class="bl">Raw / Year</text><text x="66" y="1270" class="gr">Replicated / Year (RF=3)</text><text x="66" y="1314" class="rd">5-Year Raw + RF=3</text></g>
-<g><text x="316" y="1182">1,000,000 × 2 KB</text><text x="316" y="1226">2 GB/day × 365 days</text><text x="316" y="1270">Raw / Year × 3</text><text x="316" y="1314">Replicated / Year × 5</text></g>
-<text x="576" y="1182">2,000,000 KB = <tspan class="b bl">2 GB / day</tspan></text>
-<text x="576" y="1226"><tspan class="b bl">730 GB / year</tspan> (~0.73 TB/yr)</text>
-<text x="576" y="1270"><tspan class="b gr">2,190 GB / year</tspan> (~2.19 TB/yr)</text>
-<text x="576" y="1314"><tspan class="b rd">~10.95 TB</tspan> (before index/compaction overhead)</text>
-
-<!-- ========== UNIT CHEAT SHEET (right, narrow) ========== -->
-<rect x="1050" y="1070" width="520" height="280" rx="14" fill="#fff" stroke="#7c5cbf" stroke-opacity=".55" stroke-width="1.5"/>
-<rect x="1065" y="1056" width="250" height="30" rx="6" fill="#7c5cbf"/><text x="1190" y="1077" class="c w">📏 UNIT CHEAT SHEET</text>
-<g fill="#f4f0fb"><rect x="1070" y="1092" width="480" height="34" rx="10"/><rect x="1070" y="1132" width="480" height="34" rx="10"/><rect x="1070" y="1172" width="480" height="34" rx="10"/><rect x="1070" y="1212" width="480" height="34" rx="10"/><rect x="1070" y="1252" width="480" height="34" rx="10"/></g>
-<g class="b pu" font-size="17"><text x="1180" y="1115" class="e">1 KB</text><text x="1180" y="1155" class="e">1 MB</text><text x="1180" y="1195" class="e">1 GB</text><text x="1180" y="1235" class="e">1 TB</text><text x="1180" y="1275" class="e">1 PB</text></g>
-<g><text x="1196" y="1115">= 10³ bytes</text><text x="1196" y="1155">= 10⁶ bytes</text><text x="1196" y="1195">= 10⁹ bytes</text><text x="1196" y="1235">= 10¹² bytes</text><text x="1196" y="1275">= 10¹⁵ bytes</text></g>
-<g class="c g" font-size="13"><text x="1310" y="1312">Decimal SI approximation often used in HLD estimates</text><text x="1310" y="1330">· each step = ×1,000</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 770" width="1600" height="770" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.z3{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.v{font-size:20px;font-weight:700}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke:#94a3b8;stroke-width:1.4;marker-end:url(#a)}.s1{fill:#5b8a7a}.s11{stroke:#5b8a7a;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#76689a}.s31{stroke:#76689a;marker-end:url(#a-s3)}.s4{fill:#a0804e}.s41{stroke:#a0804e;marker-end:url(#a-s4)}.c1{fill:#52708f}.c11{stroke:#52708f;marker-end:url(#a-c1)}.c2{fill:#76689a}.c21{stroke:#76689a;marker-end:url(#a-c2)}.c3{fill:#5b8a7a}.c31{stroke:#5b8a7a;marker-end:url(#a-c3)}.c4{fill:#a0804e}.c41{stroke:#a0804e;marker-end:url(#a-c4)}.c5{fill:#a06a7c}.c51{stroke:#a06a7c;marker-end:url(#a-c5)}.ok{fill:#2f6b47}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1600" height="770" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#5b8a7a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">💽 Storage per Day / Year <tspan class="c3">(with Replication Factor)</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Writes × object size gives daily growth. Retention, replicas and overhead turn that into the disks you actually buy.</text>
+<rect x="30" y="140" width="1540" height="260" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="166" width="1520" height="224" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="126" width="520" height="30" rx="6" fill="#5b8a7a"/><text x="310" y="147" class="c w">🧮 FROM WRITES TO PETABYTES · SAME TWITTER-LIKE SYSTEM</text>
+<rect x="50" y="172" width="430" height="120" rx="10" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<g class="z3">
+<text x="66" y="198" class="dk">📝 text: 300 M posts/day × 1 KB</text><text x="466" y="198" class="e b dk">300 GB/day</text>
+<text x="66" y="226" class="dk">🖼️ media: 10% × 300 M = 30 M × 500 KB</text><text x="466" y="226" class="e b dk">15 TB/day</text>
+<path d="M66 240H466" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/>
+<text x="66" y="264" class="b c3">➕ daily growth</text><text x="466" y="264" class="e b c3 z6">≈ 15.3 TB/day</text>
 </g>
-
-<text x="800" y="1200" class="c dk" font-size="18" font-weight="600">“Writes × size × 365 × RF, then leave room to breathe.”</text>
+<path d="M482 247H506" class="A"/>
+<g class="z3">
+<rect x="508" y="182" width="240" height="130" rx="10" fill="#eef5f2" stroke="#5b8a7a" class="o" stroke-opacity=".5"/><text x="628" y="208" class="c b c3">1. 📅 per year</text><text x="628" y="248" class="c v dk">≈ 5.6 PB</text><text x="628" y="284" class="c g z5">15.3 TB × 365</text>
+<path d="M750 247H776" class="A"/>
+<rect x="778" y="182" width="240" height="130" rx="10" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="898" y="208" class="c b c1">2. 👯 × replication factor 3</text><text x="898" y="248" class="c v dk">≈ 16.8 PB</text><text x="898" y="284" class="c g z5">3 copies across 3 AZs</text>
+<path d="M1020 247H1046" class="A"/>
+<rect x="1048" y="182" width="240" height="130" rx="10" fill="#f2f0f7" stroke="#76689a" class="o" stroke-opacity=".5"/><text x="1168" y="208" class="c b c2">3. 🗓️ × 5 years retention</text><text x="1168" y="248" class="c v dk">≈ 84 PB</text><text x="1168" y="284" class="c g z5">nothing deleted</text>
+<path d="M1290 247H1316" class="A"/>
+<rect x="1318" y="182" width="232" height="130" rx="10" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/><text x="1434" y="208" class="c b rd">4. 💿 drives at 70% fill</text><text x="1434" y="248" class="c v dk">≈ 7,500</text><text x="1434" y="284" class="c g z5">84 PB ÷ 16 TB ÷ 0.7</text>
+</g>
+<rect x="50" y="342" width="1500" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" class="o" stroke-opacity=".5"/>
+<text x="800" y="367" class="c m b dk z3">total = writes/day × size × 365 × years × replication factor × overhead (indexes, metadata ≈ 1.2–1.5) ÷ target fill</text>
+<g transform="translate(0,-40)">
+<rect x="30" y="480" width="760" height="290" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="506" width="740" height="254" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="466" width="420" height="30" rx="6" fill="#52708f"/><text x="260" y="487" class="c w">👯 REPLICATION FACTOR vs ERASURE CODING</text>
+<text x="50" y="526" class="b c1 z6">Replication · RF = 3</text>
+<rect x="50" y="540" width="70" height="80" rx="8" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><text x="85" y="585" class="c b c1">📄 A</text>
+<path d="M122 580H158" class="A"/>
+<g class="z5">
+<rect x="160" y="536" width="190" height="26" rx="6" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="255" y="553" class="c dk">AZ-1 · copy A</text>
+<rect x="160" y="567" width="190" height="26" rx="6" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="255" y="584" class="c dk">AZ-2 · copy A</text>
+<rect x="160" y="598" width="190" height="26" rx="6" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="255" y="615" class="c dk">AZ-3 · copy A</text>
+</g>
+<text x="50" y="652" class="dk z3">3.0× raw · survives 2 lost copies</text>
+<text x="420" y="526" class="b c2 z6">Erasure coding · RS(6,3)</text>
+<g>
+<rect x="420" y="545" width="34" height="34" rx="5" fill="#76689a" fill-opacity=".55"/><rect x="458" y="545" width="34" height="34" rx="5" fill="#76689a" fill-opacity=".55"/><rect x="496" y="545" width="34" height="34" rx="5" fill="#76689a" fill-opacity=".55"/><rect x="534" y="545" width="34" height="34" rx="5" fill="#76689a" fill-opacity=".55"/><rect x="572" y="545" width="34" height="34" rx="5" fill="#76689a" fill-opacity=".55"/><rect x="610" y="545" width="34" height="34" rx="5" fill="#76689a" fill-opacity=".55"/>
+<rect x="660" y="545" width="34" height="34" rx="5" fill="#a0804e" fill-opacity=".55"/><rect x="698" y="545" width="34" height="34" rx="5" fill="#a0804e" fill-opacity=".55"/><rect x="736" y="545" width="34" height="34" rx="5" fill="#a0804e" fill-opacity=".55"/>
+</g>
+<text x="532" y="600" class="c c2 z5">6 data chunks</text><text x="715" y="600" class="c c4 z5">3 parity</text>
+<text x="420" y="652" class="dk z3">1.5× raw · survives any 3 lost chunks</text>
+<rect x="50" y="694" width="720" height="34" rx="6" fill="#f8fafc"/>
+<text x="410" y="716" class="c m dk z3">RF 3 = 3.0×   ·   RF 2 = 2.0×   ·   RS(6,3) = 1.5×   ·   RS(10,4) = 1.4×</text>
+<rect x="810" y="480" width="760" height="170" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="506" width="740" height="134" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="466" width="220" height="30" rx="6" fill="#76689a"/><text x="940" y="487" class="c w">🌡️ TIER BY AGE</text>
+<g class="z3">
+<rect x="830" y="512" width="220" height="100" rx="10" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/><text x="940" y="538" class="c b rd">🔥 hot · SSD</text><text x="940" y="562" class="c dk">last ~30 days</text><text x="940" y="584" class="c g z5">RF 3 · most reads land here</text>
+<path d="M1052 562H1078" class="A"/>
+<rect x="1080" y="512" width="220" height="100" rx="10" fill="#f7f2ea" stroke="#a0804e" class="o" stroke-opacity=".5"/><text x="1190" y="538" class="c b c4">🌤️ warm · HDD</text><text x="1190" y="562" class="c dk">30 days – 1 year</text><text x="1190" y="584" class="c g z5">RF 3 or erasure coding</text>
+<path d="M1302 562H1328" class="A"/>
+<rect x="1330" y="512" width="220" height="100" rx="10" fill="#eef2f7" stroke="#52708f" class="o" stroke-opacity=".5"/><text x="1440" y="538" class="c b c1">🧊 cold · archive</text><text x="1440" y="562" class="c dk">older than 1 year</text><text x="1440" y="584" class="c g z5">erasure coded · cheapest</text>
+</g>
+<rect x="810" y="680" width="760" height="90" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="706" width="740" height="54" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="666" width="440" height="30" rx="6" fill="#a0804e"/><text x="1050" y="687" class="c w">🔁 COLD YEARS ON ERASURE CODING</text>
+<g class="z3 b">
+<rect x="830" y="706" width="220" height="44" rx="8" fill="#f8eeee" stroke="#b65a5a" class="o" stroke-opacity=".5"/><text x="940" y="733" class="c rd">💽 84 PB · RF 3</text>
+<path d="M1052 728H1078" class="A"/>
+<rect x="1080" y="706" width="220" height="44" rx="8" fill="#f7f2ea" stroke="#a0804e" class="o" stroke-opacity=".5"/><text x="1190" y="733" class="c c4">➗ ÷ 3 = 28 PB raw</text>
+<path d="M1302 728H1328" class="A"/>
+<rect x="1330" y="706" width="220" height="44" rx="8" fill="#eef5f0" stroke="#4f8a62" class="o" stroke-opacity=".5"/><text x="1440" y="733" class="c gr">🧊 × 1.5 ≈ 42 PB</text>
+</g>
+</g>
 </svg>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1068" viewBox="0 0 1600 1068">
+<style>
+text{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.t{font-size:12.5px;fill:#334155}.sm{font-size:11.5px}.xs{font-size:10px}.b{font-weight:700}
+.w{font-size:13px;font-weight:700;fill:#fff}.wt{font-size:11px;fill:#fff;fill-opacity:.9;text-anchor:end}
+.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;font-weight:600;fill:#1e293b;text-anchor:middle}
+.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.dk{fill:#1e293b}
+.gr{fill:#3f7a52}.rd{fill:#b04545}.c1{fill:#3f5f80}.c2{fill:#6a5c90}.c4{fill:#94703a}
+.ni{fill:#e6edf5;stroke:#52708f;stroke-width:1.2}.nl{fill:#e6f1ec;stroke:#5b8a7a;stroke-width:1.2}
+.na{fill:#f7ecd9;stroke:#a0804e;stroke-width:1.8}.no{fill:#fae6e6;stroke:#b65a5a;stroke-width:1.8}
+.ds{stroke-dasharray:3 2}.hp{fill:#f1d9ad}.dv{stroke:#94a3b8;stroke-width:1}
+.ed{stroke:#94a3b8;stroke-width:1.3;fill:none}.pe{stroke:#c08a3e;stroke-width:2.2;fill:none;stroke-dasharray:5 3}
+</style>
+<rect width="1600" height="1068" fill="#f8fafc"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🌳 B-tree · 1 / 3 · Concept</text>
+<text x="30" y="94" class="g" font-size="15">a self-balancing, multi-way search tree · many keys per node keep the tree shallow on disk</text>
+<text x="1570" y="58" class="e" font-size="15"><tspan class="b c1">1. Concept</tspan><tspan class="g"> → 2. Insertion → 3. Deletion</tspan></text>
+<path d="M30 114H1570" stroke="#cbd5e1" stroke-width="1.2"/><path d="M30 114H230" stroke="#52708f" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(30 134) scale(1.222222) translate(-30 -96)">
+<rect x="30" y="96" width="620" height="200" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="85" width="190" height="24" rx="6" fill="#52708f"/><text x="141" y="101.5" class="w c">📘 WHAT IS A B-TREE</text>
+<text x="42" y="150" class="t">🌲 A generalised binary search tree: each node stores many sorted keys</text>
+<text x="42" y="170" class="t">    and one more child pointer than it has keys.</text>
+<text x="42" y="190" class="t">📏 Every root → leaf path has the same length, so the tree is always balanced.</text>
+<text x="42" y="210" class="t">📦 Nodes stay inside an occupancy range set by the order <tspan class="b">m</tspan> or minimum degree <tspan class="b">t</tspan>:</text>
+<text x="42" y="230" class="t">    non-root nodes hold <tspan class="b c1">t − 1</tspan> to <tspan class="b c1">2t − 1</tspan> keys.</text>
+<text x="42" y="250" class="t">👑 The root is the exception: it may hold as few as 1 key.</text>
+<text x="42" y="270" class="t">💾 One node ≈ one disk page → only a handful of page reads per lookup.</text>
+<rect x="670" y="96" width="300" height="200" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="85" width="196" height="24" rx="6" fill="#76689a"/><text x="784" y="101.5" class="w c">🔒 CORE INVARIANTS</text>
+<text x="682" y="150" class="t b c2">1. Sorted order</text>
+<text x="682" y="168" class="t">    keys ascend inside every node; child i</text>
+<text x="682" y="186" class="t">    holds the keys between k(i−1) and k(i)</text>
+<text x="682" y="208" class="t b c2">2. Uniform depth</text>
+<text x="682" y="226" class="t">    all leaves sit on the same level</text>
+<text x="682" y="248" class="t b c2">3. Occupancy bounds</text>
+<text x="682" y="266" class="t">    non-root nodes stay partly full;</text>
+<text x="682" y="284" class="t">    k keys → k + 1 child pointers</text>
+<rect x="990" y="96" width="300" height="200" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="1006" y="85" width="183" height="24" rx="6" fill="#a0804e"/><text x="1097.5" y="101.5" class="w c">⚙️ THIS SERIES USES</text>
+<text x="1002" y="150" class="t b c4">t = 2 → min 1 · max 3 keys per node</text>
+<text x="1002" y="168" class="t g">(a 2-3-4 tree: 2, 3 or 4 children)</text>
+<text x="1002" y="190" class="t">💥 <tspan class="b rd">overflow</tspan> = a node reaches 4 keys</text>
+<text x="1002" y="208" class="t">    → split it (page 2.)</text>
+<text x="1002" y="230" class="t">🕳️ <tspan class="b rd">underflow</tspan> = non-root node, 0 keys</text>
+<text x="1002" y="248" class="t">    → borrow or merge (page 3.)</text>
+<rect class="ni" x="1002" y="262" width="14" height="12" rx="2"/><text x="1022" y="272" class="g sm">internal</text>
+<rect class="nl" x="1082" y="262" width="14" height="12" rx="2"/><text x="1102" y="272" class="g sm">leaf</text>
+<rect class="na" x="1002" y="279" width="14" height="12" rx="2"/><text x="1022" y="289" class="g sm">changed</text>
+<rect class="no" x="1082" y="279" width="14" height="12" rx="2"/><text x="1102" y="289" class="g sm">overflow / underflow</text>
+<rect x="30" y="316" width="620" height="330" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="305" width="130" height="24" rx="6" fill="#5b8a7a"/><text x="111" y="321.5" class="w c">🧩 ANATOMY</text><text x="638" y="338" class="e g sm">the tree after 13 inserts (page 2.)</text>
+<text x="46" y="391" class="g sm">level 1</text><text x="46" y="466" class="g sm">level 2</text><text x="46" y="541" class="g sm">level 3</text>
+<g transform="translate(150 372) scale(1.3)">
+<path class="ed" d="M126 22L70 58M146 22L202 58M60 80L39 116M80 80L101 116M179 80L150 116M225 80L254 116"/><path class="pe" d="M202 80L199 116"/>
+<rect class="ni" x="123" y="0" width="26" height="22" rx="4"/><text class="k" x="136" y="15">40</text>
+<rect class="ni" x="57" y="58" width="26" height="22" rx="4"/><text class="k" x="70" y="73">30</text>
+<rect class="ni" x="176" y="58" width="52" height="22" rx="4"/><path class="dv" d="M202 58v22"/><text class="k" x="189" y="73">60</text><text class="k" x="215" y="73">70</text>
+<rect class="nl" x="0" y="116" width="78" height="22" rx="4"/><path class="dv" d="M26 116v22M52 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text><text class="k" x="65" y="131">25</text>
+<rect class="nl" x="88" y="116" width="26" height="22" rx="4"/><text class="k" x="101" y="131">35</text>
+<rect class="nl" x="124" y="116" width="52" height="22" rx="4"/><path class="dv" d="M150 116v22"/><text class="k" x="137" y="131">50</text><text class="k" x="163" y="131">55</text>
+<rect class="na" x="186" y="116" width="26" height="22" rx="4"/><text class="k" x="199" y="131">65</text>
+<rect class="nl" x="222" y="116" width="52" height="22" rx="4"/><path class="dv" d="M248 116v22"/><text class="k" x="235" y="131">80</text><text class="k" x="261" y="131">90</text>
+</g>
+<text x="354" y="391" class="b c1 sm">👑 root · 1 key → 2 children</text>
+<text x="216" y="466" class="e b c1 sm">internal node 🔀</text>
+<text x="456" y="458" class="b c2 sm">2 keys → 3 child pointers</text>
+<text x="456" y="475" class="g sm">middle: 60 &lt; x &lt; 70 → [65]</text>
+<path d="M150 564H506" stroke="#5b8a7a" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="328" y="582" class="c b sm gr">🍃 leaves · all at the same depth (uniform depth)</text>
+<text x="42" y="610" class="t">🔢 keys inside a node are sorted · a node with k keys has k + 1 child pointers</text>
+<text x="42" y="630" class="t">🧭 each pointer leads to the keys that fall between its two neighbouring keys</text>
+<rect x="670" y="316" width="620" height="330" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="305" width="121" height="24" rx="6" fill="#76689a"/><text x="746.5" y="321.5" class="w c">🔍 SEARCH</text><text x="1278" y="338" class="e g sm">find 55 · then 45</text>
+<g transform="translate(690 372) scale(1.15)">
+<path class="ed" d="M126 22L70 58M60 80L39 116M80 80L101 116M202 80L199 116M225 80L254 116"/><path class="pe" d="M146 22L202 58M179 80L150 116"/>
+<rect class="ni" x="123" y="0" width="26" height="22" rx="4"/><text class="k" x="136" y="15">40</text><text x="155" y="15" class="b c4" font-size="11">1.</text>
+<rect class="ni" x="57" y="58" width="26" height="22" rx="4"/><text class="k" x="70" y="73">30</text>
+<rect class="ni" x="176" y="58" width="52" height="22" rx="4"/><path class="dv" d="M202 58v22"/><text class="k" x="189" y="73">60</text><text class="k" x="215" y="73">70</text><text x="234" y="73" class="b c4" font-size="11">2.</text>
+<rect class="nl" x="0" y="116" width="78" height="22" rx="4"/><path class="dv" d="M26 116v22M52 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text><text class="k" x="65" y="131">25</text>
+<rect class="nl" x="88" y="116" width="26" height="22" rx="4"/><text class="k" x="101" y="131">35</text>
+<rect class="na" x="124" y="116" width="52" height="22" rx="4"/><rect class="hp" x="151.5" y="117.5" width="23" height="19" rx="3"/><path class="dv" d="M150 116v22"/><text class="k" x="137" y="131">50</text><text class="k c4" x="163" y="131">55</text>
+<rect class="nl" x="186" y="116" width="26" height="22" rx="4"/><text class="k" x="199" y="131">65</text>
+<rect class="nl" x="222" y="116" width="52" height="22" rx="4"/><path class="dv" d="M248 116v22"/><text class="k" x="235" y="131">80</text><text class="k" x="261" y="131">90</text>
+<text x="150" y="153" class="c b c4" font-size="11">3.</text>
+</g>
+<text x="1025" y="384" class="t b c2">find 55</text>
+<text x="1025" y="404" class="t">1. [40]: 55 &gt; 40 → right</text>
+<text x="1025" y="422" class="t">2. [60, 70]: 55 &lt; 60 → left</text>
+<text x="1025" y="440" class="t">3. [50, 55]: <tspan class="b gr">found ✅</tspan></text>
+<text x="1025" y="470" class="t b c2">find 45</text>
+<text x="1025" y="490" class="t">1. [40]: 45 &gt; 40 → right</text>
+<text x="1025" y="508" class="t">2. [60, 70]: 45 &lt; 60 → left</text>
+<text x="1025" y="526" class="t">3. [50, 55]: <tspan class="b rd">no 45 → absent ✗</tspan></text>
+<text x="682" y="572" class="t">Start at the root → binary search the node’s keys → on a match, return it.</text>
+<text x="682" y="592" class="t">Otherwise follow the pointer between the two bounding keys and repeat;</text>
+<text x="682" y="612" class="t">reaching a leaf without a match means the key is absent.</text>
+<text x="682" y="634" class="t b c1">📄 one node = one page read · cost ≈ tree height × in-node search</text>
+<rect x="30" y="666" width="300" height="170" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="655" width="139" height="24" rx="6" fill="#52708f"/><text x="115.5" y="671.5" class="w c">⏱️ COMPLEXITY</text>
+<text x="42" y="720" class="b c1" font-size="12.5">🔍 search</text><text x="318" y="720" class="e b dk" font-size="13">O(log_B N)</text>
+<text x="42" y="746" class="b c1" font-size="12.5">➕ insert</text><text x="318" y="746" class="e b dk" font-size="13">O(log_B N)</text>
+<text x="42" y="772" class="b c1" font-size="12.5">➖ delete</text><text x="318" y="772" class="e b dk" font-size="13">O(log_B N)</text>
+<path d="M42 728H318M42 754H318" stroke="#e2e8f0"/>
+<text x="42" y="800" class="g sm">📄 B = keys per page (often hundreds)</text>
+<text x="42" y="820" class="g sm">→ typically 3–5 page reads at massive scale</text>
+<rect x="350" y="666" width="300" height="170" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="366" y="655" width="86" height="24" rx="6" fill="#4f8a62"/><text x="409" y="671.5" class="w c">✅ PROS</text>
+<text x="362" y="722" class="t">⚖️ guaranteed balance</text>
+<text x="362" y="748" class="t">📏 predictable worst-case depth</text>
+<text x="362" y="774" class="t">🔀 solid mixed read + write behaviour</text>
+<text x="362" y="800" class="t">🎯 supports equality and range queries</text>
+<rect x="670" y="666" width="300" height="170" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="655" width="86" height="24" rx="6" fill="#b65a5a"/><text x="729" y="671.5" class="w c">⚠️ CONS</text>
+<text x="682" y="722" class="t">🔑 internal nodes hold keys + pointers</text>
+<text x="682" y="740" class="t">    → lower fan-out than B+ trees</text>
+<text x="682" y="766" class="t">↕️ range scans bounce across levels</text>
+<text x="682" y="792" class="t">📄 splits / merges cause page churn</text>
+<text x="682" y="810" class="t">    and latch contention</text>
+<rect x="990" y="666" width="300" height="170" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="1006" y="655" width="152" height="24" rx="6" fill="#a0804e"/><text x="1082" y="671.5" class="w c">👀 WATCH-OUTS</text>
+<text x="1002" y="722" class="t">🏭 RDBMS engines favour <tspan class="b c1">B+ trees</tspan></text>
+<text x="1002" y="740" class="t">    for primary indexes</text>
+<text x="1002" y="766" class="t">🔗 <tspan class="b c2">B-link trees</tspan>: right-sibling pointers</text>
+<text x="1002" y="784" class="t">    + latch coupling for concurrency</text>
+<text x="1002" y="810" class="t">🔀 out-of-order inserts → more page</text>
+<text x="1002" y="828" class="t">    splits and internal fragmentation</text>
+</g>
+</svg>

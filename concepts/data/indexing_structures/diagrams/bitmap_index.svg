@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1260" viewBox="0 0 1600 1260">
+<style>
+text{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.t{font-size:14px;fill:#334155}.sm{font-size:12.5px}.xs{font-size:11px}.b{font-weight:700}
+.w{font-size:14px;font-weight:700;fill:#fff}
+.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;font-weight:600;fill:#1e293b;text-anchor:middle}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.dk{fill:#1e293b}
+.gr{fill:#3f7a52}.rd{fill:#b04545}.c1{fill:#3f5f80}.c2{fill:#6a5c90}.c3{fill:#8a5566}.c4{fill:#94703a}
+.on{fill:#dcefe2;stroke:#4f8a62;stroke-width:1.2}.of{fill:#fff;stroke:#cbd5e1;stroke-width:1}
+.dl{fill:#fae6e6;stroke:#b65a5a;stroke-width:1.2}.hl{fill:#f7ecd9;stroke:#a0804e;stroke-width:2.2}
+.ph{font-size:18px;font-weight:700;fill:#1e293b}
+</style>
+<rect width="1600" height="1260" fill="#f8fafc"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a0804e" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧮 Bitmap index · one bit per row, per value</text>
+<text x="30" y="94" class="g" font-size="15">combine filters with CPU AND / OR / NOT · built for low-cardinality analytics</text>
+<text x="1570" y="58" class="e" font-size="15"><tspan class="b gr">low cardinality ✅</tspan><tspan class="g">  ·  </tspan><tspan class="b rd">unique keys ✗</tspan></text>
+<path d="M30 114H1570" stroke="#cbd5e1" stroke-width="1.2"/><path d="M30 114H230" stroke="#a0804e" stroke-width="3" stroke-linecap="round"/>
+<rect x="30" y="150" width="500" height="240" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="137" width="232" height="26" rx="6" fill="#a0804e"/><text x="162" y="155" class="w c">📘 WHAT IS A BITMAP INDEX</text>
+<text x="46" y="194" class="t">🔢 one <tspan class="b c4">bit array</tspan> per distinct value</text>
+<text x="46" y="218" class="t">📍 bit i = 1 when row i has that value</text>
+<text x="46" y="242" class="t">⚡ filters combine with bitwise <tspan class="b">AND / OR / NOT</tspan></text>
+<g class="c xs g m"><text x="157" y="274">0</text><text x="187" y="274">1</text><text x="217" y="274">2</text><text x="247" y="274">3</text><text x="277" y="274">4</text><text x="307" y="274">5</text></g>
+<text x="46" y="295" class="xs b g">status</text>
+<g class="of"><rect x="144" y="280" width="26" height="22" rx="3"/><rect x="174" y="280" width="26" height="22" rx="3"/><rect x="204" y="280" width="26" height="22" rx="3"/><rect x="234" y="280" width="26" height="22" rx="3"/><rect x="264" y="280" width="26" height="22" rx="3"/><rect x="294" y="280" width="26" height="22" rx="3"/></g>
+<g class="c xs m dk"><text x="157" y="295">A</text><text x="187" y="295">I</text><text x="217" y="295">A</text><text x="247" y="295">A</text><text x="277" y="295">I</text><text x="307" y="295">A</text></g>
+<text x="46" y="323" class="sm b m c1">ACTIVE</text>
+<rect class="on" x="144" y="308" width="26" height="22" rx="3"/><rect class="of" x="174" y="308" width="26" height="22" rx="3"/><rect class="on" x="204" y="308" width="26" height="22" rx="3"/><rect class="on" x="234" y="308" width="26" height="22" rx="3"/><rect class="of" x="264" y="308" width="26" height="22" rx="3"/><rect class="on" x="294" y="308" width="26" height="22" rx="3"/>
+<g class="k"><text x="157" y="324">1</text><text x="187" y="324">0</text><text x="217" y="324">1</text><text x="247" y="324">1</text><text x="277" y="324">0</text><text x="307" y="324">1</text></g>
+<text x="46" y="351" class="sm b m c1">INACTIVE</text>
+<rect class="of" x="144" y="336" width="26" height="22" rx="3"/><rect class="on" x="174" y="336" width="26" height="22" rx="3"/><rect class="of" x="204" y="336" width="26" height="22" rx="3"/><rect class="of" x="234" y="336" width="26" height="22" rx="3"/><rect class="on" x="264" y="336" width="26" height="22" rx="3"/><rect class="of" x="294" y="336" width="26" height="22" rx="3"/>
+<g class="k"><text x="157" y="352">0</text><text x="187" y="352">1</text><text x="217" y="352">0</text><text x="247" y="352">0</text><text x="277" y="352">1</text><text x="307" y="352">0</text></g>
+<text x="340" y="324" class="sm g">1 bitmap per value,</text><text x="340" y="342" class="sm g">same row positions</text>
+<text x="46" y="378" class="g sm">row numbers on top · green = 1</text>
+<rect x="550" y="150" width="500" height="240" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="566" y="137" width="196" height="26" rx="6" fill="#76689a"/><text x="664" y="155" class="w c">🔒 CORE INVARIANTS</text>
+<text x="566" y="194" class="t b c2">1. Row ID alignment</text><text x="584" y="214" class="t">bit i means the same row in every bitmap</text>
+<text x="566" y="250" class="t b c2">2. One bitset per value</text><text x="584" y="270" class="t">per key or bucket, often compressed (Roaring, RLE)</text>
+<text x="566" y="306" class="t b c2">3. Visibility mask</text><text x="584" y="326" class="t">a deleted / invisible bitmap hides dead rows</text>
+<rect x="1070" y="150" width="500" height="240" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="1086" y="137" width="196" height="26" rx="6" fill="#52708f"/><text x="1184" y="155" class="w c">🔍 HOW SEARCH WORKS</text>
+<text x="1086" y="194" class="t"><tspan class="b c1">1.</tspan> fetch the bitmap for each predicate value</text>
+<text x="1086" y="222" class="t"><tspan class="b c1">2.</tspan> combine: AND for AND, OR for OR, NOT to exclude</text>
+<text x="1086" y="250" class="t"><tspan class="b c1">3.</tspan> AND NOT the deleted bitmap</text>
+<text x="1086" y="278" class="t"><tspan class="b c1">4.</tspan> read the set bit positions → row IDs</text>
+<text x="1086" y="368" class="g sm">one CPU AND covers 64 rows (more with SIMD)</text>
+<text x="30" y="430" class="ph">UPDATES &amp; ENCODINGS</text>
+<rect x="30" y="458" width="760" height="210" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="445" width="248" height="26" rx="6" fill="#4f8a62"/><text x="170" y="463" class="w c">✏️ UPDATES &amp; MAINTENANCE</text>
+<text x="46" y="502" class="t"><tspan class="b gr">1. Insert:</tspan> new row ID → set its bit in the matching value's bitmap</text>
+<text x="46" y="530" class="t"><tspan class="b gr">2. Update:</tspan> clear the bit in the old value, set it in the new one</text>
+<text x="46" y="558" class="t"><tspan class="b gr">3. Delete:</tspan> set the row's bit in the deleted bitmap</text>
+<text x="46" y="586" class="t"><tspan class="b gr">4. Compact:</tspan> re-encode RLE / Roaring blocks to stay fast</text>
+<text x="46" y="644" class="g sm">MVCC engines often defer changes to delta bitmaps, merged later</text>
+<rect x="810" y="458" width="760" height="210" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="826" y="445" width="206" height="26" rx="6" fill="#a0804e"/><text x="929" y="463" class="w c">🧬 ENCODING VARIANTS</text>
+<text x="826" y="504" class="t b c4">= Equality</text>
+<text x="826" y="532" class="t">one bitmap per value</text>
+<text x="826" y="556" class="t">status, tier, booleans</text>
+<text x="826" y="596" class="t b gr">best for low cardinality</text>
+<path d="M1060 486V650" stroke="#e2e8f0"/>
+<text x="1076" y="504" class="t b c4">≤ Range</text>
+<text x="1076" y="532" class="t">each bitmap means “≤ v”</text>
+<text x="1076" y="556" class="t">speeds up &lt;, ≤, BETWEEN</text>
+<text x="1076" y="596" class="t b rd">costs extra bitmaps</text>
+<path d="M1310 486V650" stroke="#e2e8f0"/>
+<text x="1326" y="504" class="t b c4">Σ Bit-sliced (BSI)</text>
+<text x="1326" y="532" class="t">one bitmap per binary digit</text>
+<text x="1326" y="556" class="t">SUM, MIN, MAX, &gt; filters</text>
+<text x="1326" y="596" class="t b gr">as bitwise arithmetic</text>
+<text x="30" y="708" class="ph">WORKED EXAMPLE</text>
+<rect x="30" y="736" width="1540" height="300" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="723" width="170" height="26" rx="6" fill="#52708f"/><text x="131" y="741" class="w c">🧪 STEP BY STEP</text>
+<text x="1558" y="758" class="e g sm">6 rows · bit strings read row 0 → row 5</text>
+<rect x="46" y="772" width="440" height="250" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="60" y="796" class="t b c1">1. data and its bitmaps</text>
+<g class="c xs g m"><text x="207" y="816">0</text><text x="243" y="816">1</text><text x="279" y="816">2</text><text x="315" y="816">3</text><text x="351" y="816">4</text><text x="387" y="816">5</text></g>
+<text x="60" y="839" class="xs b g">country</text><text x="60" y="867" class="xs b g">plan</text>
+<rect class="of" x="190" y="822" width="34" height="24" rx="3"/><rect class="of" x="226" y="822" width="34" height="24" rx="3"/><rect class="of" x="262" y="822" width="34" height="24" rx="3"/><rect class="of" x="298" y="822" width="34" height="24" rx="3"/><rect class="of" x="334" y="822" width="34" height="24" rx="3"/><rect class="of" x="370" y="822" width="34" height="24" rx="3"/>
+<g class="c xs m dk b"><text x="207" y="838">IN</text><text x="243" y="838">US</text><text x="279" y="838">IN</text><text x="315" y="838">DE</text><text x="351" y="838">IN</text><text x="387" y="838">US</text></g>
+<rect class="of" x="190" y="850" width="34" height="24" rx="3"/><rect class="of" x="226" y="850" width="34" height="24" rx="3"/><rect class="of" x="262" y="850" width="34" height="24" rx="3"/><rect class="of" x="298" y="850" width="34" height="24" rx="3"/><rect class="of" x="334" y="850" width="34" height="24" rx="3"/><rect class="of" x="370" y="850" width="34" height="24" rx="3"/>
+<g class="c xs m dk b"><text x="207" y="866">FREE</text><text x="243" y="866">PRO</text><text x="279" y="866">PRO</text><text x="315" y="866">FREE</text><text x="351" y="866">PRO</text><text x="387" y="866">FREE</text></g>
+<path d="M60 880H404" stroke="#e2e8f0"/>
+<text x="60" y="905" class="sm b m c1">country=IN</text><text x="60" y="933" class="sm b m c1">plan=PRO</text><text x="60" y="961" class="sm b m rd">deleted</text>
+<rect class="on" x="190" y="888" width="34" height="24" rx="3"/><rect class="of" x="226" y="888" width="34" height="24" rx="3"/><rect class="on" x="262" y="888" width="34" height="24" rx="3"/><rect class="of" x="298" y="888" width="34" height="24" rx="3"/><rect class="on" x="334" y="888" width="34" height="24" rx="3"/><rect class="of" x="370" y="888" width="34" height="24" rx="3"/>
+<g class="k"><text x="207" y="905">1</text><text x="243" y="905">0</text><text x="279" y="905">1</text><text x="315" y="905">0</text><text x="351" y="905">1</text><text x="387" y="905">0</text></g>
+<rect class="of" x="190" y="916" width="34" height="24" rx="3"/><rect class="on" x="226" y="916" width="34" height="24" rx="3"/><rect class="on" x="262" y="916" width="34" height="24" rx="3"/><rect class="of" x="298" y="916" width="34" height="24" rx="3"/><rect class="on" x="334" y="916" width="34" height="24" rx="3"/><rect class="of" x="370" y="916" width="34" height="24" rx="3"/>
+<g class="k"><text x="207" y="933">0</text><text x="243" y="933">1</text><text x="279" y="933">1</text><text x="315" y="933">0</text><text x="351" y="933">1</text><text x="387" y="933">0</text></g>
+<rect class="of" x="190" y="944" width="34" height="24" rx="3"/><rect class="of" x="226" y="944" width="34" height="24" rx="3"/><rect class="of" x="262" y="944" width="34" height="24" rx="3"/><rect class="of" x="298" y="944" width="34" height="24" rx="3"/><rect class="dl" x="334" y="944" width="34" height="24" rx="3"/><rect class="of" x="370" y="944" width="34" height="24" rx="3"/>
+<g class="k"><text x="207" y="961">0</text><text x="243" y="961">0</text><text x="279" y="961">0</text><text x="315" y="961">0</text><text x="351" y="961">1</text><text x="387" y="961">0</text></g>
+<text x="60" y="1004" class="g sm">row 4 is deleted (MVCC), but its bits remain</text>
+<rect x="506" y="772" width="620" height="250" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="520" y="794" class="t b c1">2. country = IN AND plan = PRO, live rows only</text>
+<g class="sm b m"><text x="520" y="825" class="c1">country=IN</text><text x="520" y="853" class="c1">&amp; plan=PRO</text><text x="520" y="889" class="g">=</text><text x="520" y="917" class="rd">&amp; ~deleted</text><text x="520" y="953" class="gr">= result</text></g>
+<rect class="on" x="660" y="808" width="34" height="24" rx="3"/><rect class="of" x="696" y="808" width="34" height="24" rx="3"/><rect class="on" x="732" y="808" width="34" height="24" rx="3"/><rect class="of" x="768" y="808" width="34" height="24" rx="3"/><rect class="on" x="804" y="808" width="34" height="24" rx="3"/><rect class="of" x="840" y="808" width="34" height="24" rx="3"/>
+<g class="k"><text x="677" y="825">1</text><text x="713" y="825">0</text><text x="749" y="825">1</text><text x="785" y="825">0</text><text x="821" y="825">1</text><text x="857" y="825">0</text></g>
+<rect class="of" x="660" y="836" width="34" height="24" rx="3"/><rect class="on" x="696" y="836" width="34" height="24" rx="3"/><rect class="on" x="732" y="836" width="34" height="24" rx="3"/><rect class="of" x="768" y="836" width="34" height="24" rx="3"/><rect class="on" x="804" y="836" width="34" height="24" rx="3"/><rect class="of" x="840" y="836" width="34" height="24" rx="3"/>
+<g class="k"><text x="677" y="853">0</text><text x="713" y="853">1</text><text x="749" y="853">1</text><text x="785" y="853">0</text><text x="821" y="853">1</text><text x="857" y="853">0</text></g>
+<path d="M520 866H890" stroke="#94a3b8"/>
+<rect class="of" x="660" y="872" width="34" height="24" rx="3"/><rect class="of" x="696" y="872" width="34" height="24" rx="3"/><rect class="on" x="732" y="872" width="34" height="24" rx="3"/><rect class="of" x="768" y="872" width="34" height="24" rx="3"/><rect class="on" x="804" y="872" width="34" height="24" rx="3"/><rect class="of" x="840" y="872" width="34" height="24" rx="3"/>
+<g class="k"><text x="677" y="889">0</text><text x="713" y="889">0</text><text x="749" y="889">1</text><text x="785" y="889">0</text><text x="821" y="889">1</text><text x="857" y="889">0</text></g>
+<rect class="on" x="660" y="900" width="34" height="24" rx="3"/><rect class="on" x="696" y="900" width="34" height="24" rx="3"/><rect class="on" x="732" y="900" width="34" height="24" rx="3"/><rect class="on" x="768" y="900" width="34" height="24" rx="3"/><rect class="of" x="804" y="900" width="34" height="24" rx="3"/><rect class="on" x="840" y="900" width="34" height="24" rx="3"/>
+<g class="k"><text x="677" y="917">1</text><text x="713" y="917">1</text><text x="749" y="917">1</text><text x="785" y="917">1</text><text x="821" y="917">0</text><text x="857" y="917">1</text></g>
+<path d="M520 930H890" stroke="#94a3b8"/>
+<rect class="of" x="660" y="936" width="34" height="24" rx="3"/><rect class="of" x="696" y="936" width="34" height="24" rx="3"/><rect class="hl" x="732" y="936" width="34" height="24" rx="3"/><rect class="of" x="768" y="936" width="34" height="24" rx="3"/><rect class="of" x="804" y="936" width="34" height="24" rx="3"/><rect class="of" x="840" y="936" width="34" height="24" rx="3"/>
+<g class="k"><text x="677" y="953">0</text><text x="713" y="953">0</text><text x="749" y="953">1</text><text x="785" y="953">0</text><text x="821" y="953">0</text><text x="857" y="953">0</text></g>
+<text x="906" y="917" class="xs b rd">row 4 masked out</text>
+<text x="906" y="953" class="t b gr">→ only row 2 ✅</text>
+<text x="520" y="1004" class="g sm">each step is one bitwise op over all rows at once</text>
+<rect x="1146" y="772" width="408" height="250" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1160" y="796" class="t b c1">3. high-cardinality guard</text>
+<text x="1160" y="826" class="t">user_id has 1,000,000 distinct values</text>
+<text x="1160" y="850" class="t">→ <tspan class="b rd">1,000,000 bitmaps, almost all 0s ✗</tspan></text>
+<g class="of"><rect x="1160" y="866" width="250" height="14" rx="2"/><rect x="1160" y="884" width="250" height="14" rx="2"/><rect x="1160" y="902" width="250" height="14" rx="2"/></g><g class="dl"><rect x="1196" y="866" width="16" height="14" rx="2"/><rect x="1322" y="884" width="16" height="14" rx="2"/><rect x="1250" y="902" width="16" height="14" rx="2"/></g>
+<text x="1422" y="898" class="t b g">…</text>
+<text x="1160" y="946" class="t b">use instead:</text>
+<text x="1160" y="970" class="t">• bin or bucket the values</text>
+<text x="1160" y="994" class="t">• bitmap join, B+ tree or inverted index</text>
+<rect x="30" y="1076" width="500" height="150" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="1063" width="150" height="26" rx="6" fill="#52708f"/><text x="121" y="1081" class="w c">⏱️ COMPLEXITY</text>
+<text x="46" y="1116" class="t b c1">multi-filter</text><text x="514" y="1116" class="e t b dk">≈ linear in compressed blocks</text>
+<path d="M46 1128H514" stroke="#e2e8f0"/>
+<text x="46" y="1148" class="t b c1">low cardinality</text><text x="514" y="1148" class="e t b gr">tiny storage</text>
+<path d="M46 1160H514" stroke="#e2e8f0"/>
+<text x="46" y="1180" class="t b c1">high cardinality</text><text x="514" y="1180" class="e t b rd">✗ one bitmap per value</text>
+<text x="46" y="1210" class="g sm">hardware AND / OR and POPCNT do the work</text>
+<rect x="550" y="1076" width="500" height="150" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="566" y="1063" width="164" height="26" rx="6" fill="#4f8a62"/><text x="648" y="1081" class="w c">⚖️ PROS &amp; CONS</text>
+<text x="566" y="1116" class="t"><tspan class="b gr">✅</tspan> tiny and cache friendly on low-cardinality columns</text>
+<text x="566" y="1144" class="t"><tspan class="b gr">✅</tspan> very fast AND / OR across many filters (OLAP)</text>
+<text x="566" y="1172" class="t"><tspan class="b rd">✗</tspan> blows up on high-cardinality / unique keys</text>
+<text x="566" y="1200" class="t"><tspan class="b rd">✗</tspan> write amp and lock contention on OLTP updates</text>
+<rect x="1070" y="1076" width="500" height="150" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".55"/><rect x="1086" y="1063" width="152" height="26" rx="6" fill="#b65a5a"/><text x="1162" y="1081" class="w c">👀 WATCH OUTS</text>
+<text x="1086" y="1116" class="t">🏭 heavy concurrent updates need append-only</text>
+<text x="1086" y="1134" class="t">    segments or delta buffers (e.g. Roaring)</text>
+<text x="1086" y="1166" class="t">🔢 reordering or compacting rows breaks bit</text>
+<text x="1086" y="1184" class="t">    offsets unless row IDs are mapped</text>
+</svg>

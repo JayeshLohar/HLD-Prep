@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1797" viewBox="0 0 1600 1797">
+<style>
+text{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.t{font-size:12.5px;fill:#334155}.sm{font-size:11.5px}.xs{font-size:10px}.b{font-weight:700}
+.w{font-size:13px;font-weight:700;fill:#fff}.wt{font-size:11px;fill:#fff;fill-opacity:.9;text-anchor:end}
+.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;font-weight:600;fill:#1e293b;text-anchor:middle}
+.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.dk{fill:#1e293b}
+.gr{fill:#3f7a52}.rd{fill:#b04545}.c1{fill:#3f5f80}.c2{fill:#6a5c90}.c4{fill:#94703a}
+.ni{fill:#e6edf5;stroke:#52708f;stroke-width:1.2}.nl{fill:#e6f1ec;stroke:#5b8a7a;stroke-width:1.2}
+.na{fill:#f7ecd9;stroke:#a0804e;stroke-width:1.8}.no{fill:#fae6e6;stroke:#b65a5a;stroke-width:1.8}
+.ds{stroke-dasharray:3 2}.hp{fill:#f1d9ad}.dv{stroke:#94a3b8;stroke-width:1}
+.ed{stroke:#94a3b8;stroke-width:1.3;fill:none}.pe{stroke:#c08a3e;stroke-width:2.2;fill:none;stroke-dasharray:5 3}
+.ar{stroke:#64748b;stroke-width:1.6;fill:none;marker-end:url(#ah)}
+.ph{font-size:17px;font-weight:700;fill:#1e293b}
+</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#64748b"/></marker></defs>
+<rect width="1600" height="1797" fill="#f8fafc"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🌳 B-tree · 2 / 3 · Insertion</text>
+<text x="30" y="94" class="g" font-size="15">13 inserts, one card each · max 3 keys per node · a 4th key overflows the node and splits it</text>
+<text x="1570" y="58" class="e" font-size="15"><tspan class="g">1. Concept → </tspan><tspan class="b c1">2. Insertion</tspan><tspan class="g"> → 3. Deletion</tspan></text>
+<path d="M30 114H1570" stroke="#cbd5e1" stroke-width="1.2"/><path d="M30 114H230" stroke="#52708f" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(30 134) scale(1.222222) translate(-30 -96)">
+<rect x="30" y="96" width="620" height="220" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="85" width="188" height="24" rx="6" fill="#4f8a62"/><text x="140" y="101.5" class="w c">➕ INSERT ALGORITHM</text>
+<text x="42" y="150" class="t">1. descend from the root to the leaf where the key belongs (sorted order)</text>
+<text x="42" y="170" class="t">2. the leaf has room → insert in place, done ✅</text>
+<text x="42" y="190" class="t">3. <tspan class="b rd">overflow</tspan> (4 keys) → split the node around its <tspan class="b c4">median key</tspan></text>
+<text x="42" y="210" class="t">    the median moves up into the parent · the two halves become its children</text>
+<text x="42" y="230" class="t">4. the parent overflows too → <tspan class="b">cascade</tspan> the split upward</text>
+<text x="42" y="250" class="t">5. the root splits → a <tspan class="b c1">new root</tspan> holds the median: the only way height grows 📈</text>
+<text x="42" y="278" class="t g">⚡ proactive (CLRS) variant: split full nodes on the way down,</text>
+<text x="42" y="296" class="t g">    so a split never has to climb back up the tree</text>
+<rect x="670" y="96" width="300" height="220" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="85" width="134" height="24" rx="6" fill="#a0804e"/><text x="753" y="101.5" class="w c">✂️ SPLIT RULE</text><text x="958" y="118" class="e g sm">max 3 keys</text>
+<text x="682" y="150" class="t">overflow at 4 keys [k0, k1, k2, k3]</text>
+<rect class="no" x="768" y="162" width="104" height="22" rx="4"/><rect class="hp" x="795.5" y="163.5" width="23" height="19" rx="3"/><path class="dv" d="M794 162v22M820 162v22M846 162v22"/><text class="k" x="781" y="177">k0</text><text class="k c4" x="807" y="177">k1</text><text class="k" x="833" y="177">k2</text><text class="k" x="859" y="177">k3</text>
+<path class="ar" d="M820 188V208"/><text x="834" y="203" class="b c4 sm">⬆ promote k1</text>
+<path class="ed" d="M810 234L773 266M830 234L872 266"/>
+<rect class="na" x="807" y="212" width="26" height="22" rx="4"/><text class="k" x="820" y="227">k1</text>
+<rect class="nl" x="760" y="266" width="26" height="22" rx="4"/><text class="k" x="773" y="281">k0</text>
+<rect class="nl" x="846" y="266" width="52" height="22" rx="4"/><path class="dv" d="M872 266v22"/><text class="k" x="859" y="281">k2</text><text class="k" x="885" y="281">k3</text>
+<text x="820" y="306" class="c g sm">k1 up · [k0] left · [k2, k3] right</text>
+<rect x="990" y="96" width="300" height="220" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="1006" y="85" width="169" height="24" rx="6" fill="#52708f"/><text x="1090.5" y="101.5" class="w c">🔢 THE SEQUENCE</text><text x="1278" y="118" class="e g sm">13 inserts</text>
+<rect class="nl" x="1010" y="142" width="32" height="24" rx="4"/><text class="k" x="1026" y="159">40</text>
+<rect class="nl" x="1048" y="142" width="32" height="24" rx="4"/><text class="k" x="1064" y="159">10</text>
+<rect class="nl" x="1086" y="142" width="32" height="24" rx="4"/><text class="k" x="1102" y="159">80</text>
+<rect class="no" x="1124" y="142" width="32" height="24" rx="4"/><text class="k" x="1140" y="159">30</text>
+<rect class="nl" x="1162" y="142" width="32" height="24" rx="4"/><text class="k" x="1178" y="159">60</text>
+<rect class="nl" x="1200" y="142" width="32" height="24" rx="4"/><text class="k" x="1216" y="159">20</text>
+<rect class="na" x="1238" y="142" width="32" height="24" rx="4"/><text class="k" x="1254" y="159">90</text>
+<rect class="nl" x="1010" y="174" width="32" height="24" rx="4"/><text class="k" x="1026" y="191">50</text>
+<rect class="nl" x="1048" y="174" width="32" height="24" rx="4"/><text class="k" x="1064" y="191">70</text>
+<rect class="nl" x="1086" y="174" width="32" height="24" rx="4"/><text class="k" x="1102" y="191">25</text>
+<rect class="nl" x="1124" y="174" width="32" height="24" rx="4"/><text class="k" x="1140" y="191">35</text>
+<rect class="na" x="1162" y="174" width="32" height="24" rx="4"/><text class="k" x="1178" y="191">55</text>
+<rect class="no" x="1200" y="174" width="32" height="24" rx="4"/><text class="k" x="1216" y="191">65</text>
+<rect class="nl" x="1002" y="214" width="14" height="12" rx="2"/><text x="1022" y="224" class="t sm">simple insert · 9</text>
+<rect class="na" x="1002" y="232" width="14" height="12" rx="2"/><text x="1022" y="242" class="t sm">leaf split · 2 (90, 55)</text>
+<rect class="no" x="1002" y="250" width="14" height="12" rx="2"/><text x="1022" y="260" class="t sm">root split · 2 (30, 65)</text>
+<text x="1002" y="286" class="t b c1">📈 height 1 → 2 at 30 → 3 at 65</text>
+<text x="1002" y="304" class="g sm">65 splits a leaf, and then the root</text>
+<text x="30" y="346" class="ph">PHASE 1 <tspan class="g" font-size="13" font-weight="400"> · 40, 10, 80, 30 · fill the root leaf, then the first split</tspan></text>
+<rect x="30" y="366" width="300" height="210" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="355" width="126" height="24" rx="6" fill="#5b8a7a"/><text x="109" y="371.5" class="w c">#1 · insert 40</text><text x="318" y="388" class="e g sm">simple</text>
+<text x="42" y="418" class="t">🌱 empty tree → 40 becomes the root</text>
+<text x="42" y="437" class="t g">    (the root is also a leaf for now)</text>
+<rect class="na" x="167" y="483" width="26" height="22" rx="4"/><rect class="hp" x="168.5" y="484.5" width="23" height="19" rx="3"/><text class="k c4" x="180" y="498">40</text>
+<text x="42" y="562" class="t b">📊 height 1 · 1 key</text>
+<rect x="350" y="366" width="300" height="210" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="366" y="355" width="126" height="24" rx="6" fill="#5b8a7a"/><text x="429" y="371.5" class="w c">#2 · insert 10</text><text x="638" y="388" class="e g sm">simple</text>
+<text x="362" y="418" class="t">🔎 10 &lt; 40 → slots in before 40</text>
+<text x="362" y="437" class="t g">    leaf [10, 40] · 2 / 3 keys</text>
+<rect class="nl" x="474" y="483" width="52" height="22" rx="4"/><rect class="hp" x="475.5" y="484.5" width="23" height="19" rx="3"/><path class="dv" d="M500 483v22"/><text class="k c4" x="487" y="498">10</text><text class="k" x="513" y="498">40</text>
+<text x="362" y="562" class="t b">📊 height 1 · 2 keys</text>
+<rect x="670" y="366" width="300" height="210" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="355" width="126" height="24" rx="6" fill="#5b8a7a"/><text x="749" y="371.5" class="w c">#3 · insert 80</text><text x="958" y="388" class="e g sm">simple</text>
+<text x="682" y="418" class="t">🔎 80 &gt; 40 → appended at the end</text>
+<text x="682" y="437" class="t">⚠️ the leaf is now <tspan class="b c4">full: 3 / 3 keys</tspan></text>
+<rect class="nl" x="781" y="483" width="78" height="22" rx="4"/><rect class="hp" x="834.5" y="484.5" width="23" height="19" rx="3"/><path class="dv" d="M807 483v22M833 483v22"/><text class="k" x="794" y="498">10</text><text class="k" x="820" y="498">40</text><text class="k c4" x="846" y="498">80</text>
+<text x="682" y="562" class="t b">📊 height 1 · 3 keys · full</text>
+<rect x="990" y="366" width="300" height="210" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".55"/><rect x="1006" y="355" width="126" height="24" rx="6" fill="#b65a5a"/><text x="1069" y="371.5" class="w c">#4 · insert 30</text><text x="1278" y="388" class="e g sm">root split</text>
+<text x="1002" y="421" class="t b rd">💥 overflow</text>
+<rect class="no" x="1090" y="405" width="104" height="22" rx="4"/><rect class="hp" x="1117.5" y="406.5" width="23" height="19" rx="3"/><path class="dv" d="M1116 405v22M1142 405v22M1168 405v22"/><text class="k" x="1103" y="420">10</text><text class="k c4" x="1129" y="420">30</text><text class="k" x="1155" y="420">40</text><text class="k" x="1181" y="420">80</text>
+<text x="1002" y="446" class="t">⬆ promote median 30 → new root [30]</text>
+<g transform="translate(1096 456)">
+<path class="ed" d="M27.5 22L13 58M47.5 22L62 58"/>
+<rect class="na" x="24.5" y="0" width="26" height="22" rx="4"/><rect class="hp" x="26" y="1.5" width="23" height="19" rx="3"/><text class="k c4" x="37.5" y="15">30</text>
+<rect class="nl" x="0" y="58" width="26" height="22" rx="4"/><text class="k" x="13" y="73">10</text>
+<rect class="nl" x="36" y="58" width="52" height="22" rx="4"/><path class="dv" d="M62 58v22"/><text class="k" x="49" y="73">40</text><text class="k" x="75" y="73">80</text>
+</g>
+<text x="1002" y="562" class="t b rd">📈 height 1 → 2 · root split</text>
+<text x="30" y="604" class="ph">PHASE 2 <tspan class="g" font-size="13" font-weight="400"> · 60, 20, 90, 50 · a leaf split pushes 60 into the root</tspan></text>
+<rect x="30" y="624" width="300" height="210" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="613" width="126" height="24" rx="6" fill="#5b8a7a"/><text x="109" y="629.5" class="w c">#5 · insert 60</text><text x="318" y="646" class="e g sm">simple</text>
+<text x="42" y="676" class="t">🧭 60 &gt; 30 → right leaf</text>
+<text x="42" y="695" class="t g">    [40, 80] → [40, 60, 80] · full</text>
+<g transform="translate(123 712)">
+<path class="ed" d="M34 22L13 58M54 22L75 58"/>
+<rect class="ni" x="31" y="0" width="26" height="22" rx="4"/><text class="k" x="44" y="15">30</text>
+<rect class="nl" x="0" y="58" width="26" height="22" rx="4"/><text class="k" x="13" y="73">10</text>
+<rect class="nl" x="36" y="58" width="78" height="22" rx="4"/><rect class="hp" x="63.5" y="59.5" width="23" height="19" rx="3"/><path class="dv" d="M62 58v22M88 58v22"/><text class="k" x="49" y="73">40</text><text class="k c4" x="75" y="73">60</text><text class="k" x="101" y="73">80</text>
+</g>
+<text x="42" y="820" class="t b">📊 height 2 · 5 keys</text>
+<rect x="350" y="624" width="300" height="210" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="366" y="613" width="126" height="24" rx="6" fill="#5b8a7a"/><text x="429" y="629.5" class="w c">#6 · insert 20</text><text x="638" y="646" class="e g sm">simple</text>
+<text x="362" y="676" class="t">🧭 20 &lt; 30 → left leaf</text>
+<text x="362" y="695" class="t g">    [10] → [10, 20]</text>
+<g transform="translate(430 712)">
+<path class="ed" d="M53.5 22L26 58M73.5 22L101 58"/>
+<rect class="ni" x="50.5" y="0" width="26" height="22" rx="4"/><text class="k" x="63.5" y="15">30</text>
+<rect class="nl" x="0" y="58" width="52" height="22" rx="4"/><rect class="hp" x="27.5" y="59.5" width="23" height="19" rx="3"/><path class="dv" d="M26 58v22"/><text class="k" x="13" y="73">10</text><text class="k c4" x="39" y="73">20</text>
+<rect class="nl" x="62" y="58" width="78" height="22" rx="4"/><path class="dv" d="M88 58v22M114 58v22"/><text class="k" x="75" y="73">40</text><text class="k" x="101" y="73">60</text><text class="k" x="127" y="73">80</text>
+</g>
+<text x="362" y="820" class="t b">📊 height 2 · 6 keys</text>
+<rect x="670" y="624" width="300" height="210" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="613" width="126" height="24" rx="6" fill="#a0804e"/><text x="749" y="629.5" class="w c">#7 · insert 90</text><text x="958" y="646" class="e g sm">leaf split</text>
+<text x="682" y="679" class="t b rd">💥 overflow</text>
+<rect class="no" x="770" y="663" width="104" height="22" rx="4"/><rect class="hp" x="797.5" y="664.5" width="23" height="19" rx="3"/><path class="dv" d="M796 663v22M822 663v22M848 663v22"/><text class="k" x="783" y="678">40</text><text class="k c4" x="809" y="678">60</text><text class="k" x="835" y="678">80</text><text class="k" x="861" y="678">90</text>
+<text x="682" y="704" class="t">⬆ promote 60 → root [30, 60]</text>
+<g transform="translate(745 714)">
+<path class="ed" d="M52 22L26 58M75 22L75 58M98 22L124 58"/>
+<rect class="na" x="49" y="0" width="52" height="22" rx="4"/><rect class="hp" x="76.5" y="1.5" width="23" height="19" rx="3"/><path class="dv" d="M75 0v22"/><text class="k" x="62" y="15">30</text><text class="k c4" x="88" y="15">60</text>
+<rect class="nl" x="0" y="58" width="52" height="22" rx="4"/><path class="dv" d="M26 58v22"/><text class="k" x="13" y="73">10</text><text class="k" x="39" y="73">20</text>
+<rect class="na" x="62" y="58" width="26" height="22" rx="4"/><text class="k" x="75" y="73">40</text>
+<rect class="na" x="98" y="58" width="52" height="22" rx="4"/><path class="dv" d="M124 58v22"/><text class="k" x="111" y="73">80</text><text class="k" x="137" y="73">90</text>
+</g>
+<text x="682" y="820" class="t b c4">✂️ leaf split · height stays 2</text>
+<rect x="990" y="624" width="300" height="210" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="1006" y="613" width="126" height="24" rx="6" fill="#5b8a7a"/><text x="1069" y="629.5" class="w c">#8 · insert 50</text><text x="1278" y="646" class="e g sm">simple</text>
+<text x="1002" y="676" class="t">🧭 30 &lt; 50 &lt; 60 → middle leaf</text>
+<text x="1002" y="695" class="t g">    [40] → [40, 50]</text>
+<g transform="translate(1052 712)">
+<path class="ed" d="M65 22L26 58M88 22L88 58M111 22L150 58"/>
+<rect class="ni" x="62" y="0" width="52" height="22" rx="4"/><path class="dv" d="M88 0v22"/><text class="k" x="75" y="15">30</text><text class="k" x="101" y="15">60</text>
+<rect class="nl" x="0" y="58" width="52" height="22" rx="4"/><path class="dv" d="M26 58v22"/><text class="k" x="13" y="73">10</text><text class="k" x="39" y="73">20</text>
+<rect class="nl" x="62" y="58" width="52" height="22" rx="4"/><rect class="hp" x="89.5" y="59.5" width="23" height="19" rx="3"/><path class="dv" d="M88 58v22"/><text class="k" x="75" y="73">40</text><text class="k c4" x="101" y="73">50</text>
+<rect class="nl" x="124" y="58" width="52" height="22" rx="4"/><path class="dv" d="M150 58v22"/><text class="k" x="137" y="73">80</text><text class="k" x="163" y="73">90</text>
+</g>
+<text x="1002" y="820" class="t b">📊 height 2 · 8 keys</text>
+<text x="30" y="862" class="ph">PHASE 3 <tspan class="g" font-size="13" font-weight="400"> · 70, 25, 35, 55 · every leaf fills up, then 40 joins the root</tspan></text>
+<rect x="30" y="882" width="300" height="210" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="871" width="126" height="24" rx="6" fill="#5b8a7a"/><text x="109" y="887.5" class="w c">#9 · insert 70</text><text x="318" y="904" class="e g sm">simple</text>
+<text x="42" y="934" class="t">🧭 70 &gt; 60 → right leaf</text>
+<text x="42" y="953" class="t g">    [80, 90] → [70, 80, 90] · full</text>
+<g transform="translate(79 970)">
+<path class="ed" d="M71.5 22L26 58M94.5 22L88 58M117.5 22L163 58"/>
+<rect class="ni" x="68.5" y="0" width="52" height="22" rx="4"/><path class="dv" d="M94.5 0v22"/><text class="k" x="81.5" y="15">30</text><text class="k" x="107.5" y="15">60</text>
+<rect class="nl" x="0" y="58" width="52" height="22" rx="4"/><path class="dv" d="M26 58v22"/><text class="k" x="13" y="73">10</text><text class="k" x="39" y="73">20</text>
+<rect class="nl" x="62" y="58" width="52" height="22" rx="4"/><path class="dv" d="M88 58v22"/><text class="k" x="75" y="73">40</text><text class="k" x="101" y="73">50</text>
+<rect class="nl" x="124" y="58" width="78" height="22" rx="4"/><rect class="hp" x="125.5" y="59.5" width="23" height="19" rx="3"/><path class="dv" d="M150 58v22M176 58v22"/><text class="k c4" x="137" y="73">70</text><text class="k" x="163" y="73">80</text><text class="k" x="189" y="73">90</text>
+</g>
+<text x="42" y="1078" class="t b">📊 height 2 · 9 keys</text>
+<rect x="350" y="882" width="300" height="210" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="366" y="871" width="135" height="24" rx="6" fill="#5b8a7a"/><text x="433.5" y="887.5" class="w c">#10 · insert 25</text><text x="638" y="904" class="e g sm">simple</text>
+<text x="362" y="934" class="t">🧭 25 &lt; 30 → left leaf</text>
+<text x="362" y="953" class="t g">    [10, 20] → [10, 20, 25] · full</text>
+<g transform="translate(386 970)">
+<path class="ed" d="M91 22L39 58M114 22L114 58M137 22L189 58"/>
+<rect class="ni" x="88" y="0" width="52" height="22" rx="4"/><path class="dv" d="M114 0v22"/><text class="k" x="101" y="15">30</text><text class="k" x="127" y="15">60</text>
+<rect class="nl" x="0" y="58" width="78" height="22" rx="4"/><rect class="hp" x="53.5" y="59.5" width="23" height="19" rx="3"/><path class="dv" d="M26 58v22M52 58v22"/><text class="k" x="13" y="73">10</text><text class="k" x="39" y="73">20</text><text class="k c4" x="65" y="73">25</text>
+<rect class="nl" x="88" y="58" width="52" height="22" rx="4"/><path class="dv" d="M114 58v22"/><text class="k" x="101" y="73">40</text><text class="k" x="127" y="73">50</text>
+<rect class="nl" x="150" y="58" width="78" height="22" rx="4"/><path class="dv" d="M176 58v22M202 58v22"/><text class="k" x="163" y="73">70</text><text class="k" x="189" y="73">80</text><text class="k" x="215" y="73">90</text>
+</g>
+<text x="362" y="1078" class="t b">📊 height 2 · 10 keys</text>
+<rect x="670" y="882" width="300" height="210" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="871" width="135" height="24" rx="6" fill="#5b8a7a"/><text x="753.5" y="887.5" class="w c">#11 · insert 35</text><text x="958" y="904" class="e g sm">simple</text>
+<text x="682" y="934" class="t">🧭 30 &lt; 35 &lt; 60 → middle leaf</text>
+<text x="682" y="953" class="t g">    [40, 50] → [35, 40, 50] · full</text>
+<g transform="translate(693 970)">
+<path class="ed" d="M104 22L39 58M127 22L127 58M150 22L215 58"/>
+<rect class="ni" x="101" y="0" width="52" height="22" rx="4"/><path class="dv" d="M127 0v22"/><text class="k" x="114" y="15">30</text><text class="k" x="140" y="15">60</text>
+<rect class="nl" x="0" y="58" width="78" height="22" rx="4"/><path class="dv" d="M26 58v22M52 58v22"/><text class="k" x="13" y="73">10</text><text class="k" x="39" y="73">20</text><text class="k" x="65" y="73">25</text>
+<rect class="nl" x="88" y="58" width="78" height="22" rx="4"/><rect class="hp" x="89.5" y="59.5" width="23" height="19" rx="3"/><path class="dv" d="M114 58v22M140 58v22"/><text class="k c4" x="101" y="73">35</text><text class="k" x="127" y="73">40</text><text class="k" x="153" y="73">50</text>
+<rect class="nl" x="176" y="58" width="78" height="22" rx="4"/><path class="dv" d="M202 58v22M228 58v22"/><text class="k" x="189" y="73">70</text><text class="k" x="215" y="73">80</text><text class="k" x="241" y="73">90</text>
+</g>
+<text x="682" y="1078" class="t b c4">⚠️ all 3 leaves are full · 11 keys</text>
+<rect x="990" y="882" width="300" height="210" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="1006" y="871" width="135" height="24" rx="6" fill="#a0804e"/><text x="1073.5" y="887.5" class="w c">#12 · insert 55</text><text x="1278" y="904" class="e g sm">leaf split</text>
+<text x="1002" y="937" class="t b rd">💥 overflow</text>
+<rect class="no" x="1090" y="921" width="104" height="22" rx="4"/><rect class="hp" x="1117.5" y="922.5" width="23" height="19" rx="3"/><path class="dv" d="M1116 921v22M1142 921v22M1168 921v22"/><text class="k" x="1103" y="936">35</text><text class="k c4" x="1129" y="936">40</text><text class="k" x="1155" y="936">50</text><text class="k" x="1181" y="936">55</text>
+<text x="1002" y="962" class="t">⬆ promote 40 → root [30, 40, 60]</text>
+<g transform="translate(1008 972)">
+<path class="ed" d="M96 22L39 58M119 22L101 58M145 22L150 58M168 22L225 58"/>
+<rect class="na" x="93" y="0" width="78" height="22" rx="4"/><rect class="hp" x="120.5" y="1.5" width="23" height="19" rx="3"/><path class="dv" d="M119 0v22M145 0v22"/><text class="k" x="106" y="15">30</text><text class="k c4" x="132" y="15">40</text><text class="k" x="158" y="15">60</text>
+<rect class="nl" x="0" y="58" width="78" height="22" rx="4"/><path class="dv" d="M26 58v22M52 58v22"/><text class="k" x="13" y="73">10</text><text class="k" x="39" y="73">20</text><text class="k" x="65" y="73">25</text>
+<rect class="na" x="88" y="58" width="26" height="22" rx="4"/><text class="k" x="101" y="73">35</text>
+<rect class="na" x="124" y="58" width="52" height="22" rx="4"/><path class="dv" d="M150 58v22"/><text class="k" x="137" y="73">50</text><text class="k" x="163" y="73">55</text>
+<rect class="nl" x="186" y="58" width="78" height="22" rx="4"/><path class="dv" d="M212 58v22M238 58v22"/><text class="k" x="199" y="73">70</text><text class="k" x="225" y="73">80</text><text class="k" x="251" y="73">90</text>
+</g>
+<text x="1002" y="1078" class="t b c4">✂️ leaf split · ⚠️ root now full (3 / 3)</text>
+<text x="30" y="1120" class="ph">PHASE 4 <tspan class="g" font-size="13" font-weight="400"> · 65 · a leaf split cascades into a root split and the tree grows a level</tspan></text>
+<rect x="30" y="1140" width="940" height="290" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="1129" width="135" height="24" rx="6" fill="#b65a5a"/><text x="113.5" y="1145.5" class="w c">#13 · insert 65</text><text x="958" y="1162" class="e g sm">leaf split → cascading root split</text>
+<text x="42" y="1194" class="t">1. 60 &lt; 65 → right leaf: [70, 80, 90] + 65 = [65, 70, 80, 90] → <tspan class="b rd">💥 overflow</tspan></text>
+<text x="42" y="1213" class="t">2. the leaf splits at its median 70 → 70 moves up → root [30, 40, 60, 70] → <tspan class="b rd">💥 overflow</tspan></text>
+<text x="42" y="1232" class="t">3. the root splits at its lower median 40 → <tspan class="b c1">new root [40]</tspan> · [30] on the left · [60, 70] on the right 📈</text>
+<text x="270" y="1266" class="c b rd sm">after 2. · the root holds 4 keys 💥</text>
+<g transform="translate(133 1282)">
+<path class="ed" d="M94.5 22L39 58M117.5 22L101 58M143.5 22L150 58M169.5 22L199 58M192.5 22L248 58"/>
+<rect class="no" x="91.5" y="0" width="104" height="22" rx="4"/><rect class="hp" x="119" y="1.5" width="23" height="19" rx="3"/><path class="dv" d="M117.5 0v22M143.5 0v22M169.5 0v22"/><text class="k" x="104.5" y="15">30</text><text class="k c4" x="130.5" y="15">40</text><text class="k" x="156.5" y="15">60</text><text class="k" x="182.5" y="15">70</text>
+<rect class="nl" x="0" y="58" width="78" height="22" rx="4"/><path class="dv" d="M26 58v22M52 58v22"/><text class="k" x="13" y="73">10</text><text class="k" x="39" y="73">20</text><text class="k" x="65" y="73">25</text>
+<rect class="nl" x="88" y="58" width="26" height="22" rx="4"/><text class="k" x="101" y="73">35</text>
+<rect class="nl" x="124" y="58" width="52" height="22" rx="4"/><path class="dv" d="M150 58v22"/><text class="k" x="137" y="73">50</text><text class="k" x="163" y="73">55</text>
+<rect class="na" x="186" y="58" width="26" height="22" rx="4"/><text class="k" x="199" y="73">65</text>
+<rect class="na" x="222" y="58" width="52" height="22" rx="4"/><path class="dv" d="M248 58v22"/><text class="k" x="235" y="73">80</text><text class="k" x="261" y="73">90</text>
+</g>
+<text x="270" y="1386" class="c g sm">[65] and [80, 90] are the two halves of the split leaf</text>
+<path class="ar" d="M425 1330H571"/>
+<text x="498" y="1320" class="c b rd sm">split the root at 40</text>
+<text x="498" y="1346" class="c g xs">40 up · halves become children</text>
+<g transform="translate(593 1262)">
+<path class="ed" d="M126 22L70 58M146 22L202 58M60 80L39 116M80 80L101 116M179 80L150 116M202 80L199 116M225 80L254 116"/>
+<rect class="na" x="123" y="0" width="26" height="22" rx="4"/><rect class="hp" x="124.5" y="1.5" width="23" height="19" rx="3"/><text class="k c4" x="136" y="15">40</text><text x="156" y="15" class="b c1 sm">📈 new root</text>
+<rect class="ni" x="57" y="58" width="26" height="22" rx="4"/><text class="k" x="70" y="73">30</text><text x="52" y="73" class="e g xs">P_L</text>
+<rect class="ni" x="176" y="58" width="52" height="22" rx="4"/><path class="dv" d="M202 58v22"/><text class="k" x="189" y="73">60</text><text class="k" x="215" y="73">70</text><text x="233" y="73" class="g xs">P_R</text>
+<rect class="nl" x="0" y="116" width="78" height="22" rx="4"/><path class="dv" d="M26 116v22M52 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text><text class="k" x="65" y="131">25</text>
+<rect class="nl" x="88" y="116" width="26" height="22" rx="4"/><text class="k" x="101" y="131">35</text>
+<rect class="nl" x="124" y="116" width="52" height="22" rx="4"/><path class="dv" d="M150 116v22"/><text class="k" x="137" y="131">50</text><text class="k" x="163" y="131">55</text>
+<rect class="na" x="186" y="116" width="26" height="22" rx="4"/><text class="k" x="199" y="131">65</text>
+<rect class="na" x="222" y="116" width="52" height="22" rx="4"/><path class="dv" d="M248 116v22"/><text class="k" x="235" y="131">80</text><text class="k" x="261" y="131">90</text>
+</g>
+<text x="730" y="1420" class="c b c1 sm">after 3. · height 2 → 3 📈 · all leaves still level</text>
+<rect x="990" y="1140" width="300" height="290" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="1006" y="1129" width="112" height="24" rx="6" fill="#52708f"/><text x="1062" y="1145.5" class="w c">📌 RECAP</text>
+<text x="1002" y="1194" class="t b dk">13 inserts → 4 splits</text>
+<text x="1002" y="1214" class="t">• 9 simple inserts</text>
+<text x="1002" y="1232" class="t">• 2 leaf splits (90, 55)</text>
+<text x="1002" y="1250" class="t">• 2 root splits (30, 65)</text>
+<text x="1002" y="1278" class="t b c1">📈 height grows only at the root:</text>
+<text x="1002" y="1296" class="t">    1 → 2 at 30 · 2 → 3 at 65</text>
+<text x="1002" y="1322" class="t">⚖️ a split pushes one key up, so</text>
+<text x="1002" y="1340" class="t">    every leaf stays on the same level</text>
+<text x="1002" y="1366" class="t">🔀 out-of-order keys (25, 35, 55, 65)</text>
+<text x="1002" y="1384" class="t">    land mid-tree → more page splits</text>
+<text x="1002" y="1414" class="g sm b">final: height 3 · 8 nodes · 13 keys</text>
+</g>
+</svg>

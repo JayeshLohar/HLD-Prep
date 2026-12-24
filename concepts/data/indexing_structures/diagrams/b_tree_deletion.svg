@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1577" viewBox="0 0 1600 1577">
+<style>
+text{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.t{font-size:12.5px;fill:#334155}.sm{font-size:11.5px}.xs{font-size:10px}.b{font-weight:700}
+.w{font-size:13px;font-weight:700;fill:#fff}.wt{font-size:11px;fill:#fff;fill-opacity:.9;text-anchor:end}
+.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;font-weight:600;fill:#1e293b;text-anchor:middle}
+.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.dk{fill:#1e293b}
+.gr{fill:#3f7a52}.rd{fill:#b04545}.c1{fill:#3f5f80}.c2{fill:#6a5c90}.c4{fill:#94703a}
+.ni{fill:#e6edf5;stroke:#52708f;stroke-width:1.2}.nl{fill:#e6f1ec;stroke:#5b8a7a;stroke-width:1.2}
+.na{fill:#f7ecd9;stroke:#a0804e;stroke-width:1.8}.no{fill:#fae6e6;stroke:#b65a5a;stroke-width:1.8}
+.ds{stroke-dasharray:3 2}.hp{fill:#f1d9ad}.dv{stroke:#94a3b8;stroke-width:1}
+.ed{stroke:#94a3b8;stroke-width:1.3;fill:none}.pe{stroke:#c08a3e;stroke-width:2.2;fill:none;stroke-dasharray:5 3}
+.ph{font-size:17px;font-weight:700;fill:#1e293b}
+</style>
+<rect width="1600" height="1577" fill="#f8fafc"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🌳 B-tree · 3 / 3 · Deletion</text>
+<text x="30" y="94" class="g" font-size="15">min 1 · max 3 keys per node · underflow = a non-root node left with 0 keys · starts from the tree built on page 2.</text>
+<text x="1570" y="58" class="e" font-size="15"><tspan class="g">1. Concept → 2. Insertion → </tspan><tspan class="b c1">3. Deletion</tspan></text>
+<path d="M30 114H1570" stroke="#cbd5e1" stroke-width="1.2"/><path d="M30 114H230" stroke="#52708f" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(30 134) scale(1.222222) translate(-30 -96)">
+<rect x="30" y="96" width="300" height="220" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="85" width="229" height="24" rx="6" fill="#a06a7c"/><text x="160.5" y="101.5" class="w c">🍃 CASE 1 · KEY IN A LEAF</text>
+<text x="42" y="152" class="t">1. remove the key from the leaf</text>
+<text x="42" y="174" class="t">2. still ≥ min keys → done ✅</text>
+<text x="42" y="196" class="t">3. <tspan class="b rd">underflow</tspan> → look at an adjacent</text>
+<text x="42" y="214" class="t">    sibling:</text>
+<text x="42" y="238" class="t">    has a spare → <tspan class="b gr">BORROW</tspan> (rotate)</text>
+<text x="42" y="262" class="t">    at the minimum → <tspan class="b rd">MERGE</tspan> with it</text>
+<text x="42" y="280" class="t">    and pull the parent separator down</text>
+<rect x="350" y="96" width="300" height="220" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="366" y="85" width="291" height="24" rx="6" fill="#76689a"/><text x="511.5" y="101.5" class="w c">🔀 CASE 2 · KEY IN INTERNAL NODE</text>
+<text x="362" y="152" class="t">1. it separates two subtrees, so it</text>
+<text x="362" y="170" class="t">    can’t simply be removed</text>
+<text x="362" y="194" class="t">2. swap it with its in-order</text>
+<text x="362" y="212" class="t">    <tspan class="b c2">predecessor</tspan> (max of left subtree)</text>
+<text x="362" y="230" class="t">    or <tspan class="b c2">successor</tspan> (min of right subtree)</text>
+<text x="362" y="254" class="t">3. the key now sits in a leaf → delete it</text>
+<text x="362" y="278" class="t">4. repair any underflow with Case 1</text>
+<rect x="670" y="96" width="300" height="220" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="85" width="235" height="24" rx="6" fill="#52708f"/><text x="803.5" y="101.5" class="w c">📉 CASCADE + ROOT SHRINK</text>
+<text x="682" y="152" class="t">1. a merge pulls a separator out</text>
+<text x="682" y="170" class="t">    of the parent</text>
+<text x="682" y="194" class="t">2. the parent may underflow → repair it</text>
+<text x="682" y="218" class="t">3. repairs can climb all the way up</text>
+<text x="682" y="242" class="t">4. root left with 0 keys → drop it;</text>
+<text x="682" y="260" class="t">    its only child becomes the new root</text>
+<text x="682" y="290" class="t b c1">📉 the only way height shrinks: −1</text>
+<rect x="990" y="96" width="300" height="220" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="1006" y="85" width="170" height="24" rx="6" fill="#a0804e"/><text x="1091" y="101.5" class="w c">⚖️ BORROW vs MERGE</text>
+<text x="1002" y="152" class="t b gr">✅ BORROW · sibling has a spare key</text>
+<text x="1002" y="170" class="t">sibling key → parent, separator → you</text>
+<text x="1002" y="188" class="t">3 nodes touched · parent keeps its size</text>
+<text x="1002" y="216" class="t b rd">🔗 MERGE · sibling is at the minimum</text>
+<text x="1002" y="234" class="t">you + separator + sibling → one node</text>
+<text x="1002" y="252" class="t">parent loses a key → may cascade</text>
+<rect class="na" x="1002" y="270" width="14" height="12" rx="2"/><text x="1022" y="280" class="g sm">changed</text>
+<rect class="no" x="1082" y="270" width="14" height="12" rx="2"/><text x="1102" y="280" class="g sm">deleted / underflow</text>
+<rect class="nl" x="1002" y="290" width="14" height="12" rx="2"/><text x="1022" y="300" class="g sm">leaf</text>
+<rect class="ni" x="1082" y="290" width="14" height="12" rx="2"/><text x="1102" y="300" class="g sm">internal</text>
+<text x="30" y="344" class="ph">STEP D1 · delete 40 <tspan class="g" font-size="13" font-weight="400"> · internal key → predecessor swap → leaf underflow → borrow</tspan></text>
+<rect x="30" y="364" width="300" height="276" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="353" width="151" height="24" rx="6" fill="#5b8a7a"/><text x="121.5" y="369.5" class="w c">🌳 START TREE</text><text x="318" y="386" class="e g sm">after insert 65</text>
+<text x="42" y="420" class="t">root [40] · P_L [30] · P_R [60, 70]</text>
+<text x="42" y="439" class="t g">5 leaves, all on level 3</text>
+<g transform="translate(43 468)">
+<path class="ed" d="M126 22L70 58M146 22L202 58M60 80L39 116M80 80L101 116M179 80L150 116M202 80L199 116M225 80L254 116"/>
+<rect class="ni" x="123" y="0" width="26" height="22" rx="4"/><text class="k" x="136" y="15">40</text>
+<rect class="ni" x="57" y="58" width="26" height="22" rx="4"/><text class="k" x="70" y="73">30</text><text x="52" y="73" class="e g xs">P_L</text>
+<rect class="ni" x="176" y="58" width="52" height="22" rx="4"/><path class="dv" d="M202 58v22"/><text class="k" x="189" y="73">60</text><text class="k" x="215" y="73">70</text><text x="233" y="73" class="g xs">P_R</text>
+<rect class="nl" x="0" y="116" width="78" height="22" rx="4"/><path class="dv" d="M26 116v22M52 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text><text class="k" x="65" y="131">25</text>
+<rect class="nl" x="88" y="116" width="26" height="22" rx="4"/><text class="k" x="101" y="131">35</text>
+<rect class="nl" x="124" y="116" width="52" height="22" rx="4"/><path class="dv" d="M150 116v22"/><text class="k" x="137" y="131">50</text><text class="k" x="163" y="131">55</text>
+<rect class="nl" x="186" y="116" width="26" height="22" rx="4"/><text class="k" x="199" y="131">65</text>
+<rect class="nl" x="222" y="116" width="52" height="22" rx="4"/><path class="dv" d="M248 116v22"/><text class="k" x="235" y="131">80</text><text class="k" x="261" y="131">90</text>
+</g>
+<text x="42" y="628" class="t b">📊 height 3 · 8 nodes · 13 keys</text>
+<rect x="350" y="364" width="300" height="276" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.2" stroke-opacity=".55"/><rect x="366" y="353" width="191" height="24" rx="6" fill="#a06a7c"/><text x="461.5" y="369.5" class="w c">D1 · 1. find predecessor</text><text x="638" y="386" class="e g sm">Case 2</text>
+<text x="362" y="420" class="t">🧭 40 is in the root → internal</text>
+<text x="362" y="439" class="t">🔎 max of left subtree: [30] → right</text>
+<text x="362" y="458" class="t">    child [35] → predecessor <tspan class="b c4">35</tspan></text>
+<g transform="translate(363 468)">
+<path class="ed" d="M146 22L202 58M60 80L39 116M179 80L150 116M202 80L199 116M225 80L254 116"/><path class="pe" d="M126 22L70 58M80 80L101 116"/>
+<rect class="no" x="123" y="0" width="26" height="22" rx="4"/><text class="k rd" x="136" y="15">40</text><text x="156" y="15" class="b rd sm">✖ delete</text>
+<rect class="ni" x="57" y="58" width="26" height="22" rx="4"/><text class="k" x="70" y="73">30</text>
+<rect class="ni" x="176" y="58" width="52" height="22" rx="4"/><path class="dv" d="M202 58v22"/><text class="k" x="189" y="73">60</text><text class="k" x="215" y="73">70</text>
+<rect class="nl" x="0" y="116" width="78" height="22" rx="4"/><path class="dv" d="M26 116v22M52 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text><text class="k" x="65" y="131">25</text>
+<rect class="na" x="88" y="116" width="26" height="22" rx="4"/><rect class="hp" x="89.5" y="117.5" width="23" height="19" rx="3"/><text class="k c4" x="101" y="131">35</text>
+<rect class="nl" x="124" y="116" width="52" height="22" rx="4"/><path class="dv" d="M150 116v22"/><text class="k" x="137" y="131">50</text><text class="k" x="163" y="131">55</text>
+<rect class="nl" x="186" y="116" width="26" height="22" rx="4"/><text class="k" x="199" y="131">65</text>
+<rect class="nl" x="222" y="116" width="52" height="22" rx="4"/><path class="dv" d="M248 116v22"/><text class="k" x="235" y="131">80</text><text class="k" x="261" y="131">90</text>
+</g>
+<text x="362" y="628" class="t b">📊 predecessor 35 is in leaf [35]</text>
+<rect x="670" y="364" width="300" height="276" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="353" width="163" height="24" rx="6" fill="#a06a7c"/><text x="767.5" y="369.5" class="w c">D1 · 2. swap + remove</text><text x="958" y="386" class="e g sm">underflow</text>
+<text x="682" y="420" class="t">⇄ 35 moves up into the root</text>
+<text x="682" y="439" class="t">✖ 40 is now in the leaf → remove it</text>
+<text x="682" y="458" class="t">💥 leaf has 0 keys → <tspan class="b rd">underflow</tspan></text>
+<g transform="translate(683 468)">
+<path class="ed" d="M126 22L70 58M146 22L202 58M60 80L39 116M80 80L101 116M179 80L150 116M202 80L199 116M225 80L254 116"/>
+<rect class="na" x="123" y="0" width="26" height="22" rx="4"/><rect class="hp" x="124.5" y="1.5" width="23" height="19" rx="3"/><text class="k c4" x="136" y="15">35</text><text x="156" y="15" class="b c4 sm">replaces 40</text>
+<rect class="ni" x="57" y="58" width="26" height="22" rx="4"/><text class="k" x="70" y="73">30</text>
+<rect class="ni" x="176" y="58" width="52" height="22" rx="4"/><path class="dv" d="M202 58v22"/><text class="k" x="189" y="73">60</text><text class="k" x="215" y="73">70</text>
+<rect class="nl" x="0" y="116" width="78" height="22" rx="4"/><path class="dv" d="M26 116v22M52 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text><text class="k" x="65" y="131">25</text>
+<rect class="no ds" x="88" y="116" width="26" height="22" rx="4"/><text class="k rd" x="101" y="131">∅</text>
+<rect class="nl" x="124" y="116" width="52" height="22" rx="4"/><path class="dv" d="M150 116v22"/><text class="k" x="137" y="131">50</text><text class="k" x="163" y="131">55</text>
+<rect class="nl" x="186" y="116" width="26" height="22" rx="4"/><text class="k" x="199" y="131">65</text>
+<rect class="nl" x="222" y="116" width="52" height="22" rx="4"/><path class="dv" d="M248 116v22"/><text class="k" x="235" y="131">80</text><text class="k" x="261" y="131">90</text>
+</g>
+<text x="682" y="628" class="t b">📊 empty leaf: borrow or merge?</text>
+<rect x="990" y="364" width="300" height="276" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.2" stroke-opacity=".55"/><rect x="1006" y="353" width="121" height="24" rx="6" fill="#a06a7c"/><text x="1066.5" y="369.5" class="w c">D1 · 3. repair</text><text x="1278" y="386" class="e g sm">borrow (rotate)</text>
+<text x="1002" y="420" class="t">👀 left sibling [10, 20, 25] has a spare</text>
+<text x="1002" y="439" class="t">↻ <tspan class="b gr">borrow</tspan>: 25 up to P_L, 30 down</text>
+<text x="1002" y="458" class="t g">    P_L [30] → [25] · leaves [10, 20] [30]</text>
+<g transform="translate(1016 468)">
+<path class="ed" d="M101.75 22L50.5 58M121.75 22L173 58M40.5 80L26 116M60.5 80L75 116M150 80L124 116M173 80L173 116M196 80L222 116"/>
+<rect class="ni" x="98.75" y="0" width="26" height="22" rx="4"/><text class="k" x="111.75" y="15">35</text>
+<rect class="na" x="37.5" y="58" width="26" height="22" rx="4"/><rect class="hp" x="39" y="59.5" width="23" height="19" rx="3"/><text class="k c4" x="50.5" y="73">25</text><text x="32" y="73" class="e b gr xs">↻</text>
+<rect class="ni" x="147" y="58" width="52" height="22" rx="4"/><path class="dv" d="M173 58v22"/><text class="k" x="160" y="73">60</text><text class="k" x="186" y="73">70</text>
+<rect class="na" x="0" y="116" width="52" height="22" rx="4"/><path class="dv" d="M26 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text>
+<rect class="na" x="62" y="116" width="26" height="22" rx="4"/><rect class="hp" x="63.5" y="117.5" width="23" height="19" rx="3"/><text class="k c4" x="75" y="131">30</text>
+<rect class="nl" x="98" y="116" width="52" height="22" rx="4"/><path class="dv" d="M124 116v22"/><text class="k" x="111" y="131">50</text><text class="k" x="137" y="131">55</text>
+<rect class="nl" x="160" y="116" width="26" height="22" rx="4"/><text class="k" x="173" y="131">65</text>
+<rect class="nl" x="196" y="116" width="52" height="22" rx="4"/><path class="dv" d="M222 116v22"/><text class="k" x="209" y="131">80</text><text class="k" x="235" y="131">90</text>
+</g>
+<text x="1002" y="628" class="t b gr">✅ fixed by borrowing · height stays 3</text>
+<text x="30" y="654" class="ph">STEP D2 · delete 35 <tspan class="g" font-size="13" font-weight="400"> · swap → leaf merge → internal merge → empty root dropped → height 3 → 2</tspan></text>
+<rect x="30" y="674" width="300" height="276" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="663" width="163" height="24" rx="6" fill="#52708f"/><text x="127.5" y="679.5" class="w c">D2 · 1. swap + remove</text><text x="318" y="696" class="e g sm">underflow</text>
+<text x="42" y="730" class="t">🧭 35 is in the root → internal</text>
+<text x="42" y="749" class="t">⇄ predecessor 30 (via [25] → [30]) → root</text>
+<text x="42" y="768" class="t">✖ remove 35 from the leaf → <tspan class="b rd">0 keys 💥</tspan></text>
+<g transform="translate(56 778)">
+<path class="ed" d="M121.75 22L173 58M40.5 80L26 116M150 80L124 116M173 80L173 116M196 80L222 116"/><path class="pe" d="M101.75 22L50.5 58M60.5 80L75 116"/>
+<rect class="na" x="98.75" y="0" width="26" height="22" rx="4"/><rect class="hp" x="100.25" y="1.5" width="23" height="19" rx="3"/><text class="k c4" x="111.75" y="15">30</text><text x="131" y="15" class="b c4 sm">replaces 35</text>
+<rect class="ni" x="37.5" y="58" width="26" height="22" rx="4"/><text class="k" x="50.5" y="73">25</text>
+<rect class="ni" x="147" y="58" width="52" height="22" rx="4"/><path class="dv" d="M173 58v22"/><text class="k" x="160" y="73">60</text><text class="k" x="186" y="73">70</text>
+<rect class="nl" x="0" y="116" width="52" height="22" rx="4"/><path class="dv" d="M26 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text>
+<rect class="no ds" x="62" y="116" width="26" height="22" rx="4"/><text class="k rd" x="75" y="131">∅</text>
+<rect class="nl" x="98" y="116" width="52" height="22" rx="4"/><path class="dv" d="M124 116v22"/><text class="k" x="111" y="131">50</text><text class="k" x="137" y="131">55</text>
+<rect class="nl" x="160" y="116" width="26" height="22" rx="4"/><text class="k" x="173" y="131">65</text>
+<rect class="nl" x="196" y="116" width="52" height="22" rx="4"/><path class="dv" d="M222 116v22"/><text class="k" x="209" y="131">80</text><text class="k" x="235" y="131">90</text>
+</g>
+<text x="42" y="938" class="t b">📊 leaf under [25] is empty → repair</text>
+<rect x="350" y="674" width="300" height="276" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="366" y="663" width="162" height="24" rx="6" fill="#52708f"/><text x="447" y="679.5" class="w c">D2 · 2. merge leaves</text><text x="638" y="696" class="e g sm">parent underflows</text>
+<text x="362" y="730" class="t">🔗 <tspan class="b rd">merge</tspan>: [10, 20] + separator 25 + ∅</text>
+<text x="362" y="749" class="t">    → one leaf [10, 20, 25]</text>
+<text x="362" y="768" class="t">💥 P_L lost its only key → <tspan class="b rd">0 keys</tspan></text>
+<g transform="translate(381 778)">
+<path class="ed" d="M91 22L39 58M111 22L163 58M39 80L39 116M140 80L114 116M163 80L163 116M186 80L212 116"/>
+<rect class="ni" x="88" y="0" width="26" height="22" rx="4"/><text class="k" x="101" y="15">30</text>
+<rect class="no ds" x="26" y="58" width="26" height="22" rx="4"/><text class="k rd" x="39" y="73">∅</text><text x="21" y="73" class="e b rd xs">P_L</text>
+<rect class="ni" x="137" y="58" width="52" height="22" rx="4"/><path class="dv" d="M163 58v22"/><text class="k" x="150" y="73">60</text><text class="k" x="176" y="73">70</text>
+<rect class="na" x="0" y="116" width="78" height="22" rx="4"/><rect class="hp" x="53.5" y="117.5" width="23" height="19" rx="3"/><path class="dv" d="M26 116v22M52 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text><text class="k c4" x="65" y="131">25</text>
+<rect class="nl" x="88" y="116" width="52" height="22" rx="4"/><path class="dv" d="M114 116v22"/><text class="k" x="101" y="131">50</text><text class="k" x="127" y="131">55</text>
+<rect class="nl" x="150" y="116" width="26" height="22" rx="4"/><text class="k" x="163" y="131">65</text>
+<rect class="nl" x="186" y="116" width="52" height="22" rx="4"/><path class="dv" d="M212 116v22"/><text class="k" x="199" y="131">80</text><text class="k" x="225" y="131">90</text>
+</g>
+<text x="362" y="938" class="t b">📊 now repair internal node P_L</text>
+<rect x="670" y="674" width="300" height="276" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="663" width="184" height="24" rx="6" fill="#52708f"/><text x="778" y="679.5" class="w c">D2 · 3. merge internals</text><text x="958" y="696" class="e g sm">root empties</text>
+<text x="682" y="730" class="t">🔗 <tspan class="b rd">merge</tspan>: ∅ + root key 30 + [60, 70]</text>
+<text x="682" y="749" class="t">    → one internal node [30, 60, 70]</text>
+<text x="682" y="768" class="t">💥 root lost its only key → <tspan class="b rd">0 keys</tspan></text>
+<g transform="translate(701 778)">
+<path class="ed" d="M125.5 22V58M95 80L39 116M112.5 80L114 116M138.5 80L163 116M156 80L212 116"/>
+<rect class="no ds" x="112.5" y="0" width="26" height="22" rx="4"/><text class="k rd" x="125.5" y="15">∅</text><text x="145" y="15" class="b rd sm">empty root</text>
+<rect class="na" x="86.5" y="58" width="78" height="22" rx="4"/><rect class="hp" x="88" y="59.5" width="23" height="19" rx="3"/><path class="dv" d="M112.5 58v22M138.5 58v22"/><text class="k c4" x="99.5" y="73">30</text><text class="k" x="125.5" y="73">60</text><text class="k" x="151.5" y="73">70</text>
+<rect class="nl" x="0" y="116" width="78" height="22" rx="4"/><path class="dv" d="M26 116v22M52 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text><text class="k" x="65" y="131">25</text>
+<rect class="nl" x="88" y="116" width="52" height="22" rx="4"/><path class="dv" d="M114 116v22"/><text class="k" x="101" y="131">50</text><text class="k" x="127" y="131">55</text>
+<rect class="nl" x="150" y="116" width="26" height="22" rx="4"/><text class="k" x="163" y="131">65</text>
+<rect class="nl" x="186" y="116" width="52" height="22" rx="4"/><path class="dv" d="M212 116v22"/><text class="k" x="199" y="131">80</text><text class="k" x="225" y="131">90</text>
+</g>
+<text x="682" y="938" class="t b">📊 4 leaves now hang off [30, 60, 70]</text>
+<rect x="990" y="674" width="300" height="276" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="1006" y="663" width="180" height="24" rx="6" fill="#52708f"/><text x="1096" y="679.5" class="w c">D2 · 4. drop empty root</text><text x="1278" y="696" class="e g sm">root shrink</text>
+<text x="1002" y="730" class="t">🗑️ the empty root is removed</text>
+<text x="1002" y="749" class="t">⬆️ its only child [30, 60, 70] is the root</text>
+<text x="1002" y="768" class="t">📉 height 3 → 2 · leaves still level ✅</text>
+<g transform="translate(1021 807)">
+<path class="ed" d="M95 22L39 58M112.5 22L114 58M138.5 22L163 58M156 22L212 58"/>
+<rect class="na" x="86.5" y="0" width="78" height="22" rx="4"/><path class="dv" d="M112.5 0v22M138.5 0v22"/><text class="k" x="99.5" y="15">30</text><text class="k" x="125.5" y="15">60</text><text class="k" x="151.5" y="15">70</text><text x="171" y="15" class="b c1 sm">📉 new root</text>
+<rect class="nl" x="0" y="58" width="78" height="22" rx="4"/><path class="dv" d="M26 58v22M52 58v22"/><text class="k" x="13" y="73">10</text><text class="k" x="39" y="73">20</text><text class="k" x="65" y="73">25</text>
+<rect class="nl" x="88" y="58" width="52" height="22" rx="4"/><path class="dv" d="M114 58v22"/><text class="k" x="101" y="73">50</text><text class="k" x="127" y="73">55</text>
+<rect class="nl" x="150" y="58" width="26" height="22" rx="4"/><text class="k" x="163" y="73">65</text>
+<rect class="nl" x="186" y="58" width="52" height="22" rx="4"/><path class="dv" d="M212 58v22"/><text class="k" x="199" y="73">80</text><text class="k" x="225" y="73">90</text>
+</g>
+<text x="1002" y="938" class="t b c1">📊 height 2 · 5 nodes · 11 keys</text>
+<text x="30" y="980" class="ph">NOTES</text>
+<rect x="30" y="1000" width="620" height="250" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="989" width="322" height="24" rx="6" fill="#a0804e"/><text x="207" y="1005.5" class="w c">⚠️ WHY D2 MERGES WHEN IT COULD BORROW</text><text x="638" y="1022" class="e g sm">textbook alternative</text>
+<text x="42" y="1060" class="t">In D2 1. the empty leaf’s sibling [10, 20]</text>
+<text x="42" y="1078" class="t">has a spare key, and so does P_L’s</text>
+<text x="42" y="1096" class="t">sibling [60, 70].</text>
+<text x="42" y="1122" class="t">The usual rule is <tspan class="b gr">borrow first</tspan>:</text>
+<text x="42" y="1140" class="t">20 up to P_L, 25 down into the empty leaf.</text>
+<text x="42" y="1158" class="t">No merge, and height stays 3 →</text>
+<text x="42" y="1184" class="t">The notes <tspan class="b rd">merge instead</tspan> on purpose,</text>
+<text x="42" y="1202" class="t">to show a cascade and a root shrink.</text>
+<text x="42" y="1232" class="g sm">Real engines borrow when they can: it touches fewer pages.</text>
+<g transform="translate(405 1060)">
+<path class="ed" d="M79 22L31 58M99 22L147 58M21 80L13 116M41 80L49 116M124 80L98 116M147 80L147 116M170 80L196 116"/>
+<rect class="ni" x="76" y="0" width="26" height="22" rx="4"/><text class="k" x="89" y="15">30</text>
+<rect class="na" x="18" y="58" width="26" height="22" rx="4"/><rect class="hp" x="19.5" y="59.5" width="23" height="19" rx="3"/><text class="k c4" x="31" y="73">20</text>
+<rect class="ni" x="121" y="58" width="52" height="22" rx="4"/><path class="dv" d="M147 58v22"/><text class="k" x="134" y="73">60</text><text class="k" x="160" y="73">70</text>
+<rect class="na" x="0" y="116" width="26" height="22" rx="4"/><text class="k" x="13" y="131">10</text>
+<rect class="na" x="36" y="116" width="26" height="22" rx="4"/><rect class="hp" x="37.5" y="117.5" width="23" height="19" rx="3"/><text class="k c4" x="49" y="131">25</text>
+<rect class="nl" x="72" y="116" width="52" height="22" rx="4"/><path class="dv" d="M98 116v22"/><text class="k" x="85" y="131">50</text><text class="k" x="111" y="131">55</text>
+<rect class="nl" x="134" y="116" width="26" height="22" rx="4"/><text class="k" x="147" y="131">65</text>
+<rect class="nl" x="170" y="116" width="52" height="22" rx="4"/><path class="dv" d="M196 116v22"/><text class="k" x="183" y="131">80</text><text class="k" x="209" y="131">90</text>
+</g>
+<text x="516" y="1220" class="c b gr sm">borrow result · height 3 · 11 keys</text>
+<rect x="670" y="1000" width="620" height="250" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="989" width="112" height="24" rx="6" fill="#52708f"/><text x="742" y="1005.5" class="w c">📌 RECAP</text>
+<text x="682" y="1060" class="t b dk">D1 · delete 40</text>
+<text x="682" y="1080" class="t">Case 2 swap with predecessor 35 → leaf underflow</text>
+<text x="682" y="1098" class="t">→ <tspan class="b gr">borrow</tspan> from [10, 20, 25] → height stays 3</text>
+<text x="682" y="1128" class="t b dk">D2 · delete 35</text>
+<text x="682" y="1148" class="t">swap with 30 → leaf underflow → <tspan class="b rd">merge</tspan> leaves → P_L underflow</text>
+<text x="682" y="1166" class="t">→ <tspan class="b rd">merge</tspan> internals → empty root dropped → height 3 → 2 📉</text>
+<path d="M682 1184H1278" stroke="#e2e8f0"/>
+<text x="682" y="1206" class="t">🔁 deletion mirrors insertion: <tspan class="b">split ↔ merge</tspan>, <tspan class="b">new root ↔ root dropped</tspan></text>
+<text x="682" y="1228" class="t">⚖️ height changes only at the root, so every leaf stays on the same level</text>
+</g>
+</svg>

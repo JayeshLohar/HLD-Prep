@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1280" viewBox="0 0 1600 1280">
+<style>
+text{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.t{font-size:14px;fill:#334155}.sm{font-size:12.5px}.xs{font-size:11px}.b{font-weight:700}
+.w{font-size:14px;font-weight:700;fill:#fff}
+.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;font-weight:600;fill:#1e293b;text-anchor:middle}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.dk{fill:#1e293b}
+.gr{fill:#3f7a52}.rd{fill:#b04545}.c1{fill:#3f5f80}.c2{fill:#6a5c90}.c3{fill:#8a5566}.c4{fill:#94703a}
+.nl{fill:#e6f1ec;stroke:#5b8a7a;stroke-width:1.2}.wl{fill:#eef2f7;stroke:#52708f;stroke-width:1.2}
+.na{fill:#f7ecd9;stroke:#a0804e;stroke-width:2}.hit{fill:#dcefe2;stroke:#3f7a52;stroke-width:2.2}
+.em{fill:#fff;stroke:#cbd5e1;stroke-width:1}.dn{stroke:#94a3b8;stroke-width:1.5}
+.ar{stroke:#64748b;stroke-width:1.5;fill:none;marker-end:url(#ah)}
+.pr{stroke:#c08a3e;stroke-width:2.4;fill:none;marker-end:url(#ao)}
+.ph{font-size:18px;font-weight:700;fill:#1e293b}
+</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#64748b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#c08a3e"/></marker>
+</defs>
+<rect width="1600" height="1280" fill="#f8fafc"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#4f8a62" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">⏭️ Skip list · express lanes over a sorted list</text>
+<text x="30" y="94" class="g" font-size="15">random tower heights give O(log N) expected search, insert and delete · no rebalancing</text>
+<text x="1570" y="58" class="e" font-size="15"><tspan class="b gr">O(log N) expected ✅</tspan><tspan class="g">  ·  </tspan><tspan class="b gr">no rotations ✅</tspan></text>
+<path d="M30 114H1570" stroke="#cbd5e1" stroke-width="1.2"/><path d="M30 114H230" stroke="#4f8a62" stroke-width="3" stroke-linecap="round"/>
+<rect x="30" y="150" width="500" height="240" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="137" width="212" height="26" rx="6" fill="#4f8a62"/><text x="152" y="155" class="w c">📘 WHAT IS A SKIP LIST</text>
+<text x="46" y="194" class="t">🔗 a sorted linked list with <tspan class="b gr">express lanes</tspan> on top</text>
+<text x="46" y="218" class="t">🎲 each node's height is <tspan class="b c4">random</tspan> (coin flips)</text>
+<text x="46" y="242" class="t">⚡ <tspan class="b">O(log N)</tspan> expected, no rotations or rebalancing</text>
+<g stroke="#cbd5e1" stroke-width="1.5"><path d="M70 288H446"/><path d="M70 314H446"/><path d="M70 340H446"/></g>
+<rect class="wl" x="70" y="280" width="26" height="16" rx="3"/><rect class="wl" x="270" y="280" width="26" height="16" rx="3"/>
+<rect class="wl" x="70" y="306" width="26" height="16" rx="3"/><rect class="wl" x="170" y="306" width="26" height="16" rx="3"/><rect class="wl" x="270" y="306" width="26" height="16" rx="3"/><rect class="wl" x="370" y="306" width="26" height="16" rx="3"/>
+<g class="nl"><rect x="70" y="332" width="26" height="16" rx="3"/><rect x="120" y="332" width="26" height="16" rx="3"/><rect x="170" y="332" width="26" height="16" rx="3"/><rect x="220" y="332" width="26" height="16" rx="3"/><rect x="270" y="332" width="26" height="16" rx="3"/><rect x="320" y="332" width="26" height="16" rx="3"/><rect x="370" y="332" width="26" height="16" rx="3"/><rect x="420" y="332" width="26" height="16" rx="3"/></g>
+<g class="c xs m dk"><text x="83" y="344">10</text><text x="133" y="344">20</text><text x="183" y="344">30</text><text x="233" y="344">40</text><text x="283" y="344">50</text><text x="333" y="344">60</text><text x="383" y="344">70</text><text x="433" y="344">80</text></g>
+<text x="456" y="292" class="xs b c1">fast lane</text><text x="456" y="344" class="xs b gr">all keys</text>
+<text x="46" y="372" class="g sm">higher lanes skip over more keys</text>
+<rect x="550" y="150" width="500" height="240" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="566" y="137" width="196" height="26" rx="6" fill="#76689a"/><text x="664" y="155" class="w c">🔒 CORE INVARIANTS</text>
+<text x="566" y="192" class="t b c2">1. Sorted bottom lane</text><text x="584" y="212" class="t">level 0 holds every key in ascending order</text>
+<text x="566" y="240" class="t b c2">2. Towers</text><text x="584" y="260" class="t">a node on level k is also on levels 0 … k−1</text>
+<text x="566" y="288" class="t b c2">3. Random heights</text><text x="584" y="308" class="t">promote with probability p (0.5 or 0.25), up to max_level</text>
+<text x="566" y="336" class="t b c2">4. Sorted links</text><text x="584" y="356" class="t">next pointers stay sorted on every level</text>
+<rect x="1070" y="150" width="500" height="240" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="1086" y="137" width="196" height="26" rx="6" fill="#52708f"/><text x="1184" y="155" class="w c">🔍 HOW SEARCH WORKS</text>
+<text x="1086" y="194" class="t"><tspan class="b c1">1.</tspan> start at the top level of HEAD</text>
+<text x="1086" y="222" class="t"><tspan class="b c1">2.</tspan> move right while the next key &lt; target</text>
+<text x="1086" y="250" class="t"><tspan class="b c1">3.</tspan> next is bigger or NULL → drop down one level</text>
+<text x="1086" y="278" class="t"><tspan class="b c1">4.</tspan> on level 0, check the next node for a match</text>
+<text x="1086" y="368" class="g sm">the same descent finds a range start; then walk level 0</text>
+<text x="30" y="430" class="ph">INSERT &amp; DELETE</text>
+<rect x="30" y="458" width="760" height="200" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="445" width="120" height="26" rx="6" fill="#4f8a62"/><text x="106" y="463" class="w c">➕ INSERT</text>
+<text x="46" y="502" class="t"><tspan class="b gr">1.</tspan> descend like search, saving <tspan class="m b">update[i]</tspan> = last node before the key on each level</text>
+<text x="46" y="530" class="t"><tspan class="b gr">2.</tspan> flip coins for the height h (stop on tails or at max_level)</text>
+<text x="46" y="558" class="t"><tspan class="b gr">3.</tspan> h above the list height → HEAD is <tspan class="m b">update[i]</tspan> for the new levels</text>
+<text x="46" y="586" class="t"><tspan class="b gr">4.</tspan> splice in on levels 0 … h, right after each <tspan class="m b">update[i]</tspan></text>
+<text x="46" y="636" class="g sm">no rotations: only the predecessors' next pointers change</text>
+<rect x="810" y="458" width="760" height="200" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".55"/><rect x="826" y="445" width="120" height="26" rx="6" fill="#b65a5a"/><text x="886" y="463" class="w c">➖ DELETE</text>
+<text x="826" y="502" class="t"><tspan class="b rd">1.</tspan> descend like search, saving <tspan class="m b">update[i]</tspan></text>
+<text x="826" y="530" class="t"><tspan class="b rd">2.</tspan> on each level holding the key: <tspan class="m b">update[i].next = target.next[i]</tspan></text>
+<text x="826" y="558" class="t"><tspan class="b rd">3.</tspan> trim empty top levels from HEAD</text>
+<text x="826" y="636" class="g sm">free the node only once no reader can still reach it</text>
+<text x="30" y="698" class="ph">WORKED EXAMPLE</text>
+<rect x="30" y="726" width="1540" height="330" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="713" width="170" height="26" rx="6" fill="#52708f"/><text x="131" y="731" class="w c">🧪 STEP BY STEP</text>
+<text x="1558" y="748" class="e g sm">p = 0.5 · HEAD spans levels 0 … 2</text>
+<rect x="46" y="760" width="980" height="280" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="60" y="786" class="t b c1">1. insert 10, 20, 30, 40, 50   ·   2. search 40 <tspan class="c4">(amber path)</tspan></text>
+<g class="m b c2 sm"><text x="60" y="846">L2</text><text x="60" y="896">L1</text><text x="60" y="946">L0</text></g>
+<g class="dn"><path d="M130 856V876"/><path d="M130 906V926"/><path d="M370 906V926"/><path d="M730 906V926"/><path d="M850 856V876"/><path d="M850 906V926"/></g>
+<path class="ar" d="M522 841H818"/>
+<path class="ar" d="M162 891H338"/><path class="ar" d="M402 891H458"/><path class="ar" d="M522 891H698"/><path class="ar" d="M762 891H818"/>
+<path class="ar" d="M162 941H218"/><path class="ar" d="M282 941H338"/><path class="ar" d="M402 941H458"/><path class="ar" d="M642 941H698"/><path class="ar" d="M762 941H818"/>
+<path class="pr" d="M162 841H456"/><path class="pr" d="M490 857V873"/><path class="pr" d="M490 907V923"/><path class="pr" d="M522 941H576"/>
+<rect class="na" x="100" y="826" width="60" height="30" rx="4"/><text x="130" y="845" class="c sm b c1">HEAD</text>
+<rect class="na" x="460" y="826" width="60" height="30" rx="4"/><text class="k" x="490" y="846">30</text>
+<rect class="em" x="820" y="826" width="60" height="30" rx="4"/><text x="850" y="845" class="c xs g">NULL</text>
+<rect class="wl" x="100" y="876" width="60" height="30" rx="4"/><text x="130" y="895" class="c sm b c1">HEAD</text>
+<rect class="nl" x="340" y="876" width="60" height="30" rx="4"/><text class="k" x="370" y="896">20</text>
+<rect class="na" x="460" y="876" width="60" height="30" rx="4"/><text class="k" x="490" y="896">30</text>
+<rect class="nl" x="700" y="876" width="60" height="30" rx="4"/><text class="k" x="730" y="896">50</text>
+<rect class="em" x="820" y="876" width="60" height="30" rx="4"/><text x="850" y="895" class="c xs g">NULL</text>
+<rect class="wl" x="100" y="926" width="60" height="30" rx="4"/><text x="130" y="945" class="c sm b c1">HEAD</text>
+<rect class="nl" x="220" y="926" width="60" height="30" rx="4"/><text class="k" x="250" y="946">10</text>
+<rect class="nl" x="340" y="926" width="60" height="30" rx="4"/><text class="k" x="370" y="946">20</text>
+<rect class="na" x="460" y="926" width="60" height="30" rx="4"/><text class="k" x="490" y="946">30</text>
+<rect class="hit" x="580" y="926" width="60" height="30" rx="4"/><text class="k" x="610" y="946">40</text>
+<rect class="nl" x="700" y="926" width="60" height="30" rx="4"/><text class="k" x="730" y="946">50</text>
+<rect class="em" x="820" y="926" width="60" height="30" rx="4"/><text x="850" y="945" class="c xs g">NULL</text>
+<text x="670" y="834" class="c xs g">next NULL → drop</text>
+<text x="610" y="884" class="c xs b rd">50 &gt; 40 → drop</text>
+<text x="610" y="974" class="c xs b gr">hit ✅</text>
+<text x="900" y="846" class="xs g">10 · 40: height 0</text>
+<text x="900" y="896" class="xs g">20 · 50: height 1</text>
+<text x="900" y="946" class="xs g">30: height 2</text>
+<text x="60" y="1004" class="t">search 40: L2 HEAD → 30 ↓ · L1 next is 50 &gt; 40 ↓ · L0 30 → <tspan class="b gr">40 ✅</tspan></text>
+<text x="60" y="1026" class="g sm">3 levels, 4 moves, and 10 and 20 are never visited</text>
+<rect x="1046" y="760" width="508" height="280" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1060" y="786" class="t b c1">3. delete 30</text>
+<g class="m b c2 sm"><text x="1060" y="846">L2</text><text x="1060" y="896">L1</text><text x="1060" y="946">L0</text></g>
+<rect class="em" x="1090" y="826" width="48" height="30" rx="4" stroke-dasharray="4 2"/><text x="1150" y="846" class="xs b rd">level 2 now empty → dropped</text>
+<g class="dn"><path d="M1114 906V926"/><path d="M1266 906V926"/><path d="M1418 906V926"/><path d="M1494 906V926"/></g>
+<path class="ar" d="M1140 891H1240"/><path class="ar" d="M1292 891H1392"/><path class="ar" d="M1444 891H1468"/>
+<path class="ar" d="M1140 941H1164"/><path class="ar" d="M1216 941H1240"/><path class="ar" d="M1292 941H1316"/><path class="ar" d="M1368 941H1392"/><path class="ar" d="M1444 941H1468"/>
+<rect class="wl" x="1090" y="876" width="48" height="30" rx="4"/><text x="1114" y="895" class="c xs b c1">HEAD</text>
+<rect class="nl" x="1242" y="876" width="48" height="30" rx="4"/><text class="k" x="1266" y="896">20</text>
+<rect class="nl" x="1394" y="876" width="48" height="30" rx="4"/><text class="k" x="1418" y="896">50</text>
+<rect class="em" x="1470" y="876" width="48" height="30" rx="4"/><text x="1494" y="895" class="c xs g">NULL</text>
+<rect class="wl" x="1090" y="926" width="48" height="30" rx="4"/><text x="1114" y="945" class="c xs b c1">HEAD</text>
+<rect class="nl" x="1166" y="926" width="48" height="30" rx="4"/><text class="k" x="1190" y="946">10</text>
+<rect class="nl" x="1242" y="926" width="48" height="30" rx="4"/><text class="k" x="1266" y="946">20</text>
+<rect class="nl" x="1318" y="926" width="48" height="30" rx="4"/><text class="k" x="1342" y="946">40</text>
+<rect class="nl" x="1394" y="926" width="48" height="30" rx="4"/><text class="k" x="1418" y="946">50</text>
+<rect class="em" x="1470" y="926" width="48" height="30" rx="4"/><text x="1494" y="945" class="c xs g">NULL</text>
+<text x="1060" y="1004" class="t">unlink 30 on L2, L1 and L0, then trim L2</text>
+<text x="1060" y="1026" class="g sm">20 now links straight to 50 (L1) and 40 (L0)</text>
+<rect x="30" y="1096" width="500" height="150" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="1083" width="150" height="26" rx="6" fill="#52708f"/><text x="121" y="1101" class="w c">⏱️ COMPLEXITY</text>
+<text x="46" y="1136" class="t b c1">search · insert · delete</text><text x="514" y="1136" class="e t b dk">O(log N) expected</text>
+<path d="M46 1148H514" stroke="#e2e8f0"/>
+<text x="46" y="1168" class="t b c1">worst case</text><text x="514" y="1168" class="e t b rd">O(N) · very unlikely</text>
+<path d="M46 1180H514" stroke="#e2e8f0"/>
+<text x="46" y="1200" class="t b c1">space</text><text x="514" y="1200" class="e t b dk">O(N) · ~2 pointers/node at p = 0.5</text>
+<text x="46" y="1230" class="g sm">pointers per node = 1 / (1 − p)</text>
+<rect x="550" y="1096" width="500" height="150" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="566" y="1083" width="164" height="26" rx="6" fill="#4f8a62"/><text x="648" y="1101" class="w c">⚖️ PROS &amp; CONS</text>
+<text x="566" y="1136" class="t"><tspan class="b gr">✅</tspan> no rotations · easier lock-free concurrency</text>
+<text x="566" y="1164" class="t"><tspan class="b gr">✅</tspan> range scans along level 0 · LSM MemTables</text>
+<text x="566" y="1192" class="t"><tspan class="b rd">✗</tspan> extra pointers · poor on-disk locality</text>
+<text x="566" y="1220" class="t"><tspan class="b rd">✗</tspan> random heights → tail-latency variance</text>
+<rect x="1070" y="1096" width="500" height="150" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".55"/><rect x="1086" y="1083" width="152" height="26" rx="6" fill="#b65a5a"/><text x="1162" y="1101" class="w c">👀 WATCH OUTS</text>
+<text x="1086" y="1136" class="t">🔒 concurrent updates need careful CAS order,</text>
+<text x="1086" y="1154" class="t">    plus hazard pointers / epochs before freeing</text>
+<text x="1086" y="1186" class="t">💾 best in RAM: MemTables, Redis sorted sets</text>
+<text x="1086" y="1204" class="t">    on disk, prefer B+ trees or LSM SSTables</text>
+</svg>

@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1496" viewBox="0 0 1600 1496">
+<style>
+text{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.t{font-size:12.5px;fill:#334155}.sm{font-size:11.5px}.xs{font-size:10px}.b{font-weight:700}
+.w{font-size:13px;font-weight:700;fill:#fff}.wt{font-size:11px;fill:#fff;fill-opacity:.9;text-anchor:end}
+.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;font-weight:600;fill:#1e293b;text-anchor:middle}
+.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.dk{fill:#1e293b}
+.gr{fill:#3f7a52}.rd{fill:#b04545}.c1{fill:#3f5f80}.c2{fill:#6a5c90}.c4{fill:#94703a}
+.ni{fill:#e6edf5;stroke:#52708f;stroke-width:1.2}.nl{fill:#e6f1ec;stroke:#5b8a7a;stroke-width:1.2}
+.na{fill:#f7ecd9;stroke:#a0804e;stroke-width:1.8}.no{fill:#fae6e6;stroke:#b65a5a;stroke-width:1.8}
+.ds{stroke-dasharray:3 2}.hp{fill:#f1d9ad}.dv{stroke:#94a3b8;stroke-width:1}
+.ed{stroke:#94a3b8;stroke-width:1.3;fill:none}.pe{stroke:#c08a3e;stroke-width:2.2;fill:none;stroke-dasharray:5 3}
+.lk{stroke:#5b8a7a;stroke-width:1.3;fill:none;marker-start:url(#la);marker-end:url(#la)}
+.lo{stroke:#c08a3e;stroke-width:2.2;fill:none;marker-start:url(#lo);marker-end:url(#lo)}
+.ar{stroke:#64748b;stroke-width:1.6;fill:none;marker-end:url(#ah)}
+.ph{font-size:17px;font-weight:700;fill:#1e293b}
+</style>
+<defs>
+<marker id="la" viewBox="0 0 6 6" refX="5.5" refY="3" markerUnits="userSpaceOnUse" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#5b8a7a"/></marker>
+<marker id="lo" viewBox="0 0 6 6" refX="5.5" refY="3" markerUnits="userSpaceOnUse" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#c08a3e"/></marker>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#64748b"/></marker>
+</defs>
+<rect width="1600" height="1496" fill="#f8fafc"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#5b8a7a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🌿 B+ tree · 1 / 3 · Concept</text>
+<text x="30" y="94" class="g" font-size="15">the database-optimised B-tree · internal nodes only route, all data lives in linked leaves</text>
+<text x="1570" y="58" class="e" font-size="15"><tspan class="b c1">1. Concept</tspan><tspan class="g"> → </tspan><tspan class="g">2. Insertion</tspan><tspan class="g"> → </tspan><tspan class="g">3. Deletion</tspan></text>
+<path d="M30 114H1570" stroke="#cbd5e1" stroke-width="1.2"/><path d="M30 114H230" stroke="#5b8a7a" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(30 134) scale(1.222222) translate(-30 -96)">
+<rect x="30" y="96" width="620" height="240" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="85" width="194" height="24" rx="6" fill="#52708f"/><text x="143" y="101.5" class="w c">📘 WHAT IS A B+ TREE</text>
+<text x="42" y="152" class="t">🌲 A self-balancing, multi-way search tree: the database-optimised evolution of the B-tree.</text>
+<text x="42" y="176" class="t">🧭 <tspan class="b c1">Internal nodes are routing signposts</tspan>: separator keys + child pointers only.</text>
+<text x="42" y="200" class="t">💾 <tspan class="b gr">All data lives in the leaves</tspan>: the full row, or a pointer to it.</text>
+<text x="42" y="224" class="t">🔗 Leaves form a <tspan class="b">doubly linked list</tspan> (prev ⇄ next), so range scans move sideways.</text>
+<text x="42" y="248" class="t">📏 Every leaf sits at the same depth, and every lookup ends at a leaf → uniform cost.</text>
+<text x="42" y="272" class="t">📦 No payload in internal nodes → more keys per page → higher fan-out → shallower tree.</text>
+<text x="42" y="296" class="t">🖥️ The default index structure in InnoDB, PostgreSQL, SQL Server, SQLite and most file systems.</text>
+<text x="42" y="320" class="t g">    (PostgreSQL’s “btree” index is in fact a B+ tree variant with right-sibling links.)</text>
+<rect x="670" y="96" width="300" height="240" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="85" width="196" height="24" rx="6" fill="#76689a"/><text x="784" y="101.5" class="w c">🔒 CORE INVARIANTS</text>
+<text x="682" y="150" class="t b c2">1. Sorted order</text><text x="682" y="166" class="t">    keys ascend inside every node</text>
+<text x="682" y="186" class="t b c2">2. Uniform depth</text><text x="682" y="202" class="t">    all leaves on the same level</text>
+<text x="682" y="222" class="t b c2">3. Data only in leaves</text><text x="682" y="238" class="t">    internal nodes carry no row payload</text>
+<text x="682" y="258" class="t b c2">4. Linked leaf tier</text><text x="682" y="274" class="t">    prev / next pointers between leaves</text>
+<text x="682" y="294" class="t b c2">5. Occupancy bounds</text><text x="682" y="310" class="t">    ⌈m/2⌉ − 1 to m − 1 keys (non-root)</text>
+<rect x="990" y="96" width="300" height="240" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="1006" y="85" width="183" height="24" rx="6" fill="#a0804e"/><text x="1097.5" y="101.5" class="w c">⚙️ THIS SERIES USES</text>
+<text x="1002" y="150" class="t b c4">max 3 · min 1 key per node</text>
+<text x="1002" y="172" class="t">💥 4 keys in a <tspan class="b">leaf</tspan> → split, <tspan class="b c4">copy up</tspan></text>
+<text x="1002" y="192" class="t">💥 4 keys in an <tspan class="b">internal</tspan> → <tspan class="b c1">push up</tspan></text>
+<text x="1002" y="212" class="t">🕳️ 0 keys (non-root) → borrow / merge</text>
+<text x="1002" y="236" class="t">🧭 routing: key &lt; sep → left</text>
+<text x="1002" y="254" class="t">                 key ≥ sep → right</text>
+<rect class="ni" x="1002" y="266" width="14" height="12" rx="2"/><text x="1022" y="276" class="g sm">internal (routing)</text>
+<rect class="nl" x="1142" y="266" width="14" height="12" rx="2"/><text x="1162" y="276" class="g sm">leaf (data)</text>
+<rect class="na" x="1002" y="286" width="14" height="12" rx="2"/><text x="1022" y="296" class="g sm">changed</text>
+<rect class="no" x="1142" y="286" width="14" height="12" rx="2"/><text x="1162" y="296" class="g sm">overflow / underflow</text>
+<rect class="hp" x="1002" y="306" width="14" height="12" rx="2"/><text x="1022" y="316" class="g sm">key in focus</text><path class="lk" d="M1143 312H1157"/><text x="1162" y="316" class="g sm">leaf link</text>
+<rect x="30" y="356" width="620" height="380" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="345" width="130" height="24" rx="6" fill="#5b8a7a"/><text x="111" y="361.5" class="w c">🧩 ANATOMY</text>
+<text x="638" y="378" class="e g sm">the tree after 13 inserts (page 2.)</text>
+<text x="46" y="419" class="g sm">level 1</text><text x="46" y="492" class="g sm">level 2</text><text x="46" y="565" class="g sm">level 3</text>
+<g transform="translate(110 400) scale(1.25)">
+<path class="ed" d="M163.75 22L64.5 58M183.75 22L283 58M54.5 80L26 116M74.5 80L103 116M260 80L193 116M283 80L283 116M306 80L360 116"/><path class="lk" d="M53 127H63M143 127H153M233 127H243M323 127H333"/>
+<rect class="ni" x="160.75" y="0" width="26" height="22" rx="4"/><text class="k" x="173.75" y="15">40</text>
+<rect class="ni" x="51.5" y="58" width="26" height="22" rx="4"/><text class="k" x="64.5" y="73">25</text>
+<rect class="ni" x="257" y="58" width="52" height="22" rx="4"/><path class="dv" d="M283 58v22"/><text class="k" x="270" y="73">60</text><text class="k" x="296" y="73">80</text>
+<rect class="nl" x="0" y="116" width="52" height="22" rx="4"/><path class="dv" d="M26 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text>
+<rect class="nl" x="64" y="116" width="78" height="22" rx="4"/><rect class="hp" x="65.5" y="117.5" width="23" height="19" rx="3"/><path class="dv" d="M90 116v22M116 116v22"/><text class="k c4" x="77" y="131">25</text><text class="k" x="103" y="131">30</text><text class="k" x="129" y="131">35</text>
+<rect class="nl" x="154" y="116" width="78" height="22" rx="4"/><rect class="hp" x="155.5" y="117.5" width="23" height="19" rx="3"/><path class="dv" d="M180 116v22M206 116v22"/><text class="k c4" x="167" y="131">40</text><text class="k" x="193" y="131">50</text><text class="k" x="219" y="131">55</text>
+<rect class="nl" x="244" y="116" width="78" height="22" rx="4"/><rect class="hp" x="245.5" y="117.5" width="23" height="19" rx="3"/><path class="dv" d="M270 116v22M296 116v22"/><text class="k c4" x="257" y="131">60</text><text class="k" x="283" y="131">65</text><text class="k" x="309" y="131">70</text>
+<rect class="nl" x="334" y="116" width="52" height="22" rx="4"/><rect class="hp" x="335.5" y="117.5" width="23" height="19" rx="3"/><path class="dv" d="M360 116v22"/><text class="k c4" x="347" y="131">80</text><text class="k" x="373" y="131">90</text>
+</g>
+<text x="350" y="419" class="b c1 sm">👑 root · routing only</text>
+<text x="500" y="486" class="b c1 sm">🧭 separators +</text>
+<text x="500" y="502" class="b c1 sm">    pointers, no data</text>
+<path d="M110 590H593" stroke="#5b8a7a" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="351" y="610" class="c b sm gr">🍃 leaf tier · every key + its row · same depth · linked ⇄</text>
+<text x="42" y="640" class="t">🔁 Separators are <tspan class="b c4">copies</tspan>: 25, 40, 60, 80 route in internal nodes and also</text>
+<text x="42" y="658" class="t">    live as real data, highlighted, at the start of their right-hand leaf.</text>
+<text x="42" y="682" class="t">⇄ Leaves are chained in key order: 10 … 90 can be read without going back up.</text>
+<text x="42" y="708" class="t b">📊 height 3 · 3 internal + 5 leaf nodes · 13 keys, all in the leaves</text>
+<rect x="670" y="356" width="620" height="380" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="345" width="121" height="24" rx="6" fill="#76689a"/><text x="746.5" y="361.5" class="w c">🔍 SEARCH</text>
+<text x="1278" y="378" class="e g sm">point lookup · range scan</text>
+<g transform="translate(686 398)">
+<path class="ed" d="M163.75 22L64.5 58M183.75 22L283 58M54.5 80L26 116M74.5 80L103 116M260 80L193 116M283 80L283 116M306 80L360 116"/><path class="lk" d="M53 127H63M143 127H153M233 127H243M323 127H333"/>
+<path class="pe" d="M183.75 22L283 58M260 80L193 116"/>
+<rect class="ni" x="160.75" y="0" width="26" height="22" rx="4"/><text class="k" x="173.75" y="15">40</text>
+<rect class="ni" x="51.5" y="58" width="26" height="22" rx="4"/><text class="k" x="64.5" y="73">25</text>
+<rect class="ni" x="257" y="58" width="52" height="22" rx="4"/><path class="dv" d="M283 58v22"/><text class="k" x="270" y="73">60</text><text class="k" x="296" y="73">80</text>
+<rect class="nl" x="0" y="116" width="52" height="22" rx="4"/><path class="dv" d="M26 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text>
+<rect class="nl" x="64" y="116" width="78" height="22" rx="4"/><path class="dv" d="M90 116v22M116 116v22"/><text class="k" x="77" y="131">25</text><text class="k" x="103" y="131">30</text><text class="k" x="129" y="131">35</text>
+<rect class="nl" x="154" y="116" width="78" height="22" rx="4"/><rect class="hp" x="207.5" y="117.5" width="23" height="19" rx="3"/><path class="dv" d="M180 116v22M206 116v22"/><text class="k" x="167" y="131">40</text><text class="k" x="193" y="131">50</text><text class="k c4" x="219" y="131">55</text>
+<rect class="nl" x="244" y="116" width="78" height="22" rx="4"/><path class="dv" d="M270 116v22M296 116v22"/><text class="k" x="257" y="131">60</text><text class="k" x="283" y="131">65</text><text class="k" x="309" y="131">70</text>
+<rect class="nl" x="334" y="116" width="52" height="22" rx="4"/><path class="dv" d="M360 116v22"/><text class="k" x="347" y="131">80</text><text class="k" x="373" y="131">90</text>
+<text x="192" y="15" class="b c4" font-size="11">1.</text><text x="315" y="73" class="b c4" font-size="11">2.</text><text x="193" y="153" class="c b c4" font-size="11">3.</text>
+</g>
+<text x="1090" y="410" class="t b c2">find 55</text>
+<text x="1090" y="430" class="t">1. [40]: 55 ≥ 40 → right</text>
+<text x="1090" y="448" class="t">2. [60, 80]: 55 &lt; 60 → left</text>
+<text x="1090" y="466" class="t">3. leaf [40, 50, 55]: <tspan class="b gr">found ✅</tspan></text>
+<text x="1090" y="490" class="t g sm">even if a key matched in an</text>
+<text x="1090" y="506" class="t g sm">internal node, keep going down</text>
+<path d="M682 560H1278" stroke="#e2e8f0"/>
+<g transform="translate(686 576)">
+<path class="ed" d="M163.75 22L64.5 58M183.75 22L283 58M54.5 80L26 116M74.5 80L103 116M260 80L193 116M283 80L283 116M306 80L360 116"/><path class="lk" d="M53 127H63M143 127H153M233 127H243M323 127H333"/>
+<path class="pe" d="M163.75 22L64.5 58M74.5 80L103 116"/>
+<path class="lo" d="M143 127H153M233 127H243"/>
+<rect class="ni" x="160.75" y="0" width="26" height="22" rx="4"/><text class="k" x="173.75" y="15">40</text>
+<rect class="ni" x="51.5" y="58" width="26" height="22" rx="4"/><text class="k" x="64.5" y="73">25</text>
+<rect class="ni" x="257" y="58" width="52" height="22" rx="4"/><path class="dv" d="M283 58v22"/><text class="k" x="270" y="73">60</text><text class="k" x="296" y="73">80</text>
+<rect class="nl" x="0" y="116" width="52" height="22" rx="4"/><path class="dv" d="M26 116v22"/><text class="k" x="13" y="131">10</text><text class="k" x="39" y="131">20</text>
+<rect class="nl" x="64" y="116" width="78" height="22" rx="4"/><rect class="hp" x="91.5" y="117.5" width="23" height="19" rx="3"/><rect class="hp" x="117.5" y="117.5" width="23" height="19" rx="3"/><path class="dv" d="M90 116v22M116 116v22"/><text class="k" x="77" y="131">25</text><text class="k c4" x="103" y="131">30</text><text class="k c4" x="129" y="131">35</text>
+<rect class="nl" x="154" y="116" width="78" height="22" rx="4"/><rect class="hp" x="155.5" y="117.5" width="23" height="19" rx="3"/><rect class="hp" x="181.5" y="117.5" width="23" height="19" rx="3"/><rect class="hp" x="207.5" y="117.5" width="23" height="19" rx="3"/><path class="dv" d="M180 116v22M206 116v22"/><text class="k c4" x="167" y="131">40</text><text class="k c4" x="193" y="131">50</text><text class="k c4" x="219" y="131">55</text>
+<rect class="nl" x="244" y="116" width="78" height="22" rx="4"/><rect class="hp" x="245.5" y="117.5" width="23" height="19" rx="3"/><path class="dv" d="M270 116v22M296 116v22"/><text class="k c4" x="257" y="131">60</text><text class="k" x="283" y="131">65</text><text class="k" x="309" y="131">70</text>
+<rect class="nl" x="334" y="116" width="52" height="22" rx="4"/><path class="dv" d="M360 116v22"/><text class="k" x="347" y="131">80</text><text class="k" x="373" y="131">90</text>
+<text x="100" y="153" class="c b c4" font-size="11">4. start</text><text x="283" y="153" class="c b rd" font-size="11">65 &gt; 60 stop</text>
+</g>
+<text x="1090" y="588" class="t b c2">range 30 ≤ x ≤ 60</text>
+<text x="1090" y="608" class="t">4. descend once to the leaf</text>
+<text x="1090" y="626" class="t">    holding 30 · [25, 30, 35]</text>
+<text x="1090" y="644" class="t">5. read 30, 35 → next ⇄</text>
+<text x="1090" y="662" class="t">6. read 40, 50, 55 → next ⇄</text>
+<text x="1090" y="680" class="t">7. read 60 · 65 &gt; 60 → stop</text>
+<text x="1090" y="706" class="t b c1">1 descent + a sideways walk</text>
+<rect x="30" y="756" width="620" height="220" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="745" width="175" height="24" rx="6" fill="#a0804e"/><text x="133.5" y="761.5" class="w c">⚖️ B-TREE vs B+ TREE</text>
+<text x="200" y="810" class="t b c1">B-tree</text><text x="430" y="810" class="t b gr">B+ tree</text>
+<path d="M42 818H638" stroke="#e2e8f0"/>
+<text x="42" y="838" class="t b">data lives in</text><text x="200" y="838" class="t">every node</text><text x="430" y="838" class="t">leaves only</text>
+<text x="42" y="860" class="t b">leaf split</text><text x="200" y="860" class="t">median <tspan class="b c1">moves</tspan> up</text><text x="430" y="860" class="t">first right key <tspan class="b c4">copied</tspan> up</text>
+<text x="42" y="882" class="t b">search ends</text><text x="200" y="882" class="t">wherever the key is</text><text x="430" y="882" class="t">always at a leaf</text>
+<text x="42" y="904" class="t b">range scan</text><text x="200" y="904" class="t">in-order walk, up and down</text><text x="430" y="904" class="t">one descent + leaf links ⇄</text>
+<text x="42" y="926" class="t b">fan-out</text><text x="200" y="926" class="t">lower (payload in nodes)</text><text x="430" y="926" class="t">higher (keys + pointers only)</text>
+<text x="42" y="948" class="t b">duplicated keys</text><text x="200" y="948" class="t">none</text><text x="430" y="948" class="t">separators repeat in leaves</text>
+<rect x="670" y="756" width="300" height="220" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="745" width="139" height="24" rx="6" fill="#52708f"/><text x="755.5" y="761.5" class="w c">⏱️ COMPLEXITY</text>
+<text x="682" y="814" class="b c1" font-size="12.5">🔍 search</text><text x="958" y="814" class="e b dk" font-size="13">O(log_B N)</text>
+<text x="682" y="840" class="b c1" font-size="12.5">➕ insert</text><text x="958" y="840" class="e b dk" font-size="13">O(log_B N)</text>
+<text x="682" y="866" class="b c1" font-size="12.5">➖ delete</text><text x="958" y="866" class="e b dk" font-size="13">O(log_B N)</text>
+<text x="682" y="892" class="b c1" font-size="12.5">↔️ range (k rows)</text><text x="958" y="892" class="e b dk" font-size="13">O(log_B N + k/B)</text>
+<path d="M682 822H958M682 848H958M682 874H958" stroke="#e2e8f0"/>
+<text x="682" y="922" class="g sm">📄 3–5 page reads even for billions of rows</text>
+<text x="682" y="942" class="g sm">🔥 upper routing levels stay hot in RAM</text>
+<text x="682" y="962" class="g sm">    (buffer pool), so often 1 disk read</text>
+<rect x="990" y="756" width="300" height="220" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="1006" y="745" width="86" height="24" rx="6" fill="#4f8a62"/><text x="1049" y="761.5" class="w c">✅ PROS</text>
+<text x="1002" y="812" class="t">🌳 maximum fan-out in internal nodes</text>
+<text x="1002" y="836" class="t">🔥 routing levels fit in the buffer pool</text>
+<text x="1002" y="860" class="t">⚡ fast range scans: BETWEEN, &lt;, &gt;,</text>
+<text x="1002" y="878" class="t">    ORDER BY, via linked leaves</text>
+<text x="1002" y="902" class="t">📑 cursor / keyset pagination</text>
+<text x="1002" y="926" class="t">📏 uniform lookup latency</text>
+<text x="1002" y="950" class="t">🎯 natural fit for covering indexes</text>
+<rect x="30" y="996" width="300" height="190" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="985" width="86" height="24" rx="6" fill="#b65a5a"/><text x="89" y="1001.5" class="w c">⚠️ CONS</text>
+<text x="42" y="1052" class="t">⬇️ point lookups always descend to</text>
+<text x="42" y="1070" class="t">    a leaf, even if an internal node</text>
+<text x="42" y="1088" class="t">    already holds a matching key</text>
+<text x="42" y="1114" class="t">🎲 random inserts (UUIDv4) → page</text>
+<text x="42" y="1132" class="t">    splits, fragmentation and</text>
+<text x="42" y="1150" class="t">    write amplification</text>
+<text x="42" y="1174" class="t g sm">🔁 separator keys are stored twice</text>
+<rect x="350" y="996" width="300" height="190" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="366" y="985" width="217" height="24" rx="6" fill="#a0804e"/><text x="474.5" y="1001.5" class="w c">🔑 KEY CHOICE MATTERS</text>
+<text x="362" y="1050" class="t b gr">✅ monotonic keys · BIGINT, UUIDv7</text>
+<rect class="nl" x="372" y="1060" width="78" height="22" rx="4"/><path class="dv" d="M398 1060v22M424 1060v22"/><text class="k" x="385" y="1075">1</text><text class="k" x="411" y="1075">2</text><text class="k" x="437" y="1075">3</text>
+<rect class="nl" x="460" y="1060" width="78" height="22" rx="4"/><path class="dv" d="M486 1060v22M512 1060v22"/><text class="k" x="473" y="1075">4</text><text class="k" x="499" y="1075">5</text><text class="k" x="525" y="1075">6</text>
+<rect class="na" x="548" y="1060" width="52" height="22" rx="4"/><rect class="hp" x="575.5" y="1061.5" width="23" height="19" rx="3"/><path class="dv" d="M574 1060v22"/><text class="k" x="561" y="1075">7</text><text class="k c4" x="587" y="1075">8</text>
+<path class="lk" d="M451 1071H459M539 1071H547"/>
+<text x="362" y="1100" class="t g sm">always appends at the rightmost leaf → full pages</text>
+<text x="362" y="1128" class="t b rd">✗ random keys · UUIDv4</text>
+<rect class="na" x="372" y="1138" width="52" height="22" rx="4"/><rect class="hp" x="373.5" y="1139.5" width="23" height="19" rx="3"/><path class="dv" d="M398 1138v22"/><text class="k c4" x="385" y="1153">12</text><text class="k rd" x="411" y="1153">∅</text>
+<rect class="na" x="438" y="1138" width="52" height="22" rx="4"/><rect class="hp" x="439.5" y="1139.5" width="23" height="19" rx="3"/><path class="dv" d="M464 1138v22"/><text class="k c4" x="451" y="1153">47</text><text class="k rd" x="477" y="1153">∅</text>
+<rect class="na" x="504" y="1138" width="52" height="22" rx="4"/><rect class="hp" x="505.5" y="1139.5" width="23" height="19" rx="3"/><path class="dv" d="M530 1138v22"/><text class="k c4" x="517" y="1153">83</text><text class="k rd" x="543" y="1153">∅</text>
+<text x="575" y="1153" class="rd sm">half-full</text>
+<text x="362" y="1178" class="t g sm">splits land mid-tree → ~50% page fill, more I/O</text>
+<rect x="670" y="996" width="620" height="190" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="686" y="985" width="298" height="24" rx="6" fill="#76689a"/><text x="835" y="1001.5" class="w c">🗂️ CLUSTERED vs SECONDARY INDEX</text>
+<text x="1278" y="1018" class="e g sm">e.g. InnoDB</text>
+<text x="682" y="1050" class="t b c2">clustered (PRIMARY KEY)</text>
+<text x="682" y="1068" class="t">leaves hold the <tspan class="b">full row</tspan></text>
+<rect class="ni" x="740" y="1080" width="26" height="22" rx="4"/><text class="k" x="753" y="1095">7</text>
+<path class="ed" d="M745 1102L716 1126M761 1102L792 1126"/>
+<rect class="nl" x="682" y="1126" width="72" height="22" rx="4"/><text class="k" x="718" y="1141">3 · row</text>
+<rect class="nl" x="762" y="1126" width="72" height="22" rx="4"/><text class="k" x="798" y="1141">7 · row</text>
+<path class="lk" d="M754 1137H761"/>
+<text x="682" y="1172" class="t g sm">ordered by the primary key</text>
+<text x="980" y="1050" class="t b c2">secondary (e.g. email)</text>
+<text x="980" y="1068" class="t">leaves hold <tspan class="b">(index key, PK)</tspan></text>
+<rect class="nl" x="980" y="1080" width="110" height="22" rx="4"/><text class="k" x="1035" y="1095">bo@… · PK 7</text>
+<path class="ar" d="M1090 1091C1130 1091 1130 1137 842 1137"/>
+<text x="1102" y="1112" class="b c4 sm">2. lookup by PK</text>
+<text x="980" y="1172" class="t g sm">2 tree walks unless the index <tspan class="b">covers</tspan> the query</text>
+</g>
+</svg>

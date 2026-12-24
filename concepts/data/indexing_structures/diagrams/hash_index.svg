@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1760" viewBox="0 0 1600 1760">
+<style>
+text{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.t{font-size:14px;fill:#334155}.sm{font-size:12.5px}.xs{font-size:11px}.b{font-weight:700}
+.w{font-size:14px;font-weight:700;fill:#fff}
+.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;font-weight:600;fill:#1e293b;text-anchor:middle}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.dk{fill:#1e293b}
+.gr{fill:#3f7a52}.rd{fill:#b04545}.c1{fill:#3f5f80}.c2{fill:#6a5c90}.c3{fill:#8a5566}.c4{fill:#94703a}
+.bk{fill:#f7eff2;stroke:#a06a7c;stroke-width:1.2}.nl{fill:#e6f1ec;stroke:#5b8a7a;stroke-width:1.2}
+.na{fill:#f7ecd9;stroke:#a0804e;stroke-width:1.8}.no{fill:#fae6e6;stroke:#b65a5a;stroke-width:1.8}
+.em{fill:#fff;stroke:#cbd5e1;stroke-width:1}.ov{fill:#eef2f7;stroke:#52708f;stroke-width:1.2;stroke-dasharray:4 2}
+.ar{stroke:#64748b;stroke-width:1.5;fill:none;marker-end:url(#ah)}
+.pr{stroke:#c08a3e;stroke-width:1.8;fill:none;marker-end:url(#ao)}
+.ph{font-size:18px;font-weight:700;fill:#1e293b}
+</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#64748b"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#c08a3e"/></marker>
+</defs>
+<rect width="1600" height="1760" fill="#f8fafc"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a06a7c" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">#️⃣ Hash index · O(1) exact-match lookups</text>
+<text x="30" y="94" class="g" font-size="15">a hash function sends each key straight to a bucket · no tree to walk · trades key order and range locality for fast equality routing</text>
+<text x="1570" y="58" class="e" font-size="15"><tspan class="b gr">=  IN  JOIN ✅</tspan><tspan class="g">  ·  </tspan><tspan class="b rd">&lt;  &gt;  BETWEEN  ORDER BY ✗</tspan></text>
+<path d="M30 114H1570" stroke="#cbd5e1" stroke-width="1.2"/><path d="M30 114H230" stroke="#a06a7c" stroke-width="3" stroke-linecap="round"/>
+<rect x="30" y="150" width="500" height="290" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="137" width="238" height="26" rx="6" fill="#a06a7c"/><text x="165" y="155" class="w c">📘 WHAT IS A HASH INDEX</text>
+<text x="46" y="194" class="t">🔢 A <tspan class="b c3">hash function</tspan> h(key) maps every search key</text>
+<text x="46" y="214" class="t">    to a bucket address: a slot or a page.</text>
+<text x="46" y="240" class="t">⚡ Jump straight there: <tspan class="b">O(1) average</tspan> lookups,</text>
+<text x="46" y="260" class="t">    no multi-level tree to descend.</text>
+<text x="46" y="286" class="t">⚖️ Gives up <tspan class="b rd">key order and range locality</tspan></text>
+<text x="46" y="306" class="t">    in exchange for fast exact-match routing.</text>
+<text x="66" y="338" class="c g xs">key</text>
+<rect class="nl" x="46" y="346" width="40" height="24" rx="4"/><text class="k" x="66" y="362">42</text>
+<path class="ar" d="M88 358H110"/>
+<rect x="112" y="336" width="120" height="44" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.2"/>
+<text x="172" y="354" class="k c3">h(42)</text><text x="172" y="371" class="c xs c3 m">42 mod 8 = 2</text>
+<path class="ar" d="M234 358H256"/>
+<rect class="nl" x="260" y="346" width="30" height="24" rx="3"/><text class="k" x="275" y="362">16</text>
+<rect class="em" x="290" y="346" width="30" height="24" rx="3"/>
+<rect class="na" x="320" y="346" width="30" height="24" rx="3"/><text class="k c4" x="335" y="362">42</text>
+<rect class="nl" x="350" y="346" width="30" height="24" rx="3"/><text class="k" x="365" y="362">35</text>
+<rect class="em" x="380" y="346" width="30" height="24" rx="3"/>
+<rect class="em" x="410" y="346" width="30" height="24" rx="3"/>
+<rect class="nl" x="440" y="346" width="30" height="24" rx="3"/><text class="k" x="455" y="362">70</text>
+<rect class="em" x="470" y="346" width="30" height="24" rx="3"/>
+<g class="c g xs m"><text x="275" y="386">0</text><text x="305" y="386">1</text><text x="335" y="386" class="b c4">2</text><text x="365" y="386">3</text><text x="395" y="386">4</text><text x="425" y="386">5</text><text x="455" y="386">6</text><text x="485" y="386">7</text></g>
+<text x="380" y="338" class="c g xs">8 buckets</text>
+<text x="46" y="420" class="g sm">no descent · the bucket number IS the address · O(1) on average</text>
+<rect x="550" y="150" width="500" height="290" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="566" y="137" width="196" height="26" rx="6" fill="#76689a"/><text x="664" y="155" class="w c">🔒 CORE INVARIANTS</text>
+<text x="566" y="194" class="t b c2">① Deterministic mapping</text>
+<text x="566" y="213" class="t">    same key → same bucket, within one table generation</text>
+<text x="566" y="241" class="t b c2">② Bucket independence</text>
+<text x="566" y="260" class="t">    different hashes → different buckets · keys sharing</text>
+<text x="566" y="278" class="t">    a bucket store full keys to verify exact matches</text>
+<text x="566" y="306" class="t b c2">③ Load-factor bounds</text>
+<text x="566" y="325" class="t">    α = entries / buckets · keep α under a threshold</text>
+<text x="566" y="343" class="t">    to limit chain length and probe clustering</text>
+<rect x="566" y="372" width="234" height="14" rx="3" fill="#4f8a62" fill-opacity=".4"/>
+<rect x="800" y="372" width="117" height="14" fill="#a0804e" fill-opacity=".45"/>
+<rect x="917" y="372" width="117" height="14" rx="3" fill="#b65a5a" fill-opacity=".45"/>
+<path d="M800 366V392" stroke="#1e293b" stroke-width="1.5"/>
+<text x="566" y="364" class="g xs">α = 0</text><text x="800" y="362" class="c b c4 xs">resize threshold</text><text x="1034" y="364" class="e g xs">α ≥ 1</text>
+<text x="683" y="404" class="c gr xs b">short chains · few probes</text><text x="917" y="404" class="c rd xs b">long chains · clustering</text>
+<text x="566" y="426" class="g sm">e.g. grow the table once α passes ~0.75</text>
+<rect x="1070" y="150" width="500" height="290" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="1086" y="137" width="196" height="26" rx="6" fill="#52708f"/><text x="1184" y="155" class="w c">🔍 HOW SEARCH WORKS</text>
+<circle cx="1096" cy="189" r="11" fill="#52708f"/><text x="1096" y="193.5" class="c w xs">1</text>
+<text x="1116" y="194" class="t">compute <tspan class="m b c1">bucket = h(key) mod N</tspan></text>
+<text x="1116" y="212" class="g sm">or mask bits (power-of-two / extendible layouts)</text>
+<circle cx="1096" cy="239" r="11" fill="#52708f"/><text x="1096" y="243.5" class="c w xs">2</text>
+<text x="1116" y="244" class="t">jump straight to that bucket or page</text>
+<circle cx="1096" cy="273" r="11" fill="#52708f"/><text x="1096" y="277.5" class="c w xs">3</text>
+<text x="1116" y="278" class="t">scan its entries and <tspan class="b">compare full keys</tspan></text>
+<text x="1116" y="296" class="g sm">two keys can share a bucket → this weeds out collisions</text>
+<circle cx="1096" cy="323" r="11" fill="#52708f"/><text x="1096" y="327.5" class="c w xs">4</text>
+<text x="1116" y="328" class="t">return the row locator, or report <tspan class="b">absent</tspan></text>
+<path d="M1086 348H1554" stroke="#e2e8f0"/>
+<text x="1086" y="372" class="t"><tspan class="b c1">find 42</tspan> → h = 2 → bucket 2</text>
+<rect class="na" x="1330" y="358" width="30" height="22" rx="3"/><text class="k c4" x="1345" y="373">42</text><text x="1370" y="373" class="t b gr">42 = 42 ✅ found</text>
+<text x="1086" y="406" class="t"><tspan class="b c1">find 50</tspan> → h = 2 → bucket 2</text>
+<rect class="bk" x="1330" y="392" width="30" height="22" rx="3"/><text class="k" x="1345" y="407">42</text><text x="1370" y="407" class="t b rd">42 ≠ 50 ✗ absent</text>
+<text x="1086" y="428" class="g sm">50 mod 8 = 2 as well: same bucket, different key</text>
+<text x="30" y="482" class="ph">COLLISION HANDLING <tspan class="g" font-size="14" font-weight="400"> · two keys, one bucket: where does the second one go?</tspan></text>
+<rect x="30" y="510" width="760" height="280" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="497" width="214" height="26" rx="6" fill="#a0804e"/><text x="153" y="515" class="w c">⛓️ SEPARATE CHAINING</text>
+<text x="778" y="532" class="e g sm">h(k) = k mod 4 · 2 slots per page</text>
+<text x="46" y="556" class="g xs b">bucket</text><text x="144" y="556" class="g xs b">primary page</text><text x="260" y="556" class="g xs b">overflow page</text>
+<g class="m b c3 sm"><text x="50" y="584">b0</text><text x="50" y="622">b1</text><text x="50" y="660">b2</text><text x="50" y="698">b3</text></g>
+<rect class="bk" x="80" y="566" width="40" height="28" rx="4"/><rect class="bk" x="80" y="604" width="40" height="28" rx="4"/><rect class="bk" x="80" y="642" width="40" height="28" rx="4"/><rect class="bk" x="80" y="680" width="40" height="28" rx="4"/>
+<path class="ar" d="M120 580H142M120 618H142M120 656H142M120 694H142"/>
+<rect class="nl" x="144" y="568" width="38" height="24" rx="3"/><text class="k" x="163" y="584">8</text><rect class="em" x="182" y="568" width="38" height="24" rx="3"/>
+<rect class="nl" x="144" y="606" width="38" height="24" rx="3"/><text class="k" x="163" y="622">13</text><rect class="nl" x="182" y="606" width="38" height="24" rx="3"/><text class="k" x="201" y="622">21</text>
+<rect class="nl" x="144" y="644" width="38" height="24" rx="3"/><text class="k" x="163" y="660">6</text><rect class="em" x="182" y="644" width="38" height="24" rx="3"/>
+<rect class="nl" x="144" y="682" width="38" height="24" rx="3"/><text class="k" x="163" y="698">3</text><rect class="em" x="182" y="682" width="38" height="24" rx="3"/>
+<path class="ar" d="M222 618H258"/>
+<rect class="ov" x="260" y="606" width="38" height="24" rx="3"/><text class="k c1" x="279" y="622">17</text><rect class="ov" x="298" y="606" width="38" height="24" rx="3"/>
+<text x="46" y="740" class="g sm">insert 17 → b1 is full → link an overflow page</text>
+<text x="46" y="760" class="g sm">lookup 17 → read b1, then follow the chain</text>
+<path d="M372 548V776" stroke="#e2e8f0"/>
+<text x="392" y="568" class="t">Each bucket heads its own list of entries,</text>
+<text x="392" y="587" class="t">or a chain of overflow pages on disk.</text>
+<text x="392" y="618" class="t">✅ grows one bucket at a time</text>
+<text x="392" y="640" class="t">✅ delete = unlink the entry, no markers</text>
+<text x="392" y="662" class="t">✅ still works when α goes above 1</text>
+<text x="392" y="692" class="t">⚠️ long chains → extra random I/O</text>
+<text x="392" y="714" class="t">⚠️ pointer chasing hurts cache locality</text>
+<text x="392" y="760" class="g sm">e.g. PostgreSQL hash indexes use overflow pages</text>
+<rect x="810" y="510" width="760" height="280" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.2" stroke-opacity=".55"/><rect x="826" y="497" width="206" height="26" rx="6" fill="#5b8a7a"/><text x="929" y="515" class="w c">🧭 OPEN ADDRESSING</text>
+<text x="1558" y="532" class="e g sm">h(k) = k mod 8 · linear probing</text>
+<text x="826" y="560" class="t">insert 12, 20, 28: <tspan class="b c4">all hash to slot 4</tspan> → each probes to the next free slot</text>
+<path class="pr" d="M1072 606Q1098 582 1122 604"/><path class="pr" d="M1124 606Q1150 582 1174 604"/>
+<text x="1098" y="586" class="c b c4 xs">+1</text><text x="1150" y="586" class="c b c4 xs">+1</text>
+<rect class="em" x="840" y="610" width="48" height="30" rx="4"/>
+<rect class="nl" x="892" y="610" width="48" height="30" rx="4"/><text class="k" x="916" y="630">9</text>
+<rect class="em" x="944" y="610" width="48" height="30" rx="4"/>
+<rect class="em" x="996" y="610" width="48" height="30" rx="4"/>
+<rect class="na" x="1048" y="610" width="48" height="30" rx="4"/><text class="k c4" x="1072" y="630">12</text>
+<rect class="na" x="1100" y="610" width="48" height="30" rx="4"/><text class="k c4" x="1124" y="630">20</text>
+<rect class="na" x="1152" y="610" width="48" height="30" rx="4"/><text class="k c4" x="1176" y="630">28</text>
+<rect class="nl" x="1204" y="610" width="48" height="30" rx="4"/><text class="k" x="1228" y="630">7</text>
+<g class="c g xs m"><text x="864" y="656">0</text><text x="916" y="656">1</text><text x="968" y="656">2</text><text x="1020" y="656">3</text><text x="1072" y="656" class="b c4">4</text><text x="1124" y="656">5</text><text x="1176" y="656">6</text><text x="1228" y="656">7</text></g>
+<path d="M1048 666H1200" stroke="#c08a3e" stroke-width="1.2"/><text x="1124" y="682" class="c b c4 xs">a cluster forms</text>
+<path d="M1272 548V696" stroke="#e2e8f0"/>
+<text x="1290" y="572" class="t b">probe sequences</text>
+<text x="1290" y="596" class="t"><tspan class="b c4">linear</tspan> · +1, +2, +3 …</text>
+<text x="1290" y="618" class="t"><tspan class="b c4">quadratic</tspan> · +1, +4, +9 …</text>
+<text x="1290" y="640" class="t"><tspan class="b c4">Robin Hood</tspan> · a key far from</text>
+<text x="1290" y="658" class="t">    home takes a closer one’s slot</text>
+<text x="1290" y="686" class="g sm">all live inside one slot array</text>
+<text x="826" y="714" class="t">✅ entries sit in the slot array → great cache locality at low α</text>
+<text x="826" y="738" class="t">⚠️ delete needs a <tspan class="b">tombstone</tspan>, or later probes stop early (example ②)</text>
+<text x="826" y="762" class="t">⚠️ high occupancy → probe runs grow fast · α must stay well below 1</text>
+<text x="30" y="842" class="ph">INSERT &amp; GROWTH <tspan class="g" font-size="14" font-weight="400"> · placing a key, and what happens when the table fills up</tspan></text>
+<rect x="30" y="870" width="500" height="300" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="857" width="230" height="26" rx="6" fill="#4f8a62"/><text x="161" y="875" class="w c">➕ INSERT &amp; UPDATE FLOW</text>
+<circle cx="56" cy="910" r="11" fill="#4f8a62"/><text x="56" y="914.5" class="c w xs">1</text><text x="76" y="915" class="t">hash the key → locate its target bucket</text>
+<circle cx="56" cy="944" r="11" fill="#4f8a62"/><text x="56" y="948.5" class="c w xs">2</text><text x="76" y="949" class="t">look for an existing key (uniqueness / upsert)</text>
+<circle cx="56" cy="978" r="11" fill="#4f8a62"/><text x="56" y="982.5" class="c w xs">3</text><text x="76" y="983" class="t">store <tspan class="m b">(key, pointer / payload)</tspan> using the</text>
+<text x="76" y="1001" class="t">engine’s collision strategy: chain, or probe</text>
+<circle cx="56" cy="1030" r="11" fill="#4f8a62"/><text x="56" y="1034.5" class="c w xs">4</text><text x="76" y="1035" class="t">α crosses the threshold → <tspan class="b c3">grow and rehash</tspan></text>
+<text x="76" y="1053" class="t">all at once (writes pause) or incrementally</text>
+<text x="76" y="1071" class="t">(entries migrate a few at a time)</text>
+<g class="c xs b">
+<rect x="46" y="1104" width="78" height="26" rx="13" fill="#e6f1ec" stroke="#5b8a7a"/><text x="85" y="1121" class="gr">h(key)</text>
+<rect x="142" y="1104" width="90" height="26" rx="13" fill="#e6f1ec" stroke="#5b8a7a"/><text x="187" y="1121" class="gr">dup check</text>
+<rect x="250" y="1104" width="74" height="26" rx="13" fill="#e6f1ec" stroke="#5b8a7a"/><text x="287" y="1121" class="gr">place</text>
+<rect x="342" y="1104" width="170" height="26" rx="13" fill="#f7eff2" stroke="#a06a7c"/><text x="427" y="1121" class="c3">α &gt; max ? resize</text>
+</g>
+<path class="ar" d="M125 1117H140M233 1117H248M325 1117H340"/>
+<text x="46" y="1156" class="g sm">an update to a key’s value rewrites it in its bucket</text>
+<rect x="550" y="870" width="1020" height="300" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.2" stroke-opacity=".55"/><rect x="566" y="857" width="222" height="26" rx="6" fill="#a06a7c"/><text x="677" y="875" class="w c">📈 DYNAMIC GROWTH</text>
+<text x="1558" y="892" class="e g sm">three ways to add buckets</text>
+<rect x="566" y="904" width="316" height="252" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="580" y="928" class="t b c3">🧱 Static hashing</text>
+<text x="580" y="948" class="g sm">fixed bucket count N</text>
+<g><rect class="no" x="580" y="964" width="36" height="26" rx="3"/><rect class="no" x="620" y="964" width="36" height="26" rx="3"/><rect class="no" x="660" y="964" width="36" height="26" rx="3"/><rect class="no" x="700" y="964" width="36" height="26" rx="3"/></g>
+<text x="760" y="982" class="rd b xs">N = 4 · full</text>
+<path class="ar" d="M658 996V1018"/><text x="668" y="1012" class="g xs">rebuild everything</text>
+<g><rect class="nl" x="580" y="1024" width="32" height="26" rx="3"/><rect class="nl" x="614" y="1024" width="32" height="26" rx="3"/><rect class="nl" x="648" y="1024" width="32" height="26" rx="3"/><rect class="nl" x="682" y="1024" width="32" height="26" rx="3"/><rect class="nl" x="716" y="1024" width="32" height="26" rx="3"/><rect class="nl" x="750" y="1024" width="32" height="26" rx="3"/><rect class="nl" x="784" y="1024" width="32" height="26" rx="3"/><rect class="nl" x="818" y="1024" width="32" height="26" rx="3"/></g>
+<text x="580" y="1072" class="gr b xs">N = 8 · every key rehashed</text>
+<text x="580" y="1100" class="t">✅ simplest, fast while it fits</text>
+<text x="580" y="1122" class="t">⚠️ full rebuild once capacity</text>
+<text x="580" y="1140" class="t">    is exceeded → latency spike</text>
+<rect x="898" y="904" width="316" height="252" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="912" y="928" class="t b c3">🌿 Extendible hashing</text>
+<text x="912" y="948" class="g sm">directory of 2^d pointers, d = 2</text>
+<g class="m sm b c1"><rect class="em" x="916" y="960" width="44" height="24" rx="3"/><text x="938" y="977" class="c">00</text><rect class="em" x="916" y="990" width="44" height="24" rx="3"/><text x="938" y="1007" class="c">01</text><rect class="em" x="916" y="1020" width="44" height="24" rx="3"/><text x="938" y="1037" class="c">10</text><rect class="em" x="916" y="1050" width="44" height="24" rx="3"/><text x="938" y="1067" class="c">11</text></g>
+<path class="ar" d="M960 972L1046 982M960 1002L1046 988M960 1032H1046M960 1062H1046"/>
+<rect class="no" x="1048" y="970" width="100" height="30" rx="4"/><text x="1098" y="990" class="c b sm">A · ℓ = 1 💥</text>
+<rect class="bk" x="1048" y="1020" width="100" height="24" rx="4"/><text x="1098" y="1037" class="c sm">B · ℓ = 2</text>
+<rect class="bk" x="1048" y="1050" width="100" height="24" rx="4"/><text x="1098" y="1067" class="c sm">C · ℓ = 2</text>
+<text x="1156" y="990" class="g xs">2 ptrs</text>
+<text x="912" y="1100" class="t">A overflows, ℓ &lt; d → <tspan class="b">split A only</tspan>,</text>
+<text x="912" y="1118" class="t">    re-point 00 / 01 · no dir growth</text>
+<text x="912" y="1142" class="t">ℓ = d → the directory <tspan class="b c3">doubles</tspan></text>
+<rect x="1230" y="904" width="324" height="252" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1244" y="928" class="t b c3">🔄 Linear hashing</text>
+<text x="1244" y="948" class="g sm">split one bucket per step, round robin</text>
+<text x="1316" y="976" class="c b c4 sm">p ↓</text>
+<g><rect class="na" x="1244" y="984" width="44" height="28" rx="3"/><rect class="bk" x="1294" y="984" width="44" height="28" rx="3"/><rect class="bk" x="1344" y="984" width="44" height="28" rx="3"/><rect class="bk" x="1394" y="984" width="44" height="28" rx="3"/><rect class="na" x="1444" y="984" width="44" height="28" rx="3" stroke-dasharray="4 2"/></g>
+<g class="c m sm b"><text x="1266" y="1003">0</text><text x="1316" y="1003">1</text><text x="1366" y="1003">2</text><text x="1416" y="1003">3</text><text x="1466" y="1003" class="c4">4</text></g>
+<path class="ar" d="M1266 1014Q1366 1050 1462 1016"/>
+<text x="1366" y="1056" class="c c4 xs b">bucket 0 split → 0 + new 4 (k mod 8)</text>
+<text x="1244" y="1088" class="t">split pointer <tspan class="b c4">p</tspan> marks the next</text>
+<text x="1244" y="1106" class="t">    bucket to split, then moves on</text>
+<text x="1244" y="1130" class="t">✅ no table-wide doubling spike</text>
+<text x="1244" y="1148" class="t">    → smooth resize latency</text>
+<text x="30" y="1212" class="ph">WORKED EXAMPLE <tspan class="g" font-size="14" font-weight="400"> · collisions, a delete with a tombstone, then a split</tspan></text>
+<rect x="30" y="1240" width="1540" height="296" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="1227" width="256" height="26" rx="6" fill="#52708f"/><text x="174" y="1245" class="w c">🧪 UPDATE FLOW, STEP BY STEP</text>
+<text x="1558" y="1262" class="e g sm">setup: 4 buckets (0..3) · h(k) = k mod 4 · 2 entries per bucket, then overflow · separate chaining</text>
+<rect x="46" y="1276" width="365" height="248" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="60" y="1300" class="t b c1">① insert 12, 4, 16, 7, 20</text>
+<text x="60" y="1322" class="t">12 → 0 · 4 → 0 → b0 [12, 4] full</text>
+<text x="60" y="1341" class="t">16 → 0 → <tspan class="b rd">b0 overflows 💥</tspan> → overflow page</text>
+<text x="60" y="1360" class="t">7 → 3 · 20 → 0 → joins the overflow page</text>
+<g class="m b c3 sm"><text x="60" y="1402">b0</text><text x="60" y="1432">b1</text><text x="60" y="1462">b2</text><text x="60" y="1492">b3</text></g>
+<rect class="nl" x="92" y="1386" width="34" height="24" rx="3"/><text class="k" x="109" y="1402">12</text><rect class="nl" x="126" y="1386" width="34" height="24" rx="3"/><text class="k" x="143" y="1402">4</text>
+<path class="ar" d="M162 1398H188"/>
+<rect class="ov" x="190" y="1386" width="34" height="24" rx="3"/><text class="k c1" x="207" y="1402">16</text><rect class="ov" x="224" y="1386" width="34" height="24" rx="3"/><text class="k c1" x="241" y="1402">20</text>
+<rect class="em" x="92" y="1416" width="34" height="24" rx="3"/><rect class="em" x="126" y="1416" width="34" height="24" rx="3"/>
+<rect class="em" x="92" y="1446" width="34" height="24" rx="3"/><rect class="em" x="126" y="1446" width="34" height="24" rx="3"/>
+<rect class="nl" x="92" y="1476" width="34" height="24" rx="3"/><text class="k" x="109" y="1492">7</text><rect class="em" x="126" y="1476" width="34" height="24" rx="3"/>
+<text x="276" y="1402" class="rd xs b">4 keys in b0</text><text x="276" y="1462" class="g xs">b1, b2 empty</text>
+<text x="60" y="1518" class="g sm">skewed keys pile into one bucket</text>
+<rect x="427" y="1276" width="365" height="248" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="441" y="1300" class="t b c1">② delete 4 · chaining</text>
+<text x="441" y="1322" class="t">find 4 in b0 → <tspan class="b">unlink it</tspan></text>
+<text x="441" y="1341" class="t">the overflow chain stays connected</text>
+<text x="441" y="1402" class="m b c3 sm">b0</text>
+<rect class="nl" x="473" y="1386" width="34" height="24" rx="3"/><text class="k" x="490" y="1402">12</text>
+<rect class="no" x="507" y="1386" width="34" height="24" rx="3"/><text class="k rd" x="524" y="1402">4</text><path d="M512 1408L536 1388" stroke="#b04545" stroke-width="1.8"/>
+<path class="ar" d="M543 1398H569"/>
+<rect class="ov" x="571" y="1386" width="34" height="24" rx="3"/><text class="k c1" x="588" y="1402">16</text><rect class="ov" x="605" y="1386" width="34" height="24" rx="3"/><text class="k c1" x="622" y="1402">20</text>
+<text x="441" y="1446" class="t">lookups for 16 and 20 still walk</text>
+<text x="441" y="1465" class="t">b0 → overflow → <tspan class="b gr">found ✅</tspan></text>
+<text x="441" y="1500" class="g sm">no marker needed: the list is re-linked</text>
+<text x="441" y="1518" class="g sm">(an engine may later compact the chain)</text>
+<rect x="808" y="1276" width="365" height="248" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="822" y="1300" class="t b c1">② delete 4 · linear probing</text>
+<text x="822" y="1322" class="t">same keys, 8 slots, h(k) = k mod 8:</text>
+<text x="822" y="1341" class="t">4 and 20 collide with 12 at slot 4 → 5, 6</text>
+<path class="pr" d="M1010 1388Q1031 1368 1050 1388"/><path class="pr" d="M1052 1388Q1073 1368 1092 1388"/>
+<rect class="nl" x="822" y="1390" width="40" height="28" rx="3"/><text class="k" x="842" y="1409">16</text>
+<rect class="em" x="864" y="1390" width="40" height="28" rx="3"/><rect class="em" x="906" y="1390" width="40" height="28" rx="3"/><rect class="em" x="948" y="1390" width="40" height="28" rx="3"/>
+<rect class="nl" x="990" y="1390" width="40" height="28" rx="3"/><text class="k" x="1010" y="1409">12</text>
+<rect class="no" x="1032" y="1390" width="40" height="28" rx="3" stroke-dasharray="3 2"/><text class="k rd" x="1052" y="1409">†</text>
+<rect class="na" x="1074" y="1390" width="40" height="28" rx="3"/><text class="k c4" x="1094" y="1409">20</text>
+<rect class="nl" x="1116" y="1390" width="40" height="28" rx="3"/><text class="k" x="1136" y="1409">7</text>
+<g class="c g xs m"><text x="842" y="1432">0</text><text x="884" y="1432">1</text><text x="926" y="1432">2</text><text x="968" y="1432">3</text><text x="1010" y="1432">4</text><text x="1052" y="1432" class="rd b">5</text><text x="1094" y="1432">6</text><text x="1136" y="1432">7</text></g>
+<text x="822" y="1458" class="t">4 at slot 5 → <tspan class="b rd">tombstone †</tspan>, not empty</text>
+<text x="822" y="1477" class="t">find 20: 4 → 5 (†, keep going) → 6 <tspan class="b gr">✅</tspan></text>
+<text x="822" y="1500" class="g sm">an empty slot 5 would stop the probe early:</text>
+<text x="822" y="1518" class="g sm">20 would look missing ✗</text>
+<rect x="1189" y="1276" width="365" height="248" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1203" y="1300" class="t b c1">③ resize: double to 8 buckets</text>
+<text x="1203" y="1322" class="t">rehash with h(k) = k mod 8:</text>
+<text x="1203" y="1341" class="t">12, 20 → 4 · 16 stays in 0 · 7 → 7</text>
+<g class="c g xs m"><text x="1222" y="1374" class="b c4">0</text><text x="1264" y="1374">1</text><text x="1306" y="1374">2</text><text x="1348" y="1374">3</text><text x="1390" y="1374" class="b c4">4</text><text x="1432" y="1374">5</text><text x="1474" y="1374">6</text><text x="1516" y="1374">7</text></g>
+<rect class="na" x="1203" y="1380" width="38" height="56" rx="3"/><rect class="em" x="1245" y="1380" width="38" height="56" rx="3"/><rect class="em" x="1287" y="1380" width="38" height="56" rx="3"/><rect class="em" x="1329" y="1380" width="38" height="56" rx="3"/><rect class="na" x="1371" y="1380" width="38" height="56" rx="3"/><rect class="em" x="1413" y="1380" width="38" height="56" rx="3"/><rect class="em" x="1455" y="1380" width="38" height="56" rx="3"/><rect class="na" x="1497" y="1380" width="38" height="56" rx="3"/>
+<text class="k" x="1222" y="1402">16</text><text class="k c4" x="1390" y="1402">12</text><text class="k c4" x="1390" y="1426">20</text><text class="k c4" x="1516" y="1402">7</text>
+<text x="1203" y="1458" class="t">old b0 splits across 0 and 4 · <tspan class="b gr">no overflow ✅</tspan></text>
+<text x="1203" y="1477" class="t">old b3’s key 7 moves to 7</text>
+<text x="1203" y="1500" class="g sm">linear / extendible hashing split only the</text>
+<text x="1203" y="1518" class="g sm">overflowing bucket; the rest stay put</text>
+<rect x="30" y="1580" width="500" height="160" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="1567" width="150" height="26" rx="6" fill="#52708f"/><text x="121" y="1585" class="w c">⏱️ COMPLEXITY</text>
+<text x="46" y="1622" class="t b c1">🔍 lookup</text><text x="514" y="1622" class="e t b dk">O(1) avg · O(n) worst</text>
+<text x="46" y="1646" class="t b c1">➕ insert</text><text x="514" y="1646" class="e t b dk">O(1) avg · O(n) worst</text>
+<text x="46" y="1670" class="t b c1">➖ delete</text><text x="514" y="1670" class="e t b dk">O(1) avg · O(n) worst</text>
+<text x="46" y="1694" class="t b c1">↔️ range / ORDER BY</text><text x="514" y="1694" class="e t b rd">✗ not supported · full scan</text>
+<path d="M46 1629H514M46 1653H514M46 1677H514" stroke="#e2e8f0"/>
+<text x="46" y="1724" class="g sm">worst case: skewed or adversarial keys pile into one bucket / probe run</text>
+<rect x="550" y="1580" width="500" height="160" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="566" y="1567" width="164" height="26" rx="6" fill="#4f8a62"/><text x="648" y="1585" class="w c">⚖️ PROS &amp; CONS</text>
+<text x="566" y="1618" class="t b gr">✅ pros</text>
+<text x="566" y="1640" class="t">very fast exact match (=)</text>
+<text x="566" y="1660" class="t">hash-join probes</text>
+<text x="566" y="1680" class="t">dedup, existence checks</text>
+<text x="566" y="1700" class="t">compact for fixed-width keys</text>
+<path d="M786 1604V1728" stroke="#e2e8f0"/>
+<text x="802" y="1618" class="t b rd">⚠️ cons</text>
+<text x="802" y="1640" class="t">no range: &lt;, &gt;, BETWEEN</text>
+<text x="802" y="1660" class="t">can’t satisfy ORDER BY</text>
+<text x="802" y="1680" class="t">no leftmost-prefix match on</text>
+<text x="802" y="1698" class="t">    composite keys</text>
+<text x="802" y="1718" class="t">resize / tombstones → p99 spikes</text>
+<rect x="1070" y="1580" width="500" height="160" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".55"/><rect x="1086" y="1567" width="152" height="26" rx="6" fill="#b65a5a"/><text x="1162" y="1585" class="w c">👀 WATCH OUTS</text>
+<text x="1086" y="1616" class="t b">🛠️ engine support varies</text>
+<text x="1086" y="1635" class="t">    most engines default to B+ trees; hash indexes</text>
+<text x="1086" y="1653" class="t">    appear in in-memory tables, adaptive buffer-pool</text>
+<text x="1086" y="1671" class="t">    acceleration, or engine-native hash structures</text>
+<text x="1086" y="1695" class="t b">💾 crash safety &amp; WAL</text>
+<text x="1086" y="1714" class="t">    split / rehash must be atomic and logged (or shadow-</text>
+<text x="1086" y="1732" class="t">    paged) so no key or overflow chain is lost</text>
+</svg>

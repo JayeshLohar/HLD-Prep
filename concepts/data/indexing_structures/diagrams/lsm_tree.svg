@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1560" viewBox="0 0 1600 1560">
+<style>
+text{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.t{font-size:14px;fill:#334155}.sm{font-size:12.5px}.xs{font-size:11px}.b{font-weight:700}
+.w{font-size:14px;font-weight:700;fill:#fff}
+.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;font-weight:600;fill:#1e293b;text-anchor:middle}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.dk{fill:#1e293b}
+.gr{fill:#3f7a52}.rd{fill:#b04545}.c1{fill:#3f5f80}.c2{fill:#6a5c90}.c3{fill:#8a5566}.c4{fill:#94703a}
+.mt{fill:#efeaf6;stroke:#76689a;stroke-width:1.2}.ss{fill:#f7ecd9;stroke:#a0804e;stroke-width:1.2}
+.wl{fill:#eef2f7;stroke:#52708f;stroke-width:1.2}.nl{fill:#e6f1ec;stroke:#5b8a7a;stroke-width:1.2}
+.na{fill:#f7ecd9;stroke:#a0804e;stroke-width:2.2}.no{fill:#fae6e6;stroke:#b65a5a;stroke-width:1.5}
+.st{fill:#f1f5f9;stroke:#cbd5e1;stroke-width:1}.em{fill:#fff;stroke:#cbd5e1;stroke-width:1}
+.ar{stroke:#64748b;stroke-width:1.5;fill:none;marker-end:url(#ah)}
+.ph{font-size:18px;font-weight:700;fill:#1e293b}
+</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#64748b"/></marker>
+</defs>
+<rect width="1600" height="1560" fill="#f8fafc"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#76689a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🪵 LSM tree · write-optimized storage</text>
+<text x="30" y="94" class="g" font-size="15">buffer writes in memory, flush sorted immutable files, merge them in the background</text>
+<text x="1570" y="58" class="e" font-size="15"><tspan class="b gr">sequential writes ✅</tspan><tspan class="g">  ·  </tspan><tspan class="b c4">reads may check many files ⚠️</tspan></text>
+<path d="M30 114H1570" stroke="#cbd5e1" stroke-width="1.2"/><path d="M30 114H230" stroke="#76689a" stroke-width="3" stroke-linecap="round"/>
+<rect x="30" y="150" width="500" height="240" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="137" width="218" height="26" rx="6" fill="#76689a"/><text x="155" y="155" class="w c">📘 WHAT IS AN LSM TREE</text>
+<text x="46" y="194" class="t">✍️ turns random writes into <tspan class="b">sequential appends</tspan></text>
+<text x="46" y="218" class="t">🧠 buffers in RAM, flushes <tspan class="b c2">sorted immutable files</tspan></text>
+<text x="46" y="242" class="t">🔄 merges files in the background (<tspan class="b c4">compaction</tspan>)</text>
+<rect class="em" x="46" y="290" width="78" height="40" rx="6"/><text x="85" y="314" class="c sm b dk">writes</text>
+<path class="ar" d="M126 310H150"/>
+<rect class="mt" x="152" y="286" width="112" height="48" rx="6"/><text x="208" y="306" class="c sm b c2">MemTable</text><text x="208" y="323" class="c xs g">RAM · sorted</text>
+<path class="ar" d="M266 310H306"/><text x="286" y="302" class="c xs g">flush</text>
+<text x="404" y="278" class="c xs g">disk · immutable</text>
+<rect class="ss" x="310" y="286" width="60" height="20" rx="3"/><rect class="ss" x="374" y="286" width="60" height="20" rx="3"/><rect class="ss" x="438" y="286" width="60" height="20" rx="3"/>
+<g class="c xs c4 b"><text x="340" y="300">SST</text><text x="404" y="300">SST</text><text x="468" y="300">SST</text></g>
+<rect class="ss" x="310" y="312" width="188" height="20" rx="3"/><text x="404" y="326" class="c xs c4 b">larger merged SST</text>
+<text x="46" y="368" class="g sm">never updated in place, only appended and merged</text>
+<rect x="550" y="150" width="500" height="240" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="566" y="137" width="196" height="26" rx="6" fill="#76689a"/><text x="664" y="155" class="w c">🔒 CORE INVARIANTS</text>
+<text x="566" y="192" class="t b c2">1. Append only</text><text x="584" y="212" class="t">updates add a new version · deletes add a tombstone †</text>
+<text x="566" y="240" class="t b c2">2. Sorted</text><text x="584" y="260" class="t">MemTable and SSTables keep keys in ascending order</text>
+<text x="566" y="288" class="t b c2">3. Immutable on disk</text><text x="584" y="308" class="t">SSTables never change; compaction writes new ones</text>
+<text x="566" y="336" class="t b c2">4. Newest wins</text><text x="584" y="356" class="t">read newest → oldest; first hit or tombstone decides</text>
+<rect x="1070" y="150" width="500" height="240" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="1086" y="137" width="190" height="26" rx="6" fill="#76689a"/><text x="1181" y="155" class="w c">🧩 KEY COMPONENTS</text>
+<text x="1086" y="194" class="t">📜 <tspan class="b c1">WAL</tspan> · crash-safe log of every write</text>
+<text x="1086" y="222" class="t">🧠 <tspan class="b c2">MemTable</tspan> · sorted in-RAM buffer (skip list)</text>
+<text x="1086" y="250" class="t">🧊 <tspan class="b c2">Immutable MemTable</tspan> · frozen, waiting to flush</text>
+<text x="1086" y="278" class="t">📦 <tspan class="b c4">SSTable</tspan> · sorted immutable file + sparse index</text>
+<text x="1086" y="306" class="t">🌸 <tspan class="b c3">Bloom filter</tspan> · “definitely not here” check</text>
+<text x="1086" y="334" class="t">🔄 <tspan class="b gr">Compaction</tspan> · merges files, drops stale data</text>
+<text x="1086" y="368" class="g sm">one Bloom filter and sparse index per SSTable</text>
+<text x="30" y="430" class="ph">WRITE &amp; READ PATH</text>
+<rect x="30" y="458" width="760" height="270" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="445" width="150" height="26" rx="6" fill="#4f8a62"/><text x="121" y="463" class="w c">✍️ WRITE PATH</text>
+<g class="c sm b gr"><text x="233" y="498">1.</text><text x="389" y="498">2.</text><text x="545" y="498">3.</text><text x="701" y="498">4.</text></g>
+<rect class="em" x="46" y="506" width="90" height="46" rx="6"/><text x="91" y="525" class="c sm b dk">put / delete</text><text x="91" y="542" class="c xs g">write</text>
+<path class="ar" d="M138 529H172"/>
+<rect class="wl" x="174" y="506" width="118" height="46" rx="6"/><text x="233" y="525" class="c sm b c1">WAL</text><text x="233" y="542" class="c xs g">disk · append</text>
+<path class="ar" d="M294 529H328"/>
+<rect class="mt" x="330" y="506" width="118" height="46" rx="6"/><text x="389" y="525" class="c sm b c2">MemTable</text><text x="389" y="542" class="c xs g">RAM · sorted</text>
+<path class="ar" d="M450 529H484"/>
+<rect class="mt" x="486" y="506" width="118" height="46" rx="6" stroke-dasharray="4 2"/><text x="545" y="525" class="c sm b c2">Immutable</text><text x="545" y="542" class="c xs g">RAM · frozen</text>
+<path class="ar" d="M606 529H640"/>
+<rect class="ss" x="642" y="506" width="118" height="46" rx="6"/><text x="701" y="525" class="c sm b c4">L0 SSTable</text><text x="701" y="542" class="c xs g">disk · sequential</text>
+<text x="46" y="590" class="t"><tspan class="b gr">1.</tspan> append the change to the WAL (durability)</text>
+<text x="46" y="616" class="t"><tspan class="b gr">2.</tspan> insert into the MemTable (a delete writes a tombstone †)</text>
+<text x="46" y="642" class="t"><tspan class="b gr">3.</tspan> MemTable full → freeze it, start a fresh one</text>
+<text x="46" y="668" class="t"><tspan class="b gr">4.</tspan> flush it to a new L0 SSTable, drop that WAL segment</text>
+<text x="46" y="708" class="g sm">no random disk seeks on the write path</text>
+<rect x="810" y="458" width="760" height="270" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="826" y="445" width="140" height="26" rx="6" fill="#52708f"/><text x="896" y="463" class="w c">🔍 READ PATH</text>
+<text x="826" y="498" class="xs b g">newest</text><text x="1496" y="498" class="e xs b g">oldest</text><text x="1301" y="498" class="c xs b c3">🌸 Bloom filter checked first</text>
+<rect class="mt" x="826" y="506" width="110" height="46" rx="6"/><text x="881" y="525" class="c sm b c2">MemTable</text><text x="881" y="542" class="c xs g">RAM</text>
+<path class="ar" d="M938 529H964"/>
+<rect class="mt" x="966" y="506" width="110" height="46" rx="6" stroke-dasharray="4 2"/><text x="1021" y="525" class="c sm b c2">Immutable</text><text x="1021" y="542" class="c xs g">RAM · frozen</text>
+<path class="ar" d="M1078 529H1104"/>
+<rect class="ss" x="1106" y="506" width="110" height="46" rx="6"/><text x="1161" y="525" class="c sm b c4">L0</text><text x="1161" y="542" class="c xs g">disk</text>
+<path class="ar" d="M1218 529H1244"/>
+<rect class="ss" x="1246" y="506" width="110" height="46" rx="6"/><text x="1301" y="525" class="c sm b c4">L1</text><text x="1301" y="542" class="c xs g">disk</text>
+<path class="ar" d="M1358 529H1384"/>
+<rect class="ss" x="1386" y="506" width="110" height="46" rx="6"/><text x="1441" y="525" class="c sm b c4">L2 …</text><text x="1441" y="542" class="c xs g">disk</text>
+<text x="826" y="590" class="t"><tspan class="b c1">1.</tspan> check the MemTable, then any immutable MemTables</text>
+<text x="826" y="616" class="t"><tspan class="b c1">2.</tspan> check SSTables newest → oldest (L0, then L1, L2 …)</text>
+<text x="826" y="642" class="t"><tspan class="b c1">3.</tspan> per file: Bloom filter says absent → skip it</text>
+<text x="826" y="668" class="t"><tspan class="b c1">4.</tspan> else sparse index → block → binary search</text>
+<text x="826" y="708" class="g sm">first match wins · a tombstone † means “not found”</text>
+<text x="30" y="768" class="ph">COMPACTION</text>
+<rect x="30" y="796" width="760" height="210" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="783" width="212" height="26" rx="6" fill="#a0804e"/><text x="152" y="801" class="w c">🧱 SIZE-TIERED (STCS)</text>
+<rect class="ss" x="46" y="838" width="52" height="24" rx="3"/><rect class="ss" x="104" y="838" width="52" height="24" rx="3"/><rect class="ss" x="162" y="838" width="52" height="24" rx="3"/><rect class="ss" x="220" y="838" width="52" height="24" rx="3"/>
+<g class="c xs b c4"><text x="72" y="854">SST</text><text x="130" y="854">SST</text><text x="188" y="854">SST</text><text x="246" y="854">SST</text></g>
+<path class="ar" d="M278 850H312"/><text x="295" y="840" class="c xs g">merge</text>
+<rect class="ss" x="316" y="832" width="140" height="36" rx="4"/><text x="386" y="854" class="c xs b c4">one larger SST</text>
+<text x="46" y="904" class="g sm">similar-size SSTables merge into one bigger file</text>
+<path d="M480 828V986" stroke="#e2e8f0"/>
+<text x="500" y="846" class="t">✅ highest write throughput</text>
+<text x="500" y="874" class="t">⚠️ temporary disk space spikes</text>
+<text x="500" y="902" class="t">⚠️ more files to check per read</text>
+<text x="500" y="946" class="g sm">e.g. Cassandra (write-heavy)</text>
+<rect x="810" y="796" width="760" height="210" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="826" y="783" width="170" height="26" rx="6" fill="#76689a"/><text x="911" y="801" class="w c">🪜 LEVELED (LCS)</text>
+<g class="m b c2 sm"><text x="826" y="846">L0</text><text x="826" y="884">L1</text><text x="826" y="922">L2</text></g>
+<rect class="ss" x="860" y="830" width="90" height="24" rx="3"/><rect class="ss" x="956" y="830" width="90" height="24" rx="3"/><rect class="ss" x="1052" y="830" width="90" height="24" rx="3"/>
+<g class="k"><text x="905" y="846">5–40</text><text x="1001" y="846">10–50</text><text x="1097" y="846">20–60</text></g>
+<text x="1150" y="846" class="xs b rd">overlap</text>
+<rect class="mt" x="860" y="868" width="80" height="24" rx="3"/><rect class="mt" x="940" y="868" width="80" height="24" rx="3"/><rect class="mt" x="1020" y="868" width="80" height="24" rx="3"/><rect class="mt" x="1100" y="868" width="80" height="24" rx="3"/>
+<g class="k"><text x="900" y="884">1–20</text><text x="980" y="884">21–40</text><text x="1060" y="884">41–60</text><text x="1140" y="884">61–80</text></g>
+<rect class="mt" x="860" y="906" width="63" height="24" rx="3"/><rect class="mt" x="923" y="906" width="63" height="24" rx="3"/><rect class="mt" x="986" y="906" width="63" height="24" rx="3"/><rect class="mt" x="1049" y="906" width="63" height="24" rx="3"/><rect class="mt" x="1112" y="906" width="63" height="24" rx="3"/><rect class="mt" x="1175" y="906" width="63" height="24" rx="3"/>
+<g class="k" font-size="12"><text x="891" y="922">1–10</text><text x="954" y="922">11–20</text><text x="1017" y="922">21–30</text><text x="1080" y="922">31–40</text><text x="1143" y="922">41–50</text><text x="1206" y="922">51–60</text></g>
+<text x="826" y="966" class="g sm">each level ≈ 10× the last · L1+ key ranges never overlap</text>
+<path d="M1262 828V986" stroke="#e2e8f0"/>
+<text x="1280" y="846" class="t">✅ faster reads</text>
+<text x="1280" y="874" class="t">✅ predictable disk space</text>
+<text x="1280" y="902" class="t">⚠️ higher write amplification</text>
+<text x="1280" y="946" class="g sm">e.g. RocksDB, LevelDB</text>
+<text x="30" y="1046" class="ph">WORKED EXAMPLE</text>
+<rect x="30" y="1074" width="1540" height="262" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="1061" width="170" height="26" rx="6" fill="#52708f"/><text x="131" y="1079" class="w c">🧪 STEP BY STEP</text>
+<text x="1558" y="1096" class="e g sm">MemTable holds 3 keys · † = tombstone</text>
+<rect x="46" y="1110" width="362" height="212" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="60" y="1134" class="t b c1">1. put 20:A, 10:B, 30:C</text>
+<text x="60" y="1162" class="xs g">MemTable (sorted, full)</text>
+<rect class="mt" x="60" y="1170" width="60" height="26" rx="3"/><rect class="mt" x="120" y="1170" width="60" height="26" rx="3"/><rect class="mt" x="180" y="1170" width="60" height="26" rx="3"/>
+<g class="k"><text x="90" y="1188">10:B</text><text x="150" y="1188">20:A</text><text x="210" y="1188">30:C</text></g>
+<path class="ar" d="M150 1200V1228"/><text x="160" y="1218" class="xs g">flush</text>
+<rect class="ss" x="60" y="1232" width="60" height="26" rx="3"/><rect class="ss" x="120" y="1232" width="60" height="26" rx="3"/><rect class="ss" x="180" y="1232" width="60" height="26" rx="3"/>
+<g class="k"><text x="90" y="1250">10:B</text><text x="150" y="1250">20:A</text><text x="210" y="1250">30:C</text></g>
+<text x="252" y="1250" class="xs b c4">L0 · SST1</text>
+<text x="60" y="1300" class="g sm">the WAL logged all 3 writes first</text>
+<rect x="428" y="1110" width="362" height="212" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="442" y="1134" class="t b c1">2. put 20:A2, delete 10, put 40:D</text>
+<text x="442" y="1162" class="xs g">new MemTable (sorted, full)</text>
+<rect class="no" x="442" y="1170" width="60" height="26" rx="3"/><rect class="mt" x="502" y="1170" width="60" height="26" rx="3"/><rect class="mt" x="562" y="1170" width="60" height="26" rx="3"/>
+<g class="k"><text x="472" y="1188" class="rd">10:†</text><text x="532" y="1188">20:A2</text><text x="592" y="1188">40:D</text></g>
+<path class="ar" d="M532 1200V1228"/><text x="542" y="1218" class="xs g">flush</text>
+<rect class="no" x="442" y="1232" width="60" height="26" rx="3"/><rect class="ss" x="502" y="1232" width="60" height="26" rx="3"/><rect class="ss" x="562" y="1232" width="60" height="26" rx="3"/>
+<g class="k"><text x="472" y="1250" class="rd">10:†</text><text x="532" y="1250">20:A2</text><text x="592" y="1250">40:D</text></g>
+<text x="634" y="1250" class="xs b c4">L0 · SST2</text>
+<text x="442" y="1300" class="g sm">a delete appends a tombstone, it erases nothing</text>
+<rect x="810" y="1110" width="362" height="212" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="824" y="1134" class="t b c1">3. read 20, then read 10</text>
+<rect class="no" x="824" y="1170" width="60" height="26" rx="3"/><rect class="na" x="884" y="1170" width="60" height="26" rx="3"/><rect class="ss" x="944" y="1170" width="60" height="26" rx="3"/>
+<g class="k"><text x="854" y="1188" class="rd">10:†</text><text x="914" y="1188">20:A2</text><text x="974" y="1188">40:D</text></g>
+<text x="1016" y="1188" class="xs b c4">SST2 · newer</text>
+<rect class="st" x="824" y="1210" width="60" height="26" rx="3"/><rect class="st" x="884" y="1210" width="60" height="26" rx="3"/><rect class="st" x="944" y="1210" width="60" height="26" rx="3"/>
+<g class="k g"><text x="854" y="1228">10:B</text><text x="914" y="1228">20:A</text><text x="974" y="1228">30:C</text></g>
+<text x="1016" y="1228" class="xs g">SST1 · older</text>
+<text x="824" y="1274" class="t">read 20 → <tspan class="b gr">A2 ✅</tspan> (newest wins)</text>
+<text x="824" y="1300" class="t">read 10 → hits † → <tspan class="b rd">not found</tspan></text>
+<rect x="1192" y="1110" width="362" height="212" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1206" y="1134" class="t b c1">4. compact SST1 + SST2 → L1</text>
+<text x="1206" y="1162" class="xs g">merge-sort both, keep the newest version</text>
+<rect class="nl" x="1206" y="1170" width="60" height="26" rx="3"/><rect class="nl" x="1266" y="1170" width="60" height="26" rx="3"/><rect class="nl" x="1326" y="1170" width="60" height="26" rx="3"/>
+<g class="k"><text x="1236" y="1188">20:A2</text><text x="1296" y="1188">30:C</text><text x="1356" y="1188">40:D</text></g>
+<text x="1398" y="1188" class="xs b gr">L1</text>
+<text x="1206" y="1232" class="t">dropped: <tspan class="b rd">20:A</tspan> (stale version)</text>
+<text x="1206" y="1258" class="t">10:† cleared at the deepest level</text>
+<text x="1206" y="1300" class="g sm">clean, sorted, no overlap</text>
+<rect x="30" y="1374" width="500" height="150" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="1361" width="150" height="26" rx="6" fill="#52708f"/><text x="121" y="1379" class="w c">⏱️ COMPLEXITY</text>
+<text x="46" y="1414" class="t b c1">write</text><text x="514" y="1414" class="e t b dk">O(log N) in RAM + WAL append</text>
+<path d="M46 1426H514" stroke="#e2e8f0"/>
+<text x="46" y="1446" class="t b c1">read (worst)</text><text x="514" y="1446" class="e t b dk">O(L · log N)</text>
+<path d="M46 1458H514" stroke="#e2e8f0"/>
+<text x="46" y="1478" class="t b c1">read (in practice)</text><text x="514" y="1478" class="e t b gr">fast: Bloom filters + cache</text>
+<text x="46" y="1508" class="g sm">L = number of levels / files checked</text>
+<rect x="550" y="1374" width="500" height="150" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="566" y="1361" width="164" height="26" rx="6" fill="#4f8a62"/><text x="648" y="1379" class="w c">⚖️ PROS &amp; CONS</text>
+<text x="566" y="1414" class="t"><tspan class="b gr">✅</tspan> very high write throughput, sequential I/O</text>
+<text x="566" y="1442" class="t"><tspan class="b gr">✅</tspan> sorted immutable blocks compress well</text>
+<text x="566" y="1470" class="t"><tspan class="b rd">✗</tspan> read amp: may check several files</text>
+<text x="566" y="1498" class="t"><tspan class="b rd">✗</tspan> space + write amp · compaction p99 spikes</text>
+<rect x="1070" y="1374" width="500" height="150" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".55"/><rect x="1086" y="1361" width="152" height="26" rx="6" fill="#b65a5a"/><text x="1162" y="1379" class="w c">👀 WATCH OUTS</text>
+<text x="1086" y="1414" class="t">⚖️ RUM tradeoff: fast writes cost read and</text>
+<text x="1086" y="1432" class="t">    compaction I/O</text>
+<text x="1086" y="1462" class="t">🪦 heavy deletes → tombstones slow range scans</text>
+<text x="1086" y="1492" class="t">🛠️ RocksDB, LevelDB, Cassandra, ScyllaDB, Pebble</text>
+</svg>

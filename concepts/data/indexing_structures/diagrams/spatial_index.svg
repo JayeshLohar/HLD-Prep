@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1336" viewBox="0 0 1600 1336">
+<style>
+text{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.t{font-size:14px;fill:#334155}.sm{font-size:12.5px}.xs{font-size:11px}.b{font-weight:700}
+.w{font-size:14px;font-weight:700;fill:#fff}
+.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;font-weight:600;fill:#1e293b;text-anchor:middle}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.c{text-anchor:middle}.e{text-anchor:end}.g{fill:#64748b}.dk{fill:#1e293b}
+.gr{fill:#3f7a52}.rd{fill:#b04545}.c1{fill:#3f5f80}.c2{fill:#6a5c90}.c3{fill:#8a5566}.c4{fill:#94703a}
+.ph{font-size:18px;font-weight:700;fill:#1e293b}
+.fr{fill:#f8fafc;stroke:#cbd5e1}.ln{fill:none;stroke:#94a3b8;stroke-width:1.2}
+.b1{fill:#52708f;fill-opacity:.14;stroke:#52708f;stroke-width:1.5}
+.b2{fill:#76689a;fill-opacity:.14;stroke:#76689a;stroke-width:1.5}
+.qr{fill:#a0804e;fill-opacity:.12;stroke:#a0804e;stroke-width:1.6;stroke-dasharray:5 3}
+.old{fill:none;stroke:#94a3b8;stroke-width:1.2;stroke-dasharray:4 3}
+.ov{fill:#b65a5a;fill-opacity:.3}
+.pt{fill:#1e293b}.pn{fill:#a0804e}.px{fill:#b04545}
+.gd{fill:none;stroke:#cbd5e1}.rg{fill:#f7ecd9}.hl{fill:#ecd6b0;stroke:#a0804e;stroke-width:1.6}
+.nd{fill:#fff;stroke:#52708f;stroke-width:1.2}.op{fill:#efecf5;stroke:#76689a}
+.pg{fill:#4f8a62;fill-opacity:.15;stroke:#4f8a62;stroke-width:1.5}
+.sx{stroke:#52708f;stroke-width:2}.sy{stroke:#a0804e;stroke-width:2}.sq{stroke:#4f8a62;stroke-width:1.4}
+</style>
+<rect width="1600" height="1336" fill="#f8fafc"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#3f7f8c" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🗺️ Spatial indexes · prune space, then refine</text>
+<text x="30" y="94" class="g" font-size="15">R-tree · GiST · geohash / S2 / H3 · quadtree · k-d tree: box, radius and k-NN queries without full scans</text>
+<text x="1570" y="58" class="e" font-size="15"><tspan class="b c1">filter</tspan><tspan class="g"> → </tspan><tspan class="b gr">refine ✅</tspan></text>
+<path d="M30 114H1570" stroke="#cbd5e1" stroke-width="1.2"/><path d="M30 114H230" stroke="#3f7f8c" stroke-width="3" stroke-linecap="round"/>
+<rect x="30" y="150" width="500" height="240" rx="10" fill="#fff" stroke="#3f7f8c" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="137" width="240" height="26" rx="6" fill="#3f7f8c"/><text x="166" y="155" class="w c">🧭 WHAT IS A SPATIAL INDEX</text>
+<text x="46" y="194" class="t">🗺️ indexes 2D+ shapes: points, lines, polygons</text>
+<text x="46" y="218" class="t">🚫 no single sort order, unlike a 1D B+ tree</text>
+<text x="46" y="242" class="t">🎯 box overlap, radius, point-in-polygon, k-NN</text>
+<rect class="fr" x="46" y="258" width="250" height="112" rx="4"/>
+<rect class="b1" x="60" y="270" width="90" height="60" rx="2"/><rect class="b2" x="190" y="300" width="90" height="56" rx="2"/>
+<rect class="qr" x="110" y="262" width="60" height="40" rx="2"/>
+<circle class="pt" cx="75" cy="285" r="3.5"/><circle class="pt" cx="100" cy="312" r="3.5"/><circle class="pt" cx="135" cy="290" r="3.5"/>
+<circle class="pt" cx="205" cy="320" r="3.5"/><circle class="pt" cx="240" cy="345" r="3.5"/><circle class="pt" cx="265" cy="312" r="3.5"/>
+<text x="64" y="326" class="xs b c1">R1</text><text x="276" y="352" class="xs b c2 e">R2</text>
+<text x="316" y="288" class="sm c4 b">amber = query box</text>
+<text x="316" y="310" class="sm t">hits R1 → descend</text>
+<text x="316" y="332" class="sm t">misses R2 → pruned ✂️</text>
+<rect x="550" y="150" width="500" height="240" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="566" y="137" width="196" height="26" rx="6" fill="#76689a"/><text x="664" y="155" class="w c">🔒 CORE INVARIANTS</text>
+<text x="566" y="194" class="t b c2">1. Parent covers children</text><text x="584" y="214" class="t">query misses the parent box → skip the subtree</text>
+<text x="566" y="250" class="t b c2">2. Dimension aware</text><text x="584" y="270" class="t">cycle axes, quantize into cells, or wrap in MBRs</text>
+<text x="566" y="306" class="t b c2">3. Filter, then refine</text><text x="584" y="326" class="t">coarse bounds give candidates; an exact check</text><text x="584" y="346" class="t">drops the false positives</text>
+<rect x="1070" y="150" width="500" height="240" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="1086" y="137" width="196" height="26" rx="6" fill="#52708f"/><text x="1184" y="155" class="w c">🔍 HOW SEARCH WORKS</text>
+<text x="1086" y="194" class="t"><tspan class="b c1">1.</tspan> start at the root region</text>
+<text x="1086" y="222" class="t"><tspan class="b c1">2.</tspan> skip children whose box / cell misses the query</text>
+<text x="1086" y="250" class="t"><tspan class="b c1">3.</tspan> descend into every child that intersects</text>
+<text x="1086" y="278" class="t"><tspan class="b c1">4.</tspan> collect candidate rows from the leaves</text>
+<text x="1086" y="306" class="t"><tspan class="b c1">5.</tspan> exact geometry check → final answers</text>
+<text x="1086" y="368" class="g sm">k-NN: keep a best distance, prune boxes farther than it</text>
+<text x="30" y="430" class="ph">FAMILY BREAKDOWN</text>
+<rect x="30" y="458" width="292" height="280" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="445" width="110" height="26" rx="6" fill="#52708f"/><text x="101" y="463" class="w c">🌲 R-TREE</text>
+<rect class="fr" x="44" y="486" width="150" height="112" rx="4"/>
+<rect class="b1" x="54" y="496" width="70" height="56" rx="2"/><rect class="b2" x="118" y="530" width="66" height="58" rx="2"/>
+<circle class="pt" cx="64" cy="508" r="3"/><circle class="pt" cx="90" cy="536" r="3"/><circle class="pt" cx="112" cy="506" r="3"/>
+<circle class="pt" cx="134" cy="560" r="3"/><circle class="pt" cx="170" cy="575" r="3"/><circle class="pt" cx="150" cy="582" r="3"/>
+<text x="58" y="548" class="xs b c1">R1</text><text x="180" y="546" class="xs b c2 e">R2</text>
+<path class="ln" d="M230 520L224 560M270 520L276 560"/>
+<rect class="nd" x="210" y="496" width="80" height="24" rx="4"/><text x="250" y="512" class="k">R1 │ R2</text>
+<rect class="nd" x="204" y="560" width="40" height="24" rx="4"/><rect class="nd" x="256" y="560" width="40" height="24" rx="4"/>
+<text x="224" y="576" class="xs c m">3 pts</text><text x="276" y="576" class="xs c m">3 pts</text>
+<text x="44" y="628" class="t sm">groups nearby shapes into MBRs</text>
+<text x="44" y="650" class="t sm">node = (MBR, child) · leaf = (MBR, row)</text>
+<text x="44" y="682" class="t sm"><tspan class="b gr">✅</tspan> polygons, disk pages</text>
+<text x="44" y="704" class="t sm"><tspan class="b rd">✗</tspan> overlap → multi-branch reads</text>
+<rect x="342" y="458" width="292" height="280" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-opacity=".55"/><rect x="358" y="445" width="96" height="26" rx="6" fill="#76689a"/><text x="406" y="463" class="w c">🧩 GiST</text>
+<rect class="op" x="356" y="490" width="264" height="28" rx="4"/><text x="488" y="509" class="sm b c c2">balanced tree core (splits, locks)</text>
+<text x="356" y="540" class="xs g">operator class plugs in:</text>
+<rect class="nd" x="356" y="548" width="128" height="22" rx="4"/><rect class="nd" x="492" y="548" width="128" height="22" rx="4"/>
+<rect class="nd" x="356" y="576" width="128" height="22" rx="4"/><rect class="nd" x="492" y="576" width="128" height="22" rx="4"/>
+<text x="420" y="563" class="xs c m">consistent</text><text x="556" y="563" class="xs c m">union</text><text x="420" y="591" class="xs c m">penalty</text><text x="556" y="591" class="xs c m">picksplit</text>
+<text x="356" y="628" class="t sm">pluggable balanced-tree framework</text>
+<text x="356" y="650" class="t sm">(PostgreSQL); the type supplies the math</text>
+<text x="356" y="682" class="t sm"><tspan class="b gr">✅</tspan> geo, ranges, trigram, custom</text>
+<text x="356" y="704" class="t sm"><tspan class="b rd">✗</tspan> only as good as its opclass</text>
+<rect x="654" y="458" width="292" height="280" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".55"/><rect x="670" y="445" width="196" height="26" rx="6" fill="#a0804e"/><text x="768" y="463" class="w c">🔠 GEOHASH · S2 · H3</text>
+<rect class="rg" x="668" y="488" width="84" height="84"/><rect class="hl" x="696" y="516" width="28" height="28"/>
+<g class="gd"><rect x="668" y="488" width="28" height="28"/><rect x="696" y="488" width="28" height="28"/><rect x="724" y="488" width="28" height="28"/><rect x="752" y="488" width="28" height="28"/><rect x="668" y="516" width="28" height="28"/><rect x="724" y="516" width="28" height="28"/><rect x="752" y="516" width="28" height="28"/><rect x="668" y="544" width="28" height="28"/><rect x="696" y="544" width="28" height="28"/><rect x="724" y="544" width="28" height="28"/><rect x="752" y="544" width="28" height="28"/><rect x="668" y="572" width="28" height="28"/><rect x="696" y="572" width="28" height="28"/><rect x="724" y="572" width="28" height="28"/><rect x="752" y="572" width="28" height="28"/></g>
+<circle class="pt" cx="719" cy="532" r="3"/><circle class="px" cx="729" cy="534" r="3"/>
+<text x="714" y="528" class="xs b e">A</text><text x="734" y="528" class="xs b rd">B</text>
+<text x="792" y="508" class="xs m">A → 9q8y</text><text x="792" y="526" class="xs m">B → 9q8z</text>
+<text x="792" y="548" class="xs b rd">side by side,</text><text x="792" y="564" class="xs b rd">prefixes differ</text>
+<text x="792" y="588" class="xs b gr">scan the 3×3 ring</text>
+<text x="668" y="628" class="t sm">interleave lat / lng bits (Z-order)</text>
+<text x="668" y="650" class="t sm">2D → 1D prefix scan on a B+ tree</text>
+<text x="668" y="682" class="t sm"><tspan class="b gr">✅</tspan> reuses B+ / LSM stores, caches</text>
+<text x="668" y="704" class="t sm"><tspan class="b rd">✗</tspan> cell edges split neighbours</text>
+<rect x="966" y="458" width="292" height="280" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="982" y="445" width="126" height="26" rx="6" fill="#4f8a62"/><text x="1045" y="463" class="w c">🔲 QUADTREE</text>
+<rect class="fr" x="980" y="488" width="112" height="112"/>
+<path class="sq" d="M1036 488V600M980 544H1092M1064 488V544M1036 516H1092M1078 488V516M1064 502H1092"/>
+<circle class="pt" cx="1070" cy="495" r="2.6"/><circle class="pt" cx="1085" cy="509" r="2.6"/><circle class="pt" cx="1086" cy="495" r="2.6"/><circle class="pt" cx="1071" cy="510" r="2.6"/><circle class="pt" cx="1050" cy="530" r="2.6"/><circle class="pt" cx="1044" cy="500" r="2.6"/><circle class="pt" cx="1000" cy="582" r="2.6"/><circle class="pt" cx="1070" cy="575" r="2.6"/>
+<text x="1008" y="520" class="xs c g">NW</text><text x="1008" y="576" class="xs c g">SW</text><text x="1064" y="592" class="xs c g">SE</text>
+<text x="1106" y="508" class="xs b">bucket = 2</text><text x="1106" y="530" class="xs">NE overflows</text><text x="1106" y="546" class="xs">→ split again</text><text x="1106" y="570" class="xs g">sparse areas</text><text x="1106" y="586" class="xs g">stay coarse</text>
+<text x="980" y="628" class="t sm">split a cell into NW · NE · SW · SE</text>
+<text x="980" y="650" class="t sm">when it passes a bucket size</text>
+<text x="980" y="682" class="t sm"><tspan class="b gr">✅</tspan> adapts to density, maps</text>
+<text x="980" y="704" class="t sm"><tspan class="b rd">✗</tspan> deep on clusters, pointer heavy</text>
+<rect x="1278" y="458" width="292" height="280" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.2" stroke-opacity=".55"/><rect x="1294" y="445" width="120" height="26" rx="6" fill="#a06a7c"/><text x="1354" y="463" class="w c">📐 K-D TREE</text>
+<rect class="fr" x="1292" y="488" width="112" height="112"/>
+<path class="sx" d="M1340 488V600M1376 556V600"/><path class="sy" d="M1292 530H1340M1340 556H1404"/>
+<circle class="pt" cx="1340" cy="514" r="3"/><circle class="pt" cx="1316" cy="530" r="3"/><circle class="pt" cx="1372" cy="556" r="3"/><circle class="pt" cx="1376" cy="582" r="3"/><circle class="pt" cx="1310" cy="566" r="3"/><circle class="pt" cx="1384" cy="520" r="3"/>
+<text x="1418" y="508" class="xs"><tspan class="b c1">depth 0:</tspan> split x</text>
+<text x="1418" y="528" class="xs"><tspan class="b c4">depth 1:</tspan> split y</text>
+<text x="1418" y="548" class="xs"><tspan class="b c1">depth 2:</tspan> split x</text>
+<text x="1418" y="576" class="xs g">axis = depth mod k</text>
+<text x="1418" y="592" class="xs g">split at the median</text>
+<text x="1292" y="628" class="t sm">binary splits, axis cycles x → y → …</text>
+<text x="1292" y="650" class="t sm">best for points, branch-and-bound</text>
+<text x="1292" y="682" class="t sm"><tspan class="b gr">✅</tspan> static point clouds, k-NN</text>
+<text x="1292" y="704" class="t sm"><tspan class="b rd">✗</tspan> weak at high k; churn unbalances</text>
+<text x="30" y="778" class="ph">WORKED EXAMPLE</text>
+<rect x="30" y="806" width="1540" height="300" rx="10" fill="#fff" stroke="#3f7f8c" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="793" width="170" height="26" rx="6" fill="#3f7f8c"/><text x="131" y="811" class="w c">🧪 STEP BY STEP</text>
+<text x="1558" y="828" class="e g sm">A, B, C clustered near a city centre · D across a cell edge · E inserted</text>
+<rect x="46" y="842" width="490" height="250" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="60" y="866" class="t b c1">1. R-tree insert E → overlap</text>
+<rect x="60" y="880" width="300" height="180" rx="4" fill="#fff" stroke="#e2e8f0"/>
+<rect class="b2" x="220" y="930" width="120" height="110" rx="2"/>
+<rect class="old" x="80" y="900" width="120" height="80" rx="2"/>
+<rect class="b1" x="80" y="900" width="175" height="80" rx="2"/>
+<rect class="ov" x="220" y="930" width="35" height="50"/>
+<circle class="pt" cx="100" cy="920" r="3.5"/><circle class="pt" cx="180" cy="950" r="3.5"/><circle class="pt" cx="130" cy="962" r="3.5"/>
+<circle class="pt" cx="310" cy="1000" r="3.5"/><circle class="pt" cx="260" cy="1022" r="3.5"/><circle class="pn" cx="240" cy="958" r="4.5"/>
+<g class="xs b"><text x="106" y="924">A</text><text x="186" y="954">B</text><text x="136" y="966">C</text><text x="316" y="1004">D</text><text x="266" y="1026">F</text><text x="246" y="954" class="c4">E</text></g>
+<text x="80" y="894" class="xs b c1">R1 (grown)</text><text x="196" y="994" class="xs g e">old R1</text><text x="336" y="1034" class="xs b c2 e">R2</text>
+<text x="376" y="910" class="t sm">E lands next to B</text>
+<text x="376" y="932" class="t sm">R1 grows to cover E</text>
+<text x="376" y="962" class="t sm b rd">now R1 ∩ R2 ≠ ∅</text>
+<text x="376" y="992" class="t sm">k-NN near E must</text>
+<text x="376" y="1012" class="t sm">check both branches</text>
+<text x="60" y="1082" class="g sm">keep the best distance so far; prune boxes farther than it</text>
+<rect x="552" y="842" width="490" height="250" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="566" y="866" class="t b c1">2. Geohash boundary trap</text>
+<rect class="rg" x="572" y="880" width="180" height="180"/><rect class="hl" x="632" y="940" width="60" height="60"/>
+<g class="gd"><rect x="572" y="880" width="60" height="60"/><rect x="632" y="880" width="60" height="60"/><rect x="692" y="880" width="60" height="60"/><rect x="572" y="940" width="60" height="60"/><rect x="692" y="940" width="60" height="60"/><rect x="572" y="1000" width="60" height="60"/><rect x="632" y="1000" width="60" height="60"/><rect x="692" y="1000" width="60" height="60"/></g>
+<text x="636" y="954" class="xs m b c4">9q8y</text><text x="696" y="954" class="xs m b rd">9q8z</text>
+<circle class="pt" cx="684" cy="976" r="3.5"/><circle class="px" cx="700" cy="980" r="3.5"/>
+<text x="678" y="980" class="xs b e">A</text><text x="706" y="984" class="xs b rd">B</text>
+<text x="772" y="910" class="t sm">A and B sit side by side</text>
+<text x="772" y="932" class="t sm">but A → 9q8y, B → 9q8z</text>
+<text x="772" y="962" class="t sm b rd">scan 9q8y* only → misses B ✗</text>
+<text x="772" y="994" class="t sm b gr">scan the 3×3 ring of cells</text>
+<text x="772" y="1016" class="t sm b gr">→ finds B ✅</text>
+<text x="566" y="1082" class="g sm">same trap at the dateline and near the poles</text>
+<rect x="1058" y="842" width="496" height="250" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1072" y="866" class="t b c1">3. Refine: filter → exact check</text>
+<rect x="1072" y="880" width="200" height="180" rx="4" fill="#fff" stroke="#e2e8f0"/>
+<rect class="qr" x="1084" y="892" width="176" height="150" rx="2"/>
+<polygon class="pg" points="1100,910 1200,900 1245,960 1180,1030 1110,1000"/>
+<circle class="pt" cx="1140" cy="950" r="3.5"/><circle class="pt" cx="1190" cy="975" r="3.5"/><circle class="px" cx="1235" cy="1025" r="3.5"/>
+<text x="1146" y="954" class="xs b">A</text><text x="1196" y="979" class="xs b">B</text><text x="1229" y="1029" class="xs b rd e">D</text>
+<text x="1290" y="910" class="t sm b c1">1. filter (index)</text>
+<text x="1290" y="932" class="t sm m">box hits → [A, B, D]</text>
+<text x="1290" y="966" class="t sm b c1">2. refine (exact)</text>
+<text x="1290" y="988" class="t sm">polygon test drops D</text>
+<text x="1290" y="1022" class="t sm b gr">final → [A, B] ✅</text>
+<text x="1072" y="1082" class="g sm">green = polygon · amber = its bounding box · D is a false positive</text>
+<rect x="30" y="1156" width="500" height="150" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.2" stroke-opacity=".55"/><rect x="46" y="1143" width="150" height="26" rx="6" fill="#52708f"/><text x="121" y="1161" class="w c">⏱️ COMPLEXITY</text>
+<text x="46" y="1196" class="t b c1">balanced, well separated</text><text x="514" y="1196" class="e t b gr m">O(log N + k)</text>
+<path d="M46 1208H514" stroke="#e2e8f0"/>
+<text x="46" y="1228" class="t b c1">heavy overlap / many dims</text><text x="514" y="1228" class="e t b rd m">→ O(N)</text>
+<path d="M46 1240H514" stroke="#e2e8f0"/>
+<text x="46" y="1260" class="t b c1">geohash / H3</text><text x="514" y="1260" class="e t b dk">B+ tree range scans</text>
+<text x="46" y="1290" class="g sm">k = number of results returned</text>
+<rect x="550" y="1156" width="500" height="150" rx="10" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".55"/><rect x="566" y="1143" width="164" height="26" rx="6" fill="#4f8a62"/><text x="648" y="1161" class="w c">⚖️ PROS &amp; CONS</text>
+<text x="566" y="1192" class="t"><tspan class="b gr">✅</tspan> prunes most of the table vs a full scan</text>
+<text x="566" y="1216" class="t"><tspan class="b gr">✅</tspan> box, radius and k-NN from one index</text>
+<text x="566" y="1240" class="t"><tspan class="b gr">✅</tspan> geohash / H3 reuse B+ tree and LSM stores</text>
+<text x="566" y="1264" class="t"><tspan class="b rd">✗</tspan> overlap and skew hurt tail latency</text>
+<text x="566" y="1288" class="t"><tspan class="b rd">✗</tspan> polygons bloat it; moving objects need rebuilds</text>
+<rect x="1070" y="1156" width="500" height="150" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".55"/><rect x="1086" y="1143" width="152" height="26" rx="6" fill="#b65a5a"/><text x="1162" y="1161" class="w c">👀 WATCH OUTS</text>
+<text x="1086" y="1192" class="t">🎯 MBR / cell hits are only candidates:</text>
+<text x="1110" y="1210" class="t">verify ST_Contains / ST_Intersects</text>
+<text x="1086" y="1238" class="t">🧰 <tspan class="b">R-tree / GiST</tspan> → polygons, SQL</text>
+<text x="1086" y="1262" class="t">🧰 <tspan class="b">H3 / S2 / geohash</tspan> → sharding, analytics</text>
+<text x="1086" y="1286" class="t">🧰 <tspan class="b">k-d / ball / HNSW</tspan> → higher dimensions</text>
+</svg>

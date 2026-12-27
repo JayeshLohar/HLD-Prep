@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1240" width="1600" height="1240" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.am{fill:#9a7432}.z1{font-size:12.5px}.z2{font-size:12px}.z5{font-size:11.5px}.z6{font-size:16px}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#a06a7c}.s21{stroke:#a06a7c;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.key{font-size:12px;font-weight:700;fill:#1e293b}</style>
+<defs>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1240" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔐 <tspan class="s1">SELECT … FOR UPDATE</tspan> · <tspan class="s3">Modifiers</tspan> · <tspan class="rd">Traps</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Turns a normal read into a pessimistic reservation: matching rows stay locked until COMMIT or ROLLBACK.</text>
+
+<!-- ============ HOW IT WORKS ============ -->
+<rect x="30" y="140" width="1540" height="380" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="390" height="30" rx="6" fill="#52708f"/><text x="245" y="147" class="c w">🔐 HOW IT WORKS · RESERVE, THEN MUTATE</text>
+
+<g transform="translate(50,170)">
+<rect width="480" height="330" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="460" height="280" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🧾 The reservation</text><text x="464" y="24" class="e g z2">read + lock in one step</text>
+<rect x="20" y="52" width="440" height="46" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#52708f"/>
+<text x="34" y="71" class="key">matching rows get an exclusive lock on read →</text><text x="34" y="89" class="key">no one else can modify, lock or delete them</text>
+<rect x="20" y="110" width="440" height="200" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="34" y="132" class="m dk z1"><tspan class="b">BEGIN</tspan>;</text>
+<text x="34" y="154" class="m dk z1"><tspan class="b">SELECT</tspan> id, available_qty</text>
+<text x="34" y="172" class="m dk z1"><tspan class="b">FROM</tspan> inventory</text>
+<text x="34" y="190" class="m dk z1"><tspan class="b">WHERE</tspan> sku = 'SKU-88'</text>
+<text x="34" y="208" class="m dk z1"><tspan class="b s1">FOR UPDATE</tspan>;</text><text x="450" y="208" class="e b s1 z5">← 🔒 row locked</text>
+<text x="34" y="232" class="m dk z1"><tspan class="b">UPDATE</tspan> inventory</text>
+<text x="34" y="250" class="m dk z1"><tspan class="b">SET</tspan> available_qty = available_qty - 1</text>
+<text x="34" y="268" class="m dk z1"><tspan class="b">WHERE</tspan> sku = 'SKU-88' <tspan class="b gr">AND available_qty &gt; 0</tspan>;</text>
+<text x="34" y="294" class="m dk z1"><tspan class="b gr">COMMIT</tspan>;</text><text x="450" y="294" class="e b gr z5">← 🔓 released</text>
+</g>
+
+<g transform="translate(550,170)">
+<rect width="600" height="330" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="580" height="280" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">⏳ Read then mutate safely</text><text x="584" y="24" class="e g z2">two buyers · one row</text>
+<rect x="20" y="52" width="560" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">T2 queues behind T1 → no double allocation, no lost update</text>
+<rect x="25" y="96" width="90" height="24" rx="6" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="70" y="113" class="c b s1 z2">👤 T1</text>
+<rect x="200" y="96" width="200" height="24" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-opacity=".7"/><text x="300" y="113" class="c b s3 z2">📦 inventory · SKU-88</text>
+<rect x="485" y="96" width="90" height="24" rx="6" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"/><text x="530" y="113" class="c b s2 z2">👤 T2</text>
+<path d="M70 120V266M300 120V266M530 120V266" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="185" y="140" class="c b s1 z5">1. FOR UPDATE → qty = 5 🔒</text><path d="M74 146H294" class="A s11"/>
+<text x="415" y="166" class="c b s2 z5">2. FOR UPDATE / UPDATE / DELETE</text><path d="M526 172H306" class="A s21"/>
+<text x="415" y="190" class="c b am z5">⏳ waits for T1's lock</text>
+<text x="185" y="208" class="c b s1 z5">3. UPDATE qty 5 → 4</text><path d="M74 214H294" class="A s11"/>
+<text x="185" y="232" class="c b gr z5">4. COMMIT → 🔓 released</text><path d="M74 238H294" class="A s11"/>
+<text x="415" y="256" class="c b gr z5">5. gets lock → sees qty = 4 ✅</text><path d="M306 262H526" class="A s21"/>
+<path d="M20 276H580" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="296" class="dk z5"><tspan class="b s3">👀 </tspan>PostgreSQL (MVCC): plain SELECT reads a snapshot, never blocked</text>
+<text x="20" y="314" class="dk z5"><tspan class="b am">⚙️ </tspan>MySQL InnoDB: depends on isolation level + gap / next-key locks</text>
+</g>
+
+<g transform="translate(1170,170)">
+<rect width="380" height="330" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="360" height="280" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">⌛ Transaction lifetime</text>
+<rect x="20" y="52" width="340" height="46" rx="6" fill="#fbf5ea"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#9a7432"/>
+<text x="34" y="71" class="key">lock lives until COMMIT / ROLLBACK</text><text x="34" y="89" class="key">→ keep the transaction short</text>
+<rect x="20" y="114" width="70" height="26" rx="5" fill="#52708f" fill-opacity=".85"/><text x="55" y="131" class="c w z5">BEGIN</text>
+<rect x="90" y="114" width="200" height="26" rx="5" fill="#dbe3ec" stroke="#52708f" stroke-opacity=".5"/><text x="190" y="131" class="c b s1 z5">🔒 lock held</text>
+<rect x="290" y="114" width="70" height="26" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".7"/><text x="325" y="131" class="c b gr z5">COMMIT</text>
+<text x="20" y="166" class="b gr z2">✅ inside: read · check · write</text>
+<text x="20" y="196" class="b rd z2">❌ never inside the transaction:</text>
+<rect x="20" y="208" width="340" height="26" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".5"/><text x="34" y="225" class="dk z5">🌍 external HTTP calls</text>
+<rect x="20" y="240" width="340" height="26" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".5"/><text x="34" y="257" class="dk z5">🔁 retries with sleeps</text>
+<rect x="20" y="272" width="340" height="26" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".5"/><text x="34" y="289" class="dk z5">👤 waiting on a user</text>
+</g>
+
+<!-- ============ MODIFIERS ============ -->
+<rect x="30" y="560" width="1540" height="320" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="546" width="330" height="30" rx="6" fill="#5b8a7a"/><text x="215" y="567" class="c w">🧩 USEFUL MODIFIERS</text>
+
+<g transform="translate(50,590)">
+<rect width="360" height="270" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="340" height="220" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">⚡ NOWAIT</text><text x="344" y="24" class="e g z2">fail fast</text>
+<rect x="20" y="52" width="320" height="46" rx="6" fill="#f8eeee"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#b65a5a"/>
+<text x="34" y="71" class="key">row already locked → error right</text><text x="34" y="89" class="key">away, no waiting in the queue</text>
+<rect x="20" y="112" width="140" height="26" rx="5" fill="#52708f" fill-opacity=".85"/><text x="90" y="129" class="c w z5">🔒 T1 holds row</text>
+<text x="20" y="162" class="m dk z5">T2 · … FOR UPDATE <tspan class="b rd">NOWAIT</tspan></text>
+<path d="M30 172V190H60" class="A rd1"/>
+<rect x="66" y="180" width="274" height="24" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".6"/><text x="76" y="196" class="b rd z5">❌ could not obtain lock · instant</text>
+<path d="M20 216H340" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="238" class="dk z5"><tspan class="b rd">⚙️ </tspan>user-facing request: fail fast</text><text x="20" y="254" class="dk z5">instead of hanging the connection</text>
+</g>
+
+<g transform="translate(430,590)">
+<rect width="360" height="270" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="340" height="220" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">⏭️ SKIP LOCKED</text><text x="344" y="24" class="e g z2">job queues</text>
+<rect x="20" y="52" width="320" height="46" rx="6" fill="#eef5f2"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#5b8a7a"/>
+<text x="34" y="71" class="key">skip rows already locked → return</text><text x="34" y="89" class="key">only the free ones</text>
+<text x="20" y="122" class="b g z5">📋 jobs</text>
+<rect x="80" y="108" width="50" height="22" rx="4" fill="#52708f" fill-opacity=".85"/><text x="105" y="123" class="c w z5">#1 🔒</text>
+<rect x="134" y="108" width="50" height="22" rx="4" fill="#52708f" fill-opacity=".85"/><text x="159" y="123" class="c w z5">#2 🔒</text>
+<rect x="188" y="108" width="50" height="22" rx="4" fill="#e3efea" stroke="#5b8a7a" stroke-opacity=".7"/><text x="213" y="123" class="c b s3 z5">#3</text>
+<rect x="242" y="108" width="50" height="22" rx="4" fill="#e3efea" stroke="#5b8a7a" stroke-opacity=".7"/><text x="267" y="123" class="c b s3 z5">#4</text>
+<rect x="296" y="108" width="44" height="22" rx="4" fill="#fff" stroke="#cbd5e1"/><text x="318" y="123" class="c g z5">#5</text>
+<text x="20" y="158" class="dk z5"><tspan class="b s1">👷 worker A</tspan> → holds #1, #2</text>
+<text x="20" y="180" class="dk z5"><tspan class="b s3">👷 worker B</tspan> → skips them, takes #3, #4</text>
+<text x="20" y="202" class="b gr z5">✅ no one waits · no job taken twice</text>
+<path d="M20 216H340" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="238" class="dk z5"><tspan class="b s3">⚙️ </tspan>standard pattern for DB-backed</text><text x="20" y="254" class="dk z5">job queues and worker pools</text>
+</g>
+
+<g transform="translate(810,590)">
+<rect width="360" height="270" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="340" height="220" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🤝 FOR SHARE</text><text x="344" y="24" class="e g z2">shared row lock</text>
+<rect x="20" y="52" width="320" height="46" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#52708f"/>
+<text x="34" y="71" class="key">readers share the lock · writers</text><text x="34" y="89" class="key">wait until the transaction ends</text>
+<rect x="130" y="130" width="100" height="30" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-opacity=".7"/><text x="180" y="150" class="c b s3 z5">📄 row</text>
+<text x="36" y="128" class="b s1 z5">📖 R1</text><path d="M70 130L126 140" class="A s11"/><text x="80" y="122" class="b gr z5">✅</text>
+<text x="36" y="168" class="b s1 z5">📖 R2</text><path d="M70 164L126 152" class="A s11"/><text x="80" y="178" class="b gr z5">✅</text>
+<text x="324" y="150" class="e b s2 z5">✏️ W</text><path d="M290 145H236" class="A rd1 d"/><text x="262" y="136" class="c b am z5">⏳</text>
+<text x="20" y="204" class="g z5">readers in parallel · writer blocked</text>
+<path d="M20 216H340" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="238" class="dk z5"><tspan class="b s1">⚙️ </tspan>use when values must stay unchanged</text><text x="20" y="254" class="dk z5">but you won't write them yourself</text>
+</g>
+
+<g transform="translate(1190,590)">
+<rect width="360" height="270" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="340" height="220" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🔑 FOR NO KEY UPDATE</text><text x="344" y="24" class="e g z2">PostgreSQL</text>
+<rect x="20" y="52" width="320" height="46" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#a06a7c"/>
+<text x="34" y="71" class="key">narrower lock: blocks updates but</text><text x="34" y="89" class="key">not foreign key checks</text>
+<rect x="20" y="110" width="130" height="28" rx="6" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"/><text x="85" y="129" class="c b s2 z5">👤 users · id 7</text>
+<rect x="210" y="110" width="130" height="28" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-opacity=".7"/><text x="275" y="129" class="c b s3 z5">🧾 orders</text>
+<path d="M206 124H154" class="A s21"/><text x="180" y="152" class="c g z5">FK user_id → 7</text>
+<text x="20" y="178" class="dk z5"><tspan class="b rd">✏️ UPDATE users 7</tspan> → ⏳ blocked</text>
+<text x="20" y="200" class="dk z5"><tspan class="b gr">➕ INSERT order (7)</tspan> → ✅ FK check ok</text>
+<path d="M20 216H340" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="238" class="dk z5"><tspan class="b s2">⚙️ </tspan>fine when the key isn't changing →</text><text x="20" y="254" class="dk z5">fewer needless lock conflicts</text>
+</g>
+
+<!-- ============ WATCH OUTS ============ -->
+<rect x="30" y="920" width="1540" height="290" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="906" width="380" height="30" rx="6" fill="#b65a5a"/><text x="240" y="927" class="c w">⚠️ WATCH OUTS · INTERVIEW TRAPS</text>
+
+<g transform="translate(50,950)">
+<rect width="486" height="240" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="466" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">🗂️ Index usage matters</text><text x="470" y="24" class="e g z2">what gets scanned gets locked</text>
+<rect x="20" y="52" width="446" height="34" rx="6" fill="#f8eeee"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#b65a5a"/>
+<text x="34" y="74" class="key">no selective index → lock spreads to many rows</text>
+<text x="20" y="112" class="b gr z5">✅ index on sku</text>
+<rect x="150" y="100" width="34" height="18" rx="3" fill="#fff" stroke="#cbd5e1"/><rect x="188" y="100" width="34" height="18" rx="3" fill="#52708f" fill-opacity=".85"/><rect x="226" y="100" width="34" height="18" rx="3" fill="#fff" stroke="#cbd5e1"/><rect x="264" y="100" width="34" height="18" rx="3" fill="#fff" stroke="#cbd5e1"/><rect x="302" y="100" width="34" height="18" rx="3" fill="#fff" stroke="#cbd5e1"/><rect x="340" y="100" width="34" height="18" rx="3" fill="#fff" stroke="#cbd5e1"/>
+<text x="384" y="113" class="b gr z5">1 row 🔒</text>
+<text x="20" y="148" class="b rd z5">❌ no index</text>
+<rect x="150" y="136" width="34" height="18" rx="3" fill="#b65a5a" fill-opacity=".8"/><rect x="188" y="136" width="34" height="18" rx="3" fill="#b65a5a" fill-opacity=".8"/><rect x="226" y="136" width="34" height="18" rx="3" fill="#b65a5a" fill-opacity=".8"/><rect x="264" y="136" width="34" height="18" rx="3" fill="#b65a5a" fill-opacity=".8"/><rect x="302" y="136" width="34" height="18" rx="3" fill="#b65a5a" fill-opacity=".8"/><rect x="340" y="136" width="34" height="18" rx="3" fill="#b65a5a" fill-opacity=".8"/>
+<text x="384" y="149" class="b rd z5">all scanned 🔒</text>
+<path d="M20 172H466" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="196" class="dk z5"><tspan class="b rd">⚙️ </tspan>the scan decides the lock footprint → a full scan</text><text x="20" y="214" class="dk z5">can lock a whole table's worth of rows</text>
+</g>
+
+<g transform="translate(556,950)">
+<rect width="486" height="240" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="466" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">🔀 Consistent lock ordering</text><text x="470" y="24" class="e g z2">avoid deadlocks</text>
+<rect x="20" y="52" width="446" height="34" rx="6" fill="#f8eeee"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#b65a5a"/>
+<text x="34" y="74" class="key">lock rows in different orders → deadlock</text>
+<rect x="40" y="100" width="90" height="26" rx="5" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="85" y="117" class="c b s1 z5">👤 T1</text>
+<rect x="356" y="100" width="90" height="26" rx="5" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"/><text x="401" y="117" class="c b s2 z5">👤 T2</text>
+<rect x="198" y="96" width="90" height="22" rx="4" fill="#e3efea" stroke="#5b8a7a" stroke-opacity=".7"/><text x="243" y="111" class="c b s3 z5">row A</text>
+<rect x="198" y="126" width="90" height="22" rx="4" fill="#e3efea" stroke="#5b8a7a" stroke-opacity=".7"/><text x="243" y="141" class="c b s3 z5">row B</text>
+<path d="M132 110H194" class="A s11"/><text x="164" y="104" class="c b s1 z5">🔒</text>
+<path d="M132 120L194 135" class="A rd1 d"/>
+<path d="M354 120L292 137" class="A s21"/><text x="324" y="146" class="c b s2 z5">🔒</text>
+<path d="M354 110L292 107" class="A rd1 d"/>
+<text x="243" y="164" class="c b rd z5">🔁 each waits for the other</text>
+<path d="M20 172H466" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="196" class="dk z5"><tspan class="b gr">✅ </tspan>always lock in the same order</text><text x="20" y="214" class="dk z5">e.g. ORDER BY id … FOR UPDATE</text>
+</g>
+
+<g transform="translate(1062,950)">
+<rect width="488" height="240" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="468" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">🛡️ Keep the WHERE guard</text><text x="472" y="24" class="e g z2">defense in depth</text>
+<rect x="20" y="52" width="448" height="34" rx="6" fill="#f8eeee"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#b65a5a"/>
+<text x="34" y="74" class="key">lock + conditional WHERE → two layers of safety</text>
+<rect x="20" y="98" width="448" height="56" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="34" y="120" class="m dk z1"><tspan class="b">UPDATE</tspan> inventory <tspan class="b">SET</tspan> available_qty = available_qty - 1</text>
+<text x="34" y="140" class="m dk z1"><tspan class="b">WHERE</tspan> sku = 'SKU-88' <tspan class="b gr">AND available_qty &gt; 0</tspan>;</text>
+<text x="20" y="168" class="dk z5"><tspan class="b s1">🔒 lock</tspan> stops concurrent writers · <tspan class="b gr">✅ guard</tspan> stops qty &lt; 0</text>
+<path d="M20 180H468" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="202" class="dk z5"><tspan class="b rd">⚙️ </tspan>still protects against app bugs or</text><text x="20" y="220" class="dk z5">partial rollbacks if the lock logic slips</text>
+</g>
+</svg>

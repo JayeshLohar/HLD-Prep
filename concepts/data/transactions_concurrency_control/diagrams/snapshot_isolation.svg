@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1610" width="1600" height="1610" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>
+text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.dk{fill:#1e293b}.g{fill:#64748b}.w{fill:#fff;font-weight:700}
+.s1{fill:#52708f}.s2{fill:#a06a7c}.s3{fill:#5b8a7a}.rd{fill:#b65a5a}.am{fill:#9a7432}.gr{fill:#4f8a62}
+.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}
+.key{font-size:15px;font-weight:600;fill:#1e293b}
+.z2{font-size:14px}.z5{font-size:13px}.z6{font-size:16px}
+.A{fill:none;stroke-width:1.6;stroke-linecap:round}
+.s11{stroke:#52708f;marker-end:url(#a-s1)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.g1{stroke:#94a3b8;marker-end:url(#a-g)}
+.d{stroke-dasharray:5 4}
+</style>
+<defs>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1610" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">📸 <tspan class="s1">Snapshot Isolation</tspan> · <tspan class="s2">SSI</tspan> · <tspan class="rd">Write skew</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Read frozen snapshots without read locks, then catch the conflicts that versioning alone misses.</text>
+
+<!-- ============ SNAPSHOT ISOLATION ============ -->
+<rect x="30" y="140" width="1540" height="330" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="420" height="30" rx="6" fill="#52708f"/><text x="260" y="147" class="c w">📸 SNAPSHOT ISOLATION · READS + CONFLICTS</text>
+
+<g transform="translate(50,170)">
+<rect width="740" height="280" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">📸 Point-in-time snapshot</text><text x="724" y="24" class="e g z2">readers ⇄ writers never block</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">a txn reads one frozen snapshot, taken at start or first read</text>
+<rect x="260" y="100" width="460" height="24" rx="4" fill="#52708f" fill-opacity=".85"/><text x="490" y="116" class="c w z5">👤 T1 · every read hits the 📸 snapshot</text>
+<path d="M260 96V186" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-dasharray="4 3"/>
+<path d="M30 176H712" class="A g1"/>
+<circle cx="140" cy="176" r="6" fill="#4f8a62"/><circle cx="400" cy="176" r="6" fill="#b65a5a"/><circle cx="580" cy="176" r="6" fill="#b65a5a"/>
+<text x="140" y="160" class="c b gr z5">✅ v1 committed</text><text x="400" y="160" class="c b rd z5">❌ T2 commits</text><text x="580" y="160" class="c b rd z5">❌ T3 commits</text>
+<text x="140" y="202" class="c g z5">visible</text><text x="260" y="202" class="c b am z5">📸 snapshot</text><text x="400" y="202" class="c g z5">concurrent → hidden</text><text x="580" y="202" class="c g z5">later → hidden</text><text x="712" y="202" class="e g z5">time</text>
+<path d="M20 222H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="242" class="dk z5"><tspan class="b s1">⚙️ </tspan>readers don't block writers, writers don't block readers</text>
+<text x="20" y="262" class="dk z5">→ sees only data committed before the boundary · ignores concurrent + later</text>
+</g>
+
+<g transform="translate(810,170)">
+<rect width="740" height="280" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">🏁 First committer wins</text><text x="724" y="24" class="e g z2">same row key only</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#fbf5ea"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#9a7432"/>
+<text x="34" y="74" class="key">two concurrent txns update the same row → later committer aborts</text>
+<text x="20" y="127" class="b s1 z5">👤 T1</text><text x="20" y="165" class="b s2 z5">👤 T2</text>
+<path d="M60 122H720M60 160H720" fill="none" stroke="#94a3b8" stroke-width=".8" stroke-dasharray="1 3" stroke-linecap="round"/>
+<rect x="70" y="110" width="80" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="110" y="126" class="c b am z5">📸 snap</text>
+<rect x="160" y="110" width="140" height="24" rx="4" fill="#52708f" fill-opacity=".85"/><text x="230" y="126" class="c w z5">✏️ write row A</text>
+<rect x="310" y="110" width="100" height="24" rx="4" fill="#4f8a62" fill-opacity=".85"/><text x="360" y="126" class="c w z5">🏁 commit</text>
+<rect x="70" y="148" width="80" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="110" y="164" class="c b am z5">📸 snap</text>
+<rect x="200" y="148" width="160" height="24" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="280" y="164" class="c w z5">✏️ write row A</text>
+<rect x="430" y="148" width="130" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7" stroke-dasharray="4 3"/><text x="495" y="164" class="c b am z5">⏳ commit?</text>
+<rect x="570" y="148" width="150" height="24" rx="4" fill="#b65a5a" fill-opacity=".9"/><text x="645" y="164" class="c w z5">💥 abort</text>
+<rect x="20" y="184" width="700" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/>
+<text x="34" y="203" class="b gr z5">✅ T1 commits first · ❌ T2 aborts → retry on a fresh snapshot</text>
+<path d="M20 222H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="242" class="dk z5"><tspan class="b am">⚙️ </tspan>conflict = same row key written by overlapping txns</text>
+<text x="20" y="262" class="dk z5">🔗 MVCC stores the versions · SI adds the visibility + conflict rules</text>
+</g>
+
+<!-- ============ WRITE SKEW ============ -->
+<rect x="30" y="510" width="1540" height="330" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="496" width="360" height="30" rx="6" fill="#b65a5a"/><text x="230" y="517" class="c w">🩺 WRITE SKEW · SI'S BLIND SPOT</text>
+
+<g transform="translate(50,540)">
+<rect width="740" height="280" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">🩺 Write skew · on-call doctors</text><text x="724" y="24" class="e g z2">SI lets both commit</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#f8eeee"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#b65a5a"/>
+<text x="34" y="74" class="key">rule: at least one doctor must stay on call</text>
+<text x="20" y="127" class="b s1 z5">👤 T1</text><text x="20" y="165" class="b s2 z5">👤 T2</text>
+<path d="M60 122H720M60 160H720" fill="none" stroke="#94a3b8" stroke-width=".8" stroke-dasharray="1 3" stroke-linecap="round"/>
+<rect x="70" y="110" width="160" height="24" rx="4" fill="#52708f" fill-opacity=".85"/><text x="150" y="126" class="c w z5">👀 sees 2 on call</text>
+<rect x="240" y="110" width="180" height="24" rx="4" fill="#52708f" fill-opacity=".85"/><text x="330" y="126" class="c w z5">✏️ A → off duty</text>
+<rect x="430" y="110" width="100" height="24" rx="4" fill="#4f8a62" fill-opacity=".85"/><text x="480" y="126" class="c w z5">🏁 commit</text>
+<rect x="70" y="148" width="160" height="24" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="150" y="164" class="c w z5">👀 sees 2 on call</text>
+<rect x="240" y="148" width="180" height="24" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="330" y="164" class="c w z5">✏️ B → off duty</text>
+<rect x="540" y="148" width="100" height="24" rx="4" fill="#4f8a62" fill-opacity=".85"/><text x="590" y="164" class="c w z5">🏁 commit</text>
+<rect x="20" y="184" width="700" height="28" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".6"/>
+<text x="34" y="203" class="b rd z5">💥 both commit → 0 doctors on call → rule broken</text>
+<path d="M20 222H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="242" class="dk z5"><tspan class="b rd">⚙️ </tspan>writes hit different rows → no first-committer conflict</text>
+<text x="20" y="262" class="dk z5">→ each check was valid on its own snapshot · together invalid</text>
+</g>
+
+<g transform="translate(810,540)">
+<rect width="740" height="280" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">🕳️ Blind spot · per-row checks</text><text x="724" y="24" class="e g z2">how to guard it</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#fbf5ea"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#9a7432"/>
+<text x="34" y="74" class="key">SI only compares row keys → disjoint writes slip through</text>
+<rect x="20" y="98" width="700" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/><rect x="28" y="104" width="220" height="22" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="138" y="119" class="c w z5">🔍 Serializable</text>
+<text x="262" y="120" class="dk z5">engine tracks rw edges, aborts one <tspan class="b s2">(SSI)</tspan></text>
+<rect x="20" y="138" width="700" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/><rect x="28" y="144" width="220" height="22" rx="4" fill="#5b8a7a" fill-opacity=".85"/><text x="138" y="159" class="c w z5">📏 Constraints</text>
+<text x="262" y="160" class="dk z5">encode the rule where the DB enforces it</text>
+<rect x="20" y="178" width="700" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/><rect x="28" y="184" width="220" height="22" rx="4" fill="#52708f" fill-opacity=".85"/><text x="138" y="199" class="c w z5">🔒 SELECT … FOR UPDATE</text>
+<text x="262" y="200" class="dk z5">lock rows you read → the other txn waits</text>
+<path d="M20 222H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="242" class="dk z5"><tspan class="b rd">⚠️ </tspan>recipe: overlapping reads + disjoint writes + cross-row rule</text>
+<text x="20" y="262" class="dk z5">→ classic shapes: on-call, double-booking, balance across accounts</text>
+</g>
+
+<!-- ============ SSI ============ -->
+<rect x="30" y="880" width="1540" height="330" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="866" width="450" height="30" rx="6" fill="#a06a7c"/><text x="275" y="887" class="c w">🔍 SERIALIZABLE SNAPSHOT ISOLATION · SSI</text>
+
+<g transform="translate(50,910)">
+<rect width="740" height="280" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🔍 rw-dependency tracking</text><text x="724" y="24" class="e g z2">optimistic · no read locks</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#a06a7c"/>
+<text x="34" y="74" class="key">record who read what another txn later wrote → hunt for cycles</text>
+<rect x="100" y="128" width="120" height="44" rx="6" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="160" y="146" class="c b s1 z2">👤 T1</text><text x="160" y="164" class="c dk z5">✏️ writes A</text>
+<rect x="500" y="128" width="120" height="44" rx="6" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"/><text x="560" y="146" class="c b s2 z2">👤 T2</text><text x="560" y="164" class="c dk z5">✏️ writes B</text>
+<path d="M222 134C300 100 420 100 497 134" class="A rd1"/>
+<path d="M498 166C420 200 300 200 223 166" class="A rd1"/>
+<text x="360" y="130" class="c dk z5">rw · T1 read B, T2 wrote B</text>
+<text x="360" y="156" class="c b rd z2">🔁 cycle → abort one</text>
+<text x="360" y="180" class="c dk z5">rw · T2 read A, T1 wrote A</text>
+<path d="M20 222H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="242" class="dk z5"><tspan class="b s2">⚙️ </tspan>consecutive rw edges forming a cycle = dangerous structure</text>
+<text x="20" y="262" class="dk z5">→ abort one txn · committed result matches some serial order</text>
+</g>
+
+<g transform="translate(810,910)">
+<rect width="740" height="280" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🩺 Same on-call case under SSI</text><text x="724" y="24" class="e g z2">one aborts, retries</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#eef5f2"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#5b8a7a"/>
+<text x="34" y="74" class="key">T1 reads B, writes A · T2 reads A, writes B → cycle caught</text>
+<text x="20" y="127" class="b s1 z5">👤 T1</text><text x="20" y="165" class="b s2 z5">👤 T2</text>
+<path d="M60 122H720M60 160H720" fill="none" stroke="#94a3b8" stroke-width=".8" stroke-dasharray="1 3" stroke-linecap="round"/>
+<rect x="70" y="110" width="130" height="24" rx="4" fill="#52708f" fill-opacity=".85"/><text x="135" y="126" class="c w z5">👀 read B: on</text>
+<rect x="210" y="110" width="130" height="24" rx="4" fill="#52708f" fill-opacity=".85"/><text x="275" y="126" class="c w z5">✏️ A → off</text>
+<rect x="350" y="110" width="100" height="24" rx="4" fill="#4f8a62" fill-opacity=".85"/><text x="400" y="126" class="c w z5">🏁 commit</text>
+<rect x="70" y="148" width="130" height="24" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="135" y="164" class="c w z5">👀 read A: on</text>
+<rect x="210" y="148" width="130" height="24" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="275" y="164" class="c w z5">✏️ B → off</text>
+<rect x="460" y="148" width="110" height="24" rx="4" fill="#b65a5a" fill-opacity=".9"/><text x="515" y="164" class="c w z5">💥 abort</text>
+<rect x="580" y="148" width="140" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7" stroke-dasharray="4 3"/><text x="650" y="164" class="c b am z5">🔄 retry</text>
+<rect x="20" y="184" width="700" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/>
+<text x="34" y="203" class="b gr z5">✅ retry sees A off duty → B stays on call → rule holds</text>
+<path d="M20 222H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="242" class="dk z5"><tspan class="b s3">⚙️ </tspan>catches write skew + phantoms that plain SI misses</text>
+<text x="20" y="262" class="dk z5">→ cost: some false-positive aborts · app must retry on failure</text>
+</g>
+
+<!-- ============ SI VS SSI ============ -->
+<rect x="30" y="1250" width="760" height="330" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1236" width="220" height="30" rx="6" fill="#52708f"/><text x="160" y="1257" class="c w">⚖️ SI vs SSI</text>
+
+<g transform="translate(50,1280)">
+<rect width="720" height="280" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="700" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">⚖️ Same snapshots, different checks</text><text x="704" y="24" class="e g z2">MVCC underneath both</text>
+<rect x="20" y="52" width="680" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">both read MVCC snapshots · SSI adds dependency tracking</text>
+<rect x="20" y="96" width="680" height="120" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<rect x="20" y="96" width="680" height="24" rx="6" fill="#f1f5f9"/><rect x="20" y="110" width="680" height="10" fill="#f1f5f9"/>
+<path d="M200 96V216M450 96V216M20 120H700M20 144H700M20 168H700M20 192H700" fill="none" stroke="#e2e8f0"/>
+<text x="34" y="113" class="b dk z5">Aspect</text><text x="214" y="113" class="b s1 z5">📸 SI</text><text x="464" y="113" class="b s2 z5">🔍 SSI</text>
+<text x="34" y="137" class="b dk z5">Reads</text><text x="214" y="137" class="dk z5">snapshot, no locks</text><text x="464" y="137" class="dk z5">snapshot, no locks</text>
+<text x="34" y="161" class="b dk z5">Conflict check</text><text x="214" y="161" class="dk z5">same row key only</text><text x="464" y="161" class="dk z5">+ rw-dependency cycles</text>
+<text x="34" y="185" class="b dk z5">Write skew</text><text x="214" y="185" class="b rd z5">❌ allowed</text><text x="464" y="185" class="b gr z5">✅ prevented</text>
+<text x="34" y="209" class="b dk z5">Aborts on</text><text x="214" y="209" class="dk z5">write-write conflict</text><text x="464" y="209" class="dk z5">ww + dangerous cycle</text>
+<path d="M20 230H700" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="250" class="dk z5"><tspan class="b s1">🔗 </tspan>PostgreSQL: REPEATABLE READ = SI · SERIALIZABLE = SSI</text>
+<text x="20" y="266" class="dk z5">→ level name ≠ guarantee · check what your engine actually does</text>
+</g>
+
+<!-- ============ QUICK MEMORY HOOKS ============ -->
+<rect x="810" y="1250" width="760" height="330" rx="14" fill="#fff" stroke="#9a7432" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="830" y="1236" width="280" height="30" rx="6" fill="#9a7432"/><text x="970" y="1257" class="c w">🧠 QUICK MEMORY HOOKS</text>
+
+<g transform="translate(830,1280)">
+<rect width="720" height="280" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="700" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">🧠 One line each</text><text x="704" y="24" class="e g z2">what each rule catches</text>
+<rect x="20" y="52" width="680" height="38" rx="6" fill="#fff" stroke="#cbd5e1"/><rect x="28" y="60" width="200" height="22" rx="4" fill="#52708f" fill-opacity=".85"/><text x="128" y="75" class="c w z5">📸 Snapshot</text>
+<text x="242" y="76" class="dk z5">read the world <tspan class="b s1">as it was at your start</tspan></text>
+<rect x="20" y="96" width="680" height="38" rx="6" fill="#fff" stroke="#cbd5e1"/><rect x="28" y="104" width="200" height="22" rx="4" fill="#9a7432" fill-opacity=".85"/><text x="128" y="119" class="c w z5">🏁 First committer</text>
+<text x="242" y="120" class="dk z5">same row, overlapping → <tspan class="b am">later writer aborts</tspan></text>
+<rect x="20" y="140" width="680" height="38" rx="6" fill="#fff" stroke="#cbd5e1"/><rect x="28" y="148" width="200" height="22" rx="4" fill="#b65a5a" fill-opacity=".85"/><text x="128" y="163" class="c w z5">🩺 Write skew</text>
+<text x="242" y="164" class="dk z5">different rows, shared rule → <tspan class="b rd">both commit, rule breaks</tspan></text>
+<rect x="20" y="184" width="680" height="38" rx="6" fill="#fff" stroke="#cbd5e1"/><rect x="28" y="192" width="200" height="22" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="128" y="207" class="c w z5">🔍 SSI</text>
+<text x="242" y="208" class="dk z5">track rw edges, <tspan class="b s2">abort on a dangerous cycle</tspan></text>
+<rect x="20" y="228" width="680" height="38" rx="6" fill="#fff" stroke="#cbd5e1"/><rect x="28" y="236" width="200" height="22" rx="4" fill="#5b8a7a" fill-opacity=".85"/><text x="128" y="251" class="c w z5">🔄 Retry</text>
+<text x="242" y="252" class="dk z5">serialization failure → <tspan class="b s3">rerun on a fresh snapshot</tspan></text>
+</g>
+</svg>

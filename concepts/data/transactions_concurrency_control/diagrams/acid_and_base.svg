@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1614" width="1600" height="1614" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.am{fill:#9a7432}.sl{fill:#475569}.z1{font-size:12.5px}.z2{font-size:12px}.z5{font-size:11.5px}.z6{font-size:16px}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#64748b;marker-end:url(#a-g)}.gr1{stroke:#4f8a62;marker-end:url(#a-gr)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#a06a7c}.s21{stroke:#a06a7c;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.am1{stroke:#9a7432;marker-end:url(#a-am)}.key{font-size:12px;font-weight:700;fill:#1e293b}.ch{fill:#fff;stroke:#cbd5e1}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1614" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">⚖️ <tspan class="s1">ACID</tspan> ↔ <tspan class="s2">BASE</tspan>, <tspan class="s3">Quorum</tspan> &amp; Savepoints</text>
+<text x="30" y="94" class="g" font-size="15">ACID refuses rather than be wrong. BASE answers now and lets replicas agree later. Quorums tune the trade; savepoints undo part of one.</text>
+
+<!-- ============ ACID ============ -->
+<rect x="30" y="140" width="1540" height="330" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="320" height="30" rx="6" fill="#52708f"/><text x="210" y="147" class="c w">🏦 ACID · BE CORRECT RIGHT NOW</text>
+
+<g transform="translate(50,170)">
+<rect width="360" height="280" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="40" width="340" height="232" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">⚛️ Atomicity</text><text x="344" y="24" class="e g z2">all or nothing</text>
+<rect x="20" y="48" width="320" height="42" rx="6" fill="#eef2f7"/><rect x="20" y="48" width="4" height="42" rx="2" fill="#52708f"/>
+<text x="34" y="65" class="key">all statements land, or none do;</text>
+<text x="34" y="82" class="key">a failed step undoes the earlier ones</text>
+<text x="20" y="108" class="b dk z2">💸 transfer 40 from A to B</text>
+<g class="c b m z5">
+<rect x="20" y="116" width="84" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="62" y="134" class="gr">A − 40 ✓</text>
+<rect x="138" y="116" width="84" height="28" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="180" y="134" class="rd">B + 40 💥</text>
+<rect x="256" y="116" width="84" height="28" rx="6" fill="#fff" stroke="#94a3b8" stroke-dasharray="4 3"/><text x="298" y="134" class="g">COMMIT</text>
+</g>
+<path d="M106 130H136" class="A g1"/><path d="M224 130H254" class="A g1"/>
+<path d="M180 146C180 182 62 182 62 148" class="A rd1"/>
+<text x="121" y="186" class="c b rd z5">↩ undo</text>
+<text x="175" y="203" class="c b rd z5">undo restores A · nobody saw the half</text>
+<path d="M20 212H340" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="235" class="z2">⚙️</text>
+<g class="c z5">
+<rect class="ch" x="44" y="220" width="72" height="22" rx="11"/><text x="80" y="235">undo log</text>
+<rect class="ch" x="122" y="220" width="98" height="22" rx="11"/><text x="171" y="235">shadow pages</text>
+<rect class="ch" x="226" y="220" width="48" height="22" rx="11"/><text x="250" y="235">MVCC</text>
+</g>
+<text x="20" y="262" class="dk z2"><tspan class="b rd">⚠️ </tspan>across nodes needs 2PC: slow, can stall</text>
+</g>
+
+<g transform="translate(430,170)">
+<rect width="360" height="280" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="40" width="340" height="232" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">✅ Consistency</text><text x="344" y="24" class="e g z2">valid → valid</text>
+<rect x="20" y="48" width="320" height="42" rx="6" fill="#eef2f7"/><rect x="20" y="48" width="4" height="42" rx="2" fill="#52708f"/>
+<text x="34" y="65" class="key">every commit moves valid → valid;</text>
+<text x="34" y="82" class="key">a rule-breaking write is rejected</text>
+<rect x="20" y="112" width="84" height="56" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/>
+<text x="62" y="135" class="c b gr z5">balance 30</text><text x="62" y="153" class="c g z5">withdraw 35</text>
+<path d="M106 140H132" class="A g1"/>
+<rect x="134" y="96" width="88" height="90" rx="8" fill="#fff" stroke="#475569" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="178" y="113" class="c b sl z5">🚧 rules</text>
+<text x="178" y="131" class="c dk z5">PK · FK</text>
+<text x="178" y="147" class="c dk z5">UNIQUE</text>
+<text x="178" y="163" class="c dk z5">NOT NULL</text>
+<text x="178" y="179" class="c b rd z5">CHECK ≥ 0</text>
+<path d="M223 116H248" class="A gr1"/>
+<path d="M223 166H248" class="A rd1"/>
+<rect x="250" y="96" width="80" height="40" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/>
+<text x="290" y="112" class="c b gr z5">✅ pass</text><text x="290" y="129" class="c dk z5">commit</text>
+<rect x="250" y="146" width="80" height="40" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".6"/>
+<text x="290" y="162" class="c b rd z5">❌ −5</text><text x="290" y="179" class="c dk z5">rejected</text>
+<text x="175" y="203" class="c b g z5">balance stays 30 · never invalid</text>
+<path d="M20 212H340" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="235" class="z2">⚙️</text>
+<g class="c z5">
+<rect class="ch" x="44" y="220" width="90" height="22" rx="11"/><text x="89" y="235">constraints</text>
+<rect class="ch" x="140" y="220" width="70" height="22" rx="11"/><text x="175" y="235">triggers</text>
+<rect class="ch" x="216" y="220" width="110" height="22" rx="11"/><text x="271" y="235">app invariants</text>
+</g>
+<text x="20" y="262" class="dk z2"><tspan class="b rd">⚠️ </tspan>schema rules + app logic share the job</text>
+</g>
+
+<g transform="translate(810,170)">
+<rect width="360" height="280" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="40" width="340" height="232" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🚧 Isolation</text><text x="344" y="24" class="e g z2">no stepping on toes</text>
+<rect x="20" y="48" width="320" height="42" rx="6" fill="#eef2f7"/><rect x="20" y="48" width="4" height="42" rx="2" fill="#52708f"/>
+<text x="34" y="65" class="key">parallel txs never see half-done work;</text>
+<text x="34" y="82" class="key">result = running them one by one</text>
+<g class="z5">
+<text x="20" y="108" class="b g">ran overlapped</text>
+<rect x="20" y="114" width="180" height="18" rx="4" fill="#52708f" fill-opacity=".15" stroke="#52708f" stroke-opacity=".6"/><text x="110" y="127" class="c b s1">T1</text>
+<rect x="120" y="136" width="200" height="18" rx="4" fill="#a06a7c" fill-opacity=".15" stroke="#a06a7c" stroke-opacity=".6"/><text x="220" y="149" class="c b s2">T2</text>
+<text x="20" y="173" class="b g">≡ same result as one after another</text>
+<rect x="20" y="180" width="120" height="18" rx="4" fill="#52708f" fill-opacity=".15" stroke="#52708f" stroke-opacity=".6"/><text x="80" y="193" class="c b s1">T1</text>
+<rect x="144" y="180" width="120" height="18" rx="4" fill="#a06a7c" fill-opacity=".15" stroke="#a06a7c" stroke-opacity=".6"/><text x="204" y="193" class="c b s2">T2</text>
+<text x="274" y="193" class="b gr">✓ serial</text>
+</g>
+<path d="M20 212H340" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="235" class="z2">⚙️</text>
+<g class="c z5">
+<rect class="ch" x="44" y="220" width="78" height="22" rx="11"/><text x="83" y="235">2PL locks</text>
+<rect class="ch" x="128" y="220" width="48" height="22" rx="11"/><text x="152" y="235">MVCC</text>
+<rect class="ch" x="182" y="220" width="40" height="22" rx="11"/><text x="202" y="235">SSI</text>
+</g>
+<text x="20" y="262" class="dk z2"><tspan class="b rd">⚠️ </tspan>weak levels → dirty reads, lost updates</text>
+</g>
+
+<g transform="translate(1190,170)">
+<rect width="360" height="280" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="40" width="340" height="232" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">💾 Durability</text><text x="344" y="24" class="e g z2">survives a crash</text>
+<rect x="20" y="48" width="320" height="42" rx="6" fill="#eef2f7"/><rect x="20" y="48" width="4" height="42" rx="2" fill="#52708f"/>
+<text x="34" y="65" class="key">an acknowledged commit survives</text>
+<text x="34" y="82" class="key">crashes, restarts and power cuts</text>
+<rect x="20" y="96" width="150" height="40" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".5"/>
+<text x="95" y="112" class="c b dk z5">🧠 memory · v2</text><text x="95" y="129" class="c b rd z5">💥 crash → wiped</text>
+<text x="191" y="121" class="c b rd z5">✕</text>
+<rect x="20" y="146" width="150" height="40" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/>
+<text x="95" y="162" class="c b dk z5">💾 WAL on disk · v2</text><text x="95" y="179" class="c b gr z5">✅ survives crash</text>
+<path d="M172 166H210" class="A gr1"/>
+<rect x="212" y="96" width="118" height="90" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/>
+<text x="271" y="116" class="c b gr z5">🔄 restart</text><text x="271" y="136" class="c dk z5">replays WAL</text><text x="271" y="156" class="c b gr z5">v2 is back ✓</text><text x="271" y="174" class="c g z5">nothing lost</text>
+<text x="175" y="203" class="c b s1 z5">COMMIT → WAL → fsync → ✓ ack</text>
+<path d="M20 212H340" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="235" class="z2">⚙️</text>
+<g class="c z5">
+<rect class="ch" x="44" y="220" width="40" height="22" rx="11"/><text x="64" y="235">WAL</text>
+<rect class="ch" x="90" y="220" width="52" height="22" rx="11"/><text x="116" y="235">fsync</text>
+<rect class="ch" x="148" y="220" width="90" height="22" rx="11"/><text x="193" y="235">checkpoints</text>
+</g>
+<text x="20" y="262" class="dk z2"><tspan class="b rd">⚠️ </tspan>async replica can lose acked writes</text>
+</g>
+
+<!-- ============ BASE ============ -->
+<rect x="30" y="510" width="1540" height="330" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="496" width="350" height="30" rx="6" fill="#a06a7c"/><text x="225" y="517" class="c w">🌐 BASE · STAY UP NOW, AGREE LATER</text>
+
+<g transform="translate(50,540)">
+<rect width="486" height="280" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="40" width="466" height="232" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🟢 Basically Available</text><text x="470" y="24" class="e g z2">always answers</text>
+<rect x="20" y="48" width="446" height="42" rx="6" fill="#f7eff2"/><rect x="20" y="48" width="4" height="42" rx="2" fill="#a06a7c"/>
+<text x="34" y="65" class="key">something always answers, even with nodes or links down;</text>
+<text x="34" y="82" class="key">the reply may be stale, partial, or degraded</text>
+<rect x="20" y="123" width="76" height="36" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="58" y="145" class="c b sl z5">🛒 client</text>
+<path d="M98 141H126" class="A g1"/>
+<rect x="128" y="123" width="54" height="36" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="155" y="145" class="c b sl z5">⚖️ LB</text>
+<path d="M184 133C208 133 206 109 230 109" class="A rd1 d"/>
+<path d="M184 141H230" class="A gr1"/>
+<path d="M184 149C208 149 206 173 230 173" class="A g1 d"/>
+<rect x="232" y="96" width="140" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".6" stroke-dasharray="4 3"/><text x="302" y="113" class="c b rd z5">💀 N1 down (has 5)</text>
+<rect x="232" y="128" width="140" height="26" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/><text x="302" y="145" class="c b gr z5">🟢 N2 · stock = 7</text>
+<rect x="232" y="160" width="140" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-opacity=".7"/><text x="302" y="177" class="c b dk z5">🟢 N3 · stock = 7</text>
+<g class="z5"><text x="384" y="137" class="b gr">✓ replies 7</text><text x="384" y="155" class="g">newest 5 is</text><text x="384" y="171" class="g">on dead N1</text></g>
+<text x="243" y="203" class="c g z5">LB routes around the dead node · answers anyway</text>
+<path d="M20 212H466" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="235" class="z2">⚙️</text>
+<g class="c z5">
+<rect class="ch" x="44" y="220" width="132" height="22" rx="11"/><text x="110" y="235">fallback replicas</text>
+<rect class="ch" x="182" y="220" width="106" height="22" rx="11"/><text x="235" y="235">sloppy quorum</text>
+<rect class="ch" x="294" y="220" width="138" height="22" rx="11"/><text x="363" y="235">local write queues</text>
+</g>
+<text x="20" y="262" class="dk z2"><tspan class="b rd">⚠️ </tspan>unchecked → oversold stock, duplicate actions</text>
+</g>
+
+<g transform="translate(557,540)">
+<rect width="486" height="280" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="40" width="466" height="232" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🌊 Soft state</text><text x="470" y="24" class="e g z2">moves with no new writes</text>
+<rect x="20" y="48" width="446" height="42" rx="6" fill="#f7eff2"/><rect x="20" y="48" width="4" height="42" rx="2" fill="#a06a7c"/>
+<text x="34" y="65" class="key">data can shift with no client write at all; background sync,</text>
+<text x="34" y="82" class="key">gossip, TTL expiry and async replication keep moving it</text>
+<g class="c b z5">
+<rect x="20" y="96" width="140" height="28" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/><text x="90" y="114" class="s2">✍️ client writes A</text>
+<rect x="180" y="96" width="124" height="28" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="242" y="114" class="sl">🗣️ gossip → B</text>
+<rect x="324" y="96" width="140" height="28" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="394" y="114" class="sl">⌛ TTL expires → ∅</text>
+</g>
+<path d="M90 124V170" fill="none" stroke="#94a3b8" stroke-dasharray="3 3"/><path d="M242 124V170" fill="none" stroke="#94a3b8" stroke-dasharray="3 3"/><path d="M394 124V170" fill="none" stroke="#94a3b8" stroke-dasharray="3 3"/>
+<path d="M20 170H462" class="A g1"/>
+<circle cx="90" cy="170" r="4" fill="#a06a7c"/><circle cx="242" cy="170" r="4" fill="#94a3b8"/><circle cx="394" cy="170" r="4" fill="#94a3b8"/>
+<g class="m b z5"><text x="96" y="160" class="s2">v=A</text><text x="248" y="160" class="sl">v=B</text><text x="400" y="160" class="sl">v=∅</text></g>
+<path d="M180 180V186H464V180" fill="none" stroke="#a06a7c" stroke-width="1.2"/>
+<text x="20" y="203" class="g z5">time →</text>
+<text x="322" y="203" class="c b s2 z5">no client wrote here, yet the value moved</text>
+<path d="M20 212H466" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="235" class="z2">⚙️</text>
+<g class="c z5">
+<rect class="ch" x="44" y="220" width="112" height="22" rx="11"/><text x="100" y="235">gossip digests</text>
+<rect class="ch" x="162" y="220" width="86" height="22" rx="11"/><text x="205" y="235">TTL expiry</text>
+<rect class="ch" x="254" y="220" width="112" height="22" rx="11"/><text x="310" y="235">async catch-up</text>
+</g>
+<text x="20" y="262" class="dk z2"><tspan class="b rd">⚠️ </tspan>two reads seconds apart can disagree → hard bugs</text>
+</g>
+
+<g transform="translate(1064,540)">
+<rect width="486" height="280" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="40" width="466" height="232" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🔄 Eventually consistent</text><text x="470" y="24" class="e g z2">converges when writes stop</text>
+<rect x="20" y="48" width="446" height="42" rx="6" fill="#f7eff2"/><rect x="20" y="48" width="4" height="42" rx="2" fill="#a06a7c"/>
+<text x="34" y="65" class="key">replicas may disagree for a while; once writes stop,</text>
+<text x="34" y="82" class="key">every replica converges to the same value</text>
+<g class="b g z5"><text x="22" y="112">R1</text><text x="22" y="140">R2</text><text x="22" y="168">R3</text></g>
+<path d="M50 108H462M50 136H462M50 164H462" fill="none" stroke="#e2e8f0"/>
+<path d="M100 108H390" class="A g1"/><path d="M226 136H390" class="A g1"/><path d="M326 164H390" class="A g1"/>
+<g class="c b m z5">
+<rect x="56" y="98" width="44" height="20" rx="4" fill="#f6f0e4" stroke="#9a7432" stroke-opacity=".6"/><text x="78" y="112" class="am">v2</text>
+<rect x="56" y="126" width="44" height="20" rx="4" fill="#f1f5f9" stroke="#94a3b8"/><text x="78" y="140" class="sl">v1</text>
+<rect x="56" y="154" width="44" height="20" rx="4" fill="#f1f5f9" stroke="#94a3b8"/><text x="78" y="168" class="sl">v1</text>
+<rect x="182" y="126" width="44" height="20" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/><text x="204" y="140" class="gr">v2</text>
+<rect x="282" y="154" width="44" height="20" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/><text x="304" y="168" class="gr">v2</text>
+<rect x="392" y="98" width="64" height="20" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/><text x="424" y="112" class="gr">v2 ✓</text>
+<rect x="392" y="126" width="64" height="20" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/><text x="424" y="140" class="gr">v2 ✓</text>
+<rect x="392" y="154" width="64" height="20" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/><text x="424" y="168" class="gr">v2 ✓</text>
+</g>
+<path d="M126 94V178" fill="none" stroke="#a06a7c" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="152" cy="108" r="3.5" fill="#4f8a62"/><path d="M152 108L179 129" class="A gr1"/>
+<circle cx="252" cy="136" r="3.5" fill="#4f8a62"/><path d="M252 136L279 157" class="A gr1"/>
+<text x="196" y="160" class="c am z5">stale read ✗</text>
+<text x="126" y="203" class="c b s2 z5">writes stop</text>
+<text x="330" y="203" class="c b gr z5">repair spreads v2 → all converge</text>
+<path d="M20 212H466" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="235" class="z2">⚙️</text>
+<g class="c z5">
+<rect class="ch" x="44" y="220" width="92" height="22" rx="11"/><text x="90" y="235">read repair</text>
+<rect class="ch" x="142" y="220" width="112" height="22" rx="11"/><text x="198" y="235">hinted handoff</text>
+<rect class="ch" x="260" y="220" width="146" height="22" rx="11"/><text x="333" y="235">Merkle anti-entropy</text>
+</g>
+<text x="20" y="262" class="dk z2"><tspan class="b rd">⚠️ </tspan>no deadline; LWW + clock drift loses writes</text>
+</g>
+
+<!-- ============ QUORUM ============ -->
+<rect x="30" y="880" width="1540" height="330" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="866" width="300" height="30" rx="6" fill="#5b8a7a"/><text x="200" y="887" class="c w">⚖️ QUORUM · R + W &gt; N</text>
+
+<g transform="translate(50,910)">
+<rect width="600" height="280" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="40" width="580" height="232" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🧮 Why R + W &gt; N</text><text x="584" y="24" class="e g z2">overlap means fresh reads</text>
+<rect x="20" y="48" width="560" height="42" rx="6" fill="#eef5f2"/><rect x="20" y="48" width="4" height="42" rx="2" fill="#5b8a7a"/>
+<text x="34" y="65" class="key">R + W &gt; N forces every read set to overlap the latest write set,</text>
+<text x="34" y="82" class="key">so a read always reaches at least one copy of the newest value</text>
+<text x="24" y="166" class="b sl z6">N = 3</text>
+<path d="M118 128V120H342V128" fill="none" stroke="#9a7432" stroke-width="1.6"/><text x="230" y="113" class="c b am z2">✍️ W = 2 acked v2</text>
+<circle cx="150" cy="160" r="28" fill="#f6f0e4" stroke="#9a7432" stroke-opacity=".7"/>
+<circle cx="310" cy="160" r="28" fill="#eef5f0" stroke="#4f8a62" stroke-width="2.4"/>
+<circle cx="470" cy="160" r="28" fill="#f1f5f9" stroke="#94a3b8"/>
+<g class="c b"><text x="150" y="156" class="z5 sl">R1</text><text x="150" y="174" class="m z2 am">v2</text>
+<text x="310" y="156" class="z5 sl">R2</text><text x="310" y="174" class="m z2 gr">v2</text>
+<text x="470" y="156" class="z5 sl">R3</text><text x="470" y="174" class="m z2 g">v1</text></g>
+<path d="M278 192V200H502V192" fill="none" stroke="#52708f" stroke-width="1.6"/><text x="390" y="217" class="c b s1 z2">📖 R = 2 read</text>
+<g class="b gr z5"><text x="506" y="156">R2 is in</text><text x="506" y="172">both sets</text></g>
+<text x="300" y="243" class="c b dk z2">2 + 2 = 4 &gt; 3 → the two sets share ≥ 1 replica</text>
+<text x="300" y="262" class="c g z5">the reader compares versions and returns the newest (v2)</text>
+</g>
+
+<g transform="translate(670,910)">
+<rect width="880" height="280" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="40" width="860" height="232" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🎛️ Dials for N = 3</text><text x="864" y="24" class="e g z2">pick per workload</text>
+<rect x="20" y="48" width="840" height="42" rx="6" fill="#eef5f2"/><rect x="20" y="48" width="4" height="42" rx="2" fill="#5b8a7a"/>
+<text x="34" y="65" class="key">raise W or R for safety, lower them for speed and outage tolerance</text>
+<text x="34" y="82" class="key">● filled dot = a replica that must respond before the call returns</text>
+<g class="b g z5"><text x="24" y="112">SETTING</text><text x="160" y="112" class="c">WRITE ACKS</text><text x="260" y="112" class="c">READ REPLIES</text><text x="350" y="112" class="c">OVERLAP</text><text x="450" y="112" class="c">WRITES · 1 DOWN</text><text x="560" y="112" class="c">READS · 1 DOWN</text><text x="630" y="112">FEEL</text></g>
+<path d="M20 120H860M20 158H860M20 196H860M20 234H860" fill="none" stroke="#e2e8f0"/>
+<g class="m b dk z1"><text x="24" y="143">W=2 · R=2</text><text x="24" y="181">W=3 · R=1</text><text x="24" y="219">W=1 · R=3</text><text x="24" y="257">W=1 · R=1</text></g>
+<g stroke-width="1.2">
+<circle cx="144" cy="139" r="6" fill="#9a7432"/><circle cx="160" cy="139" r="6" fill="#9a7432"/><circle cx="176" cy="139" r="6" fill="#fff" stroke="#9a7432"/>
+<circle cx="244" cy="139" r="6" fill="#52708f"/><circle cx="260" cy="139" r="6" fill="#52708f"/><circle cx="276" cy="139" r="6" fill="#fff" stroke="#52708f"/>
+<circle cx="144" cy="177" r="6" fill="#9a7432"/><circle cx="160" cy="177" r="6" fill="#9a7432"/><circle cx="176" cy="177" r="6" fill="#9a7432"/>
+<circle cx="244" cy="177" r="6" fill="#52708f"/><circle cx="260" cy="177" r="6" fill="#fff" stroke="#52708f"/><circle cx="276" cy="177" r="6" fill="#fff" stroke="#52708f"/>
+<circle cx="144" cy="215" r="6" fill="#9a7432"/><circle cx="160" cy="215" r="6" fill="#fff" stroke="#9a7432"/><circle cx="176" cy="215" r="6" fill="#fff" stroke="#9a7432"/>
+<circle cx="244" cy="215" r="6" fill="#52708f"/><circle cx="260" cy="215" r="6" fill="#52708f"/><circle cx="276" cy="215" r="6" fill="#52708f"/>
+<circle cx="144" cy="253" r="6" fill="#9a7432"/><circle cx="160" cy="253" r="6" fill="#fff" stroke="#9a7432"/><circle cx="176" cy="253" r="6" fill="#fff" stroke="#9a7432"/>
+<circle cx="244" cy="253" r="6" fill="#52708f"/><circle cx="260" cy="253" r="6" fill="#fff" stroke="#52708f"/><circle cx="276" cy="253" r="6" fill="#fff" stroke="#52708f"/>
+</g>
+<g stroke-opacity=".5">
+<rect x="318" y="128" width="64" height="22" rx="11" fill="#eef5f0" stroke="#4f8a62"/><rect x="412" y="128" width="76" height="22" rx="11" fill="#eef5f0" stroke="#4f8a62"/><rect x="522" y="128" width="76" height="22" rx="11" fill="#eef5f0" stroke="#4f8a62"/>
+<rect x="318" y="166" width="64" height="22" rx="11" fill="#eef5f0" stroke="#4f8a62"/><rect x="412" y="166" width="76" height="22" rx="11" fill="#f8eeee" stroke="#b65a5a"/><rect x="522" y="166" width="76" height="22" rx="11" fill="#eef5f0" stroke="#4f8a62"/>
+<rect x="318" y="204" width="64" height="22" rx="11" fill="#eef5f0" stroke="#4f8a62"/><rect x="412" y="204" width="76" height="22" rx="11" fill="#eef5f0" stroke="#4f8a62"/><rect x="522" y="204" width="76" height="22" rx="11" fill="#f8eeee" stroke="#b65a5a"/>
+<rect x="318" y="242" width="64" height="22" rx="11" fill="#f8eeee" stroke="#b65a5a"/><rect x="412" y="242" width="76" height="22" rx="11" fill="#eef5f0" stroke="#4f8a62"/><rect x="522" y="242" width="76" height="22" rx="11" fill="#eef5f0" stroke="#4f8a62"/>
+</g>
+<g class="c b z5">
+<text x="350" y="143" class="gr">✓ yes</text><text x="450" y="143" class="gr">✓ ok</text><text x="560" y="143" class="gr">✓ ok</text>
+<text x="350" y="181" class="gr">✓ yes</text><text x="450" y="181" class="rd">✗ blocked</text><text x="560" y="181" class="gr">✓ ok</text>
+<text x="350" y="219" class="gr">✓ yes</text><text x="450" y="219" class="gr">✓ ok</text><text x="560" y="219" class="rd">✗ blocked</text>
+<text x="350" y="257" class="rd">✗ none</text><text x="450" y="257" class="gr">✓ ok</text><text x="560" y="257" class="gr">✓ ok</text>
+</g>
+<g class="dk z2"><text x="630" y="143">balanced · survives 1 failure</text><text x="630" y="181">fast reads · writes stall</text><text x="630" y="219">fast writes · reads need all 3</text><text x="630" y="257" class="am">fastest · stale reads likely</text></g>
+</g>
+
+<!-- ============ SAVEPOINTS ============ -->
+<rect x="30" y="1250" width="1540" height="330" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1236" width="300" height="30" rx="6" fill="#52708f"/><text x="200" y="1257" class="c w">📍 SAVEPOINTS · PARTIAL UNDO</text>
+
+<g transform="translate(50,1280)">
+<rect width="980" height="280" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="40" width="960" height="232" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">⚑ Savepoint flow</text><text x="964" y="24" class="e g z2">rewind inside one transaction</text>
+<rect x="20" y="48" width="940" height="42" rx="6" fill="#eef2f7"/><rect x="20" y="48" width="4" height="42" rx="2" fill="#52708f"/>
+<text x="34" y="65" class="key">mark a point inside a transaction and roll back to just that point;</text>
+<text x="34" y="82" class="key">work before the marker survives and the transaction keeps going</text>
+<path d="M24 122V116H224V122" fill="none" stroke="#4f8a62" stroke-width="1.4"/><text x="124" y="110" class="c b gr z5">kept ✓</text>
+<path d="M404 122V116H532V122" fill="none" stroke="#b65a5a" stroke-width="1.4"/><text x="468" y="110" class="c b rd z5">thrown away ✗</text>
+<g class="c b m z5">
+<rect x="24" y="126" width="64" height="32" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.3" stroke-opacity=".5"/><text x="56" y="146" class="sl">BEGIN</text>
+<rect x="116" y="126" width="108" height="32" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="170" y="146" class="s1">INSERT order</text>
+<rect x="252" y="126" width="124" height="32" rx="6" fill="#f7eff2" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".5"/><text x="314" y="146" class="s2">⚑ SAVEPOINT sp</text>
+<rect x="404" y="126" width="128" height="32" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="468" y="146" class="rd">UPDATE total=-10</text>
+<rect x="560" y="126" width="120" height="32" rx="6" fill="#f6f0e4" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".5"/><text x="620" y="146" class="am">ROLLBACK TO sp</text>
+<rect x="708" y="126" width="108" height="32" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="762" y="146" class="s1">INSERT audit</text>
+<rect x="844" y="126" width="96" height="32" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="892" y="146" class="gr">COMMIT 💾</text>
+</g>
+<path d="M89 142H115" class="A g1"/><path d="M225 142H251" class="A g1"/><path d="M377 142H403" class="A g1"/><path d="M533 142H559" class="A g1"/><path d="M681 142H707" class="A g1"/><path d="M817 142H843" class="A g1"/>
+<path d="M620 160C620 194 314 194 314 162" class="A am1"/>
+<text x="468" y="206" class="c b am z5">↩ rewind to ⚑ · earlier rows, locks and snapshot stay</text>
+<path d="M20 218H960" fill="none" stroke="#e2e8f0"/>
+<g class="z5">
+<text x="24" y="240" class="b dk z1">🔓 RELEASE sp</text><text x="24" y="258" class="g">drops the marker, keeps the work</text>
+<text x="344" y="240" class="b dk z1">🧨 plain ROLLBACK</text><text x="344" y="258" class="g">still undoes the whole transaction</text>
+<text x="664" y="240" class="b dk z1">🧩 good for</text><text x="664" y="258" class="g">retrying one bad row in a batch</text>
+</g>
+</g>
+
+<g transform="translate(1050,1280)">
+<rect width="500" height="280" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="40" width="480" height="232" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">⚠️ What savepoints cost</text><text x="484" y="24" class="e g z2">not free</text>
+<rect x="20" y="48" width="460" height="42" rx="6" fill="#f8eeee"/><rect x="20" y="48" width="4" height="42" rx="2" fill="#b65a5a"/>
+<text x="34" y="65" class="key">a savepoint is not a commit: nothing is durable</text>
+<text x="34" y="82" class="key">until the outer COMMIT finishes</text>
+<g class="z5">
+<text x="24" y="114" class="b dk z1">🔒 earlier locks + snapshot stay held</text><text x="24" y="131" class="g">released only at the outer COMMIT or ROLLBACK</text>
+<text x="24" y="156" class="b dk z1">📈 undo / WAL keeps growing</text><text x="24" y="173" class="g">discarded work still costs log space</text>
+<text x="24" y="198" class="b dk z1">🐘 many nested savepoints slow PostgreSQL</text><text x="24" y="215" class="g">subtransaction cache overflows</text>
+<text x="24" y="240" class="b dk z1">🚫 not universal</text><text x="24" y="257" class="g">some engines and DDL can't partially roll back</text>
+</g>
+</g>
+</svg>

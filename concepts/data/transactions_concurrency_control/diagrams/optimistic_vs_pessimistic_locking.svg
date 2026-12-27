@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1380" width="1600" height="1380" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.am{fill:#9a7432}.z1{font-size:12.5px}.z2{font-size:12px}.z5{font-size:11.5px}.z6{font-size:16px}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#a06a7c}.s21{stroke:#a06a7c;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.am1{stroke:#9a7432;marker-end:url(#a-am)}.key{font-size:12px;font-weight:700;fill:#1e293b}</style>
+<defs>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1380" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">⚖️ <tspan class="s1">Pessimistic</tspan> ↔ <tspan class="s2">Optimistic</tspan> Locking · <tspan class="s3">Version Columns</tspan> · <tspan class="am">CAS</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Pay for coordination upfront, before touching data (pessimistic), or at commit time, when saving changes (optimistic).</text>
+
+<!-- ============ PESSIMISTIC vs OPTIMISTIC ============ -->
+<rect x="30" y="140" width="1540" height="330" rx="14" fill="#fff" stroke="#475569" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="420" height="30" rx="6" fill="#475569"/><text x="260" y="147" class="c w">💸 WHEN YOU PAY THE COORDINATION COST</text>
+
+<g transform="translate(50,170)">
+<rect width="740" height="280" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🔒 Pessimistic locking</text><text x="724" y="24" class="e g z2">lock first · then read &amp; modify</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">assume collisions are likely → take the lock before touching the data</text>
+<text x="20" y="110" class="b g z5">time →</text><path d="M70 106H710" fill="none" stroke="#94a3b8" stroke-dasharray="3 3" stroke-opacity=".6"/>
+<text x="20" y="138" class="b dk z5">👤 T1</text>
+<rect x="70" y="122" width="90" height="22" rx="4" fill="#52708f" fill-opacity=".85"/><text x="115" y="137" class="c w z5">🔒 lock</text>
+<rect x="160" y="122" width="110" height="22" rx="4" fill="#dbe3ec" stroke="#52708f" stroke-opacity=".5"/><text x="215" y="137" class="c b s1 z5">📖 read</text>
+<rect x="270" y="122" width="130" height="22" rx="4" fill="#dbe3ec" stroke="#52708f" stroke-opacity=".5"/><text x="335" y="137" class="c b s1 z5">✏️ modify</text>
+<rect x="400" y="122" width="90" height="22" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".7"/><text x="445" y="137" class="c b gr z5">commit 🔓</text>
+<text x="20" y="174" class="b dk z5">👤 T2</text>
+<rect x="100" y="158" width="390" height="22" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7" stroke-dasharray="4 3"/><text x="295" y="173" class="c b am z5">⏳ waits in line for T1's lock</text>
+<rect x="490" y="158" width="90" height="22" rx="4" fill="#52708f" fill-opacity=".85"/><text x="535" y="173" class="c w z5">🔒 lock</text>
+<rect x="580" y="158" width="130" height="22" rx="4" fill="#dbe3ec" stroke="#52708f" stroke-opacity=".5"/><text x="645" y="173" class="c b s1 z5">📖 read …</text>
+<path d="M490 145V156" class="A s11"/>
+<rect x="20" y="196" width="700" height="26" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-opacity=".5"/><text x="30" y="213" class="m dk z5">BEGIN; SELECT * FROM orders WHERE id = 4091 <tspan class="b s1">FOR UPDATE</tspan>; … UPDATE …; COMMIT;</text>
+<path d="M20 234H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="257" class="dk z2"><tspan class="b s1">⚙️ </tspan>lock taken before reading, held until commit → no one interferes mid-flow</text>
+</g>
+
+<g transform="translate(810,170)">
+<rect width="740" height="280" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">✨ Optimistic locking</text><text x="724" y="24" class="e g z2">read freely · verify before update</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#a06a7c"/>
+<text x="34" y="74" class="key">assume collisions are rare → read freely, take no locks</text>
+<text x="20" y="110" class="b g z5">time →</text><path d="M70 106H710" fill="none" stroke="#94a3b8" stroke-dasharray="3 3" stroke-opacity=".6"/>
+<text x="20" y="138" class="b dk z5">👤 T1</text>
+<rect x="70" y="122" width="100" height="22" rx="4" fill="#efe1e6" stroke="#a06a7c" stroke-opacity=".5"/><text x="120" y="137" class="c b s2 z5">📖 read v7</text>
+<rect x="170" y="122" width="210" height="22" rx="4" fill="#fff" stroke="#cbd5e1" stroke-dasharray="4 3"/><text x="275" y="137" class="c g z5">🧠 work · no locks</text>
+<rect x="380" y="122" width="140" height="22" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".7"/><text x="450" y="137" class="c b gr z5">✔ v7 → v8 ✅</text>
+<text x="20" y="174" class="b dk z5">👤 T2</text>
+<rect x="90" y="158" width="100" height="22" rx="4" fill="#efe1e6" stroke="#a06a7c" stroke-opacity=".5"/><text x="140" y="173" class="c b s2 z5">📖 read v7</text>
+<rect x="190" y="158" width="330" height="22" rx="4" fill="#fff" stroke="#cbd5e1" stroke-dasharray="4 3"/><text x="355" y="173" class="c g z5">🧠 work · no locks</text>
+<rect x="520" y="158" width="120" height="22" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".7"/><text x="580" y="173" class="c b rd z5">✔ v7? ❌ is v8</text>
+<rect x="640" y="158" width="70" height="22" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="675" y="173" class="c b am z5">🔁 retry</text>
+<path d="M520 145V156" class="A rd1"/>
+<rect x="20" y="196" width="700" height="26" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-opacity=".5"/><text x="30" y="213" class="m dk z5">UPDATE orders SET …, version = version + 1 WHERE id = 4091 <tspan class="b s2">AND version = 7</tspan>;</text>
+<path d="M20 234H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="257" class="dk z2"><tspan class="b s2">⚙️ </tspan>no locks while reading → verify nothing changed just before applying the update</text>
+</g>
+
+<!-- ============ VERSION COLUMNS ============ -->
+<rect x="30" y="510" width="1100" height="450" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="496" width="460" height="30" rx="6" fill="#5b8a7a"/><text x="280" y="517" class="c w">🔢 VERSION COLUMNS · OPTIMISTIC CONCURRENCY</text>
+
+<g transform="translate(50,540)">
+<rect width="600" height="400" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="580" height="350" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🧾 Example flow · order 4091</text><text x="584" y="24" class="e g z2">two writers · one winner</text>
+<rect x="25" y="54" width="90" height="30" rx="6" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="70" y="74" class="c b s1 z2">👤 T1</text>
+<rect x="210" y="54" width="180" height="30" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-opacity=".7"/><text x="300" y="74" class="c b s3 z2">📋 orders · id 4091</text>
+<rect x="485" y="54" width="90" height="30" rx="6" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"/><text x="530" y="74" class="c b s2 z2">👤 T2</text>
+<path d="M70 84V362M300 84V330M530 84V362" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="185" y="106" class="c b s1 z5">1. read → version = 7</text><path d="M74 114H294" class="A s11"/>
+<text x="415" y="136" class="c b s2 z5">2. read → version = 7</text><path d="M526 144H306" class="A s21"/>
+<text x="415" y="176" class="c b s2 z5">3. UPDATE … AND version = 7</text><path d="M526 184H306" class="A s21"/>
+<text x="415" y="202" class="c b gr z5">✅ 1 row · version is now 8</text>
+<text x="185" y="232" class="c b s1 z5">4. UPDATE … AND version = 7</text><path d="M74 240H294" class="A s11"/>
+<text x="185" y="258" class="c b rd z5">❌ 0 rows match (row is at 8)</text>
+<text x="185" y="284" class="c b rd z5">5. T1 detects the conflict</text><path d="M296 292H76" class="A rd1 d"/>
+<text x="185" y="310" class="c g z5">re-read v8 → re-validate</text>
+<text x="185" y="326" class="c g z5">→ retry or tell the user</text>
+<rect x="230" y="336" width="140" height="24" rx="6" fill="#e3efea" stroke="#5b8a7a" stroke-opacity=".7"/><text x="300" y="352" class="c b s3 z5">version 7 → 8</text>
+<text x="20" y="384" class="g z5">no lock was held at any point: the WHERE clause did the check</text>
+</g>
+
+<g transform="translate(670,540)">
+<rect width="440" height="400" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="420" height="350" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🛡️ The guarded UPDATE</text><text x="424" y="24" class="e g z2">compare + swap</text>
+<rect x="20" y="52" width="400" height="46" rx="6" fill="#eef5f2"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#5b8a7a"/>
+<text x="34" y="71" class="key">row keeps a version → update only if it still</text><text x="34" y="89" class="key">matches what you read, then bump it by 1</text>
+<rect x="20" y="110" width="400" height="110" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="34" y="138" class="m dk z1"><tspan class="b">UPDATE</tspan> orders</text>
+<text x="34" y="160" class="m dk z1"><tspan class="b">SET</tspan> status = 'PAID', <tspan class="b am">version = version + 1</tspan></text>
+<text x="34" y="182" class="m dk z1"><tspan class="b">WHERE</tspan> id = 4091</text>
+<text x="58" y="204" class="m dk z1"><tspan class="b s3">AND version = 7</tspan>;</text>
+<text x="20" y="244" class="dk z2"><tspan class="b s3">🔍 compare</tspan> → AND version = 7 · still what I read?</text>
+<text x="20" y="266" class="dk z2"><tspan class="b am">🔁 swap</tspan> → version = version + 1 · 7 → 8</text>
+<rect x="20" y="284" width="400" height="30" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/><text x="30" y="304" class="b gr z2">1 row affected → ✅ saved · version is now 8</text>
+<rect x="20" y="322" width="400" height="30" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".6"/><text x="30" y="342" class="b rd z5">0 rows affected → ❌ lost the race → re-read &amp; retry</text>
+</g>
+
+<!-- ============ RULE OF THUMB ============ -->
+<rect x="1150" y="510" width="420" height="450" rx="14" fill="#fff" stroke="#475569" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="1170" y="496" width="220" height="30" rx="6" fill="#475569"/><text x="1280" y="517" class="c w">🧠 RULE OF THUMB</text>
+
+<g transform="translate(1170,540)">
+<rect width="380" height="400" rx="10" fill="#fff" stroke="#475569" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="360" height="350" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b z6" fill="#475569">🧭 Which one to pick</text>
+<rect x="20" y="56" width="340" height="62" rx="6" fill="#eef2f7"/><rect x="20" y="56" width="4" height="62" rx="2" fill="#52708f"/>
+<text x="34" y="80" class="b s1 z2">conflicts frequent + redo is costly</text><text x="34" y="104" class="dk z2">→ 🔒 pessimistic, keep the tx short</text>
+<rect x="20" y="130" width="340" height="62" rx="6" fill="#f6eef1"/><rect x="20" y="130" width="4" height="62" rx="2" fill="#a06a7c"/>
+<text x="34" y="154" class="b s2 z2">conflicts rare, or a human in the loop</text><text x="34" y="178" class="dk z2">→ ✨ optimistic with a version column</text>
+<rect x="20" y="204" width="340" height="62" rx="6" fill="#fbf5ea"/><rect x="20" y="204" width="4" height="62" rx="2" fill="#9a7432"/>
+<text x="34" y="228" class="b am z2">one value or key, no DB transaction</text><text x="34" y="252" class="dk z2">→ 🔁 CAS with bounded retries</text>
+<path d="M20 290H360" fill="none" stroke="#e2e8f0"/>
+<rect x="20" y="306" width="340" height="62" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".5"/>
+<text x="34" y="330" class="dk z2"><tspan class="b rd">⚠️ </tspan>never hold a DB lock while</text><text x="34" y="352" class="dk z2">waiting on a user or a slow API</text>
+</g>
+
+<!-- ============ CAS ============ -->
+<rect x="30" y="1000" width="1540" height="340" rx="14" fill="#fff" stroke="#9a7432" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="986" width="330" height="30" rx="6" fill="#9a7432"/><text x="215" y="1007" class="c w">🔁 COMPARE-AND-SWAP (CAS)</text>
+
+<g transform="translate(50,1030)">
+<rect width="490" height="290" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="240" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">⚛️ One atomic step</text><text x="474" y="24" class="e g z2">compare + write, no gap</text>
+<rect x="20" y="52" width="450" height="46" rx="6" fill="#fbf5ea"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#9a7432"/>
+<text x="34" y="71" class="key">CAS(x, expected, new): if x == expected</text><text x="34" y="89" class="key">→ write new, else fail + return current value</text>
+<rect x="20" y="108" width="450" height="26" rx="6" fill="#fff" stroke="#9a7432" stroke-opacity=".6"/><text x="245" y="126" class="c b am z2">💾 balance = 100</text>
+<text x="28" y="158" class="m dk z5">👤 T1 · CAS(balance, 100, 80)</text><text x="462" y="158" class="e b gr z5">✅ now 80</text>
+<text x="28" y="182" class="m dk z5">👤 T2 · CAS(balance, 100, 90)</text><text x="462" y="182" class="e b rd z5">❌ fails · sees 80</text>
+<text x="28" y="206" class="m dk z5">👤 T2 · CAS(balance, 80, 70)</text><text x="462" y="206" class="e b gr z5">✅ retried · now 70</text>
+<path d="M20 222H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="246" class="dk z5"><tspan class="b am">⚙️ </tspan>no lock is ever held → the loser re-reads and retries</text>
+<text x="20" y="268" class="dk z5"><tspan class="b s3">🧩 </tspan>the version-column UPDATE is CAS on one row</text>
+</g>
+
+<g transform="translate(560,1030)">
+<rect width="490" height="290" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="240" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">🔁 The retry loop</text><text x="474" y="24" class="e g z2">read → compute → CAS</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#fbf5ea"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#9a7432"/>
+<text x="34" y="74" class="key">CAS fails → re-read latest value, recompute, retry</text>
+<rect x="20" y="100" width="450" height="134" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="36" y="124" class="m dk z1"><tspan class="b">for</tspan> attempt <tspan class="b">in</tspan> 1..MAX:</text>
+<text x="56" y="142" class="m dk z1">old = read(x)</text>
+<text x="56" y="160" class="m dk z1">new = compute(old)</text>
+<text x="56" y="178" class="m dk z1"><tspan class="b">if</tspan> <tspan class="b am">CAS(x, old, new)</tspan>: <tspan class="b">return</tspan> <tspan class="gr">✅</tspan></text>
+<text x="56" y="196" class="m dk z1">sleep(backoff) <tspan class="am">🔁</tspan></text>
+<text x="36" y="214" class="m dk z1"><tspan class="b">raise</tspan> Conflict <tspan class="rd">❌</tspan></text>
+<text x="460" y="178" class="e b am z5">← only write</text>
+<text x="460" y="214" class="e b rd z5">← give up after MAX</text>
+<path d="M20 246H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="266" class="dk z5"><tspan class="b am">⚙️ </tspan>keep compute() short: it may run several</text>
+<text x="20" y="282" class="dk z5">times before one CAS wins</text>
+</g>
+
+<g transform="translate(1070,1030)">
+<rect width="480" height="290" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="460" height="240" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">🌐 Where you meet it</text><text x="464" y="24" class="e g z2">same idea, many layers</text>
+<text x="20" y="70" class="dk z5"><tspan class="b s1">🖥️ CPU</tspan> · AtomicInteger.compareAndSet, lock-free queues</text>
+<text x="20" y="94" class="dk z5"><tspan class="b s3">🗄️ SQL</tspan> · UPDATE … WHERE id = 4091 AND version = 7</text>
+<text x="20" y="118" class="dk z5"><tspan class="b s2">🌍 HTTP</tspan> · If-Match: "etag" → 412 Precondition Failed</text>
+<text x="20" y="142" class="dk z5"><tspan class="b am">☁️ DynamoDB</tspan> · ConditionExpression on a write</text>
+<text x="20" y="166" class="dk z5"><tspan class="b rd">🧱 Redis</tspan> · WATCH key … MULTI/EXEC aborts if changed</text>
+<path d="M20 184H460" fill="none" stroke="#e2e8f0"/>
+<rect x="20" y="196" width="440" height="78" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".5"/>
+<text x="34" y="216" class="b rd z2">⚠️ ABA problem</text>
+<text x="34" y="238" class="dk z5">value goes A → B → A; CAS sees "unchanged" and swaps</text>
+<text x="34" y="262" class="b gr z5">fix: compare a version counter, not the value</text>
+</g>
+</svg>

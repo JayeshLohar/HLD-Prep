@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2104" width="1600" height="2104" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.wt{fill:#fff;font-weight:700}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.am{fill:#9a7432}.sl{fill:#475569}.z1{font-size:12.5px}.z2{font-size:12px}.z5{font-size:11.5px}.z6{font-size:16px}.A{fill:none;stroke-width:1.4;stroke-opacity:.85;stroke-linejoin:round}.g1{stroke:#64748b;marker-end:url(#a-g)}.gr1{stroke:#4f8a62;marker-end:url(#a-gr)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#a06a7c}.s21{stroke:#a06a7c;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="2104" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#b65a5a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🐞 Concurrency <tspan class="rd">Anomalies</tspan></text>
+<text x="30" y="94" class="g" font-size="15">What goes wrong when transactions overlap under too-weak isolation. T1 and T2 run at the same time; read each timeline left to right.</text>
+<!-- ============ ANOMALIES ============ -->
+<rect x="30" y="140" width="1540" height="1254" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="360" height="30" rx="6" fill="#b65a5a"/><text x="230" y="147" class="c w">🐞 7 ANOMALIES, STEP BY STEP</text>
+<!-- 💧 Dirty read -->
+<rect x="50" y="170" width="1500" height="160" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="66" y="202" class="b rd z6">💧 Dirty read</text>
+<text x="66" y="224" class="g z2">reading rows that are not saved yet</text>
+<path d="M66 238H424" fill="none" stroke="#e2e8f0"/>
+<text x="66" y="262" class="gr z5">🛠️ fix: Read Committed or stronger</text>
+<text x="66" y="284" class="am z5">⚠️ not a phantom: unsaved row, not a range</text>
+<text x="66" y="306" class="g z5">🎚️ seen at: Read Uncommitted</text>
+<rect x="440" y="180" width="1100" height="140" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="478" y="198" class="b g z5">start: x = 100</text><text x="1516" y="198" class="e g z5">time →</text>
+<path d="M478 216H1520M478 260H1520" fill="none" stroke="#cbd5e1" stroke-dasharray="2 4"/>
+<text x="452" y="220" class="b s1">T1</text><text x="452" y="264" class="b s2">T2</text>
+<rect x="490" y="247" width="235" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="504" cy="260" r="9" fill="#a06a7c"/><text x="504" y="264" class="c wt z5">1</text><text x="518" y="264" class="dk z5">x −= 50 → 50 (uncommitted)</text>
+<path d="M727 260H751V216H775" class="A g1"/>
+<rect x="777" y="203" width="123" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".7"/><circle cx="791" cy="216" r="9" fill="#52708f"/><text x="791" y="220" class="c wt z5">2</text><text x="805" y="220" class="rd b z5">read x → 50</text>
+<path d="M902 216H938" class="A g1"/>
+<rect x="940" y="203" width="151" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="954" cy="216" r="9" fill="#52708f"/><text x="954" y="220" class="c wt z5">3</text><text x="968" y="220" class="dk z5">y = x + 10 → 60</text>
+<path d="M1093 216H1117V260H1141" class="A g1"/>
+<rect x="1143" y="247" width="214" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".7"/><circle cx="1157" cy="260" r="9" fill="#a06a7c"/><text x="1157" y="264" class="c wt z5">4</text><text x="1171" y="264" class="rd b z5">ROLLBACK → x = 100 again</text>
+<rect x="478" y="278" width="1042" height="30" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="492" y="297" class="b rd z5">❌ T1 saved y = 60 from x = 50 · T2 rolled back, so 50 never existed (should be y = 110)</text>
+<!-- ✍️ Dirty write -->
+<rect x="50" y="344" width="1500" height="160" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="66" y="376" class="b rd z6">✍️ Dirty write</text>
+<text x="66" y="398" class="g z2">overwriting someone's unsaved edit</text>
+<path d="M66 412H424" fill="none" stroke="#e2e8f0"/>
+<text x="66" y="436" class="gr z5">🛠️ fix: write locks (on by default)</text>
+<text x="66" y="458" class="am z5">⚠️ almost every DB blocks it, even at RU</text>
+<text x="66" y="480" class="g z5">🎚️ seen at: practically never</text>
+<rect x="440" y="354" width="1100" height="140" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="478" y="372" class="b g z5">start: x = 100</text><text x="1516" y="372" class="e g z5">time →</text>
+<path d="M478 390H1520M478 434H1520" fill="none" stroke="#cbd5e1" stroke-dasharray="2 4"/>
+<text x="452" y="394" class="b s1">T1</text><text x="452" y="438" class="b s2">T2</text>
+<rect x="490" y="421" width="235" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="504" cy="434" r="9" fill="#a06a7c"/><text x="504" y="438" class="c wt z5">1</text><text x="518" y="438" class="dk z5">x += 50 → 150 (uncommitted)</text>
+<path d="M727 434H751V390H775" class="A g1"/>
+<rect x="777" y="377" width="137" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".7"/><circle cx="791" cy="390" r="9" fill="#52708f"/><text x="791" y="394" class="c wt z5">2</text><text x="805" y="394" class="rd b z5">x += 20 → 170</text>
+<path d="M916 390H940V434H964" class="A g1"/>
+<rect x="966" y="421" width="172" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".7"/><circle cx="980" cy="434" r="9" fill="#a06a7c"/><text x="980" y="438" class="c wt z5">3</text><text x="994" y="438" class="rd b z5">ROLLBACK → x = 100</text>
+<path d="M1140 434H1164V390H1188" class="A g1"/>
+<rect x="1190" y="377" width="235" height="26" rx="6" fill="#fbf5ea" stroke="#9a7432" stroke-width="1.2" stroke-opacity=".7"/><circle cx="1204" cy="390" r="9" fill="#52708f"/><text x="1204" y="394" class="c wt z5">4</text><text x="1218" y="394" class="dk z5"><tspan class="dk">COMMIT → 100</tspan><tspan class="am b"> (expected 120)</tspan></text>
+<rect x="478" y="452" width="1042" height="30" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="492" y="471" class="b rd z5">❌ T2's undo puts back the old 100 and wipes T1's +20 · T1 committed, but its change is gone</text>
+<!-- 🔂 Non-repeatable read -->
+<rect x="50" y="518" width="1500" height="160" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="66" y="550" class="b s2 z6">🔂 Non-repeatable read</text>
+<text x="66" y="572" class="g z2">same row changes between two reads</text>
+<path d="M66 586H424" fill="none" stroke="#e2e8f0"/>
+<text x="66" y="610" class="gr z5">🛠️ fix: Repeatable Read or Snapshot</text>
+<text x="66" y="632" class="am z5">⚠️ existing row changed · phantom = new rows</text>
+<text x="66" y="654" class="g z5">🎚️ seen at: Read Uncommitted · Read Committed</text>
+<rect x="440" y="528" width="1100" height="140" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="478" y="546" class="b g z5">start: x = 10</text><text x="1516" y="546" class="e g z5">time →</text>
+<path d="M478 564H1520M478 608H1520" fill="none" stroke="#cbd5e1" stroke-dasharray="2 4"/>
+<text x="452" y="568" class="b s1">T1</text><text x="452" y="612" class="b s2">T2</text>
+<rect x="490" y="551" width="123" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="504" cy="564" r="9" fill="#52708f"/><text x="504" y="568" class="c wt z5">1</text><text x="518" y="568" class="dk z5">read x → 10</text>
+<path d="M615 564H639V608H663" class="A g1"/>
+<rect x="665" y="595" width="130" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="679" cy="608" r="9" fill="#a06a7c"/><text x="679" y="612" class="c wt z5">2</text><text x="693" y="612" class="dk z5">x += 10 → 20</text>
+<path d="M797 608H833" class="A g1"/>
+<rect x="835" y="595" width="81" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="849" cy="608" r="9" fill="#a06a7c"/><text x="849" y="612" class="c wt z5">3</text><text x="863" y="612" class="dk z5">COMMIT</text>
+<path d="M918 608H942V564H966" class="A g1"/>
+<rect x="968" y="551" width="221" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".7"/><circle cx="982" cy="564" r="9" fill="#52708f"/><text x="982" y="568" class="c wt z5">4</text><text x="996" y="568" class="dk z5"><tspan class="rd b">read x → 20</tspan><tspan class="am b"> (expected 10)</tspan></text>
+<rect x="478" y="626" width="1042" height="30" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="492" y="645" class="b rd z5">❌ same row read twice inside one transaction: 10, then 20</text>
+<!-- 👻 Phantom read -->
+<rect x="50" y="692" width="1500" height="160" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="66" y="724" class="b s2 z6">👻 Phantom read</text>
+<text x="66" y="746" class="g z2">a filter gains or loses rows</text>
+<path d="M66 760H424" fill="none" stroke="#e2e8f0"/>
+<text x="66" y="784" class="gr z5">🛠️ fix: snapshot · predicate locks · Serializable</text>
+<text x="66" y="806" class="am z5">⚠️ row locks don't stop inserts into a range</text>
+<text x="66" y="828" class="g z5">🎚️ seen at: RU · RC · RR (2PL)</text>
+<rect x="440" y="702" width="1100" height="140" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="478" y="720" class="b g z5">start: 3 staff with age &gt; 30</text><text x="1252" y="720" class="e g z5">time →</text>
+<path d="M478 738H1256M478 782H1256" fill="none" stroke="#cbd5e1" stroke-dasharray="2 4"/>
+<text x="452" y="742" class="b s1">T1</text><text x="452" y="786" class="b s2">T2</text>
+<rect x="490" y="725" width="158" height="26" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.2" stroke-opacity=".7"/><circle cx="504" cy="738" r="9" fill="#52708f"/><text x="504" y="742" class="c wt z5">1</text><text x="518" y="742" class="s1 b z5">COUNT age&gt;30 → 3</text>
+<path d="M650 738H674V782H698" class="A g1"/>
+<rect x="700" y="769" width="207" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="714" cy="782" r="9" fill="#a06a7c"/><text x="714" y="786" class="c wt z5">2</text><text x="728" y="786" class="dk z5">INSERT Dan, 35 · COMMIT</text>
+<path d="M909 782H933V738H957" class="A g1"/>
+<rect x="959" y="725" width="179" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".7"/><circle cx="973" cy="738" r="9" fill="#52708f"/><text x="973" y="742" class="c wt z5">3</text><text x="987" y="742" class="rd b z5">COUNT age&gt;30 → 4 ❌</text>
+<rect x="1276" y="708" width="248" height="124" rx="8" fill="#fff" stroke="#cbd5e1"/>
+<text x="1288" y="725" class="b sl z5">👥 staff · age &gt; 30</text><text x="1474" y="725" class="c b g z5">COUNT</text>
+<g class="b z5">
+<rect x="1286" y="732" width="124" height="20" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".5"/><text x="1296" y="746" class="s1">Alice · 41</text>
+<rect x="1286" y="756" width="124" height="20" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".5"/><text x="1296" y="770" class="s1">Bob · 38</text>
+<rect x="1286" y="780" width="124" height="20" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".5"/><text x="1296" y="794" class="s1">Cara · 52</text>
+<rect x="1286" y="804" width="124" height="20" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".7" stroke-dasharray="4 3"/><text x="1296" y="818" class="rd">+ Dan · 35 ②</text>
+</g>
+<text x="1474" y="776" class="c b" font-size="22"><tspan class="s1">3</tspan><tspan class="g"> → </tspan><tspan class="rd">4</tspan></text>
+<text x="1474" y="796" class="c g z5">at ① · at ③</text>
+<text x="1474" y="818" class="c b rd z5">👻 new row</text>
+<rect x="478" y="800" width="774" height="30" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="492" y="819" class="b rd z5">❌ same filter, re-run → a NEW matching row appears → COUNT 3 → 4</text>
+<!-- 🔄 Lost update -->
+<rect x="50" y="866" width="1500" height="160" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="66" y="898" class="b s1 z6">🔄 Lost update</text>
+<text x="66" y="920" class="g z2">both read, both add 1, last save wins</text>
+<path d="M66 934H424" fill="none" stroke="#e2e8f0"/>
+<text x="66" y="958" class="gr z5">🛠️ fix: likes = likes + 1 · FOR UPDATE · SI</text>
+<text x="66" y="980" class="am z5">⚠️ happens when the +1 is done in app code</text>
+<text x="66" y="1002" class="g z5">🎚️ seen at: RU · RC (engine-dependent)</text>
+<rect x="440" y="876" width="1100" height="140" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="478" y="894" class="b g z5">start: likes = 10 · two users each click 👍 (+1)</text><text x="1516" y="894" class="e g z5">time →</text>
+<path d="M478 912H1520M478 956H1520" fill="none" stroke="#cbd5e1" stroke-dasharray="2 4"/>
+<text x="452" y="916" class="b s1">T1</text><text x="452" y="960" class="b s2">T2</text>
+<rect x="490" y="899" width="151" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="504" cy="912" r="9" fill="#52708f"/><text x="504" y="916" class="c wt z5">1</text><text x="518" y="916" class="dk z5">read likes → 10</text>
+<path d="M643 912H667V956H691" class="A g1"/>
+<rect x="693" y="943" width="151" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="707" cy="956" r="9" fill="#a06a7c"/><text x="707" y="960" class="c wt z5">2</text><text x="721" y="960" class="dk z5">read likes → 10</text>
+<path d="M846 956H870V912H894" class="A g1"/>
+<rect x="896" y="899" width="214" height="26" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".7"/><circle cx="910" cy="912" r="9" fill="#52708f"/><text x="910" y="916" class="c wt z5">3</text><text x="924" y="916" class="gr b z5">10 + 1 → 11 · COMMIT ✅</text>
+<path d="M1112 912H1136V956H1160" class="A g1"/>
+<rect x="1162" y="943" width="291" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".7"/><circle cx="1176" cy="956" r="9" fill="#a06a7c"/><text x="1176" y="960" class="c wt z5">4</text><text x="1190" y="960" class="dk z5"><tspan class="rd b">10 + 1 → 11 · COMMIT</tspan><tspan class="am b"> (expected 12)</tspan></text>
+<rect x="478" y="974" width="1042" height="30" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="492" y="993" class="b rd z5">❌ 2 clicks, but likes went 10 → 11 · T2 added 1 to its old read (10), not to T1's 11 → T1's +1 is lost</text>
+<!-- ⚖️ Write skew -->
+<rect x="50" y="1040" width="1500" height="160" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="66" y="1072" class="b s1 z6">⚖️ Write skew</text>
+<text x="66" y="1094" class="g z2">different rows, broken rule</text>
+<path d="M66 1108H424" fill="none" stroke="#e2e8f0"/>
+<text x="66" y="1132" class="gr z5">🛠️ fix: Serializable · FOR UPDATE · constraint</text>
+<text x="66" y="1154" class="am z5">⚠️ classic trap at SI / PostgreSQL RR</text>
+<text x="66" y="1176" class="g z5">🎚️ seen at: RU · RC · SI (= PostgreSQL RR)</text>
+<rect x="440" y="1050" width="1100" height="140" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="478" y="1068" class="b g z5">start: Alice + Bob on call · rule: at least 1 on call</text><text x="1516" y="1068" class="e g z5">time →</text>
+<path d="M478 1086H1520M478 1130H1520" fill="none" stroke="#cbd5e1" stroke-dasharray="2 4"/>
+<text x="452" y="1090" class="b s1">T1</text><text x="452" y="1134" class="b s2">T2</text>
+<rect x="490" y="1073" width="137" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="504" cy="1086" r="9" fill="#52708f"/><text x="504" y="1090" class="c wt z5">1</text><text x="518" y="1090" class="dk z5">sees 2 on call</text>
+<path d="M629 1086H653V1130H677" class="A g1"/>
+<rect x="679" y="1117" width="137" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="693" cy="1130" r="9" fill="#a06a7c"/><text x="693" y="1134" class="c wt z5">2</text><text x="707" y="1134" class="dk z5">sees 2 on call</text>
+<path d="M818 1130H842V1086H866" class="A g1"/>
+<rect x="868" y="1073" width="214" height="26" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".7"/><circle cx="882" cy="1086" r="9" fill="#52708f"/><text x="882" y="1090" class="c wt z5">3</text><text x="896" y="1090" class="gr b z5">Alice → off · COMMIT ✅</text>
+<path d="M1084 1086H1108V1130H1132" class="A g1"/>
+<rect x="1134" y="1117" width="291" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".7"/><circle cx="1148" cy="1130" r="9" fill="#a06a7c"/><text x="1148" y="1134" class="c wt z5">4</text><text x="1162" y="1134" class="dk z5"><tspan class="rd b">Bob → off · COMMIT ✅</tspan><tspan class="am b"> (0 on call!)</tspan></text>
+<rect x="478" y="1148" width="1042" height="30" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="492" y="1167" class="b rd z5">❌ each saw 2 on call and took one off · different rows, so no conflict · 0 left, rule broken</text>
+<!-- 📉 Read skew -->
+<rect x="50" y="1214" width="1500" height="160" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/>
+<text x="66" y="1246" class="b s3 z6">📉 Read skew</text>
+<text x="66" y="1268" class="g z2">related rows read at two moments</text>
+<path d="M66 1282H424" fill="none" stroke="#e2e8f0"/>
+<text x="66" y="1306" class="gr z5">🛠️ fix: one snapshot per transaction (SI)</text>
+<text x="66" y="1328" class="am z5">⚠️ caused by per-statement snapshots</text>
+<text x="66" y="1350" class="g z5">🎚️ seen at: Read Uncommitted · Read Committed</text>
+<rect x="440" y="1224" width="1100" height="140" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="478" y="1242" class="b g z5">start: A = 100, B = 0 · total = 100</text><text x="1516" y="1242" class="e g z5">time →</text>
+<path d="M478 1260H1520M478 1304H1520" fill="none" stroke="#cbd5e1" stroke-dasharray="2 4"/>
+<text x="452" y="1264" class="b s1">T1</text><text x="452" y="1308" class="b s2">T2</text>
+<rect x="490" y="1247" width="116" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="504" cy="1260" r="9" fill="#52708f"/><text x="504" y="1264" class="c wt z5">1</text><text x="518" y="1264" class="dk z5">read B → 0</text>
+<path d="M608 1260H632V1304H656" class="A g1"/>
+<rect x="658" y="1291" width="137" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="672" cy="1304" r="9" fill="#a06a7c"/><text x="672" y="1308" class="c wt z5">2</text><text x="686" y="1308" class="dk z5">A −= 100 → 0</text>
+<path d="M797 1304H833" class="A g1"/>
+<rect x="835" y="1291" width="144" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="849" cy="1304" r="9" fill="#a06a7c"/><text x="849" y="1308" class="c wt z5">3</text><text x="863" y="1308" class="dk z5">B += 100 → 100</text>
+<path d="M981 1304H1017" class="A g1"/>
+<rect x="1019" y="1291" width="81" height="26" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/><circle cx="1033" cy="1304" r="9" fill="#a06a7c"/><text x="1033" y="1308" class="c wt z5">4</text><text x="1047" y="1308" class="dk z5">COMMIT</text>
+<path d="M1102 1304H1126V1260H1150" class="A g1"/>
+<rect x="1152" y="1247" width="221" height="26" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".7"/><circle cx="1166" cy="1260" r="9" fill="#52708f"/><text x="1166" y="1264" class="c wt z5">5</text><text x="1180" y="1264" class="dk z5"><tspan class="rd b">read A → 0</tspan><tspan class="am b"> (expected 100)</tspan></text>
+<rect x="478" y="1322" width="1042" height="30" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="492" y="1341" class="b rd z5">❌ T1 sees A + B = 0 + 0 = 0 · the money only moved, the real total was always 100</text>
+<!-- ============ LOOK-ALIKES ============ -->
+<rect x="30" y="1434" width="760" height="290" rx="14" fill="#fff" stroke="#475569" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1460" width="740" height="254" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1420" width="300" height="30" rx="6" fill="#475569"/><text x="200" y="1441" class="c w">🔍 EASY TO MIX UP</text>
+<g class="z5">
+<rect x="50" y="1472" width="720" height="50" rx="8" fill="#fff" stroke="#cbd5e1" stroke-opacity=".7"/><text x="64" y="1492" class="b rd">💧 dirty read</text><text x="410" y="1492" class="c g">vs</text><text x="756" y="1492" class="e b s2">👻 phantom read</text><text x="64" y="1512" class="dk">one unsaved row</text><text x="756" y="1512" class="e dk">rows added to a range</text>
+<rect x="50" y="1530" width="720" height="50" rx="8" fill="#fff" stroke="#cbd5e1" stroke-opacity=".7"/><text x="64" y="1550" class="b s2">🔂 non-repeatable read</text><text x="410" y="1550" class="c g">vs</text><text x="756" y="1550" class="e b s2">👻 phantom read</text><text x="64" y="1570" class="dk">same row, new value</text><text x="756" y="1570" class="e dk">same filter, new rows</text>
+<rect x="50" y="1588" width="720" height="50" rx="8" fill="#fff" stroke="#cbd5e1" stroke-opacity=".7"/><text x="64" y="1608" class="b s1">🔄 lost update</text><text x="410" y="1608" class="c g">vs</text><text x="756" y="1608" class="e b s1">⚖️ write skew</text><text x="64" y="1628" class="dk">same row overwritten</text><text x="756" y="1628" class="e dk">different rows, rule broken</text>
+<rect x="50" y="1646" width="720" height="50" rx="8" fill="#fff" stroke="#cbd5e1" stroke-opacity=".7"/><text x="64" y="1666" class="b s3">📉 read skew</text><text x="410" y="1666" class="c g">vs</text><text x="756" y="1666" class="e b s2">🔂 non-repeatable read</text><text x="64" y="1686" class="dk">two related rows, two moments</text><text x="756" y="1686" class="e dk">one row read twice</text>
+</g>
+<!-- ============ FIXES ============ -->
+<rect x="810" y="1434" width="760" height="290" rx="14" fill="#fff" stroke="#4f8a62" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="1460" width="740" height="254" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="1420" width="300" height="30" rx="6" fill="#4f8a62"/><text x="980" y="1441" class="c w">🛠️ 3 EVERYDAY FIXES</text>
+<g class="z5">
+<rect x="830" y="1472" width="720" height="70" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="844" y="1492" class="b gr">1. ⚛️ atomic conditional write · no app-side read → check → write</text>
+<rect x="844" y="1502" width="692" height="28" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-opacity=".5"/><text x="856" y="1521" class="m dk">UPDATE accounts SET balance = balance - 100 WHERE id = 1 AND balance &gt;= 100;</text>
+<rect x="830" y="1550" width="720" height="70" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="844" y="1570" class="b s1">2. 🔒 lock the exact rows you will change</text>
+<rect x="844" y="1580" width="692" height="28" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-opacity=".5"/><text x="856" y="1599" class="m dk" xml:space="preserve">SELECT … FOR UPDATE;   -- SKIP LOCKED for worker queues</text>
+<rect x="830" y="1628" width="720" height="84" rx="8" fill="#eef5f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="844" y="1648" class="b s3">3. 🔁 retry on SQLSTATE 40001 · bounded and idempotent</text>
+<g class="c b">
+<rect x="844" y="1660" width="110" height="28" rx="6" fill="#fff" stroke="#94a3b8" stroke-opacity=".7"/><text x="899" y="1678" class="dk">▶ run txn</text>
+<rect x="984" y="1660" width="110" height="28" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".7"/><text x="1039" y="1678" class="rd">❌ 40001</text>
+<rect x="1124" y="1660" width="120" height="28" rx="6" fill="#fff" stroke="#94a3b8" stroke-opacity=".7"/><text x="1184" y="1678" class="dk">⏳ back off</text>
+<rect x="1274" y="1660" width="120" height="28" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-opacity=".7"/><text x="1334" y="1678" class="s3">🔁 retry ≤ N</text>
+<rect x="1424" y="1660" width="112" height="28" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".7"/><text x="1480" y="1678" class="gr">✅ COMMIT</text>
+</g>
+<path d="M956 1674H982" class="A g1"/><path d="M1096 1674H1122" class="A g1"/><path d="M1246 1674H1272" class="A g1"/><path d="M1396 1674H1422" class="A g1"/>
+<path d="M1334 1690V1702H899V1692" class="A s31 d"/>
+</g>
+<g transform="translate(0,624)">
+<!-- ============ MATRIX ============ -->
+<rect x="30" y="1140" width="1540" height="300" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1166" width="1520" height="264" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1126" width="330" height="30" rx="6" fill="#5b8a7a"/><text x="215" y="1147" class="c w">🧮 ISOLATION × ANOMALY</text>
+<rect x="50" y="1180" width="1494" height="222" rx="8" fill="#fff" stroke="#cbd5e1" stroke-opacity=".5"/>
+<rect x="50" y="1180" width="1494" height="32" rx="8" fill="#f1f5f9"/>
+<rect x="50" y="1250" width="1494" height="38" fill="#f8fafc"/><rect x="50" y="1326" width="1494" height="38" fill="#f8fafc"/>
+<path d="M50 1212H1544M50 1250H1544M50 1288H1544M50 1326H1544M50 1364H1544M340 1180V1402M512 1180V1402M684 1180V1402M856 1180V1402M1028 1180V1402M1200 1180V1402M1372 1180V1402" fill="none" stroke="#e2e8f0"/>
+<g class="c b sl z2">
+<text x="195" y="1201">level ↓ / anomaly →</text><text x="426" y="1201">✍️ dirty write</text><text x="598" y="1201">💧 dirty read</text><text x="770" y="1201">📉 read skew</text><text x="942" y="1201">🔂 non-repeat</text><text x="1114" y="1201">🔄 lost update</text><text x="1286" y="1201">👻 phantom</text><text x="1458" y="1201">⚖️ write skew</text>
+</g>
+<g class="z2">
+<text x="64" y="1236" class="b rd">👀 Read Uncommitted</text>
+<text x="64" y="1274" class="b s2">📄 Read Committed</text>
+<text x="64" y="1312" class="b s1">🔁 Repeatable Read (2PL)</text>
+<text x="64" y="1350" class="b s3">📸 Snapshot Isolation</text>
+<text x="64" y="1388" class="b gr">🛡️ Serializable (SSI / 2PL)</text>
+</g>
+<g class="c z5">
+<text x="426" y="1236" class="gr">✅ usually</text><text x="598" y="1236" class="rd b">❌ possible</text><text x="770" y="1236" class="rd b">❌ possible</text><text x="942" y="1236" class="rd b">❌ possible</text><text x="1114" y="1236" class="rd b">❌ possible</text><text x="1286" y="1236" class="rd b">❌ possible</text><text x="1458" y="1236" class="rd b">❌ possible</text>
+<text x="426" y="1274" class="gr">✅ prevented</text><text x="598" y="1274" class="gr">✅ prevented</text><text x="770" y="1274" class="rd b">❌ possible</text><text x="942" y="1274" class="rd b">❌ possible</text><text x="1114" y="1274" class="am b">⚠️ engine-dep.</text><text x="1286" y="1274" class="rd b">❌ possible</text><text x="1458" y="1274" class="rd b">❌ possible</text>
+<text x="426" y="1312" class="gr">✅ prevented</text><text x="598" y="1312" class="gr">✅ prevented</text><text x="770" y="1312" class="gr">✅ prevented</text><text x="942" y="1312" class="gr">✅ prevented</text><text x="1114" y="1312" class="gr">✅ prevented</text><text x="1286" y="1312" class="rd b">❌ possible</text><text x="1458" y="1312" class="gr">✅ via locks</text>
+<text x="426" y="1350" class="gr">✅ prevented</text><text x="598" y="1350" class="gr">✅ prevented</text><text x="770" y="1350" class="gr">✅ prevented</text><text x="942" y="1350" class="gr">✅ prevented</text><text x="1114" y="1350" class="gr">✅ first commit wins</text><text x="1286" y="1350" class="gr">✅ snapshot</text><text x="1458" y="1350" class="rd b">❌ possible</text>
+<text x="426" y="1388" class="gr">✅ prevented</text><text x="598" y="1388" class="gr">✅ prevented</text><text x="770" y="1388" class="gr">✅ prevented</text><text x="942" y="1388" class="gr">✅ prevented</text><text x="1114" y="1388" class="gr">✅ prevented</text><text x="1286" y="1388" class="gr">✅ prevented</text><text x="1458" y="1388" class="gr">✅ prevented</text>
+</g>
+<text x="800" y="1422" class="c g z5"><tspan class="gr">✅ prevented</tspan> · <tspan class="rd">❌ possible</tspan> · <tspan class="am">⚠️ depends on the engine</tspan> · read each row left to right</text>
+</g>
+</svg>

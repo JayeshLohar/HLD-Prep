@@ -476,14 +476,20 @@ const SECTIONS = [
    {
     "n": "Isolation levels and anomalies",
     "p": "X",
-    "h": "Covers: Isolation levels; Anomalies.",
+    "h": "Covers: Isolation levels; Anomalies; Schedule recoverability (cascading aborts) and lock escalation.",
     "d": "concepts/data/transactions_concurrency_control/isolation_and_anomalies.md"
    },
    {
-    "n": "Locking and MVCC",
+    "n": "Locking and optimistic vs pessimistic control",
     "p": "X",
-    "h": "Covers: Locking; Two-phase locking (2PL), strict 2PL; MVCC (multi-version concurrency control); Optimistic vs pessimistic locking, version columns, compare-and-swap; SELECT ... FOR UPDATE; Deadlocks.",
-    "d": "concepts/data/transactions_concurrency_control/locking_and_mvcc.md"
+    "h": "Covers: Locking; Optimistic vs pessimistic locking, version columns, compare-and-swap; SELECT ... FOR UPDATE; Deadlocks.",
+    "d": "concepts/data/transactions_concurrency_control/locking_and_optimistic_control.md"
+   },
+   {
+    "n": "Two-phase locking and MVCC",
+    "p": "X",
+    "h": "Covers: Two-phase locking (2PL), strict 2PL; MVCC (multi-version concurrency control).",
+    "d": "concepts/data/transactions_concurrency_control/two_phase_locking_and_mvcc.md"
    }
   ]
  },

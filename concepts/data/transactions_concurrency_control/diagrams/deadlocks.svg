@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1180" width="1600" height="1180" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.am{fill:#9a7432}.z1{font-size:12.5px}.z2{font-size:12px}.z5{font-size:11.5px}.z6{font-size:16px}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#a06a7c}.s21{stroke:#a06a7c;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.key{font-size:12px;font-weight:700;fill:#1e293b}</style>
+<defs>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1180" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#b65a5a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔁 <tspan class="rd">Deadlocks</tspan> · <tspan class="s1">Detection</tspan> · <tspan class="s3">Prevention</tspan> · <tspan class="am">Timeouts</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Two or more transactions wait on each other in a circle; none can move forward without outside intervention.</text>
+
+<!-- ============ CIRCULAR WAIT + DETECTION ============ -->
+<rect x="30" y="140" width="1540" height="330" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#b65a5a"/><text x="240" y="147" class="c w">🔁 THE CYCLE · AND HOW IT'S BROKEN</text>
+
+<g transform="translate(50,170)">
+<rect width="740" height="280" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">🔁 The circular wait</text><text x="724" y="24" class="e g z2">T1 ↔ T2 · accounts 10 &amp; 20</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#f8eeee"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#b65a5a"/>
+<text x="34" y="74" class="key">each holds a lock the other needs → circular wait, nobody moves</text>
+<rect x="40" y="128" width="110" height="34" rx="6" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="95" y="150" class="c b s1 z2">👤 T1</text>
+<rect x="590" y="128" width="110" height="34" rx="6" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"/><text x="645" y="150" class="c b s2 z2">👤 T2</text>
+<rect x="300" y="100" width="140" height="30" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-opacity=".7"/><text x="370" y="120" class="c b s3 z2">💳 account 10</text>
+<rect x="300" y="160" width="140" height="30" rx="6" fill="#eef5f2" stroke="#5b8a7a" stroke-opacity=".7"/><text x="370" y="180" class="c b s3 z2">💳 account 20</text>
+<path d="M152 138L296 116" class="A s11"/><text x="222" y="114" class="c b s1 z5">1. holds 🔒</text>
+<path d="M588 152L444 174" class="A s21"/><text x="518" y="186" class="c b s2 z5">2. holds 🔒</text>
+<path d="M152 152L296 172" class="A rd1 d"/><text x="222" y="186" class="c b rd z5">3. wants ⏳</text>
+<path d="M588 138L444 118" class="A rd1 d"/><text x="518" y="114" class="c b rd z5">4. wants ⏳</text>
+<text x="370" y="214" class="c b rd z2">🔁 cycle → stuck until something outside breaks it</text>
+<path d="M20 228H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="254" class="m dk z5"><tspan class="b s1">T1</tspan>: lock 10 → then 20   ·   <tspan class="b s2">T2</tspan>: lock 20 → then 10   ← opposite order</text>
+</g>
+
+<g transform="translate(810,170)">
+<rect width="740" height="280" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🔍 Detection · wait-for graph</text><text x="724" y="24" class="e g z2">find the cycle · kill one</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">engine finds a cycle in "who waits on whom" → aborts one victim</text>
+<circle cx="80" cy="150" r="22" fill="#eef2f7" stroke="#52708f" stroke-opacity=".8"/><text x="80" y="155" class="c b s1 z2">T1</text>
+<circle cx="210" cy="112" r="22" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".8"/><text x="210" y="117" class="c b s2 z2">T2</text>
+<circle cx="210" cy="190" r="22" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.6"/><text x="210" y="195" class="c b rd z2">T3</text>
+<path d="M101 142L186 118" class="A s11"/><path d="M210 135V164" class="A s21"/><path d="M188 184L103 158" class="A rd1"/>
+<text x="130" y="122" class="c g z5">waits on</text>
+<text x="242" y="186" class="b rd z5">💥 victim</text><text x="242" y="202" class="rd z5">rolled back</text>
+<text x="242" y="118" class="b gr z5">✅ others proceed</text>
+<path d="M370 100V214" fill="none" stroke="#e2e8f0"/>
+<text x="390" y="112" class="b dk z2">🎯 victim chosen by</text>
+<rect x="390" y="124" width="320" height="24" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="402" y="140" class="dk z5">💰 lowest cost</text>
+<rect x="390" y="154" width="320" height="24" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="402" y="170" class="dk z5">🐣 youngest age</text>
+<rect x="390" y="184" width="320" height="24" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="402" y="200" class="dk z5">↩️ least undo work</text>
+<path d="M20 228H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="254" class="dk z2"><tspan class="b s1">⚙️ </tspan>catches deadlocks fast · but scanning lock graphs costs CPU at very high concurrency</text>
+</g>
+
+<!-- ============ PREVENTION ============ -->
+<rect x="30" y="510" width="1540" height="330" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="496" width="380" height="30" rx="6" fill="#5b8a7a"/><text x="240" y="517" class="c w">🛡️ PREVENTION · STOP CYCLES FORMING</text>
+
+<g transform="translate(50,540)">
+<rect width="360" height="280" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="340" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🔢 Lock ordering</text><text x="344" y="24" class="e g z2">same order everywhere</text>
+<rect x="20" y="52" width="320" height="46" rx="6" fill="#eef5f2"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#5b8a7a"/>
+<text x="34" y="71" class="key">fixed, deterministic order in every</text><text x="34" y="89" class="key">service → no circular request</text>
+<text x="20" y="124" class="b s1 z5">👤 T1</text>
+<rect x="70" y="110" width="110" height="22" rx="4" fill="#52708f" fill-opacity=".85"/><text x="125" y="125" class="c w z5">🔒 acct 10</text>
+<rect x="190" y="110" width="110" height="22" rx="4" fill="#52708f" fill-opacity=".85"/><text x="245" y="125" class="c w z5">🔒 acct 20</text>
+<text x="20" y="160" class="b s2 z5">👤 T2</text>
+<rect x="70" y="146" width="230" height="22" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7" stroke-dasharray="4 3"/><text x="185" y="161" class="c b am z5">⏳ waits for acct 10 first</text>
+<text x="20" y="196" class="b gr z5">✅ a plain queue, never a circle</text>
+<path d="M20 214H340" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="238" class="dk z5"><tspan class="b s3">⚙️ </tspan>e.g. always ascending account_id</text><text x="20" y="256" class="dk z5">→ ORDER BY account_id … FOR UPDATE</text>
+</g>
+
+<g transform="translate(430,540)">
+<rect width="360" height="280" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="340" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">📦 Batching · coarser scope</text>
+<rect x="20" y="52" width="320" height="46" rx="6" fill="#eef5f2"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#5b8a7a"/>
+<text x="34" y="71" class="key">fewer separate lock points →</text><text x="34" y="89" class="key">fewer chances to overlap</text>
+<text x="20" y="122" class="b rd z5">❌ lock hopping</text>
+<rect x="20" y="130" width="70" height="22" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".6"/><text x="55" y="145" class="c rd z5">stmt 🔒</text>
+<rect x="104" y="130" width="70" height="22" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".6"/><text x="139" y="145" class="c rd z5">stmt 🔒</text>
+<rect x="188" y="130" width="70" height="22" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".6"/><text x="223" y="145" class="c rd z5">stmt 🔒</text>
+<rect x="272" y="130" width="68" height="22" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".6"/><text x="306" y="145" class="c rd z5">stmt 🔒</text>
+<text x="20" y="178" class="b gr z5">✅ batched</text>
+<rect x="20" y="186" width="320" height="22" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".7"/><text x="180" y="201" class="c b gr z5">one combined step 🔒</text>
+<path d="M20 222H340" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="246" class="dk z5"><tspan class="b s3">⚙️ </tspan>combine related steps instead of</text><text x="20" y="262" class="dk z5">grabbing locks across many statements</text>
+</g>
+
+<g transform="translate(810,540)">
+<rect width="360" height="280" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="340" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">👴 Wait-die</text><text x="344" y="24" class="e g z2">non-preemptive</text>
+<rect x="20" y="52" width="320" height="46" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#52708f"/>
+<text x="34" y="71" class="key">older waits · younger dies</text><text x="34" y="89" class="key">(aborts and restarts)</text>
+<rect x="20" y="108" width="320" height="50" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="32" y="128" class="dk z5"><tspan class="b">👴 older</tspan> wants 🔒 held by <tspan class="b">🧑 younger</tspan></text>
+<text x="32" y="148" class="b am z5">→ ⏳ waits</text>
+<rect x="20" y="166" width="320" height="50" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="32" y="186" class="dk z5"><tspan class="b">🧑 younger</tspan> wants 🔒 held by <tspan class="b">👴 older</tspan></text>
+<text x="32" y="206" class="b rd z5">→ 💀 dies · abort &amp; restart</text>
+<path d="M20 228H340" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="250" class="dk z5"><tspan class="b s1">⚙️ </tspan>age decides → waits only point</text><text x="20" y="266" class="dk z5">old → young, so no cycle</text>
+</g>
+
+<g transform="translate(1190,540)">
+<rect width="360" height="280" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="340" height="230" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">⚔️ Wound-wait</text><text x="344" y="24" class="e g z2">preemptive</text>
+<rect x="20" y="52" width="320" height="46" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#a06a7c"/>
+<text x="34" y="71" class="key">older wounds (aborts) younger ·</text><text x="34" y="89" class="key">younger waits</text>
+<rect x="20" y="108" width="320" height="50" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="32" y="128" class="dk z5"><tspan class="b">👴 older</tspan> wants 🔒 held by <tspan class="b">🧑 younger</tspan></text>
+<text x="32" y="148" class="b rd z5">→ 💥 younger aborted · older takes 🔒</text>
+<rect x="20" y="166" width="320" height="50" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="32" y="186" class="dk z5"><tspan class="b">🧑 younger</tspan> wants 🔒 held by <tspan class="b">👴 older</tspan></text>
+<text x="32" y="206" class="b am z5">→ ⏳ waits</text>
+<path d="M20 228H340" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="250" class="dk z5"><tspan class="b s2">⚙️ </tspan>the lock holder can be aborted →</text><text x="20" y="266" class="dk z5">waits only point young → old</text>
+</g>
+
+<!-- ============ TIMEOUTS ============ -->
+<rect x="30" y="880" width="1540" height="270" rx="14" fill="#fff" stroke="#9a7432" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="866" width="330" height="30" rx="6" fill="#9a7432"/><text x="215" y="887" class="c w">⏱️ TIMEOUTS · THE SAFETY NET</text>
+
+<g transform="translate(50,910)">
+<rect width="740" height="220" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="170" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">⏱️ Bounded waits</text><text x="724" y="24" class="e g z2">cap the wait · then fail</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#fbf5ea"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#9a7432"/>
+<text x="34" y="74" class="key">lock_timeout / statement timeout → stop waiting after N seconds, raise an error</text>
+<text x="20" y="114" class="b g z5">time →</text>
+<rect x="70" y="100" width="380" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7" stroke-dasharray="4 3"/><text x="260" y="116" class="c b am z5">⏳ waiting for the lock</text>
+<path d="M450 94V132" fill="none" stroke="#b65a5a" stroke-width="2"/><text x="450" y="146" class="c b rd z5">lock_timeout = 3s</text>
+<rect x="460" y="100" width="260" height="24" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".7"/><text x="590" y="116" class="c b rd z5">❌ ERROR · lock timeout</text>
+<rect x="20" y="160" width="700" height="40" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="34" y="185" class="m dk z1"><tspan class="b">SET</tspan> <tspan class="b am">lock_timeout</tspan> = '3s';   <tspan class="b">SET</tspan> <tspan class="b am">statement_timeout</tspan> = '10s';</text>
+</g>
+
+<g transform="translate(810,910)">
+<rect width="740" height="220" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="170" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">⚠️ Timeout ≠ deadlock</text><text x="724" y="24" class="e g z2">safety net, not proof</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#f8eeee"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#b65a5a"/>
+<text x="34" y="74" class="key">a slow but valid writer can trip a timeout with no cycle at all</text>
+<rect x="20" y="98" width="340" height="56" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="120" class="b rd z2">🔁 real deadlock</text><text x="34" y="142" class="dk z5">cycle → engine aborts a victim</text>
+<rect x="380" y="98" width="340" height="56" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="394" y="120" class="b am z2">🐢 slow writer</text><text x="394" y="142" class="dk z5">no cycle → still hits the timeout</text>
+<rect x="20" y="166" width="700" height="34" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".6"/>
+<text x="34" y="188" class="b gr z2">✅ handle the error → bounded, idempotent retries</text>
+</g>
+</svg>

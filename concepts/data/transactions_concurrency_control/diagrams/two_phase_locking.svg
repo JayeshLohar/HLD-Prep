@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1560" width="1600" height="1560" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.am{fill:#9a7432}.z1{font-size:12.5px}.z2{font-size:12px}.z5{font-size:11.5px}.z6{font-size:16px}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#a06a7c}.s21{stroke:#a06a7c;marker-end:url(#a-s2)}.s3{fill:#5b8a7a}.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.key{font-size:12px;font-weight:700;fill:#1e293b}</style>
+<defs>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1560" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔐 <tspan class="s1">Two-phase locking</tspan> · <tspan class="am">Classic</tspan> · <tspan class="s3">Strict</tspan> · <tspan class="s2">Rigorous</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Pessimistic protocol for conflict serializability: once a transaction gives back any lock, it can't ask for a new one.</text>
+
+<!-- ============ CLASSIC 2PL ============ -->
+<rect x="30" y="140" width="1540" height="630" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#52708f"/><text x="240" y="147" class="c w">📈 CLASSIC 2PL · GROW, THEN SHRINK</text>
+
+<g transform="translate(50,170)">
+<rect width="740" height="300" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="250" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">📈 Classic 2PL · two phases</text><text x="724" y="24" class="e g z2">grow → lock point → shrink</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">once a transaction releases any lock, it can never acquire a new one</text>
+<text x="20" y="114" class="b g z5">🔒 locks held</text>
+<path d="M70 220H130V190H190V160H250V130H350V220Z" fill="#eef2f7"/>
+<path d="M350 130H420V160H490V190H560V220H350Z" fill="#f6eef1"/>
+<path d="M60 222H710" fill="none" stroke="#cbd5e1"/>
+<path d="M70 220H130V190H190V160H250V130H350" fill="none" stroke="#52708f" stroke-width="2"/>
+<path d="M350 130H420V160H490V190H560V220H640" fill="none" stroke="#a06a7c" stroke-width="2"/>
+<text x="160" y="184" class="c b s1 z5">+X</text><text x="220" y="154" class="c b s1 z5">+S</text><text x="280" y="124" class="c b s1 z5">+X</text>
+<text x="455" y="154" class="c b s2 z5">−X</text><text x="525" y="184" class="c b s2 z5">−S</text><text x="600" y="214" class="c b s2 z5">−X</text>
+<path d="M350 124V222" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-dasharray="4 3"/><circle cx="350" cy="130" r="4.5" fill="#9a7432"/>
+<text x="350" y="118" class="c b am z5">🎯 lock point</text>
+<rect x="70" y="232" width="276" height="22" rx="4" fill="#52708f" fill-opacity=".85"/><text x="208" y="247" class="c w z5">📈 growing · acquire only</text>
+<rect x="352" y="232" width="208" height="22" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="456" y="247" class="c w z5">📉 shrinking · release only</text>
+<text x="716" y="247" class="e g z5">time →</text>
+<path d="M20 264H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="284" class="dk z5"><tspan class="b s1">⚙️ </tspan>pessimistic: ask before touching data → conflict serializability</text>
+</g>
+
+<g transform="translate(810,170)">
+<rect width="740" height="300" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="250" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🧭 Why it works · no loops</text><text x="724" y="24" class="e g z2">conflict map stays acyclic</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#eef5f2"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#5b8a7a"/>
+<text x="34" y="74" class="key">T1 must hold B before it releases A → T2 can never get ahead on B</text>
+<rect x="20" y="98" width="340" height="130" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="118" class="b rd z5">❌ T1 first on A, T2 first on B</text>
+<circle cx="90" cy="172" r="20" fill="#eef2f7" stroke="#52708f" stroke-opacity=".8"/><text x="90" y="177" class="c b s1 z2">T1</text>
+<circle cx="290" cy="172" r="20" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".8"/><text x="290" y="177" class="c b s2 z2">T2</text>
+<path d="M112 164Q190 136 268 164" class="A rd1"/><text x="190" y="142" class="c rd z5">A: T1 → T2</text>
+<path d="M268 180Q190 208 112 180" class="A rd1"/><text x="190" y="216" class="c rd z5">B: T2 → T1</text>
+<text x="190" y="177" class="c b rd z5">🔁 loop</text>
+<rect x="380" y="98" width="340" height="130" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="394" y="118" class="b gr z5">✅ 2PL: T1 first on A and on B</text>
+<circle cx="450" cy="172" r="20" fill="#eef2f7" stroke="#52708f" stroke-opacity=".8"/><text x="450" y="177" class="c b s1 z2">T1</text>
+<circle cx="650" cy="172" r="20" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".8"/><text x="650" y="177" class="c b s2 z2">T2</text>
+<path d="M472 164Q550 136 628 164" class="A s31"/><text x="550" y="142" class="c s3 z5">A: T1 → T2</text>
+<path d="M472 180Q550 208 628 180" class="A s31"/><text x="550" y="216" class="c s3 z5">B: T1 → T2</text>
+<text x="550" y="177" class="c b gr z5">➡️ one way</text>
+<path d="M20 240H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="260" class="dk z5"><tspan class="b s3">⚙️ </tspan>releasing A ends T1's growing phase → it can't wait for B later</text>
+<text x="20" y="280" class="dk z5">→ no loops in the map → one clean serial order: <tspan class="b gr">T1, then T2</tspan></text>
+</g>
+
+<g transform="translate(50,490)">
+<rect width="740" height="260" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="210" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🎬 Example flow · rows A and B</text><text x="724" y="24" class="e g z2">T1 hits its lock point, then shrinks</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">T1: X(A) → S(B) → 🎯 lock point → releases X(A) → T2 gets A</text>
+<text x="20" y="129" class="b s1 z5">👤 T1</text><text x="20" y="169" class="b s2 z5">👤 T2</text><text x="20" y="203" class="b rd z5">🚫 T1</text>
+<rect x="70" y="112" width="96" height="24" rx="4" fill="#52708f" fill-opacity=".85"/><text x="118" y="128" class="c w z5">1. 🔒 X(A)</text>
+<rect x="176" y="112" width="96" height="24" rx="4" fill="#52708f" fill-opacity=".85"/><text x="224" y="128" class="c w z5">2. 🔒 S(B)</text>
+<path d="M282 108V214" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-dasharray="4 3"/><text x="282" y="103" class="c b am z5">🎯 lock point</text>
+<rect x="292" y="112" width="96" height="24" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="340" y="128" class="c w z5">3. 🔓 X(A)</text>
+<rect x="398" y="112" width="150" height="24" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="473" y="128" class="c w z5">5. 🔓 S(B) · done</text>
+<rect x="70" y="152" width="318" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7" stroke-dasharray="4 3"/><text x="229" y="168" class="c b am z5">⏳ waits · T1 holds X(A)</text>
+<rect x="398" y="152" width="170" height="24" rx="4" fill="#4f8a62" fill-opacity=".85"/><text x="483" y="168" class="c w z5">4. 🔒 X(A) · proceeds</text>
+<rect x="292" y="186" width="428" height="24" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".7" stroke-dasharray="4 3"/><text x="506" y="202" class="c b rd z5">✖ asks new X(C) after step 3 → rejected (shrinking)</text>
+<path d="M20 222H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="242" class="dk z5"><tspan class="b s1">⚙️ </tspan>lock point = every needed lock held, right before the first release</text>
+</g>
+
+<g transform="translate(810,490)">
+<rect width="740" height="260" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="210" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">⚠️ Classic 2PL · watch out</text><text x="724" y="24" class="e g z2">X released before commit</text>
+<rect x="20" y="52" width="700" height="34" rx="6" fill="#f8eeee"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#b65a5a"/>
+<text x="34" y="74" class="key">releasing X early lets others read uncommitted data</text>
+<rect x="20" y="98" width="155" height="54" rx="6" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="97" y="120" class="c b s1 z5">✏️ T1 writes A</text><text x="97" y="140" class="c dk z5">🔓 releases X early</text>
+<rect x="201" y="98" width="155" height="54" rx="6" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="278" y="120" class="c b am z5">👀 T2 reads A</text><text x="278" y="140" class="c dk z5">dirty read</text>
+<rect x="382" y="98" width="155" height="54" rx="6" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"/><text x="459" y="120" class="c b s2 z5">✅ T2 commits</text><text x="459" y="140" class="c dk z5">uses T1's value</text>
+<rect x="563" y="98" width="155" height="54" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".7"/><text x="640" y="120" class="c b rd z5">💥 T1 aborts</text><text x="640" y="140" class="c dk z5">its write vanishes</text>
+<path d="M177 125H199" class="A rd1"/><path d="M358 125H380" class="A rd1"/><path d="M539 125H561" class="A rd1"/>
+<rect x="20" y="164" width="700" height="36" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".5"/>
+<text x="34" y="187" class="b rd z2">💥 cascading abort: T2 must roll back too, but it already committed</text>
+<path d="M20 214H720" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="238" class="dk z5"><tspan class="b rd">⚙️ </tspan>fix → keep X locks until commit or abort = <tspan class="b s3">strict 2PL ↓</tspan></text>
+</g>
+
+<!-- ============ STRICT / RIGOROUS ============ -->
+<rect x="30" y="810" width="1540" height="380" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="796" width="540" height="30" rx="6" fill="#5b8a7a"/><text x="320" y="817" class="c w">🔒 CLASSIC · STRICT · RIGOROUS · WHEN LOCKS COME BACK</text>
+
+<g transform="translate(50,840)">
+<rect width="490" height="330" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="280" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">📜 Classic 2PL</text><text x="474" y="24" class="e g z2">baseline</text>
+<rect x="20" y="52" width="450" height="46" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#52708f"/>
+<text x="34" y="71" class="key">S and X both released during</text><text x="34" y="89" class="key">the shrinking phase</text>
+<text x="20" y="145" class="b rd z5">X 🔒</text><text x="20" y="175" class="b s1 z5">S 🔒</text>
+<rect x="80" y="130" width="300" height="20" rx="4" fill="#fff" stroke="#e2e8f0"/><rect x="80" y="160" width="300" height="20" rx="4" fill="#fff" stroke="#e2e8f0"/>
+<rect x="80" y="130" width="180" height="20" rx="4" fill="#b65a5a" fill-opacity=".8"/><text x="266" y="145" class="b rd z5">🔓 early</text>
+<rect x="80" y="160" width="220" height="20" rx="4" fill="#52708f" fill-opacity=".8"/><text x="306" y="175" class="b s1 z5">🔓 early</text>
+<path d="M210 122V196" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-dasharray="4 3"/><path d="M380 122V196" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-dasharray="4 3"/>
+<path d="M80 196H380" fill="none" stroke="#cbd5e1"/>
+<text x="80" y="212" class="c g z5">start</text><text x="210" y="212" class="c b am z5">🎯 lock point</text><text x="380" y="212" class="c b gr z5">🏁 commit</text>
+<text x="20" y="238" class="b gr z5">✅ conflict serializable</text>
+<text x="20" y="258" class="b rd z5">❌ dirty reads · cascading aborts</text>
+<path d="M20 272H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="294" class="dk z5"><tspan class="b s1">⚙️ </tspan>shortest holds → most concurrency,</text><text x="20" y="312" class="dk z5">but schedules aren't recoverable</text>
+</g>
+
+<g transform="translate(555,840)">
+<rect width="490" height="330" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="280" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🔒 Strict 2PL</text><text x="474" y="24" class="e g z2">X held to the end</text>
+<rect x="20" y="52" width="450" height="46" rx="6" fill="#eef5f2"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#5b8a7a"/>
+<text x="34" y="71" class="key">X held until commit or abort ·</text><text x="34" y="89" class="key">S may still release early</text>
+<text x="20" y="145" class="b rd z5">X 🔒</text><text x="20" y="175" class="b s1 z5">S 🔒</text>
+<rect x="80" y="130" width="300" height="20" rx="4" fill="#fff" stroke="#e2e8f0"/><rect x="80" y="160" width="300" height="20" rx="4" fill="#fff" stroke="#e2e8f0"/>
+<rect x="80" y="130" width="300" height="20" rx="4" fill="#b65a5a" fill-opacity=".8"/><text x="386" y="145" class="b gr z5">🔓 at commit</text>
+<rect x="80" y="160" width="190" height="20" rx="4" fill="#52708f" fill-opacity=".8"/><text x="276" y="175" class="b s1 z5">🔓 early</text>
+<path d="M210 122V196" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-dasharray="4 3"/><path d="M380 122V196" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-dasharray="4 3"/>
+<path d="M80 196H380" fill="none" stroke="#cbd5e1"/>
+<text x="80" y="212" class="c g z5">start</text><text x="210" y="212" class="c b am z5">🎯 lock point</text><text x="380" y="212" class="c b gr z5">🏁 commit</text>
+<text x="20" y="238" class="b gr z5">✅ serializable · no dirty reads</text>
+<text x="20" y="258" class="b gr z5">✅ no cascading aborts · recoverable</text>
+<path d="M20 272H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="294" class="dk z5"><tspan class="b s3">⚙️ </tspan>more contention on written rows,</text><text x="20" y="312" class="dk z5">early S release keeps reads flowing</text>
+</g>
+
+<g transform="translate(1060,840)">
+<rect width="490" height="330" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="280" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🧱 Rigorous 2PL</text><text x="474" y="24" class="e g z2">aka strong strict 2PL</text>
+<rect x="20" y="52" width="450" height="46" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#a06a7c"/>
+<text x="34" y="71" class="key">S and X both held until</text><text x="34" y="89" class="key">commit or abort</text>
+<text x="20" y="145" class="b rd z5">X 🔒</text><text x="20" y="175" class="b s1 z5">S 🔒</text>
+<rect x="80" y="130" width="300" height="20" rx="4" fill="#b65a5a" fill-opacity=".8"/><text x="386" y="145" class="b gr z5">🔓 at commit</text>
+<rect x="80" y="160" width="300" height="20" rx="4" fill="#52708f" fill-opacity=".8"/><text x="386" y="175" class="b gr z5">🔓 at commit</text>
+<path d="M210 122V196" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-dasharray="4 3"/><path d="M380 122V196" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-dasharray="4 3"/>
+<path d="M80 196H380" fill="none" stroke="#cbd5e1"/>
+<text x="80" y="212" class="c g z5">start</text><text x="210" y="212" class="c b am z5">🎯 lock point</text><text x="380" y="212" class="c b gr z5">🏁 commit</text>
+<text x="20" y="238" class="b gr z5">✅ everything strict 2PL gives</text>
+<text x="20" y="258" class="b gr z5">✅ commit order = serialization order</text>
+<path d="M20 272H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="294" class="dk z5"><tspan class="b s2">⚙️ </tspan>readers block writers longer →</text><text x="20" y="312" class="dk z5">lowest concurrency of the three</text>
+</g>
+
+<!-- ============ COMPARISON + WATCH OUT ============ -->
+<rect x="30" y="1230" width="1540" height="300" rx="14" fill="#fff" stroke="#9a7432" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1216" width="420" height="30" rx="6" fill="#9a7432"/><text x="260" y="1237" class="c w">📊 COMPARISON · AND WHAT 2PL DOESN'T FIX</text>
+
+<g transform="translate(50,1260)">
+<rect width="1000" height="250" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="980" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">📊 Comparison in practice</text><text x="984" y="24" class="e g z2">longer holds → safer, less concurrent</text>
+<rect x="20" y="52" width="960" height="152" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<rect x="20" y="52" width="960" height="32" rx="6" fill="#f1f5f9"/><rect x="20" y="72" width="960" height="12" fill="#f1f5f9"/>
+<path d="M220 52V204M420 52V204M620 52V204M810 52V204" fill="none" stroke="#e2e8f0"/>
+<path d="M20 84H980M20 124H980M20 164H980" fill="none" stroke="#e2e8f0"/>
+<text x="34" y="73" class="b dk z2">Protocol</text><text x="234" y="73" class="b dk z2">🔒 X lock release</text><text x="434" y="73" class="b dk z2">🔒 S lock release</text><text x="634" y="73" class="b dk z2">🌊 Cascading aborts</text><text x="824" y="73" class="b dk z2">♻️ Recoverable</text>
+<rect x="20" y="84" width="4" height="40" fill="#52708f"/>
+<text x="34" y="109" class="b s1 z2">📜 Classic 2PL</text><text x="234" y="109" class="dk z2">⏳ shrinking phase</text><text x="434" y="109" class="dk z2">⏳ shrinking phase</text><text x="634" y="109" class="b rd z2">⚠️ possible</text><text x="824" y="109" class="b rd z2">❌ not guaranteed</text>
+<rect x="20" y="124" width="4" height="40" fill="#5b8a7a"/>
+<text x="34" y="149" class="b s3 z2">🔒 Strict 2PL</text><text x="234" y="149" class="b dk z2">🏁 commit / abort</text><text x="434" y="149" class="dk z2">⏳ shrinking phase</text><text x="634" y="149" class="b gr z2">✅ prevented</text><text x="824" y="149" class="b gr z2">✅ guaranteed</text>
+<rect x="20" y="164" width="4" height="40" fill="#a06a7c"/>
+<text x="34" y="189" class="b s2 z2">🧱 Rigorous 2PL</text><text x="234" y="189" class="b dk z2">🏁 commit / abort</text><text x="434" y="189" class="b dk z2">🏁 commit / abort</text><text x="634" y="189" class="b gr z2">✅ prevented</text><text x="824" y="189" class="b gr z2">✅ guaranteed</text>
+<text x="20" y="230" class="dk z5"><tspan class="b am">⚙️ </tspan>down the table: X held longer, then S too → safer schedules, more blocking</text>
+</g>
+
+<g transform="translate(1070,1260)">
+<rect width="480" height="250" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="460" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">⚠️ 2PL ≠ deadlock-free</text>
+<rect x="20" y="52" width="440" height="46" rx="6" fill="#f8eeee"/><rect x="20" y="52" width="4" height="46" rx="2" fill="#b65a5a"/>
+<text x="34" y="71" class="key">longer holds → longer queues, tail</text><text x="34" y="89" class="key">latency and more deadlocks on hot rows</text>
+<text x="20" y="124" class="dk z5"><tspan class="b s1">👤 T1</tspan> holds 🔒 A · waits ⏳ for B</text>
+<text x="20" y="146" class="dk z5"><tspan class="b s2">👤 T2</tspan> holds 🔒 B · waits ⏳ for A</text>
+<text x="20" y="170" class="b rd z5">🔁 circular wait → 2PL alone can't break it</text>
+<path d="M20 186H460" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="210" class="dk z5">🛠️ pair it with:</text>
+<text x="20" y="230" class="b gr z5">🔢 lock ordering · ⏱️ timeouts · 🔍 cycle detection</text>
+</g>
+</svg>

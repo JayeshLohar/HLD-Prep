@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1320" width="1600" height="1320" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>
+text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.dk{fill:#1e293b}.g{fill:#64748b}.w{fill:#fff;font-weight:700}.wl{fill:#f1f5f9}
+.s1{fill:#52708f}.s2{fill:#a06a7c}.s3{fill:#5b8a7a}.rd{fill:#b65a5a}.am{fill:#9a7432}.gr{fill:#4f8a62}
+.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}
+.key{font-size:15px;font-weight:600;fill:#1e293b}
+.z2{font-size:14px}.z5{font-size:13px}.z6{font-size:16px}
+.A{fill:none;stroke-width:1.6;stroke-linecap:round}
+.pd{fill:#eef2f7;stroke:#52708f;stroke-opacity:.7}.pr{fill:#fbf5ea;stroke:#9a7432;stroke-opacity:.7}.pb{fill:#f6eef1;stroke:#a06a7c;stroke-opacity:.7}
+.s11{stroke:#52708f;marker-end:url(#a-s1)}.s21{stroke:#a06a7c;marker-end:url(#a-s2)}
+</style>
+<defs>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1320" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a06a7c" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">📜 <tspan class="s2">LSM</tspan> internals · WAL → MemTable → SSTable → compaction</text>
+<text x="30" y="94" class="g" font-size="15">Log first for durability, sorted memory for fast writes, immutable files on disk, and background compaction to keep space and lookups bounded.</text>
+
+<!-- ============ PIPELINE STRIP ============ -->
+<rect x="30" y="116" width="1540" height="84" rx="12" fill="#fff" stroke="#cbd5e1"/>
+<rect x="45" y="132" width="190" height="52" rx="6" fill="#fff" stroke="#52708f" stroke-opacity=".7"/>
+<text x="140" y="154" class="c b s1 z2">✏️ put · del</text><text x="140" y="174" class="c g z5">client write</text>
+<path d="M239 158H261" class="A s11"/>
+<rect x="265" y="132" width="190" height="52" rx="6" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/>
+<text x="360" y="154" class="c b s1 z2">📝 WAL</text><text x="360" y="174" class="c g z5">disk · append first</text>
+<path d="M459 158H481" class="A s11"/>
+<rect x="485" y="132" width="190" height="52" rx="6" fill="#52708f" fill-opacity=".85"/>
+<text x="580" y="154" class="c w z2">🧠 MemTable</text><text x="580" y="174" class="c wl z5">RAM · sorted</text>
+<path d="M679 158H701" class="A s11"/>
+<rect x="705" y="132" width="190" height="52" rx="6" fill="#fff" stroke="#52708f" stroke-opacity=".7" stroke-dasharray="4 3"/>
+<text x="800" y="154" class="c b s1 z2">❄️ immutable</text><text x="800" y="174" class="c g z5">frozen · flushing</text>
+<path d="M899 158H921" class="A s21"/>
+<rect x="925" y="132" width="190" height="52" rx="6" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"/>
+<text x="1020" y="154" class="c b s2 z2">📦 L0 SSTables</text><text x="1020" y="174" class="c g z5">flushed · may overlap</text>
+<path d="M1119 158H1141" class="A s21"/>
+<rect x="1145" y="132" width="190" height="52" rx="6" fill="#a06a7c" fill-opacity=".85"/>
+<text x="1240" y="154" class="c w z2">🧹 compaction</text><text x="1240" y="174" class="c wl z5">merge · drop stale</text>
+<path d="M1339 158H1361" class="A s21"/>
+<rect x="1365" y="132" width="190" height="52" rx="6" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"/>
+<text x="1460" y="154" class="c b s2 z2">📦 L1 → Ln</text><text x="1460" y="174" class="c g z5">disjoint · ~10× each</text>
+
+<!-- ============ WRITE PATH ============ -->
+<rect x="30" y="250" width="1540" height="500" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="236" width="420" height="30" rx="6" fill="#52708f"/><text x="260" y="257" class="c w">📥 WRITE PATH · WAL → MEMTABLE → SSTABLE</text>
+
+<!-- WAL -->
+<g transform="translate(50,280)">
+<rect width="490" height="450" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">📝 WAL · write-ahead log</text><rect x="282" y="8" width="192" height="24" rx="12" class="pd"/><text x="378" y="25" class="c b s1 z5">💾 disk · append-only</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">log every change before acking the write</text>
+<text x="20" y="110" class="b s1 z5">📜 append-only file · newest at the tail</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"><rect x="20" y="120" width="86" height="28" rx="4"/><rect x="112" y="120" width="86" height="28" rx="4"/><rect x="296" y="120" width="86" height="28" rx="4"/></g>
+<rect x="204" y="120" width="86" height="28" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".7"/>
+<rect x="388" y="120" width="82" height="28" rx="4" fill="#fff" stroke="#94a3b8" stroke-dasharray="4 3"/>
+<text x="63" y="139" class="c b s1 z5">put k1</text><text x="155" y="139" class="c b s1 z5">put k2</text><text x="247" y="139" class="c b rd z5">del k3</text><text x="339" y="139" class="c b s1 z5">put k1</text><text x="429" y="139" class="c g z5">▸ next</text>
+<text x="20" y="172" class="rd z5">⚠️ RAM alone isn't enough · crash = lost memtable</text>
+<rect x="20" y="184" width="450" height="70" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="204" class="b s1 z5">⏱ order of one write</text>
+<rect x="34" y="214" width="120" height="28" rx="4" fill="#fff" stroke="#52708f" stroke-opacity=".7"/><text x="94" y="233" class="c b s1 z5">✏️ write</text>
+<path d="M158 228H172" class="A s11"/>
+<rect x="176" y="214" width="150" height="28" rx="4" fill="#52708f" fill-opacity=".85"/><text x="251" y="233" class="c w z5">📝 append WAL</text>
+<path d="M330 228H344" class="A s11"/>
+<rect x="348" y="214" width="108" height="28" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".7"/><text x="402" y="233" class="c b gr z5">✅ ack</text>
+<rect x="20" y="266" width="450" height="104" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<path d="M245 274V362" fill="none" stroke="#e2e8f0"/>
+<text x="34" y="290" class="b s1 z5">🔁 crash recovery</text>
+<text x="34" y="314" class="dk z5">replay WAL on restart</text>
+<text x="34" y="336" class="dk z5">→ memtable rebuilt</text>
+<text x="34" y="356" class="g z5">nothing acked is lost</text>
+<text x="259" y="290" class="b s1 z5">✂️ rotation</text>
+<text x="259" y="314" class="dk z5">memtable flushed to SST</text>
+<text x="259" y="336" class="dk z5">→ old segment truncated</text>
+<text x="259" y="356" class="g z5">or archived</text>
+<path d="M20 382H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="402" class="dk z5"><tspan class="b s1">⚙️ </tspan>durability with no random disk writes</text>
+<text x="20" y="422" class="dk z5">→ rotation keeps the WAL small</text>
+</g>
+
+<!-- MemTable -->
+<g transform="translate(555,280)">
+<rect width="490" height="450" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🧠 MemTable · sorted</text><rect x="259" y="8" width="215" height="24" rx="12" class="pr"/><text x="366" y="25" class="c b am z5">⚡ RAM · mutable → frozen</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">absorb writes in RAM, kept sorted by key</text>
+<text x="20" y="110" class="b s1 z5">🪜 skip list (or a balanced tree)</text>
+<path d="M60 131H260M302 131H434" class="A s11"/>
+<path d="M60 159H140M182 159H260M302 159H380M422 159H434" class="A s11"/>
+<path d="M60 187H80M122 187H140M182 187H200M242 187H260M302 187H320M362 187H380M422 187H434" class="A s11"/>
+<g fill="#52708f" fill-opacity=".85"><rect x="20" y="120" width="40" height="22" rx="4"/><rect x="20" y="148" width="40" height="22" rx="4"/><rect x="20" y="176" width="40" height="22" rx="4"/></g>
+<text x="40" y="135" class="c w z5">L2</text><text x="40" y="163" class="c w z5">L1</text><text x="40" y="191" class="c w z5">L0</text>
+<g fill="#fff" stroke="#52708f" stroke-opacity=".7">
+<rect x="142" y="148" width="40" height="22" rx="4"/><rect x="382" y="148" width="40" height="22" rx="4"/>
+<rect x="82" y="176" width="40" height="22" rx="4"/><rect x="142" y="176" width="40" height="22" rx="4"/><rect x="202" y="176" width="40" height="22" rx="4"/><rect x="322" y="176" width="40" height="22" rx="4"/><rect x="382" y="176" width="40" height="22" rx="4"/>
+</g>
+<g fill="#fbf5ea" stroke="#9a7432" stroke-width="1.4"><rect x="262" y="120" width="40" height="22" rx="4"/><rect x="262" y="148" width="40" height="22" rx="4"/><rect x="262" y="176" width="40" height="22" rx="4"/></g>
+<g fill="#fff" stroke="#94a3b8" stroke-dasharray="3 2"><rect x="436" y="120" width="34" height="22" rx="4"/><rect x="436" y="148" width="34" height="22" rx="4"/><rect x="436" y="176" width="34" height="22" rx="4"/></g>
+<text x="282" y="135" class="c b am z5">42</text><text x="282" y="163" class="c b am z5">42</text><text x="282" y="191" class="c b am z5">42</text>
+<text x="162" y="163" class="c s1 z5">20</text><text x="402" y="163" class="c s1 z5">60</text>
+<text x="102" y="191" class="c s1 z5">10</text><text x="162" y="191" class="c s1 z5">20</text><text x="222" y="191" class="c s1 z5">30</text><text x="342" y="191" class="c s1 z5">50</text><text x="402" y="191" class="c s1 z5">60</text>
+<text x="453" y="135" class="c g z5">∅</text><text x="453" y="163" class="c g z5">∅</text><text x="453" y="191" class="c g z5">∅</text>
+<text x="20" y="220" class="g z5">📍 get(42) rides the top lane · ~log n hops</text>
+<rect x="20" y="230" width="450" height="140" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="252" class="b s1 z5">🔄 rotation at a size threshold</text>
+<rect x="34" y="264" width="196" height="28" rx="4" fill="#52708f" fill-opacity=".85"/><text x="132" y="283" class="c w z5">🧠 active · new writes</text>
+<path d="M234 278H250" class="A s11"/>
+<rect x="256" y="264" width="200" height="28" rx="4" fill="#fff" stroke="#52708f" stroke-opacity=".7" stroke-dasharray="4 3"/><text x="356" y="283" class="c b s1 z5">❄️ immutable · frozen</text>
+<path d="M356 293V302" class="A s11"/>
+<rect x="256" y="304" width="200" height="28" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="356" y="323" class="c b am z5">💾 bg flush → L0 SST</text>
+<text x="34" y="314" class="g z5">a fresh memtable</text>
+<text x="34" y="332" class="g z5">takes new writes</text>
+<text x="34" y="358" class="gr z5">✅ flush runs in background · no stall</text>
+<path d="M20 382H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="402" class="dk z5"><tspan class="b s1">⚙️ </tspan>sorted in RAM → flush = one sequential file</text>
+<text x="20" y="422" class="dk z5">→ also keeps in-memory range scans fast</text>
+</g>
+
+<!-- SSTable -->
+<g transform="translate(1060,280)">
+<rect width="490" height="450" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">📦 SSTable · sorted file</text><rect x="298" y="8" width="176" height="24" rx="12" class="pd"/><text x="386" y="25" class="c b s1 z5">💾 disk · immutable</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">immutable file of sorted key-value blocks</text>
+<text x="20" y="110" class="b s1 z5">📄 file layout</text>
+<g fill="#52708f" fill-opacity=".85"><rect x="20" y="120" width="64" height="32" rx="4"/><rect x="88" y="120" width="64" height="32" rx="4"/><rect x="156" y="120" width="64" height="32" rx="4"/><rect x="224" y="120" width="64" height="32" rx="4"/></g>
+<text x="52" y="141" class="c w z5">a–f</text><text x="120" y="141" class="c w z5">g–m</text><text x="188" y="141" class="c w z5">n–s</text><text x="256" y="141" class="c w z5">t–z</text>
+<rect x="294" y="120" width="84" height="32" rx="4" fill="#fff" stroke="#52708f" stroke-opacity=".7"/><text x="336" y="141" class="c b s1 z5">🗂️ index</text>
+<rect x="384" y="120" width="86" height="32" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="427" y="141" class="c b am z5">🌸 bloom</text>
+<text x="20" y="172" class="g z5">sorted data blocks + metadata to find them</text>
+<rect x="20" y="182" width="450" height="80" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="202" class="b s1 z5">🗂️ sparse index · first key → block</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"><rect x="34" y="212" width="98" height="24" rx="4"/><rect x="246" y="212" width="98" height="24" rx="4"/><rect x="352" y="212" width="98" height="24" rx="4"/></g>
+<rect x="140" y="212" width="98" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-width="1.4"/>
+<text x="83" y="228" class="c s1 z5">a → blk1</text><text x="189" y="228" class="c b am z5">g → blk2</text><text x="295" y="228" class="c s1 z5">n → blk3</text><text x="401" y="228" class="c s1 z5">t → blk4</text>
+<text x="34" y="254" class="g z5">get(k): g ≤ k &lt; n → read blk 2 only</text>
+<rect x="20" y="272" width="450" height="98" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="292" class="b s1 z5">🌸 bloom filter · bitset in RAM</text>
+<g fill="#fff" stroke="#cbd5e1">
+<rect x="34" y="302" width="22" height="20" rx="3"/><rect x="109" y="302" width="22" height="20" rx="3"/><rect x="134" y="302" width="22" height="20" rx="3"/><rect x="184" y="302" width="22" height="20" rx="3"/><rect x="209" y="302" width="22" height="20" rx="3"/><rect x="234" y="302" width="22" height="20" rx="3"/><rect x="284" y="302" width="22" height="20" rx="3"/><rect x="309" y="302" width="22" height="20" rx="3"/><rect x="359" y="302" width="22" height="20" rx="3"/><rect x="409" y="302" width="22" height="20" rx="3"/>
+</g>
+<g fill="#9a7432" fill-opacity=".85"><rect x="59" y="302" width="22" height="20" rx="3"/><rect x="84" y="302" width="22" height="20" rx="3"/><rect x="159" y="302" width="22" height="20" rx="3"/><rect x="259" y="302" width="22" height="20" rx="3"/><rect x="334" y="302" width="22" height="20" rx="3"/><rect x="384" y="302" width="22" height="20" rx="3"/></g>
+<text x="34" y="342" class="dk z5">“no” → definitely absent · skip the file</text>
+<text x="34" y="362" class="g z5">“maybe” → check index + read one block</text>
+<path d="M20 382H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="402" class="dk z5"><tspan class="b s1">⚙️ </tspan>never edited in place → no page locks</text>
+<text x="20" y="422" class="dk z5">→ snapshots + backups = copy the files</text>
+</g>
+
+<!-- ============ CLEANUP ============ -->
+<rect x="30" y="790" width="1540" height="500" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="776" width="380" height="30" rx="6" fill="#a06a7c"/><text x="240" y="797" class="c w">🧹 CLEANUP · TOMBSTONES + COMPACTION</text>
+
+<!-- Tombstones -->
+<g transform="translate(50,820)">
+<rect width="490" height="450" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🪦 Tombstones · delete markers</text><rect x="321" y="8" width="153" height="24" rx="12" class="pr"/><text x="397" y="25" class="c b am z5">⚡ RAM / 💾 disk</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#a06a7c"/>
+<text x="34" y="74" class="key">delete = write a marker, not erase data</text>
+<text x="20" y="110" class="b s2 z5">📚 key k across levels · newest on top</text>
+<text x="20" y="138" class="b s2 z5">🧠 mem</text><text x="20" y="172" class="b s2 z5">L1</text><text x="20" y="206" class="b s2 z5">L2</text>
+<rect x="96" y="120" width="210" height="26" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4"/><text x="201" y="138" class="c b rd z5">🪦 k · seq 9</text>
+<g fill="#fff" stroke="#94a3b8" stroke-dasharray="4 3"><rect x="96" y="154" width="210" height="26" rx="4"/><rect x="96" y="188" width="210" height="26" rx="4"/></g>
+<text x="201" y="172" class="c g z5">k = v2 · seq 5</text><text x="201" y="206" class="c g z5">k = v1 · seq 2</text>
+<text x="320" y="138" class="b rd z5">◀ read stops here</text><text x="320" y="172" class="g z5">shadowed</text><text x="320" y="206" class="g z5">shadowed</text>
+<text x="20" y="236" class="rd z5">⚠️ erase too early → old v2 / v1 reappears</text>
+<rect x="20" y="250" width="450" height="120" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="272" class="b s2 z5">♻️ lifecycle</text>
+<text x="34" y="294" class="dk z5"><tspan class="b s2">1.</tspan> del(k) writes 🪦 + a seq number</text>
+<text x="34" y="316" class="dk z5"><tspan class="b s2">2.</tspan> reads hit 🪦 → key is missing</text>
+<text x="34" y="338" class="dk z5"><tspan class="b s2">3.</tspan> compaction: no older copies below?</text>
+<text x="34" y="358" class="gr z5">   → drop 🪦 + shadowed versions</text>
+<path d="M20 382H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="402" class="dk z5"><tspan class="b s2">⚙️ </tspan>deletes are cheap writes · space freed later</text>
+<text x="20" y="422" class="dk z5">→ piles of 🪦 slow scans until compacted</text>
+</g>
+
+<!-- Size-tiered -->
+<g transform="translate(555,820)">
+<rect width="490" height="450" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🧺 Size-tiered (STC)</text><rect x="251" y="8" width="223" height="24" rx="12" class="pb"/><text x="362" y="25" class="c b s2 z5">⚙️ background · write-opt</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#a06a7c"/>
+<text x="34" y="74" class="key">merge similar-size SSTables into a bigger one</text>
+<text x="20" y="110" class="b s2 z5">📐 tiers of similar-size files</text>
+<text x="20" y="137" class="b s2 z5">T1</text><text x="20" y="177" class="b s2 z5">T2</text>
+<g fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"><rect x="56" y="120" width="34" height="24" rx="4"/><rect x="96" y="120" width="34" height="24" rx="4"/><rect x="136" y="120" width="34" height="24" rx="4"/><rect x="176" y="120" width="34" height="24" rx="4"/>
+<rect x="56" y="160" width="64" height="24" rx="4"/><rect x="126" y="160" width="64" height="24" rx="4"/><rect x="196" y="160" width="64" height="24" rx="4"/><rect x="266" y="160" width="64" height="24" rx="4"/></g>
+<path d="M216 132H240" class="A s21"/>
+<rect x="246" y="120" width="64" height="24" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="278" y="137" class="c w z5">SST</text>
+<text x="322" y="137" class="g z5">→ joins T2</text>
+<text x="88" y="177" class="c s2 z5">SST</text><text x="158" y="177" class="c s2 z5">SST</text><text x="228" y="177" class="c s2 z5">SST</text><text x="298" y="177" class="c s2 z5">SST</text>
+<path d="M336 172H352" class="A s21"/>
+<rect x="358" y="160" width="112" height="24" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="414" y="177" class="c w z5">big SST</text>
+<text x="20" y="208" class="g z5">~4 similar files → merge into 1 bigger</text>
+<rect x="20" y="222" width="450" height="148" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<path d="M245 230V362" fill="none" stroke="#e2e8f0"/>
+<text x="34" y="246" class="b gr z5">✅ pros</text>
+<text x="34" y="270" class="dk z5">low write amplification</text>
+<text x="34" y="292" class="dk z5">rewrites data fewer times</text>
+<text x="34" y="314" class="dk z5">fits high-ingest,</text>
+<text x="34" y="336" class="dk z5">append-mostly loads</text>
+<text x="259" y="246" class="b rd z5">⚠️ cons</text>
+<text x="259" y="270" class="dk z5">high space amplification</text>
+<text x="259" y="292" class="dk z5">temp dupes during merges</text>
+<text x="259" y="314" class="dk z5">ranges overlap in a tier</text>
+<text x="259" y="336" class="dk z5">→ looser point reads</text>
+<path d="M20 382H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="402" class="dk z5"><tspan class="b s2">⚙️ </tspan>best when writes far outnumber reads</text>
+<text x="20" y="422" class="dk z5">→ keep disk headroom for big merges</text>
+</g>
+
+<!-- Leveled -->
+<g transform="translate(1060,820)">
+<rect width="490" height="450" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🪜 Leveled (LCS)</text><rect x="259" y="8" width="215" height="24" rx="12" class="pb"/><text x="366" y="25" class="c b s2 z5">⚙️ background · read-opt</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#a06a7c"/>
+<text x="34" y="74" class="key">levels grow ~10× · L1+ ranges never overlap</text>
+<text x="20" y="110" class="b s2 z5">📏 L0 overlaps · L1+ disjoint</text>
+<text x="20" y="137" class="b s2 z5">L0</text><text x="20" y="173" class="b s2 z5">L1</text><text x="20" y="209" class="b s2 z5">L2</text>
+<g fill="#fff" stroke="#a06a7c" stroke-opacity=".7" stroke-dasharray="4 3"><rect x="56" y="120" width="96" height="24" rx="4"/><rect x="158" y="120" width="96" height="24" rx="4"/><rect x="260" y="120" width="96" height="24" rx="4"/></g>
+<text x="104" y="137" class="c s2 z5">a–m</text><text x="206" y="137" class="c s2 z5">f–t</text><text x="308" y="137" class="c s2 z5">c–p</text>
+<text x="368" y="137" class="b am z5">⚠ overlap</text>
+<g fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"><rect x="56" y="156" width="90" height="24" rx="4"/><rect x="248" y="156" width="90" height="24" rx="4"/><rect x="344" y="156" width="90" height="24" rx="4"/>
+<rect x="56" y="192" width="44" height="24" rx="4"/><rect x="104" y="192" width="44" height="24" rx="4"/><rect x="248" y="192" width="44" height="24" rx="4"/><rect x="296" y="192" width="44" height="24" rx="4"/><rect x="344" y="192" width="44" height="24" rx="4"/><rect x="392" y="192" width="44" height="24" rx="4"/></g>
+<g fill="#fbf5ea" stroke="#9a7432" stroke-width="1.4"><rect x="152" y="156" width="90" height="24" rx="4"/><rect x="152" y="192" width="44" height="24" rx="4"/><rect x="200" y="192" width="44" height="24" rx="4"/></g>
+<text x="101" y="173" class="c s2 z5">a–f</text><text x="197" y="173" class="c b am z5">g–m</text><text x="293" y="173" class="c s2 z5">n–s</text><text x="389" y="173" class="c s2 z5">t–z</text>
+<text x="78" y="209" class="c s2 z5">a–c</text><text x="126" y="209" class="c s2 z5">d–f</text><text x="174" y="209" class="c b am z5">g–i</text><text x="222" y="209" class="c b am z5">j–m</text><text x="270" y="209" class="c s2 z5">n–p</text><text x="318" y="209" class="c s2 z5">q–s</text><text x="366" y="209" class="c s2 z5">t–v</text><text x="414" y="209" class="c s2 z5">w–z</text>
+<text x="20" y="238" class="am z5">merge g–m into L2 → rewrites g–i + j–m</text>
+<rect x="20" y="250" width="450" height="120" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<path d="M245 258V362" fill="none" stroke="#e2e8f0"/>
+<text x="34" y="272" class="b gr z5">✅ pros</text>
+<text x="34" y="294" class="dk z5">low space amplification</text>
+<text x="34" y="316" class="dk z5">≤ 1 SST per level per key</text>
+<text x="34" y="338" class="dk z5">→ predictable point reads</text>
+<text x="259" y="272" class="b rd z5">⚠️ cons</text>
+<text x="259" y="294" class="dk z5">high write amplification</text>
+<text x="259" y="316" class="dk z5">rewrites overlapping SSTs</text>
+<text x="259" y="338" class="dk z5">→ more background I/O</text>
+<path d="M20 382H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="402" class="dk z5"><tspan class="b s2">⚙️ </tspan>RocksDB's default · reads stay bounded</text>
+<text x="20" y="422" class="dk z5">→ FIFO / time-window: drop expired files by TTL</text>
+</g>
+
+</svg>

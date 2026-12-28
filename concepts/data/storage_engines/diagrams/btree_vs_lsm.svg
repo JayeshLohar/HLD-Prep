@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1210" width="1600" height="1210" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>
+text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.dk{fill:#1e293b}.g{fill:#64748b}.w{fill:#fff;font-weight:700}
+.s1{fill:#52708f}.s2{fill:#a06a7c}.s3{fill:#5b8a7a}.rd{fill:#b65a5a}.am{fill:#9a7432}.gr{fill:#4f8a62}
+.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}
+.key{font-size:15px;font-weight:600;fill:#1e293b}
+.z2{font-size:14px}.z5{font-size:13px}.z6{font-size:16px}
+.A{fill:none;stroke-width:1.6;stroke-linecap:round}
+.s11{stroke:#52708f;marker-end:url(#a-s1)}.s21{stroke:#a06a7c;marker-end:url(#a-s2)}.am1{stroke:#9a7432;stroke-width:2.2;marker-end:url(#a-am)}
+.E{fill:none;stroke:#94a3b8;stroke-width:1.2}.L{fill:none;stroke:#52708f;stroke-width:2;stroke-linecap:round}
+</style>
+<defs>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#9a7432" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1210" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🗄️ <tspan class="s1">B-tree</tspan> vs <tspan class="s2">LSM tree</tspan> · page-oriented vs log-structured</text>
+<text x="30" y="94" class="g" font-size="15">Both keep keys sorted for fast lookups and range scans, but they store pages, apply updates and use disk I/O in opposite ways.</text>
+
+<!-- ============ PAGE-ORIENTED · B+ TREE ============ -->
+<rect x="30" y="140" width="1540" height="500" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="300" height="30" rx="6" fill="#52708f"/><text x="200" y="147" class="c w">🌳 PAGE-ORIENTED · B+ TREE</text>
+
+<!-- B+ layout -->
+<g transform="translate(50,170)">
+<rect width="490" height="450" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🧱 Layout · fixed-size pages</text><text x="474" y="24" class="e g z2">4–16 KB</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">pages form a balanced tree · leaves hold keys</text>
+<path d="M241 120L129 138M241 120L353 138M129 160L73 178M129 160L185 178M353 160L297 178M353 160L409 178" class="E"/>
+<rect x="171" y="98" width="140" height="22" rx="4" fill="#52708f" fill-opacity=".85"/><text x="241" y="113" class="c w z5">🌳 root [50]</text>
+<rect x="64" y="138" width="130" height="22" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="129" y="153" class="c b s1 z5">internal [25]</text>
+<rect x="288" y="138" width="130" height="22" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="353" y="153" class="c b s1 z5">internal [75]</text>
+<g fill="#fff" stroke="#52708f" stroke-opacity=".7"><rect x="24" y="178" width="98" height="24" rx="4"/><rect x="136" y="178" width="98" height="24" rx="4"/><rect x="248" y="178" width="98" height="24" rx="4"/><rect x="360" y="178" width="98" height="24" rx="4"/></g>
+<text x="73" y="194" class="c dk z5">🍃 10·20</text><text x="185" y="194" class="c dk z5">🍃 30·42</text><text x="297" y="194" class="c dk z5">🍃 50·60</text><text x="409" y="194" class="c dk z5">🍃 80·90</text>
+<path d="M122 190H136M234 190H248M346 190H360" class="L"/>
+<text x="20" y="230" class="b s1 z5">📄 one page · mutable, fixed size</text>
+<rect x="20" y="238" width="70" height="28" rx="4" fill="#9a7432" fill-opacity=".85"/><text x="55" y="257" class="c w z5">hdr</text>
+<g fill="#52708f" fill-opacity=".85"><rect x="94" y="238" width="64" height="28" rx="4"/><rect x="162" y="238" width="64" height="28" rx="4"/><rect x="230" y="238" width="64" height="28" rx="4"/></g>
+<text x="126" y="257" class="c w z5">k·ptr</text><text x="194" y="257" class="c w z5">k·ptr</text><text x="262" y="257" class="c w z5">k·ptr</text>
+<rect x="298" y="238" width="172" height="28" rx="4" fill="#fff" stroke="#94a3b8" stroke-dasharray="4 3"/><text x="384" y="257" class="c g z5">free · slack</text>
+<text x="20" y="290" class="g z5">🔗 leaves linked left ↔ right for range scans</text>
+<rect x="20" y="304" width="450" height="66" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="324" class="b s1 z5">📏 why the tree stays shallow</text>
+<rect x="34" y="334" width="200" height="24" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="134" y="350" class="c b s1 z5">🌿 fan-out: 100s / page</text>
+<rect x="244" y="334" width="212" height="24" rx="4" fill="#52708f" fill-opacity=".85"/><text x="350" y="350" class="c w z5">📏 only 3–4 levels deep</text>
+<path d="M20 382H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="402" class="dk z5"><tspan class="b s1">⚙️ </tspan>internal: keys + child ptrs · leaf: keys + rows</text>
+<text x="20" y="422" class="dk z5">→ few levels = few page reads per lookup</text>
+</g>
+
+<!-- B+ read path (graph) -->
+<g transform="translate(555,170)">
+<rect width="490" height="450" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🔎 Read path · point + range</text><text x="474" y="24" class="e g z2">root → leaf</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">walk down to one leaf · scan along leaf links</text>
+<rect x="20" y="98" width="110" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".8"/><text x="75" y="114" class="c b am z5">📍 get(42)</text>
+<rect x="350" y="98" width="120" height="24" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".8"/><text x="410" y="114" class="c b s1 z5">↔ scan 30–60</text>
+<path d="M241 122L353 146M129 170L73 196M353 170L297 196M353 170L409 196" class="E"/>
+<path d="M241 122L131 145.5" class="A am1"/><path d="M129 170L183 195" class="A am1"/>
+<rect x="171" y="98" width="140" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-width="1.6"/><text x="241" y="114" class="c b am z5">1. root [50]</text>
+<rect x="64" y="146" width="130" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-width="1.6"/><text x="129" y="162" class="c b am z5">2. [25]</text>
+<rect x="288" y="146" width="130" height="24" rx="4" fill="#fff" stroke="#94a3b8"/><text x="353" y="162" class="c g z5">[75]</text>
+<rect x="24" y="196" width="98" height="26" rx="4" fill="#fff" stroke="#94a3b8"/><text x="73" y="213" class="c g z5">10·20</text>
+<rect x="136" y="196" width="98" height="26" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.6"/><text x="185" y="213" class="c b gr z5">3. 30·42 ✅</text>
+<rect x="248" y="196" width="98" height="26" rx="4" fill="#eef2f7" stroke="#52708f" stroke-width="1.6"/><text x="297" y="213" class="c b s1 z5">50·60</text>
+<rect x="360" y="196" width="98" height="26" rx="4" fill="#fff" stroke="#94a3b8" stroke-dasharray="4 3"/><text x="409" y="213" class="c g z5">80·90 stop</text>
+<path d="M122 209H136M234 209H248M346 209H360" class="L"/>
+<path d="M160 238H322" class="A s11"/>
+<text x="20" y="264" class="dk z5"><tspan class="b am">📍 point:</tspan> 3 page reads · root → [25] → leaf</text>
+<text x="20" y="286" class="dk z5"><tspan class="b s1">↔ range:</tspan> hop sibling links, stop after 60</text>
+<rect x="20" y="300" width="450" height="70" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<path d="M245 308V362" fill="none" stroke="#e2e8f0"/>
+<text x="34" y="320" class="b s1 z5">🧠 buffer pool</text>
+<text x="34" y="340" class="dk z5">root + internals stay hot</text>
+<text x="34" y="358" class="g z5">→ often 1 disk read</text>
+<text x="259" y="320" class="b s1 z5">📄 fixed-size pages</text>
+<text x="259" y="340" class="dk z5">fit cache slots neatly</text>
+<text x="259" y="358" class="g z5">→ simple caching</text>
+<path d="M20 382H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="402" class="dk z5"><tspan class="b s1">⚙️ </tspan>~3–4 page reads per lookup at most</text>
+<text x="20" y="422" class="dk z5">→ point + range reads both stay predictable</text>
+</g>
+
+<!-- B+ write path -->
+<g transform="translate(1060,170)">
+<rect width="490" height="450" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">✏️ Write path · in place + split</text><text x="474" y="24" class="e g z2">random I/O</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">edit page in buffer pool, flush it later</text>
+<rect x="20" y="98" width="140" height="32" rx="6" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="90" y="119" class="c b s1 z5">📥 load 8 KB</text>
+<path d="M164 114H176" class="A s11"/>
+<rect x="180" y="98" width="140" height="32" rx="6" fill="#52708f" fill-opacity=".85"/><text x="250" y="119" class="c w z5">✏️ edit 100 B</text>
+<path d="M324 114H336" class="A s11"/>
+<rect x="340" y="98" width="130" height="32" rx="6" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="405" y="119" class="c b am z5">💾 flush 8 KB</text>
+<text x="20" y="152" class="rd z5">a 100 B change still writes a full 8 KB page</text>
+<rect x="20" y="166" width="450" height="128" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="188" class="b s1 z5">🪓 page split · full → two half-full</text>
+<rect x="34" y="200" width="150" height="28" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".7"/><text x="109" y="219" class="c b rd z5">📄 full · 10–90</text>
+<path d="M188 214H206" class="A s11"/>
+<rect x="212" y="200" width="114" height="28" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="269" y="219" class="c b s1 z5">½ · 10–40</text>
+<rect x="340" y="200" width="114" height="28" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="397" y="219" class="c b s1 z5">½ · 50–90</text>
+<rect x="212" y="238" width="242" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="333" y="254" class="c b am z5">⬆ parent gets new key [50]</text>
+<text x="34" y="282" class="g z5">both halves keep slack space for inserts</text>
+<rect x="20" y="304" width="450" height="66" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="324" class="b s1 z5">📋 copy-on-write variant · e.g. LMDB</text>
+<rect x="34" y="334" width="150" height="24" rx="4" fill="#fff" stroke="#94a3b8" stroke-dasharray="4 3"/><text x="109" y="350" class="c g z5">old page kept</text>
+<path d="M188 346H206" class="A s11"/>
+<rect x="210" y="334" width="246" height="24" rx="4" fill="#52708f" fill-opacity=".85"/><text x="333" y="350" class="c w z5">new page + new path to root</text>
+<path d="M20 382H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="402" class="dk z5"><tspan class="b s1">⚙️ </tspan>small edits → whole-page writes (+ WAL)</text>
+<text x="20" y="422" class="dk z5">→ splits fragment pages · scattered I/O</text>
+</g>
+
+<!-- ============ LOG-STRUCTURED · LSM TREE ============ -->
+<rect x="30" y="680" width="1540" height="500" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="666" width="320" height="30" rx="6" fill="#a06a7c"/><text x="210" y="687" class="c w">📜 LOG-STRUCTURED · LSM TREE</text>
+
+<!-- LSM layout -->
+<g transform="translate(50,710)">
+<rect width="490" height="450" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🧱 Layout · log + immutable files</text><text x="474" y="24" class="e g z2">immutable</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#a06a7c"/>
+<text x="34" y="74" class="key">log + memtable → flush to sorted SSTables</text>
+<rect x="20" y="100" width="150" height="30" rx="6" fill="#a06a7c" fill-opacity=".85"/><text x="95" y="120" class="c w z5">🧠 memtable</text>
+<rect x="20" y="140" width="150" height="30" rx="6" fill="#fff" stroke="#a06a7c" stroke-opacity=".7" stroke-dasharray="4 3"/><text x="95" y="160" class="c b s2 z5">📝 WAL log</text>
+<text x="20" y="190" class="g z5">sorted, in RAM</text><text x="20" y="208" class="g z5">WAL = crash safety</text>
+<path d="M174 115H204" class="A s21"/><text x="189" y="106" class="c g z5">flush</text>
+<text x="214" y="119" class="b s2 z5">L0</text><text x="214" y="159" class="b s2 z5">L1</text><text x="214" y="199" class="b s2 z5">L2</text>
+<g fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7">
+<rect x="240" y="100" width="66" height="28" rx="4"/><rect x="312" y="100" width="66" height="28" rx="4"/><rect x="384" y="100" width="66" height="28" rx="4"/>
+<rect x="240" y="140" width="52" height="28" rx="4"/><rect x="298" y="140" width="52" height="28" rx="4"/><rect x="356" y="140" width="52" height="28" rx="4"/><rect x="414" y="140" width="52" height="28" rx="4"/>
+<rect x="240" y="180" width="230" height="28" rx="4"/>
+</g>
+<text x="273" y="119" class="c s2 z5">SST</text><text x="345" y="119" class="c s2 z5">SST</text><text x="417" y="119" class="c s2 z5">SST</text>
+<text x="266" y="159" class="c s2 z5">SST</text><text x="324" y="159" class="c s2 z5">SST</text><text x="382" y="159" class="c s2 z5">SST</text><text x="440" y="159" class="c s2 z5">SST</text>
+<text x="355" y="199" class="c s2 z5">SST × many</text>
+<text x="20" y="236" class="b s2 z5">📦 one SSTable · immutable, sorted</text>
+<rect x="20" y="244" width="230" height="28" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="135" y="263" class="c w z5">k1 k2 k3 … data blocks</text>
+<rect x="256" y="244" width="96" height="28" rx="4" fill="#fff" stroke="#a06a7c" stroke-opacity=".7"/><text x="304" y="263" class="c b s2 z5">🗂️ index</text>
+<rect x="358" y="244" width="112" height="28" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="414" y="263" class="c b am z5">🌸 bloom</text>
+<text x="20" y="292" class="g z5">newest data on top · oldest at the bottom</text>
+<rect x="20" y="304" width="450" height="66" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="324" class="b s2 z5">📈 levels grow ~10× each (leveled)</text>
+<rect x="34" y="334" width="150" height="24" rx="4" fill="#fff" stroke="#a06a7c" stroke-opacity=".7"/><text x="109" y="350" class="c b s2 z5">L0 · may overlap</text>
+<rect x="192" y="334" width="264" height="24" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="324" y="350" class="c w z5">L1+ · key ranges don't overlap</text>
+<path d="M20 382H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="402" class="dk z5"><tspan class="b s2">⚙️ </tspan>files never change once written</text>
+<text x="20" y="422" class="dk z5">→ compaction merges them down the levels</text>
+</g>
+
+<!-- LSM read path (graph) -->
+<g transform="translate(555,710)">
+<rect width="490" height="450" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🔎 Read path · newest → oldest</text><text x="474" y="24" class="e g z2">🌸 skips files</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#a06a7c"/>
+<text x="34" y="74" class="key">memtable, then SSTables newest → oldest</text>
+<rect x="80" y="98" width="120" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".8"/><text x="140" y="114" class="c b am z5">📍 get(42)</text>
+<path d="M140 122V134M140 160V174M140 200V214" class="A s21"/>
+<path d="M140 240V254" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="3 3"/>
+<rect x="40" y="136" width="200" height="24" rx="4" fill="#fff" stroke="#a06a7c" stroke-opacity=".8"/><text x="140" y="152" class="c b s2 z5">1. 🧠 memtable</text>
+<rect x="40" y="176" width="200" height="24" rx="4" fill="#fff" stroke="#94a3b8" stroke-dasharray="4 3"/><text x="140" y="192" class="c g z5">2. L0 · newest SST</text>
+<rect x="40" y="216" width="200" height="24" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.6"/><text x="140" y="232" class="c b gr z5">3. L1 · SST</text>
+<rect x="40" y="256" width="200" height="24" rx="4" fill="#fff" stroke="#cbd5e1" stroke-dasharray="4 3"/><text x="140" y="272" class="c g z5">L2 · oldest</text>
+<path d="M244 148H256M244 188H256M244 228H256" fill="none" stroke="#cbd5e1"/>
+<text x="262" y="152" class="g z5">miss</text>
+<text x="262" y="192" class="g z5">🌸 no → skip, 0 reads</text>
+<text x="262" y="232" class="b gr z5">🌸 maybe → read ✅ 42</text>
+<text x="262" y="272" class="g z5">not reached</text>
+<rect x="20" y="292" width="450" height="78" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<path d="M245 300V362" fill="none" stroke="#e2e8f0"/>
+<text x="34" y="312" class="b s2 z5">🌸 Bloom filter per file</text>
+<text x="34" y="334" class="dk z5">“no” → skip, 0 reads</text>
+<text x="34" y="354" class="g z5">“maybe” → index + block</text>
+<text x="259" y="312" class="b s2 z5">↔ range scan</text>
+<text x="259" y="334" class="dk z5">merge mem + every level</text>
+<text x="259" y="354" class="g z5">newest version wins</text>
+<path d="M20 382H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="402" class="dk z5"><tspan class="b s2">⚙️ </tspan>a miss can touch several levels · first match wins</text>
+<text x="20" y="422" class="dk z5">→ range scans can't use Bloom filters</text>
+</g>
+
+<!-- LSM write path -->
+<g transform="translate(1060,710)">
+<rect width="490" height="450" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">✏️ Write path · append + merge</text><text x="474" y="24" class="e g z2">sequential I/O</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#a06a7c"/>
+<text x="34" y="74" class="key">every write = append · merges clean up later</text>
+<rect x="20" y="98" width="120" height="32" rx="6" fill="#fff" stroke="#a06a7c" stroke-opacity=".7"/><text x="80" y="119" class="c b s2 z5">✏️ put · del</text>
+<path d="M144 114H156" class="A s21"/>
+<rect x="160" y="98" width="150" height="32" rx="6" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"/><text x="235" y="119" class="c b s2 z5">📝 WAL + 🧠 mem</text>
+<path d="M314 114H326" class="A s21"/>
+<rect x="330" y="98" width="140" height="32" rx="6" fill="#a06a7c" fill-opacity=".85"/><text x="400" y="119" class="c w z5">💾 flush SST</text>
+<text x="20" y="152" class="gr z5">sequential appends · batched, no page seeks</text>
+<rect x="20" y="166" width="450" height="128" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="188" class="b s2 z5">🧹 compaction · merge, keep newest</text>
+<rect x="34" y="200" width="100" height="28" rx="4" fill="#fff" stroke="#a06a7c" stroke-opacity=".7"/><text x="84" y="219" class="c b s2 z5">SST old</text>
+<rect x="142" y="200" width="100" height="28" rx="4" fill="#fff" stroke="#a06a7c" stroke-opacity=".7"/><text x="192" y="219" class="c b s2 z5">SST new</text>
+<path d="M246 214H264" class="A s21"/>
+<rect x="270" y="200" width="184" height="28" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".7"/><text x="362" y="219" class="c b gr z5">✅ 1 merged SST</text>
+<text x="34" y="254" class="rd z5">− old versions    − 🪦 tombstones</text>
+<text x="34" y="282" class="g z5">🪦 delete = marker until compaction</text>
+<rect x="20" y="304" width="450" height="66" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="324" class="b s2 z5">⚖️ compaction styles</text>
+<rect x="34" y="334" width="205" height="24" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="136" y="350" class="c w z5">leveled → faster reads</text>
+<rect x="250" y="334" width="206" height="24" rx="4" fill="#fff" stroke="#a06a7c" stroke-opacity=".7"/><text x="353" y="350" class="c b s2 z5">tiered → faster writes</text>
+<path d="M20 382H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="402" class="dk z5"><tspan class="b s2">⚙️ </tspan>very high sustained write throughput</text>
+<text x="20" y="422" class="dk z5">→ compaction costs CPU + disk, can spike latency</text>
+</g>
+</svg>

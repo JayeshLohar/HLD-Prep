@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 606" width="1600" height="606" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>
+text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.dk{fill:#1e293b}.g{fill:#64748b}.w{fill:#fff;font-weight:700}
+.s1{fill:#52708f}.s2{fill:#a06a7c}.s3{fill:#5b8a7a}.rd{fill:#b65a5a}.am{fill:#9a7432}.gr{fill:#4f8a62}
+.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}
+.key{font-size:15px;font-weight:600;fill:#1e293b}
+.z2{font-size:14px}.z5{font-size:13px}.z6{font-size:16px}.z1{font-size:11px}
+.A{fill:none;stroke-width:1.6;stroke-linecap:round}
+.s31{stroke:#5b8a7a;marker-end:url(#a-s3)}.s21{stroke:#a06a7c;marker-end:url(#a-s2)}
+.E{fill:none;stroke:#94a3b8;stroke-width:1.2}.L{fill:none;stroke:#52708f;stroke-width:2;stroke-linecap:round}
+.p1{fill:#eef2f7;stroke:#52708f;stroke-opacity:.7}.p2{fill:#f6eef1;stroke:#a06a7c;stroke-opacity:.7}.p3{fill:#edf4f1;stroke:#5b8a7a;stroke-opacity:.7}
+</style>
+<defs>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="606" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🗄️ <tspan class="s1">InnoDB</tspan> vs <tspan class="s3">LevelDB</tspan> vs <tspan class="s2">RocksDB</tspan> · picking a storage engine</text>
+<text x="30" y="94" class="g" font-size="15">Similar SQL or APIs on top, but the engine underneath decides how writes are absorbed, how reads are cached, and where bottlenecks appear.</text>
+
+<rect x="30" y="140" width="1540" height="436" rx="14" fill="#fff" stroke="#475569" stroke-width="1.5" stroke-opacity=".4"/>
+<rect x="50" y="126" width="470" height="30" rx="6" fill="#475569"/><text x="285" y="147" class="c w">🗄️ THREE ENGINES · SAME JOB, DIFFERENT TRADE-OFFS</text>
+
+<!-- ============ InnoDB ============ -->
+<g transform="translate(50,170)">
+<rect width="490" height="386" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="336" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🐬 InnoDB</text><rect x="259" y="8" width="215" height="24" rx="12" class="p1"/><text x="366" y="25" class="c b s1 z5">🌳 B+ tree · 16 KB pages</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">MySQL default · pages + MVCC + buffer pool</text>
+<text x="20" y="110" class="b s1 z5">🧱 storage model</text>
+<path d="M135 146L75 160M135 146L195 160M75 182L49 196M75 182L103 196M195 182L169 196M195 182L223 196" class="E"/>
+<rect x="95" y="124" width="80" height="22" rx="4" fill="#52708f" fill-opacity=".85"/><text x="135" y="139" class="c w z5">root</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"><rect x="40" y="160" width="70" height="22" rx="4"/><rect x="160" y="160" width="70" height="22" rx="4"/></g>
+<text x="75" y="175" class="c b s1 z5">internal</text><text x="195" y="175" class="c b s1 z5">internal</text>
+<g fill="#fff" stroke="#52708f" stroke-opacity=".7"><rect x="24" y="196" width="50" height="24" rx="4"/><rect x="78" y="196" width="50" height="24" rx="4"/><rect x="144" y="196" width="50" height="24" rx="4"/><rect x="198" y="196" width="50" height="24" rx="4"/></g>
+<text x="49" y="212" class="c dk z1">16 KB</text><text x="103" y="212" class="c dk z1">16 KB</text><text x="169" y="212" class="c dk z1">16 KB</text><text x="223" y="212" class="c dk z1">16 KB</text>
+<path d="M128 208H144" class="L"/>
+<rect x="262" y="122" width="208" height="30" rx="6" fill="#52708f" fill-opacity=".85"/><text x="366" y="142" class="c w z5">🧠 buffer pool</text>
+<rect x="262" y="162" width="208" height="30" rx="6" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="366" y="182" class="c b s1 z5">↩️ undo log · MVCC</text>
+<rect x="262" y="202" width="208" height="30" rx="6" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="366" y="222" class="c b am z5">🛡️ doublewrite buffer</text>
+<text x="20" y="248" class="g z5">cached pages · old row versions · torn-write guard</text>
+<rect x="20" y="262" width="450" height="50" rx="6" fill="#eef2f7" stroke="#52708f" stroke-opacity=".5"/>
+<text x="34" y="282" class="b s1 z5">🎯 typical fit</text>
+<text x="34" y="302" class="dk z5">general OLTP · relational joins · steady reads</text>
+<path d="M20 324H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="344" class="dk z5"><tspan class="b s1">⚙️ </tspan>reads first: bounded, cache-friendly</text>
+<text x="20" y="364" class="dk z5">→ main risk: random write I/O + index upkeep</text>
+</g>
+
+<!-- ============ LevelDB ============ -->
+<g transform="translate(555,170)">
+<rect width="490" height="386" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="336" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🍃 LevelDB</text><rect x="251" y="8" width="223" height="24" rx="12" class="p3"/><text x="362" y="25" class="c b s3 z5">📜 LSM · embedded library</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#edf4f1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#5b8a7a"/>
+<text x="34" y="74" class="key">the original clean, embeddable LSM KV store</text>
+<text x="20" y="110" class="b s3 z5">🧱 storage model</text>
+<text x="171" y="116" class="c g z5">flush</text>
+<rect x="20" y="122" width="130" height="30" rx="6" fill="#5b8a7a" fill-opacity=".85"/><text x="85" y="142" class="c w z5">🧠 memtable</text>
+<rect x="20" y="162" width="130" height="30" rx="6" fill="#fff" stroke="#5b8a7a" stroke-opacity=".7" stroke-dasharray="4 3"/><text x="85" y="182" class="c b s3 z5">📝 log</text>
+<rect x="20" y="202" width="130" height="30" rx="6" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="85" y="222" class="c b am z5">🧵 1 bg thread</text>
+<path d="M154 137H186" class="A s31"/>
+<text x="194" y="142" class="b s3 z5">L0</text><text x="194" y="182" class="b s3 z5">L1</text><text x="194" y="222" class="b s3 z5">L2</text>
+<g fill="#edf4f1" stroke="#5b8a7a" stroke-opacity=".7">
+<rect x="216" y="122" width="48" height="30" rx="4"/><rect x="270" y="122" width="48" height="30" rx="4"/><rect x="324" y="122" width="48" height="30" rx="4"/>
+<rect x="216" y="162" width="42" height="30" rx="4"/><rect x="262" y="162" width="42" height="30" rx="4"/><rect x="308" y="162" width="42" height="30" rx="4"/><rect x="354" y="162" width="42" height="30" rx="4"/>
+<rect x="216" y="202" width="254" height="30" rx="4"/>
+</g>
+<text x="240" y="142" class="c s3 z5">SST</text><text x="294" y="142" class="c s3 z5">SST</text><text x="348" y="142" class="c s3 z5">SST</text>
+<text x="237" y="182" class="c s3 z5">SST</text><text x="283" y="182" class="c s3 z5">SST</text><text x="329" y="182" class="c s3 z5">SST</text><text x="375" y="182" class="c s3 z5">SST</text>
+<text x="343" y="222" class="c s3 z5">SST × many</text>
+<text x="20" y="248" class="g z5">SSTables · bloom filters · leveled compaction</text>
+<rect x="20" y="262" width="450" height="50" rx="6" fill="#edf4f1" stroke="#5b8a7a" stroke-opacity=".5"/>
+<text x="34" y="282" class="b s3 z5">🎯 typical fit</text>
+<text x="34" y="302" class="dk z5">embedded · lightweight · educational KV stores</text>
+<path d="M20 324H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="344" class="dk z5"><tspan class="b s3">⚙️ </tspan>small, simple, great for learning LSM</text>
+<text x="20" y="364" class="dk z5">→ main risk: compaction stalls on write spikes</text>
+</g>
+
+<!-- ============ RocksDB ============ -->
+<g transform="translate(1060,170)">
+<rect width="490" height="386" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="336" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🪨 RocksDB</text><rect x="251" y="8" width="223" height="24" rx="12" class="p2"/><text x="362" y="25" class="c b s2 z5">📜 LSM · production-grade</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#a06a7c"/>
+<text x="34" y="74" class="key">LevelDB evolved for SSDs, many cores, big data</text>
+<text x="20" y="110" class="b s2 z5">🧱 storage model</text>
+<rect x="20" y="120" width="450" height="26" rx="6" fill="#fff" stroke="#a06a7c" stroke-opacity=".7" stroke-dasharray="4 3"/><text x="245" y="138" class="c b s2 z5">📝 one WAL shared by column families</text>
+<path d="M91 146V154M245 146V154M399 146V154" class="A s21"/>
+<g fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".7"><rect x="20" y="156" width="142" height="26" rx="4"/><rect x="174" y="156" width="142" height="26" rx="4"/><rect x="328" y="156" width="142" height="26" rx="4"/></g>
+<text x="91" y="174" class="c b s2 z5">CF · default</text><text x="245" y="174" class="c b s2 z5">CF · meta</text><text x="399" y="174" class="c b s2 z5">CF · index</text>
+<text x="91" y="198" class="c g z5">memtable + SSTs</text><text x="245" y="198" class="c g z5">memtable + SSTs</text><text x="399" y="198" class="c g z5">memtable + SSTs</text>
+<rect x="20" y="208" width="220" height="28" rx="4" fill="#a06a7c" fill-opacity=".85"/><text x="130" y="227" class="c w z5">🧵 parallel compaction</text>
+<rect x="248" y="208" width="116" height="28" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="306" y="227" class="c b am z5">⏱️ rate-limit</text>
+<rect x="370" y="208" width="100" height="28" rx="4" fill="#fff" stroke="#a06a7c" stroke-opacity=".7"/><text x="420" y="227" class="c b s2 z5">📊 stats</text>
+<text x="20" y="252" class="g z5">separate keyspaces · tuned per CF · throttled I/O</text>
+<rect x="20" y="262" width="450" height="50" rx="6" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".5"/>
+<text x="34" y="282" class="b s2 z5">🎯 typical fit</text>
+<text x="34" y="302" class="dk z5">high-ingest KV · write-heavy indexes · storage layers</text>
+<path d="M20 324H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="344" class="dk z5"><tspan class="b s2">⚙️ </tspan>forked from LevelDB, built for production</text>
+<text x="20" y="364" class="dk z5">→ main risk: write stalls + space budgets</text>
+</g>
+</svg>

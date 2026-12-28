@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1134" width="1600" height="1134" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>
+text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.dk{fill:#1e293b}.g{fill:#64748b}.w{fill:#fff;font-weight:700}.sl{fill:#475569}
+.s1{fill:#52708f}.s2{fill:#a06a7c}.s3{fill:#5b8a7a}.rd{fill:#b65a5a}.am{fill:#9a7432}.gr{fill:#4f8a62}
+.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}
+.key{font-size:15px;font-weight:600;fill:#1e293b}
+.z5{font-size:13px}.z6{font-size:16px}.fx{font-size:17px;font-weight:700}.t{font-size:11px}
+.A{fill:none;stroke-width:1.6;stroke-linecap:round}
+.s11{stroke:#52708f;marker-end:url(#a-s1)}.s22{stroke:#a06a7c;marker-end:url(#a-s2)}.s33{stroke:#5b8a7a;marker-end:url(#a-s3)}
+.gg{stroke:#94a3b8;stroke-dasharray:5 4;marker-end:url(#a-g)}
+.p1{fill:#eef2f7;stroke:#52708f;stroke-opacity:.7}.p2{fill:#f6eef1;stroke:#a06a7c;stroke-opacity:.7}.p3{fill:#edf4f1;stroke:#5b8a7a;stroke-opacity:.7}.pa{fill:#fbf5ea;stroke:#9a7432;stroke-opacity:.7}
+</style>
+<defs>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1134" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">📝 <tspan class="s1">WAL</tspan>, <tspan class="s3">redo</tspan> &amp; <tspan class="s2">undo</tspan> logs · log first, flush pages later</text>
+<text x="30" y="94" class="g" font-size="15">Databases append changes to a sequential log before flushing random data pages, so commits stay fast and crashes stay recoverable.</text>
+
+<!-- ============ THE THREE LOGS ============ -->
+<rect x="30" y="140" width="1540" height="462" rx="14" fill="#fff" stroke="#475569" stroke-width="1.5" stroke-opacity=".4"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#475569"/><text x="240" y="147" class="c w">📜 THREE LOGS · WHAT THEY RECORD</text>
+
+<!-- WAL -->
+<g transform="translate(50,170)">
+<rect width="490" height="412" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="362" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">📝 Write-ahead log (WAL)</text><rect x="334" y="8" width="140" height="24" rx="12" class="p1"/><text x="404" y="25" class="c b s1 z5">append-only</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">log record durable before the data page</text>
+<text x="20" y="110" class="b s1 z5">📍 example · UPDATE acct SET bal = 70</text>
+<rect x="20" y="122" width="70" height="28" rx="4" fill="#52708f" fill-opacity=".9"/><text x="55" y="141" class="c w z5">txn T1</text>
+<path d="M94 136H110" class="A s11"/>
+<g fill="#eef2f7" stroke="#52708f" stroke-opacity=".6"><rect x="116" y="122" width="56" height="28" rx="4"/><rect x="176" y="122" width="56" height="28" rx="4"/><rect x="236" y="122" width="56" height="28" rx="4"/><rect x="296" y="122" width="56" height="28" rx="4"/></g>
+<rect x="356" y="122" width="56" height="28" rx="4" fill="#52708f" fill-opacity=".9"/>
+<text x="144" y="140" class="c b s1 t">LSN 40</text><text x="204" y="140" class="c b s1 t">LSN 41</text><text x="264" y="140" class="c b s1 t">LSN 42</text><text x="324" y="140" class="c b s1 t">LSN 43</text><text x="384" y="140" class="c w t">LSN 44</text>
+<text x="420" y="141" class="b s1 z5">fsync</text>
+<text x="20" y="168" class="g z5">sequential append-only · one fsync per commit</text>
+<rect x="20" y="184" width="150" height="28" rx="4" fill="#fff" stroke="#52708f" stroke-opacity=".7"/><text x="95" y="203" class="c b s1 z5">🗂️ dirty page</text>
+<text x="232" y="190" class="c g z5">checkpoint</text>
+<path d="M176 198H288" class="A gg"/>
+<rect x="296" y="184" width="174" height="28" rx="4" fill="#f1f5f9" stroke="#94a3b8"/><text x="383" y="203" class="c dk z5">💽 data file</text>
+<text x="20" y="234" class="g z5">random page write · deferred and batched</text>
+<rect x="20" y="256" width="450" height="30" rx="6" fill="#fff" stroke="#52708f" stroke-opacity=".5"/>
+<text x="245" y="277" class="c s1 fx">WAL rule: log first, page later</text>
+<rect x="20" y="294" width="450" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="314" class="dk z5">💥 crash mid page flush → log still has it</text>
+<text x="34" y="334" class="g z5">page LSN tells recovery where to resume</text>
+<path d="M20 352H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="372" class="dk z5"><tspan class="b s1">⚙️ </tspan>sequential appends beat random page writes</text>
+<text x="20" y="392" class="dk z5">→ commit = one fsync, not N page flushes</text>
+</g>
+
+<!-- REDO -->
+<g transform="translate(555,170)">
+<rect width="490" height="412" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="362" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">⏩ Redo log · roll-forward</text><rect x="356" y="8" width="118" height="24" rx="12" class="p3"/><text x="415" y="25" class="c b s3 z5">after-image</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#edf4f1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#5b8a7a"/>
+<text x="34" y="74" class="key">records the NEW value after each change</text>
+<text x="20" y="110" class="b s3 z5">📍 example · T1 commits, page never flushed</text>
+<path d="M40 150H460" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="80" cy="150" r="6" fill="#5b8a7a"/><circle cx="220" cy="150" r="6" fill="#4f8a62"/><circle cx="380" cy="150" r="6" fill="#b65a5a"/>
+<text x="80" y="138" class="c b s3 z5">✍️ write</text><text x="220" y="138" class="c b gr z5">✅ commit</text><text x="380" y="138" class="c b rd z5">💥 crash</text>
+<text x="80" y="174" class="c g z5">bal 100→70</text><text x="220" y="174" class="c g z5">log fsynced</text><text x="380" y="174" class="c g z5">page not flushed</text>
+<rect x="20" y="190" width="170" height="28" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".7"/><text x="105" y="209" class="c b rd z5">💽 page bal=100</text>
+<path d="M194 204H214" class="A s33"/>
+<rect x="220" y="190" width="124" height="28" rx="4" fill="#5b8a7a" fill-opacity=".9"/><text x="282" y="209" class="c w z5">⏩ apply redo</text>
+<path d="M348 204H362" class="A s33"/>
+<rect x="368" y="190" width="102" height="28" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.6"/><text x="419" y="209" class="c b gr z5">bal=70 ✅</text>
+<text x="20" y="242" class="g z5">replays from the last checkpoint forward</text>
+<rect x="20" y="256" width="450" height="30" rx="6" fill="#fff" stroke="#5b8a7a" stroke-opacity=".5"/>
+<text x="245" y="277" class="c s3 fx">redo = re-apply committed work</text>
+<rect x="20" y="294" width="450" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="314" class="dk z5">🧾 physical (page + offset) or logical (op)</text>
+<text x="34" y="334" class="g z5">InnoDB redo log · Postgres WAL</text>
+<path d="M20 352H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="372" class="dk z5"><tspan class="b s3">⚙️ </tspan>makes No-Force safe: skip page flush</text>
+<text x="20" y="392" class="dk z5">→ durability comes from the log alone</text>
+</g>
+
+<!-- UNDO -->
+<g transform="translate(1060,170)">
+<rect width="490" height="412" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="362" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">⏪ Undo log · roll-back</text><rect x="350" y="8" width="124" height="24" rx="12" class="p2"/><text x="412" y="25" class="c b s2 z5">before-image</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#a06a7c"/>
+<text x="34" y="74" class="key">records the OLD value before each change</text>
+<text x="20" y="110" class="b s2 z5">📍 example · T2 crashes before commit</text>
+<path d="M40 150H460" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="80" cy="150" r="6" fill="#a06a7c"/><circle cx="230" cy="150" r="6" fill="#9a7432"/><circle cx="380" cy="150" r="6" fill="#b65a5a"/>
+<text x="80" y="138" class="c b s2 z5">✍️ write</text><text x="230" y="138" class="c b am z5">🧹 steal flush</text><text x="380" y="138" class="c b rd z5">💥 crash</text>
+<text x="80" y="174" class="c g z5">bal 70→20</text><text x="230" y="174" class="c g z5">bal=20 on disk</text><text x="380" y="174" class="c g z5">no commit ❌</text>
+<rect x="20" y="190" width="170" height="28" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".7"/><text x="105" y="209" class="c b rd z5">💽 page bal=20</text>
+<path d="M194 204H214" class="A s22"/>
+<rect x="220" y="190" width="124" height="28" rx="4" fill="#a06a7c" fill-opacity=".9"/><text x="282" y="209" class="c w z5">⏪ apply undo</text>
+<path d="M348 204H362" class="A s22"/>
+<rect x="368" y="190" width="102" height="28" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.6"/><text x="419" y="209" class="c b gr z5">bal=70 ✅</text>
+<text x="20" y="242" class="g z5">rolls back losers: txns with no commit record</text>
+<rect x="20" y="256" width="450" height="30" rx="6" fill="#fff" stroke="#a06a7c" stroke-opacity=".5"/>
+<text x="245" y="277" class="c s2 fx">undo = erase uncommitted work</text>
+<rect x="20" y="294" width="450" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="314" class="dk z5">👀 MVCC: old row versions for snapshot reads</text>
+<text x="34" y="334" class="g z5">InnoDB undo · Oracle undo segments</text>
+<path d="M20 352H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="372" class="dk z5"><tspan class="b s2">⚙️ </tspan>makes Steal safe: flush dirty pages early</text>
+<text x="20" y="392" class="dk z5">→ big txns don't pin the buffer pool</text>
+</g>
+
+<!-- ============ STEAL / FORCE ============ -->
+<rect x="30" y="642" width="1540" height="462" rx="14" fill="#fff" stroke="#9a7432" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="628" width="430" height="30" rx="6" fill="#9a7432"/><text x="265" y="649" class="c w">🧹 STEAL / FORCE · WHEN PAGES MAY FLUSH</text>
+
+<!-- Steal -->
+<g transform="translate(50,672)">
+<rect width="490" height="412" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="362" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">🧹 Steal vs No-Steal</text><rect x="352" y="8" width="122" height="24" rx="12" class="p2"/><text x="413" y="25" class="c b s2 z5">→ needs undo</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#fbf5ea"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#9a7432"/>
+<text x="34" y="74" class="key">may an uncommitted page reach disk?</text>
+<rect x="20" y="96" width="450" height="70" rx="6" fill="#f6eef1" stroke="#a06a7c" stroke-opacity=".6"/>
+<text x="34" y="116" class="b s2 z5">✅ Steal · flush before commit</text>
+<text x="34" y="137" class="dk z5">evict dirty pages whenever RAM is tight</text>
+<text x="34" y="157" class="g z5">→ crash can leave uncommitted data on disk</text>
+<rect x="20" y="174" width="450" height="70" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="194" class="b sl z5">🚫 No-Steal · pin until commit</text>
+<text x="34" y="215" class="dk z5">dirty pages stay in the buffer pool</text>
+<text x="34" y="235" class="g z5">→ one huge txn can exhaust memory</text>
+<rect x="20" y="256" width="450" height="30" rx="6" fill="#fff" stroke="#a06a7c" stroke-opacity=".5"/>
+<text x="245" y="277" class="c s2 fx">Steal → undo log required</text>
+<rect x="20" y="294" width="450" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="314" class="dk z5">🔁 undo records must be durable too</text>
+<text x="34" y="334" class="g z5">logged before the stolen page is flushed</text>
+<path d="M20 352H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="372" class="dk z5"><tspan class="b am">⚙️ </tspan>more recovery work, free memory</text>
+<text x="20" y="392" class="dk z5">→ OLTP engines almost always steal</text>
+</g>
+
+<!-- Force -->
+<g transform="translate(555,672)">
+<rect width="490" height="412" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="362" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">📤 Force vs No-Force</text><rect x="352" y="8" width="122" height="24" rx="12" class="p3"/><text x="413" y="25" class="c b s3 z5">→ needs redo</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#fbf5ea"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#9a7432"/>
+<text x="34" y="74" class="key">must commit wait for data page flushes?</text>
+<rect x="20" y="96" width="450" height="70" rx="6" fill="#edf4f1" stroke="#5b8a7a" stroke-opacity=".6"/>
+<text x="34" y="116" class="b s3 z5">✅ No-Force · flush the log only</text>
+<text x="34" y="137" class="dk z5">commit waits for one sequential fsync</text>
+<text x="34" y="157" class="g z5">→ crash can lose pages not yet flushed</text>
+<rect x="20" y="174" width="450" height="70" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="194" class="b sl z5">🐢 Force · flush pages at commit</text>
+<text x="34" y="215" class="dk z5">every commit = N random page writes</text>
+<text x="34" y="235" class="g z5">→ no redo needed, but slow commits</text>
+<rect x="20" y="256" width="450" height="30" rx="6" fill="#fff" stroke="#5b8a7a" stroke-opacity=".5"/>
+<text x="245" y="277" class="c s3 fx">No-Force → redo log required</text>
+<rect x="20" y="294" width="450" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="314" class="dk z5">⏱️ commit latency = log fsync, not pages</text>
+<text x="34" y="334" class="g z5">group commit: many txns share one fsync</text>
+<path d="M20 352H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="372" class="dk z5"><tspan class="b am">⚙️ </tspan>more recovery work, fast commits</text>
+<text x="20" y="392" class="dk z5">→ checkpoints bound how much to replay</text>
+</g>
+
+<!-- 2x2 -->
+<g transform="translate(1060,672)">
+<rect width="490" height="412" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="362" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">🧭 The 2×2 matrix</text><rect x="304" y="8" width="170" height="24" rx="12" class="pa"/><text x="389" y="25" class="c b am z5">⭐ Steal + No-Force</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#fbf5ea"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#9a7432"/>
+<text x="34" y="74" class="key">which logs each buffer policy needs</text>
+<rect x="116" y="98" width="170" height="24" rx="4" fill="#f1f5f9"/><text x="201" y="115" class="c b sl z5">Force</text>
+<rect x="292" y="98" width="178" height="24" rx="4" fill="#f1f5f9"/><text x="381" y="115" class="c b sl z5">No-Force</text>
+<rect x="20" y="126" width="90" height="56" rx="4" fill="#f1f5f9"/><text x="65" y="158" class="c b sl z5">No-Steal</text>
+<rect x="20" y="188" width="90" height="56" rx="4" fill="#f1f5f9"/><text x="65" y="220" class="c b sl z5">Steal</text>
+<rect x="116" y="126" width="170" height="56" rx="4" fill="#fff" stroke="#cbd5e1"/>
+<text x="201" y="149" class="c b dk z5">no undo · no redo</text><text x="201" y="169" class="c g z5">🐢 slow + RAM-bound</text>
+<rect x="292" y="126" width="178" height="56" rx="4" fill="#fff" stroke="#cbd5e1"/>
+<text x="381" y="149" class="c b s3 z5">redo only</text><text x="381" y="169" class="c g z5">RAM caps txn size</text>
+<rect x="116" y="188" width="170" height="56" rx="4" fill="#fff" stroke="#cbd5e1"/>
+<text x="201" y="211" class="c b s2 z5">undo only</text><text x="201" y="231" class="c g z5">🐢 slow commits</text>
+<rect x="292" y="188" width="178" height="56" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-width="2"/>
+<text x="381" y="211" class="c b am z5">⭐ undo + redo</text><text x="381" y="231" class="c dk z5">fastest · ARIES</text>
+<rect x="20" y="256" width="450" height="30" rx="6" fill="#fff" stroke="#9a7432" stroke-opacity=".5"/>
+<text x="245" y="277" class="c am fx">ARIES = WAL + undo + redo</text>
+<rect x="20" y="294" width="450" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="314" class="dk z5">🏛️ InnoDB · SQL Server · Oracle · DB2</text>
+<text x="34" y="334" class="g z5">Postgres: WAL redo + MVCC heap, no undo</text>
+<path d="M20 352H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="372" class="dk z5"><tspan class="b am">⚙️ </tspan>commits wait only on the log fsync</text>
+<text x="20" y="392" class="dk z5">→ dirty pages flush whenever it suits</text>
+</g>
+</svg>

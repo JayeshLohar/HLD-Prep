@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1134" width="1600" height="1134" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>
+text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.dk{fill:#1e293b}.g{fill:#64748b}.w{fill:#fff;font-weight:700}.sl{fill:#475569}
+.s1{fill:#52708f}.s2{fill:#a06a7c}.s3{fill:#5b8a7a}.rd{fill:#b65a5a}.am{fill:#9a7432}.gr{fill:#4f8a62}
+.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}
+.key{font-size:15px;font-weight:600;fill:#1e293b}
+.z5{font-size:13px}.z6{font-size:16px}.fx{font-size:17px;font-weight:700}.t{font-size:11px}
+.A{fill:none;stroke-width:1.6;stroke-linecap:round}
+.s11{stroke:#52708f;marker-end:url(#a-s1)}.s33{stroke:#5b8a7a;marker-end:url(#a-s3)}.aa{stroke:#9a7432;marker-end:url(#a-am)}.k{stroke:#64748b;marker-end:url(#a-k)}
+.p1{fill:#eef2f7;stroke:#52708f;stroke-opacity:.7}.p2{fill:#f6eef1;stroke:#a06a7c;stroke-opacity:.7}.p3{fill:#edf4f1;stroke:#5b8a7a;stroke-opacity:.7}.pa{fill:#fbf5ea;stroke:#9a7432;stroke-opacity:.7}
+</style>
+<defs>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-k" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1134" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🗄️ <tspan class="s1">Buffer pool</tspan> / <tspan class="s3">page cache</tspan> · pages in RAM, disk only on a miss</text>
+<text x="30" y="94" class="g" font-size="15">The in-memory staging area that caches fixed-size disk pages, so queries skip disk seeks whenever the page is already in RAM.</text>
+
+<!-- ============ HOW PAGES LIVE IN RAM ============ -->
+<rect x="30" y="140" width="1540" height="462" rx="14" fill="#fff" stroke="#475569" stroke-width="1.5" stroke-opacity=".4"/>
+<rect x="50" y="126" width="400" height="30" rx="6" fill="#475569"/><text x="250" y="147" class="c w">🗄️ BUFFER POOL · HOW PAGES LIVE IN RAM</text>
+
+<!-- READ / WRITE PATH -->
+<g transform="translate(50,170)">
+<rect width="490" height="412" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="362" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">📖 Read &amp; write path</text><rect x="314" y="8" width="160" height="24" rx="12" class="p1"/><text x="394" y="25" class="c b s1 z5">hit · miss · dirty</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#eef2f7"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#52708f"/>
+<text x="34" y="74" class="key">RAM first · disk only on a miss</text>
+<text x="20" y="110" class="b s1 z5">📍 four things the pool does with a page</text>
+<rect x="20" y="120" width="190" height="24" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4"/><text x="115" y="137" class="c b gr z5">1. 🔍 read · hit</text>
+<rect x="20" y="150" width="190" height="24" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="115" y="167" class="c b s1 z5">2. 💽 read · miss</text>
+<rect x="20" y="180" width="190" height="24" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".7"/><text x="115" y="197" class="c b rd z5">3. ✏️ write</text>
+<rect x="20" y="210" width="190" height="24" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="115" y="227" class="c b am z5">4. 🧹 flusher</text>
+<path d="M214 132H222M214 162H222M214 192H222M214 222H222" fill="none" stroke="#cbd5e1"/>
+<text x="228" y="137" class="dk z5">page in RAM · no disk I/O</text>
+<text x="228" y="167" class="dk z5">disk → free frame → serve</text>
+<text x="228" y="197" class="dk z5">edit in RAM · mark <tspan class="b rd">dirty ●</tspan></text>
+<text x="228" y="227" class="dk z5">write dirty frames back later</text>
+<rect x="20" y="256" width="450" height="30" rx="6" fill="#fff" stroke="#52708f" stroke-opacity=".5"/>
+<text x="245" y="277" class="c s1 fx">hit = zero disk I/O</text>
+<rect x="20" y="294" width="450" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="314" class="dk z5">📏 fixed-size pages: 8 KB PG · 16 KB InnoDB</text>
+<text x="34" y="334" class="g z5">frame = one page-sized slot in the pool</text>
+<path d="M20 352H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="372" class="dk z5"><tspan class="b s1">⚙️ </tspan>hit ratio is the key metric · aim &gt; 99%</text>
+<text x="20" y="392" class="dk z5">→ every miss costs a random disk read</text>
+</g>
+
+<!-- REPLACEMENT -->
+<g transform="translate(555,170)">
+<rect width="490" height="412" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="362" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">♻️ Replacement policies</text><rect x="322" y="8" width="152" height="24" rx="12" class="p2"/><text x="398" y="25" class="c b s2 z5">who gets evicted?</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#f6eef1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#a06a7c"/>
+<text x="34" y="74" class="key">keep the hot set, drop one-time scan pages</text>
+<text x="20" y="110" class="b s2 z5">📍 problem · a big table scan under plain LRU</text>
+<text x="20" y="138" class="g z5">before</text>
+<g fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".7"><rect x="80" y="120" width="56" height="26" rx="4"/><rect x="142" y="120" width="56" height="26" rx="4"/><rect x="204" y="120" width="56" height="26" rx="4"/><rect x="266" y="120" width="56" height="26" rx="4"/><rect x="328" y="120" width="56" height="26" rx="4"/><rect x="390" y="120" width="56" height="26" rx="4"/></g>
+<text x="108" y="138" class="c b gr z5">idx</text><text x="170" y="138" class="c b gr z5">idx</text><text x="232" y="138" class="c b gr z5">idx</text><text x="294" y="138" class="c b gr z5">idx</text><text x="356" y="138" class="c b gr z5">idx</text><text x="418" y="138" class="c b gr z5">idx</text>
+<text x="20" y="170" class="g z5">after</text>
+<g fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".7"><rect x="80" y="152" width="56" height="26" rx="4"/><rect x="142" y="152" width="56" height="26" rx="4"/><rect x="204" y="152" width="56" height="26" rx="4"/><rect x="266" y="152" width="56" height="26" rx="4"/><rect x="328" y="152" width="56" height="26" rx="4"/><rect x="390" y="152" width="56" height="26" rx="4"/></g>
+<text x="108" y="170" class="c b rd z5">scan</text><text x="170" y="170" class="c b rd z5">scan</text><text x="232" y="170" class="c b rd z5">scan</text><text x="294" y="170" class="c b rd z5">scan</text><text x="356" y="170" class="c b rd z5">scan</text><text x="418" y="170" class="c b rd z5">scan</text>
+<text x="20" y="200" class="b gr z5">✅ fix · new pages must prove they are hot</text>
+<g class="p2"><rect x="20" y="210" width="100" height="24" rx="12"/><rect x="128" y="210" width="100" height="24" rx="12"/><rect x="236" y="210" width="100" height="24" rx="12"/><rect x="344" y="210" width="126" height="24" rx="12"/></g>
+<text x="70" y="227" class="c b s2 z5">LRU-K</text><text x="178" y="227" class="c b s2 z5">2Q</text><text x="286" y="227" class="c b s2 z5">Clock</text><text x="407" y="227" class="c b s2 z5">LRU-midpoint</text>
+<rect x="20" y="256" width="450" height="30" rx="6" fill="#fff" stroke="#a06a7c" stroke-opacity=".5"/>
+<text x="245" y="277" class="c s2 fx">a scan must not flush hot pages</text>
+<rect x="20" y="294" width="450" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="314" class="dk z5">🧾 LRU-K: rank by the K-th last access</text>
+<text x="34" y="334" class="g z5">InnoDB: new pages enter at the 3/8 midpoint</text>
+<path d="M20 352H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="372" class="dk z5"><tspan class="b s2">⚙️ </tspan>Postgres: clock sweep + usage count</text>
+<text x="20" y="392" class="dk z5">→ ring buffers keep big scans contained</text>
+</g>
+
+<!-- PINNING / LATCHES -->
+<g transform="translate(1060,170)">
+<rect width="490" height="412" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="362" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">📌 Pinning &amp; latches</text><rect x="314" y="8" width="160" height="24" rx="12" class="p3"/><text x="394" y="25" class="c b s3 z5">pin ≠ latch ≠ lock</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#edf4f1"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#5b8a7a"/>
+<text x="34" y="74" class="key">pinned pages can't be evicted mid-use</text>
+<text x="20" y="110" class="b s3 z5">📍 example · two threads use page 42</text>
+<rect x="20" y="122" width="160" height="60" rx="6" fill="#edf4f1" stroke="#5b8a7a" stroke-width="1.4"/>
+<text x="100" y="146" class="c b s3 z5">📄 page 42</text><text x="100" y="168" class="c dk z5">pin count = 2</text>
+<rect x="250" y="122" width="110" height="26" rx="4" fill="#5b8a7a" fill-opacity=".9"/><text x="305" y="140" class="c w z5">🧵 T1 · read</text>
+<rect x="250" y="156" width="110" height="26" rx="4" fill="#5b8a7a" fill-opacity=".9"/><text x="305" y="174" class="c w z5">🧵 T2 · read</text>
+<path d="M246 135H186M246 169H186" class="A s33"/>
+<text x="372" y="140" class="b s3 z5">pin +1</text><text x="372" y="174" class="b s3 z5">pin +1</text>
+<text x="20" y="206" class="g z5">evictor skips any frame with pin count &gt; 0</text>
+<text x="20" y="230" class="dk z5">🔓 done → unpin → frame evictable again</text>
+<rect x="20" y="256" width="450" height="30" rx="6" fill="#fff" stroke="#5b8a7a" stroke-opacity=".5"/>
+<text x="245" y="277" class="c s3 fx">latch ≠ lock: bytes vs rows</text>
+<rect x="20" y="294" width="450" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="314" class="dk z5">🔒 latch: µs-long R/W mutex on page bytes</text>
+<text x="34" y="334" class="g z5">🔐 lock: logical, on rows, held till commit</text>
+<path d="M20 352H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="372" class="dk z5"><tspan class="b s3">⚙️ </tspan>latch crabbing: B-tree root → leaf</text>
+<text x="20" y="392" class="dk z5">→ release the parent once the child is safe</text>
+</g>
+
+<!-- ============ OS CACHE, FLUSHING & LIFECYCLE ============ -->
+<rect x="30" y="642" width="1540" height="462" rx="14" fill="#fff" stroke="#9a7432" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="628" width="400" height="30" rx="6" fill="#9a7432"/><text x="250" y="649" class="c w">🧹 OS CACHE, FLUSHING &amp; LIFECYCLE</text>
+
+<!-- POOL VS OS CACHE -->
+<g transform="translate(50,672)">
+<rect width="490" height="412" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="362" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">🖥️ Pool vs OS page cache</text><rect x="314" y="8" width="160" height="24" rx="12" class="pa"/><text x="394" y="25" class="c b am z5">direct vs buffered</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#fbf5ea"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#9a7432"/>
+<text x="34" y="74" class="key">who decides which pages stay in RAM?</text>
+<path d="M240 98V250" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="112" class="b s1 z5">⚡ direct I/O</text>
+<text x="250" y="112" class="b am z5">📚 buffered I/O</text>
+<rect x="20" y="122" width="210" height="26" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="125" y="140" class="c b s1 z5">🗄️ DB buffer pool</text>
+<path d="M125 152V202" class="A s11"/><text x="134" y="182" class="g z5">bypasses OS</text>
+<rect x="20" y="206" width="210" height="26" rx="4" fill="#f1f5f9" stroke="#94a3b8"/><text x="125" y="224" class="c dk z5">💽 disk</text>
+<rect x="250" y="122" width="220" height="26" rx="4" fill="#eef2f7" stroke="#52708f" stroke-opacity=".7"/><text x="360" y="140" class="c b s1 z5">🗄️ DB buffer pool</text>
+<path d="M360 150V160" class="A aa"/>
+<rect x="250" y="164" width="220" height="26" rx="4" fill="#fbf5ea" stroke="#9a7432" stroke-opacity=".7"/><text x="360" y="182" class="c b am z5">🐧 OS page cache</text>
+<path d="M360 192V202" class="A aa"/>
+<rect x="250" y="206" width="220" height="26" rx="4" fill="#f1f5f9" stroke="#94a3b8"/><text x="360" y="224" class="c dk z5">💽 disk</text>
+<text x="20" y="248" class="b gr z5">✅ DB owns eviction</text>
+<text x="250" y="248" class="b rd z5">⚠️ page cached twice</text>
+<rect x="20" y="256" width="450" height="30" rx="6" fill="#fff" stroke="#9a7432" stroke-opacity=".5"/>
+<text x="245" y="277" class="c am fx">direct I/O: no double buffering</text>
+<rect x="20" y="294" width="450" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="314" class="dk z5">🏛️ InnoDB, Oracle: O_DIRECT + big pool</text>
+<text x="34" y="334" class="g z5">Postgres: smaller pool + OS cache (buffered)</text>
+<path d="M20 352H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="372" class="dk z5"><tspan class="b am">⚙️ </tspan>buffered: kernel evicts, harder to predict</text>
+<text x="20" y="392" class="dk z5">→ memory pressure hits DB + OS at once</text>
+</g>
+
+<!-- CHECKPOINTS -->
+<g transform="translate(555,672)">
+<rect width="490" height="412" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="362" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">🧹 Checkpoints &amp; flushing</text><rect x="330" y="8" width="144" height="24" rx="12" class="pa"/><text x="402" y="25" class="c b am z5">bounded recovery</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#fbf5ea"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#9a7432"/>
+<text x="34" y="74" class="key">drain dirty pages steadily, not in bursts</text>
+<text x="20" y="110" class="b am z5">📍 disk write I/O over time</text>
+<path d="M30 206H460" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M30 200H120L130 128L145 200H250L260 128L275 200H380L390 128L405 200H460" fill="none" stroke="#b65a5a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M30 178Q90 172 150 177T270 176T390 177T460 176" fill="none" stroke="#4f8a62" stroke-width="2.5"/>
+<rect x="20" y="218" width="12" height="12" rx="2" fill="#b65a5a"/><text x="38" y="229" class="b rd z5">sharp · I/O spikes</text>
+<rect x="250" y="218" width="12" height="12" rx="2" fill="#4f8a62"/><text x="268" y="229" class="b gr z5">fuzzy · steady trickle</text>
+<text x="20" y="248" class="g z5">recovery replays only since the last checkpoint</text>
+<rect x="20" y="256" width="450" height="30" rx="6" fill="#fff" stroke="#9a7432" stroke-opacity=".5"/>
+<text x="245" y="277" class="c am fx">checkpoint LSN bounds redo replay</text>
+<rect x="20" y="294" width="450" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="314" class="dk z5">⏱️ triggers: timer · WAL size · dirty-page %</text>
+<text x="34" y="334" class="g z5">e.g. checkpoint_timeout · max_wal_size</text>
+<path d="M20 352H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="372" class="dk z5"><tspan class="b am">⚙️ </tspan>too lazy → slow recovery · too eager → I/O</text>
+<text x="20" y="392" class="dk z5">→ adaptive flushing tunes the drain rate</text>
+</g>
+
+<!-- LIFECYCLE -->
+<g transform="translate(1060,672)">
+<rect width="490" height="412" rx="10" fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="362" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b am z6">🧭 Frame lifecycle</text><rect x="298" y="8" width="176" height="24" rx="12" class="pa"/><text x="386" y="25" class="c b am z5">free · clean · dirty</text>
+<rect x="20" y="52" width="450" height="34" rx="6" fill="#fbf5ea"/><rect x="20" y="52" width="4" height="34" rx="2" fill="#9a7432"/>
+<text x="34" y="74" class="key">one frame's life inside the buffer pool</text>
+<text x="162" y="116" class="c g z5">load</text><text x="317" y="116" class="c g z5">write</text>
+<rect x="20" y="124" width="130" height="30" rx="6" fill="#f1f5f9" stroke="#94a3b8"/><text x="85" y="144" class="c b sl z5">⬜ free</text>
+<rect x="175" y="124" width="130" height="30" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4"/><text x="240" y="144" class="c b gr z5">🟢 clean</text>
+<rect x="330" y="124" width="140" height="30" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4"/><text x="400" y="144" class="c b rd z5">🔴 dirty</text>
+<path d="M154 139H171M309 139H326" class="A k"/>
+<path d="M400 158V180H265V160" class="A k"/>
+<text x="332" y="198" class="c b am z5">flush</text>
+<path d="M215 158V210H85V160" class="A k"/>
+<text x="150" y="228" class="c b sl z5">evict · pin = 0</text>
+<text x="20" y="248" class="g z5">dirty victim → flush first, then reuse</text>
+<rect x="20" y="256" width="450" height="30" rx="6" fill="#fff" stroke="#9a7432" stroke-opacity=".5"/>
+<text x="245" y="277" class="c am fx">dirty → flush before evict</text>
+<rect x="20" y="294" width="450" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="34" y="314" class="dk z5">📌 pinned frames are never evicted</text>
+<text x="34" y="334" class="g z5">flusher keeps clean frames ready to reuse</text>
+<path d="M20 352H470" fill="none" stroke="#e2e8f0"/>
+<text x="20" y="372" class="dk z5"><tspan class="b am">⚙️ </tspan>watch: hit ratio · dirty % · flush rate</text>
+<text x="20" y="392" class="dk z5">→ the three buffer pool health gauges</text>
+</g>
+</svg>

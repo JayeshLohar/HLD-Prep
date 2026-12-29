@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 880" width="1600" height="880" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>
+text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.t{font-size:12px}.z5{font-size:14px}.z6{font-size:16px}
+.dk{fill:#1e293b}.g{fill:#64748b}.w{fill:#fff}.wl{fill:#fff;font-weight:700;font-size:14px;letter-spacing:.5px}
+.s1{fill:#52708f}.s2{fill:#a06a7c}.s3{fill:#5b8a7a}.sl{fill:#475569}.am{fill:#9a7432}.rd{fill:#b65a5a}.okt{fill:#4f8a62}
+.p1{fill:#eef3f8;stroke:#52708f;stroke-opacity:.5}.p2{fill:#f6eef1;stroke:#a06a7c;stroke-opacity:.5}.p3{fill:#edf4f1;stroke:#5b8a7a;stroke-opacity:.5}.pa{fill:#fbf5ea;stroke:#9a7432;stroke-opacity:.5}
+.ps{fill:#f1f5f9;stroke:#64748b;stroke-opacity:.5}.rw{fill:#fff;stroke:#94a3b8;stroke-opacity:.7}
+.pr{fill:#f8eeee;stroke:#b65a5a;stroke-opacity:.5}.pg{fill:#eef5f0;stroke:#4f8a62;stroke-opacity:.5}
+.okb{fill:#c4dccb;fill-opacity:.7}.amb{fill:#ecdcbf;fill-opacity:.9}
+</style>
+<defs>
+<!-- open chevron heads, same as the reference: M1 1L9 5L1 9, tip on the line end -->
+<marker id="a-gy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="880" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">⏱️ Async vs semi-sync vs sync · <tspan class="s1">who must confirm</tspan> <tspan class="s3">before the ack</tspan></text>
+<text x="30" y="94" class="g" font-size="15">A per-commit durability contract, not a topology: paired with single-leader (or quorum / multi-leader), it sets how many copies confirm a write.</text>
+
+<!-- arrow key -->
+<g class="t">
+<path d="M30 122H70" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/><text x="80" y="126" class="g">client write / ack</text>
+<path d="M260 122H300" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/><text x="310" y="126" class="okt b">replica step the commit waits on</text>
+<path d="M600 122H640" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/><text x="650" y="126" class="am b">background ship · nobody waits</text>
+</g>
+
+<!-- ================= ASYNC ================= -->
+<g transform="translate(30,170)">
+<rect width="500" height="440" rx="14" fill="#fff" stroke="#9a7432" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="20" y="-14" width="200" height="30" rx="6" fill="#9a7432"/><text x="120" y="7" class="c wl">⚡ ASYNCHRONOUS</text>
+<text x="20" y="40" class="g t">leader acks first, ships the log in the background</text>
+<path d="M70 82V292M200 82V292M320 82V292M430 82V292" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4"/>
+<g class="c t b">
+<rect x="22" y="56" width="96" height="26" rx="13" class="rw"/><text x="70" y="73" class="dk">🧑 client</text>
+<rect x="152" y="56" width="96" height="26" rx="13" class="pa"/><text x="200" y="73" class="am">👑 leader</text>
+<rect x="272" y="56" width="96" height="26" rx="13" class="ps"/><text x="320" y="73" class="sl">follower 1</text>
+<rect x="382" y="56" width="96" height="26" rx="13" class="ps"/><text x="430" y="73" class="sl">follower 2</text>
+<text x="135" y="106" class="dk">write x=7</text>
+<rect x="170" y="122" width="60" height="20" rx="4" class="pa"/><text x="200" y="136" class="am">📜 log</text>
+<text x="135" y="160" class="okt">✅ ack</text>
+<text x="260" y="198" class="am">ship later</text>
+<text x="375" y="230" class="am">⏳ lag</text>
+<rect x="140" y="262" width="120" height="22" rx="11" class="pr"/><text x="200" y="277" class="rd">💥 crash here</text>
+</g>
+<path d="M78 112H192" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<path d="M192 166H78" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<path d="M208 204H312" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<path d="M208 236H422" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<path d="M20 312H480" stroke="#e2e8f0"/>
+<text x="20" y="338" class="b dk t">⏱️ commit waits for: the leader's own log</text>
+<text x="20" y="364" class="dk t">high-write feeds, analytics ingestion,</text>
+<text x="20" y="382" class="dk t">cross-region reads · seconds of lag are OK</text>
+<g class="c t b">
+<rect x="20" y="400" width="210" height="24" rx="12" class="pg"/><text x="125" y="416" class="okt">⚡ fastest writes</text>
+<rect x="250" y="400" width="230" height="24" rx="12" class="pr"/><text x="365" y="416" class="rd">🛡️ may lose recent writes</text>
+</g>
+</g>
+
+<!-- ================= SEMI-SYNC ================= -->
+<g transform="translate(550,170)">
+<rect width="500" height="440" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="20" y="-14" width="240" height="30" rx="6" fill="#52708f"/><text x="140" y="7" class="c wl">⚖️ SEMI-SYNCHRONOUS</text>
+<text x="20" y="40" class="g t">leader waits for at least one designated follower</text>
+<path d="M70 82V292M200 82V292M320 82V292M430 82V292" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4"/>
+<g class="c t b">
+<rect x="22" y="56" width="96" height="26" rx="13" class="rw"/><text x="70" y="73" class="dk">🧑 client</text>
+<rect x="152" y="56" width="96" height="26" rx="13" class="pa"/><text x="200" y="73" class="am">👑 leader</text>
+<rect x="272" y="56" width="96" height="26" rx="13" class="pg"/><text x="320" y="73" class="okt">F1 · sync</text>
+<rect x="382" y="56" width="96" height="26" rx="13" class="ps"/><text x="430" y="73" class="sl">F2 · async</text>
+<text x="135" y="106" class="dk">write x=7</text>
+<rect x="170" y="122" width="60" height="20" rx="4" class="pa"/><text x="200" y="136" class="am">📜 log</text>
+<text x="260" y="162" class="okt">ship + wait</text>
+<text x="260" y="190" class="okt">✅ got it</text>
+<text x="135" y="216" class="okt">✅ ack</text>
+<text x="375" y="240" class="am">async</text>
+<rect x="255" y="260" width="130" height="22" rx="11" class="pa"/><text x="320" y="275" class="am">⏱️ stall → async</text>
+</g>
+<path d="M78 112H192" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<path d="M208 168H312" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/>
+<path d="M312 196H208" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/>
+<path d="M192 222H78" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<path d="M208 246H422" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<path d="M20 312H480" stroke="#e2e8f0"/>
+<text x="20" y="338" class="b dk t">⏱️ commit waits for: leader + 1 designated follower</text>
+<text x="20" y="364" class="dk t">single region or nearby zones that want safer</text>
+<text x="20" y="382" class="dk t">failover without waiting on every replica</text>
+<g class="c t b">
+<rect x="20" y="400" width="210" height="24" rx="12" class="pa"/><text x="125" y="416" class="am">⚡ modest latency bump</text>
+<rect x="250" y="400" width="230" height="24" rx="12" class="pa"/><text x="365" y="416" class="am">🛡️ safer, not airtight</text>
+</g>
+</g>
+
+<!-- ================= SYNC ================= -->
+<g transform="translate(1070,170)">
+<rect width="500" height="440" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="20" y="-14" width="200" height="30" rx="6" fill="#a06a7c"/><text x="120" y="7" class="c wl">🔒 SYNCHRONOUS</text>
+<text x="20" y="40" class="g t">leader blocks until a quorum (or all) confirm</text>
+<path d="M70 82V292M200 82V292M320 82V292M430 82V292" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4"/>
+<g class="c t b">
+<rect x="22" y="56" width="96" height="26" rx="13" class="rw"/><text x="70" y="73" class="dk">🧑 client</text>
+<rect x="152" y="56" width="96" height="26" rx="13" class="pa"/><text x="200" y="73" class="am">👑 leader</text>
+<rect x="272" y="56" width="96" height="26" rx="13" class="pg"/><text x="320" y="73" class="okt">F1 · sync</text>
+<rect x="382" y="56" width="96" height="26" rx="13" class="pg"/><text x="430" y="73" class="okt">F2 · sync</text>
+<text x="135" y="106" class="dk">write x=7</text>
+<rect x="170" y="122" width="60" height="20" rx="4" class="pa"/><text x="200" y="136" class="am">📜 log</text>
+<text x="260" y="158" class="okt">ship + wait</text>
+<text x="375" y="178" class="okt">wait</text>
+<text x="260" y="206" class="okt">✅ 3 ms</text>
+<text x="375" y="234" class="rd">🐢 40 ms</text>
+<text x="135" y="256" class="okt">✅ ack · slowest</text>
+</g>
+<path d="M78 112H192" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<path d="M208 164H312" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/>
+<path d="M208 184H422" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/>
+<path d="M312 212H208" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/>
+<path d="M422 240H208" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/>
+<path d="M192 262H78" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<path d="M20 312H480" stroke="#e2e8f0"/>
+<text x="20" y="338" class="b dk t">⏱️ commit waits for: a quorum or all replicas</text>
+<text x="20" y="364" class="dk t">ledgers, inventory holds, payment state:</text>
+<text x="20" y="382" class="dk t">losing a committed write is unacceptable</text>
+<g class="c t b">
+<rect x="20" y="400" width="210" height="24" rx="12" class="pr"/><text x="125" y="416" class="rd">🐢 highest tail latency</text>
+<rect x="250" y="400" width="230" height="24" rx="12" class="pg"/><text x="365" y="416" class="okt">🛡️ no loss on failover</text>
+</g>
+</g>
+
+<!-- ================= TUNING ================= -->
+<rect x="30" y="640" width="1540" height="220" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="626" width="300" height="30" rx="6" fill="#5b8a7a"/><text x="200" y="647" class="c wl">🛠️ PRACTICAL TUNING NOTES</text>
+
+<!-- flush vs apply -->
+<g transform="translate(40,666)">
+<rect width="496" height="180" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z5">🧾 Ack on flush vs ack on apply</text>
+<text x="16" y="44" class="g t">what "the follower confirmed" actually means</text>
+<g class="t b">
+<text x="16" y="75" class="dk">ack on flush</text><rect x="130" y="62" width="80" height="18" rx="4" class="pg"/><text x="220" y="75" class="okt">⚡ fast</text>
+<text x="16" y="105" class="dk">ack on apply</text><rect x="130" y="92" width="270" height="18" rx="4" class="pa"/><text x="410" y="105" class="am">🐢 slow</text>
+</g>
+<text x="16" y="140" class="dk t">flush = the follower wrote it to its log</text>
+<text x="16" y="160" class="dk t">apply = replayed into tables and indexes</text>
+</g>
+
+<!-- selective sync -->
+<g transform="translate(552,666)">
+<rect width="496" height="180" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z5">🎯 Selective sync sets</text>
+<text x="16" y="44" class="g t">not every replica has to be synchronous</text>
+<g class="c t b">
+<rect x="16" y="70" width="100" height="26" rx="13" class="pa"/><text x="66" y="87" class="am">👑 leader</text>
+<rect x="200" y="56" width="140" height="24" rx="12" class="pg"/><text x="270" y="72" class="okt">🛡️ F1 · sync</text>
+<rect x="200" y="94" width="170" height="24" rx="12" class="ps"/><text x="285" y="110" class="sl">📊 analytics · async</text>
+</g>
+<text x="350" y="72" class="okt t b">commit waits</text>
+<text x="380" y="110" class="am t b">no wait</text>
+<path d="M120 78C156 78 160 68 194 68" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/>
+<path d="M120 88C156 88 160 106 194 106" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<text x="16" y="140" class="dk t">keep reporting and analytics replicas async</text>
+<text x="16" y="160" class="dk t">so their slow queries never stall writes</text>
+</g>
+
+<!-- write amplification -->
+<g transform="translate(1064,666)">
+<rect width="496" height="180" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z5">🌊 Write amplification on failure</text>
+<text x="16" y="44" class="g t">a sync replica drops out, the rest pay for it</text>
+<g class="c t b">
+<rect x="16" y="56" width="190" height="24" rx="12" class="pr"/><text x="111" y="72" class="rd">💥 sync replica drops</text>
+<rect x="240" y="56" width="230" height="24" rx="12" class="pa"/><text x="355" y="72" class="am">survivors absorb extra work</text>
+<rect x="16" y="94" width="120" height="24" rx="12" class="ps"/><text x="76" y="110" class="sl">🔁 retries</text>
+<rect x="148" y="94" width="130" height="24" rx="12" class="ps"/><text x="213" y="110" class="sl">📥 catch-up</text>
+<rect x="290" y="94" width="130" height="24" rx="12" class="ps"/><text x="355" y="110" class="sl">🔀 failover</text>
+</g>
+<path d="M210 68H234" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<text x="16" y="140" class="b rd t">⚠️ it lands just when latency is already tight</text>
+<text x="16" y="160" class="g t">leave headroom on the surviving nodes</text>
+</g>
+
+</svg>

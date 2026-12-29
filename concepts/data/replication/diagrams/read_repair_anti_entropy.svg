@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 680" width="1600" height="680" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.am{fill:#9a7432}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.s{font-size:12px}.z3{font-size:13px}.s2{fill:#52708f}.s3{fill:#5b8a7a}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<symbol id="db" viewBox="0 0 64 72" overflow="visible"><path d="M1 8V64A31 7 0 0 0 63 64V8"/><ellipse cx="32" cy="8" rx="31" ry="7"/><path d="M1 36A31 7 0 0 0 63 36" fill="none"/></symbol>
+</defs>
+<rect width="1600" height="680" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🩺 <tspan class="s2">Read repair</tspan> · anti-entropy with Merkle trees</text>
+<text x="30" y="94" class="g" font-size="15">read repair fixes stale replicas during normal reads · anti-entropy sweeps everything in the background · run both</text>
+
+<!-- ============ READ REPAIR ============ -->
+<rect x="30" y="140" width="760" height="500" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="300" height="30" rx="6" fill="#52708f"/><text x="200" y="147" class="c w">🔧 READ REPAIR · FIX ON READ</text>
+<text x="50" y="182" class="g s">🎯 keeps hot keys fresh · no extra jobs</text>
+<rect x="50" y="250" width="84" height="50" rx="10" fill="#fff" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/><text x="92" y="280" class="c b dk s">🧑 client</text>
+<path d="M138 268H170" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-g)"/><path d="M170 284H138" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-gr)"/>
+<g class="s"><text x="50" y="330" class="dk">1. get k →</text><text x="50" y="346" class="gr b">4. ← newest v2</text></g>
+<text x="204" y="236" class="c b dk s">coordinator</text>
+<use xlink:href="#db" x="176" y="244" width="56" height="63" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/>
+<!-- A -->
+<path d="M236 256C400 256 400 205 554 205" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-g)"/>
+<path d="M554 217C400 217 400 266 236 266" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-g)"/>
+<!-- B -->
+<path d="M236 282H554" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-g)"/>
+<path d="M554 294H236" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-g)"/>
+<!-- C -->
+<path d="M236 300C400 300 400 365 554 365" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-g)"/>
+<path d="M554 377C400 377 400 310 236 310" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-g)"/>
+<g class="s"><text x="404" y="262" class="g">2. ask R = 3</text><text x="404" y="322" class="g">3. replies</text></g>
+<path d="M204 312C204 430 450 430 556 398" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-gr)"/>
+<text x="330" y="440" class="gr b s">5. write v2 back to C</text>
+<use xlink:href="#db" x="560" y="180" width="56" height="63" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="560" y="260" width="56" height="63" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="560" y="340" width="56" height="63" fill="#fbf5ea" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".5"/>
+<g class="s"><text x="626" y="208" class="b gr">A · v2</text><text x="626" y="224" class="g">fresh</text>
+<text x="626" y="288" class="b gr">B · v2</text><text x="626" y="304" class="g">fresh</text>
+<text x="626" y="368" class="b am">C · v1 → v2</text><text x="626" y="384" class="gr">✅ repaired</text></g>
+<path d="M50 462H770M50 556H770M405 476V542" stroke="#e2e8f0"/>
+<g class="s"><text x="50" y="490" class="b dk z3">⏳ write-back timing</text>
+<text x="50" y="516" class="am">⏳ sync: client waits for C</text>
+<text x="50" y="536" class="gr">⚡ async: fast, brief stale window</text>
+<text x="425" y="490" class="b dk z3">🔥 hot vs 🧊 cold keys</text>
+<text x="425" y="516" class="gr">🔥 hot: read often → fixed fast</text>
+<text x="425" y="536" class="rd">🧊 cold: never read → stays stale</text>
+<text x="50" y="582" class="gr">✅ cheap: reuses client reads · no background job to schedule</text>
+<text x="50" y="604" class="rd">⚠️ can't spot rows no replica returns (missing or corrupt)</text>
+<text x="50" y="626" class="gr b">🛡️ always pair with anti-entropy · cold data never converges alone</text></g>
+
+<!-- ============ ANTI-ENTROPY ============ -->
+<rect x="810" y="140" width="760" height="500" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="830" y="126" width="330" height="30" rx="6" fill="#5b8a7a"/><text x="995" y="147" class="c w">🌳 ANTI-ENTROPY · MERKLE TREES</text>
+<text x="830" y="182" class="g s">🎯 long-term drift · dropped hints · cold data · silent corruption</text>
+<use xlink:href="#db" x="834" y="212" width="48" height="54" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="1498" y="212" width="48" height="54" fill="#edf4f1" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".5"/>
+<g class="c b s"><text x="858" y="286" class="s2">replica A</text><text x="1522" y="286" class="s3">replica C</text></g>
+<path d="M886 232H1114" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-g)"/><path d="M1494 232H1266" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-g)"/>
+<g class="c g s"><text x="1000" y="224">hash ranges</text><text x="1380" y="224">hash ranges</text></g>
+<path d="M1190 254L1050 286" stroke="#64748b" stroke-opacity=".5" stroke-width="1.4"/>
+<path d="M1190 254L1326 285" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-rd)"/>
+<path d="M1050 330L980 362M1050 330L1120 362M1330 330L1400 362" stroke="#64748b" stroke-opacity=".4" stroke-width="1.3" stroke-dasharray="3 3"/>
+<path d="M1330 330L1264 360" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-rd)"/>
+<rect x="1120" y="210" width="140" height="44" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="1190" y="228" class="c b s dk">1. root</text><text x="1190" y="245" class="c s rd">9c4e ≠ 71b2</text>
+<rect x="980" y="286" width="140" height="44" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="1050" y="304" class="c b s dk">keys 0–49</text><text x="1050" y="321" class="c s gr">3a7d = 3a7d · skip</text>
+<rect x="1260" y="286" width="140" height="44" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="1330" y="304" class="c b s dk">2. keys 50–99</text><text x="1330" y="321" class="c s rd">e810 ≠ 5f2c</text>
+<rect x="920" y="362" width="120" height="44" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="980" y="380" class="c b s g">k0–24</text><text x="980" y="397" class="c s g">skipped</text>
+<rect x="1060" y="362" width="120" height="44" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.3" stroke-opacity=".5"/><text x="1120" y="380" class="c b s g">k25–49</text><text x="1120" y="397" class="c s g">skipped</text>
+<rect x="1200" y="362" width="120" height="44" rx="8" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="1260" y="380" class="c b s dk">3. k50–74</text><text x="1260" y="397" class="c s rd">4b1 ≠ d07</text>
+<rect x="1340" y="362" width="120" height="44" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="1400" y="380" class="c b s dk">k75–99</text><text x="1400" y="397" class="c s gr">c3e = c3e</text>
+<path d="M1260 406V426" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65"  marker-end="url(#a-gr)"/>
+<rect x="1100" y="430" width="320" height="26" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="1260" y="448" class="c b gr s">4. sync only k50–74 · A → C</text>
+<path d="M830 472H1550M1190 486V574M830 588H1550" stroke="#e2e8f0"/>
+<g class="s"><text x="830" y="500" class="gr">✅ covers cold data read repair misses</text>
+<text x="830" y="522" class="gr">✅ traffic ∝ mismatches, not dataset size</text>
+<text x="830" y="544" class="gr">✅ catches bit rot, silent corruption</text>
+<text x="830" y="566" class="gr">✅ fixes dropped hints</text>
+<text x="1210" y="500" class="rd">⚠️ CPU + memory to keep trees</text>
+<text x="1210" y="522" class="rd">⚠️ background disk + network load</text>
+<text x="1210" y="544" class="rd">⚠️ stale until the next sweep</text>
+<text x="1210" y="566" class="rd">⚠️ rebuild after write bursts, splits</text>
+<text x="830" y="610" class="gr b">🛡️ throttle bandwidth · run off-peak</text>
+<text x="830" y="628" class="gr b">🛡️ full repair must finish within the tombstone grace period</text></g>
+</svg>

@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 1050" width="1600" height="1050" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>
+text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.t{font-size:12px}.z5{font-size:14px}.z6{font-size:16px}
+.dk{fill:#1e293b}.g{fill:#64748b}.w{fill:#fff}.wl{fill:#fff;font-weight:700;font-size:14px;letter-spacing:.5px}
+.s1{fill:#52708f}.s2{fill:#a06a7c}.s3{fill:#5b8a7a}.sl{fill:#475569}.am{fill:#9a7432}.rd{fill:#b65a5a}.okt{fill:#4f8a62}
+.p1{fill:#eef3f8;stroke:#52708f;stroke-opacity:.5}.p2{fill:#f6eef1;stroke:#a06a7c;stroke-opacity:.5}.p3{fill:#edf4f1;stroke:#5b8a7a;stroke-opacity:.5}.pa{fill:#fbf5ea;stroke:#9a7432;stroke-opacity:.5}
+.ps{fill:#f1f5f9;stroke:#64748b;stroke-opacity:.5}.rw{fill:#fff;stroke:#94a3b8;stroke-opacity:.7}
+.pr{fill:#f8eeee;stroke:#b65a5a;stroke-opacity:.5}.pg{fill:#eef5f0;stroke:#4f8a62;stroke-opacity:.5}
+</style>
+<defs>
+<marker id="a-gy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<symbol id="dbL" viewBox="0 0 80 90" overflow="visible"><path d="M1 10V80A39 9 0 0 0 79 80V10"/><ellipse cx="40" cy="10" rx="39" ry="9"/><path d="M1 45A39 9 0 0 0 79 45" fill="none"/></symbol>
+<symbol id="dbM" viewBox="0 0 64 72" overflow="visible"><path d="M1 8V64A31 7 0 0 0 63 64V8"/><ellipse cx="32" cy="8" rx="31" ry="7"/><path d="M1 36A31 7 0 0 0 63 36" fill="none"/></symbol>
+</defs>
+<rect width="1600" height="1050" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#5b8a7a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔀 Leaderless replication · <tspan class="s3">no leader</tspan>, <tspan class="am">quorums decide</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Dynamo-style: any node coordinates reads and writes to several replicas; quorum math and version metadata pick the freshest answer.</text>
+
+<!-- ================= MAIN FLOW ================= -->
+<rect x="30" y="130" width="1080" height="560" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="116" width="380" height="30" rx="6" fill="#52708f"/><text x="240" y="137" class="c wl">🏗️ NO LEADER · QUORUM WRITES &amp; READS</text>
+<path d="M860 160V670M50 404H850" stroke="#e8edf3"/>
+
+<!-- WRITE lane -->
+<text x="50" y="180" class="b am z5">✍️ WRITE · N = 3, W = 2</text>
+<rect x="60" y="250" width="110" height="60" rx="10" class="rw"/><text x="115" y="285" class="c b dk z5">🧑 client</text>
+<path d="M174 268H254" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/><text x="213" y="258" class="c dk t">1. SET x=7</text>
+<path d="M256 296H176" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/><text x="213" y="316" class="c b okt t">4. OK</text>
+<text x="302" y="226" class="c b sl t">🧭 coordinator</text>
+<use xlink:href="#dbL" x="262" y="235" width="80" height="90" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="302" y="344" class="c g t">any node</text><text x="302" y="360" class="c g t">waits for W = 2 acks</text>
+<path d="M348 252C470 252 490 194 614 194" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".8" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<path d="M614 206C490 206 470 264 348 264" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/>
+<path d="M348 276H614" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".8" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<path d="M614 288H348" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/>
+<path d="M348 300C470 300 490 354 614 354" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".8" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<text x="440" y="198" class="c b am t">2. write to all N = 3</text>
+<text x="520" y="306" class="c b okt t">3. A + B ack</text>
+<use xlink:href="#dbM" x="620" y="164" width="64" height="72" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".7"/>
+<use xlink:href="#dbM" x="620" y="244" width="64" height="72" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".7"/>
+<use xlink:href="#dbM" x="620" y="324" width="64" height="72" fill="#fbf5ea" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".7"/>
+<g class="t"><text x="694" y="196" class="b dk">replica A</text><text x="694" y="212" class="okt">✅ stored · acked</text>
+<text x="694" y="276" class="b dk">replica B</text><text x="694" y="292" class="okt">✅ stored · acked</text>
+<text x="694" y="356" class="b dk">replica C</text><text x="694" y="372" class="am">🐢 slow · gets it later</text></g>
+
+<!-- READ lane -->
+<text x="50" y="430" class="b s1 z5">👀 READ · N = 3, R = 2</text>
+<rect x="60" y="500" width="110" height="60" rx="10" class="rw"/><text x="115" y="535" class="c b dk z5">🧑 client</text>
+<path d="M174 518H254" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/><text x="213" y="508" class="c dk t">1. GET x</text>
+<path d="M256 546H176" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/><text x="213" y="566" class="c b okt t">4. x = 7</text>
+<text x="302" y="476" class="c b sl t">🧭 coordinator</text>
+<use xlink:href="#dbL" x="262" y="485" width="80" height="90" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="302" y="592" class="c g t">compares versions</text><text x="302" y="608" class="c b s1 t">newest wins → v2</text>
+<path d="M348 502C470 502 490 444 614 444" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<path d="M614 456C490 456 470 514 348 514" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<path d="M348 546C470 546 490 604 614 604" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<path d="M614 616C490 616 470 558 348 558" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<path d="M348 570C470 570 490 628 614 628" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#a-gr)"/>
+<text x="440" y="448" class="c dk t">2. ask R = 2</text>
+<text x="500" y="534" class="c dk t">3. v2 and v1 return</text>
+<text x="480" y="658" class="c b okt t">5. read repair · push v2</text>
+<use xlink:href="#dbM" x="620" y="414" width="64" height="72" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".7"/>
+<use xlink:href="#dbM" x="620" y="494" width="64" height="72" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 2"/>
+<use xlink:href="#dbM" x="620" y="574" width="64" height="72" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".7"/>
+<g class="t"><text x="694" y="446" class="b dk">replica A</text><text x="694" y="462" class="okt">v2 · x = 7</text>
+<text x="694" y="526" class="b g">replica B</text><text x="694" y="542" class="g">not asked</text>
+<text x="694" y="598" class="b dk">replica C</text><text x="694" y="614" class="rd">v1 · x = 5 ⚠️ stale</text><text x="694" y="630" class="okt">🩹 → v2 after repair</text></g>
+
+<!-- right column: overlap, node down, tuning -->
+<text x="880" y="180" class="b dk z5">🧮 QUORUM OVERLAP</text>
+<text x="920" y="204" class="c b am t">write W=2</text><text x="1050" y="204" class="c b s1 t">read R=2</text>
+<circle cx="948" cy="268" r="56" fill="#9a7432" fill-opacity=".12" stroke="#9a7432" stroke-opacity=".7" stroke-width="1.4"/>
+<circle cx="1022" cy="268" r="56" fill="#52708f" fill-opacity=".12" stroke="#52708f" stroke-opacity=".7" stroke-width="1.4"/>
+<g class="c b z5"><text x="922" y="273" class="am">B</text><text x="985" y="273" class="okt">A</text><text x="1048" y="273" class="s1">C</text></g>
+<text x="880" y="348" class="b okt t">A in both → read sees v2</text>
+<text x="880" y="366" class="g t">2 + 2 &gt; 3 → ≥ 1 shared node</text>
+<path d="M870 390H1090" stroke="#e8edf3"/>
+<text x="880" y="418" class="b dk z5">🟢 NODE DOWN?</text>
+<use xlink:href="#dbM" x="896" y="432" width="30" height="34" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".7"/>
+<use xlink:href="#dbM" x="956" y="432" width="30" height="34" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".7"/>
+<use xlink:href="#dbM" x="1016" y="432" width="30" height="34" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".7"/>
+<g class="c b t"><text x="911" y="486" class="okt">A ✅</text><text x="971" y="486" class="rd">B 💥</text><text x="1031" y="486" class="okt">C ✅</text></g>
+<text x="880" y="510" class="b okt t">W = 2 still met by A + C</text>
+<text x="880" y="528" class="g t">no election · no pause</text>
+<path d="M870 548H1090" stroke="#e8edf3"/>
+<text x="880" y="576" class="b dk z5">🎚️ TUNE R &amp; W</text>
+<text x="880" y="602" class="dk t">W ↑ → more durable writes</text>
+<text x="880" y="622" class="dk t">W ↓ → faster writes</text>
+<text x="880" y="642" class="dk t">R ↓ → faster reads</text>
+
+<!-- badges -->
+<g fill-opacity=".85">
+<circle cx="240" cy="221" r="11" fill="#52708f"/><circle cx="1048" cy="175" r="11" fill="#9a7432"/><circle cx="220" cy="588" r="11" fill="#5b8a7a"/>
+<circle cx="1022" cy="571" r="11" fill="#a06a7c"/><circle cx="790" cy="352" r="11" fill="#64748b"/><circle cx="382" cy="654" r="11" fill="#4f8a62"/>
+</g>
+<g class="c w t b"><text x="240" y="225">1</text><text x="1048" y="179">2</text><text x="220" y="592">3</text><text x="1022" y="575">4</text><text x="790" y="356">5</text><text x="382" y="658">6</text></g>
+
+<!-- ================= NOT ENOUGH ================= -->
+<rect x="30" y="730" width="1080" height="290" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="716" width="320" height="30" rx="6" fill="#b65a5a"/><text x="210" y="737" class="c wl">💥 WHY R + W &gt; N IS NOT ENOUGH</text>
+<path d="M390 760V980M740 760V980" stroke="#e8edf3"/>
+<text x="56" y="772" class="b dk z5">⚔️ concurrent writes</text>
+<text x="406" y="772" class="b dk z5">🧳 sloppy quorum</text>
+<text x="756" y="772" class="b dk z5">🧩 partial write failure</text>
+
+<!-- concurrent writes -->
+<rect x="56" y="806" width="64" height="28" rx="14" class="rw"/><text x="88" y="825" class="c b dk t">👤 c1</text>
+<path d="M124 820H152" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<use xlink:href="#dbM" x="158" y="795" width="44" height="50" fill="#eef3f8" stroke="#52708f" stroke-width="1.4" stroke-opacity=".7"/>
+<path d="M208 814H246" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".8" stroke-dasharray="5 4" marker-end="url(#a-am)"/><path d="M246 828H208" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".8" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<text x="227" y="806" class="c b rd t">❓</text>
+<use xlink:href="#dbM" x="252" y="795" width="44" height="50" fill="#f6eef1" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".7"/>
+<path d="M326 820H302" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<rect x="330" y="806" width="50" height="28" rx="14" class="rw"/><text x="355" y="825" class="c b dk t">👤 c2</text>
+<g class="c t"><text x="180" y="866" class="b s1">node 1</text><text x="180" y="882" class="dk">x = A</text><text x="274" y="866" class="b s2">node 2</text><text x="274" y="882" class="dk">x = B</text></g>
+<text x="56" y="928" class="dk t">same key, same instant, both get a quorum</text>
+<text x="56" y="950" class="rd t">⚠️ last-write-wins silently drops one</text>
+<text x="56" y="972" class="okt t">✅ fix: version vectors or app merge</text>
+
+<!-- sloppy quorum -->
+<rect x="406" y="804" width="76" height="32" rx="10" class="ps"/><text x="444" y="825" class="c b sl t">🧭 coord</text>
+<path d="M486 820H514" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".8" stroke-dasharray="5 4" marker-end="url(#a-rd)"/>
+<text x="540" y="792" class="c b dk t">home A</text>
+<use xlink:href="#dbM" x="520" y="797" width="40" height="46" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="540" y="862" class="c b rd t">💥 down</text>
+<path d="M664 820H566" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#a-gr)"/><text x="615" y="810" class="c okt t">handoff later</text>
+<text x="690" y="792" class="c b am t">stand-in D</text>
+<use xlink:href="#dbM" x="670" y="797" width="40" height="46" fill="#fbf5ea" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".7"/>
+<path d="M444 838V884H690V849" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".8" stroke-dasharray="5 4" marker-end="url(#a-am)"/><text x="567" y="902" class="c b am t">rerouted to D</text>
+<text x="406" y="928" class="dk t">home node down → write lands on D</text>
+<text x="406" y="950" class="rd t">⚠️ a read of home nodes can miss it</text>
+<text x="406" y="972" class="okt t">✅ hinted handoff brings it home</text>
+
+<!-- partial write failure -->
+<rect x="756" y="829" width="80" height="32" rx="10" class="ps"/><text x="796" y="850" class="c b sl t">🧭 coord</text>
+<text x="796" y="881" class="c g t">1 ack &lt; W = 2</text><text x="796" y="897" class="c b rd t">⛔ "failed"</text>
+<path d="M840 837C870 837 880 809 910 809" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gr)"/>
+<path d="M840 845H910" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".8" stroke-dasharray="5 4" marker-end="url(#a-rd)"/>
+<path d="M840 853C870 853 880 889 910 889" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".8" stroke-dasharray="5 4" marker-end="url(#a-rd)"/>
+<use xlink:href="#dbM" x="916" y="792" width="30" height="34" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".7"/>
+<use xlink:href="#dbM" x="916" y="832" width="30" height="34" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".7"/>
+<use xlink:href="#dbM" x="916" y="872" width="30" height="34" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".7"/>
+<g class="t b"><text x="956" y="813" class="okt">A ✅ wrote x = 7</text><text x="956" y="853" class="rd">B ✕ failed</text><text x="956" y="893" class="rd">C ✕ failed</text></g>
+<text x="756" y="928" class="dk t">client is told the write failed</text>
+<text x="756" y="950" class="rd t">⚠️ A keeps x = 7, no rollback</text>
+<text x="756" y="972" class="g t">a later read may still return it</text>
+
+<text x="56" y="1004" class="rd t">⚠️ also hard: distributed transactions, foreign keys, global uniqueness</text>
+
+<!-- ================= LEGEND ================= -->
+<rect x="1130" y="130" width="440" height="890" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="1150" y="116" width="290" height="30" rx="6" fill="#5b8a7a"/><text x="1295" y="137" class="c wl">🧭 WHY EACH PART MATTERS</text>
+<g fill-opacity=".85"><circle cx="1163" cy="175" r="12" fill="#52708f"/><circle cx="1163" cy="323" r="12" fill="#9a7432"/><circle cx="1163" cy="471" r="12" fill="#5b8a7a"/><circle cx="1163" cy="619" r="12" fill="#a06a7c"/><circle cx="1163" cy="767" r="12" fill="#64748b"/><circle cx="1163" cy="915" r="12" fill="#4f8a62"/></g>
+<g class="c w z5 b"><text x="1163" y="180">1</text><text x="1163" y="328">2</text><text x="1163" y="476">3</text><text x="1163" y="624">4</text><text x="1163" y="772">5</text><text x="1163" y="920">6</text></g>
+
+<text x="1186" y="181" class="b s1 z6">🧭 No leader</text><rect x="1446" y="163" width="104" height="24" rx="12" class="p1"/><text x="1498" y="180" class="c b s1 t">no failover</text>
+<text x="1150" y="211" class="dk z5">any node coordinates a request</text>
+<text x="1150" y="233" class="dk z5">a node dies → no election, no pause</text>
+<text x="1150" y="255" class="dk z5">scales out, no single bottleneck</text>
+<path d="M1150 287H1550" stroke="#e2e8f0"/>
+
+<text x="1186" y="329" class="b am z6">🧮 Quorum overlap</text><rect x="1460" y="311" width="90" height="24" rx="12" class="pa"/><text x="1505" y="328" class="c b am t">R + W &gt; N</text>
+<text x="1150" y="359" class="dk z5">N copies · W acks to write · R to read</text>
+<text x="1150" y="381" class="dk z5">read and write sets share ≥ 1 node</text>
+<text x="1150" y="403" class="rd z5">⚠️ necessary, but not sufficient</text>
+<path d="M1150 435H1550" stroke="#e2e8f0"/>
+
+<text x="1186" y="477" class="b s3 z6">🏷️ Versions decide</text><rect x="1440" y="459" width="110" height="24" rx="12" class="p3"/><text x="1495" y="476" class="c b s3 t">newest wins</text>
+<text x="1150" y="507" class="dk z5">every value carries version metadata</text>
+<text x="1150" y="529" class="dk z5">concurrent writes need resolving</text>
+<text x="1150" y="551" class="rd z5">⚠️ last-write-wins can drop writes</text>
+<path d="M1150 583H1550" stroke="#e2e8f0"/>
+
+<text x="1186" y="625" class="b s2 z6">🎚️ Tunable R &amp; W</text><rect x="1460" y="607" width="90" height="24" rx="12" class="p2"/><text x="1505" y="624" class="c b s2 t">per query</text>
+<text x="1150" y="655" class="dk z5">higher W → more durable writes</text>
+<text x="1150" y="677" class="dk z5">lower W → faster writes</text>
+<text x="1150" y="699" class="dk z5">set per workload or per query</text>
+<path d="M1150 731H1550" stroke="#e2e8f0"/>
+
+<text x="1186" y="773" class="b sl z6">🐢 Slow nodes</text><rect x="1440" y="755" width="110" height="24" rx="12" class="ps"/><text x="1495" y="772" class="c b sl t">tail latency</text>
+<text x="1150" y="803" class="dk z5">done when the fastest W or R reply</text>
+<text x="1150" y="825" class="dk z5">one slow node does not stall it</text>
+<text x="1150" y="847" class="rd z5">⚠️ R &gt; 1 makes every read costlier</text>
+<path d="M1150 879H1550" stroke="#e2e8f0"/>
+
+<text x="1186" y="921" class="b okt z6">🩹 Repair</text><rect x="1418" y="903" width="132" height="24" rx="12" class="pg"/><text x="1484" y="920" class="c b okt t">background load</text>
+<text x="1150" y="951" class="dk z5">read repair · hinted handoff</text>
+<text x="1150" y="973" class="dk z5">anti-entropy syncs what is left</text>
+<text x="1150" y="995" class="rd z5">⚠️ adds load and operational tuning</text>
+</svg>

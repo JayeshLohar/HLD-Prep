@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 1200" width="1600" height="1200" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>
+text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700}.wl{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.sl{fill:#475569}
+.s1{fill:#52708f}.s2{fill:#a06a7c}.s3{fill:#5b8a7a}.rd{fill:#b65a5a}.am{fill:#9a7432}.gr{fill:#4f8a62}.okt{fill:#2f6b47}
+.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}
+.z5{font-size:13px}.z6{font-size:15px}.t{font-size:11px}
+.ag{fill:none;stroke:#94a3b8;stroke-width:1.4;stroke-linecap:round;marker-end:url(#a-gy)}
+.agS{fill:none;stroke:#52708f;stroke-width:1.6;stroke-opacity:.7;stroke-linecap:round;marker-end:url(#a-bl)}
+.agA{fill:none;stroke:#9a7432;stroke-width:1.5;stroke-opacity:.7;stroke-dasharray:7 5;stroke-linecap:round;marker-end:url(#a-am)}
+.agF{fill:none;stroke:#b65a5a;stroke-width:1.4;stroke-opacity:.7;stroke-dasharray:6 5;stroke-linecap:round;marker-end:url(#a-rd)}
+.agC{fill:none;stroke:#475569;stroke-width:1.3;stroke-opacity:.6;stroke-dasharray:3 4;stroke-linecap:round;marker-end:url(#a-sl)}
+.p1{fill:#eef2f7;stroke:#52708f;stroke-opacity:.5}.p2{fill:#f6eef1;stroke:#a06a7c;stroke-opacity:.5}.p3{fill:#edf4f1;stroke:#5b8a7a;stroke-opacity:.5}.pa{fill:#fbf5ea;stroke:#9a7432;stroke-opacity:.5}
+.ps{fill:#f1f5f9;stroke:#64748b;stroke-opacity:.5}.rw{fill:#fff;stroke:#94a3b8;stroke-opacity:.7}
+.pr{fill:#f8eeee;stroke:#b65a5a;stroke-opacity:.5}.pg{fill:#eef5f0;stroke:#4f8a62;stroke-opacity:.5}
+.region{fill:#fafbfc;stroke:#94a3b8;stroke-width:1.3;stroke-opacity:.7;stroke-dasharray:6 5}
+.az{fill:none;stroke:#cbd5e1;stroke-width:1.2;stroke-dasharray:3 4}
+.okb{fill:#c4dccb;fill-opacity:.7}.badb{fill:#e6c6c6;fill-opacity:.8}.amb{fill:#ecdcbf;fill-opacity:.9}
+</style>
+<defs>
+<marker id="a-gy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-sl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<symbol id="dbL" viewBox="0 0 80 90" width="80" height="90" overflow="visible"><path d="M1 10V80A39 9 0 0 0 79 80V10"/><ellipse cx="40" cy="10" rx="39" ry="9"/><path d="M1 45A39 9 0 0 0 79 45" fill="none"/></symbol>
+</defs>
+<rect width="1600" height="1200" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔁 Why replicate · <tspan class="s1">stay up</tspan>, <tspan class="s2">scale reads</tspan>, <tspan class="s3">cut latency</tspan>, <tspan class="am">keep data</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Copies of your data on multiple machines: survive failures, fan out reads, serve users nearby, avoid data loss.</text>
+
+<!-- ================= ARCHITECTURE ================= -->
+<rect x="30" y="130" width="1080" height="660" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="116" width="300" height="30" rx="6" fill="#52708f"/><text x="200" y="137" class="c wl">🏗️ ONE REPLICATED SETUP</text>
+
+<!-- users -->
+<rect x="460" y="156" width="180" height="32" rx="16" class="rw"/><text x="550" y="177" class="c b dk z5">👥 US users</text>
+<rect x="830" y="156" width="180" height="32" rx="16" class="rw"/><text x="920" y="177" class="c b dk z5">👥 EU users</text>
+
+<!-- regions + AZs -->
+<rect x="50" y="210" width="690" height="470" rx="12" class="region"/><text x="62" y="230" class="b sl z5">🇺🇸 region A</text>
+<rect x="760" y="210" width="330" height="470" rx="12" class="region"/><text x="772" y="230" class="b sl z5">🇪🇺 region B</text>
+<rect x="70" y="296" width="310" height="304" rx="10" class="az"/><text x="82" y="314" class="b g t">AZ-2</text>
+<rect x="400" y="296" width="320" height="304" rx="10" class="az"/><text x="412" y="314" class="b g t">AZ-1</text>
+
+<!-- write path -->
+<path d="M550 190V238" class="ag"/>
+<path d="M828 172H668Q652 172 652 188V238" class="ag"/><text x="740" y="198" class="c b g t">✍️ EU writes → primary</text>
+<rect x="440" y="244" width="220" height="40" rx="8" class="pa"/><text x="550" y="269" class="c b dk z5">✍️ app · checkout · auth</text>
+<path d="M550 284V320" class="ag"/>
+
+<!-- primary (AZ-1) -->
+<use xlink:href="#dbL" x="510" y="326" fill="#f1f5f9" stroke="#475569" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="550" y="440" class="c b sl z5">✍️ primary</text>
+
+<!-- standby (AZ-2) + failover -->
+<use xlink:href="#dbL" x="180" y="326" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="220" y="440" class="c b s1 z5">🛡️ standby</text>
+<path d="M506 371H266" class="agS"/><text x="385" y="363" class="c b s1 t">sync copy</text>
+<path d="M436 264H252Q220 264 220 294V318" class="agF"/>
+<text x="330" y="256" class="c b rd t">if primary dies → takes writes</text>
+
+<!-- read replicas (async) -->
+<path d="M550 450V480" class="agA"/>
+<path d="M508 410L266 494" class="agA"/>
+<use xlink:href="#dbL" x="510" y="486" fill="#f6eef1" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="600" y="522" class="b s2 z5">🔍 search</text><text x="600" y="540" class="g t">replica</text>
+<use xlink:href="#dbL" x="180" y="486" fill="#f6eef1" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="270" y="522" class="b s2 z5">📊 analytics</text><text x="270" y="540" class="g t">replica</text>
+<rect x="272" y="550" width="96" height="20" rx="10" class="ps"/><text x="320" y="564" class="c b sl t">🔧 upgrade</text>
+
+<!-- heavy-read clients → their replica -->
+<rect x="84" y="630" width="272" height="34" rx="17" class="p2"/><text x="220" y="652" class="c b s2 z5">📊 analytics · reports · exports</text>
+<rect x="430" y="630" width="240" height="34" rx="17" class="p2"/><text x="550" y="652" class="c b s2 z5">🔍 search queries</text>
+<path d="M220 626V586" class="ag"/><path d="M550 626V586" class="ag"/>
+<text x="228" y="612" class="g t">heavy reads</text><text x="558" y="612" class="g t">heavy reads</text>
+
+<!-- EU replica + delayed replica (region B) -->
+<path d="M920 190V320" class="ag"/><text x="930" y="268" class="s3 t">nearby reads</text>
+<path d="M594 371H874" class="agA"/><text x="735" y="363" class="c b am t">async · lag</text>
+<use xlink:href="#dbL" x="880" y="326" fill="#edf4f1" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="968" y="366" class="b s3 z5">📖 EU</text><text x="968" y="384" class="g t">replica</text>
+<path d="M920 432V480" class="agA"/><text x="930" y="462" class="b am t">+1 h delay</text>
+<use xlink:href="#dbL" x="880" y="486" fill="#fbf5ea" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="968" y="522" class="b am z5">🐢 delayed</text><text x="968" y="540" class="g t">replica</text>
+
+<!-- backups + CDC (outside the regions) -->
+<path d="M178 371H60V696" class="agC"/><text x="118" y="362" class="c b sl t">📸 backup</text>
+<path d="M594 400H730V696" class="agC"/><text x="662" y="393" class="c b sl t">🔄 CDC</text>
+<rect x="46" y="700" width="284" height="50" rx="8" class="pr"/><text x="188" y="721" class="c b dk z5">💾 backups</text><text x="188" y="739" class="c g t">📸 snapshots + 📜 WAL archive</text>
+<rect x="640" y="700" width="450" height="50" rx="8" class="pa"/><text x="865" y="721" class="c b dk z5">🏢 warehouse</text><text x="865" y="739" class="c g t">CDC · logical replication · migrations</text>
+
+<!-- arrow key -->
+<rect x="346" y="700" width="278" height="50" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<path d="M360 716H388" class="agS"/><text x="396" y="720" class="g t">sync copy</text>
+<path d="M490 716H518" class="agA"/><text x="526" y="720" class="g t">async copy</text>
+<path d="M360 738H388" class="agF"/><text x="396" y="742" class="g t">failover</text>
+<path d="M490 738H518" class="agC"/><text x="526" y="742" class="g t">CDC / backup</text>
+
+<!-- badges -->
+<g class="w z5" fill-opacity=".8">
+<circle cx="164" cy="342" r="12" fill="#52708f"/>
+<circle cx="164" cy="502" r="12" fill="#a06a7c"/>
+<circle cx="494" cy="502" r="12" fill="#a06a7c"/>
+<circle cx="862" cy="342" r="12" fill="#5b8a7a"/>
+<circle cx="385" cy="392" r="12" fill="#9a7432"/>
+<circle cx="384" cy="560" r="12" fill="#64748b"/>
+<circle cx="660" cy="725" r="12" fill="#64748b"/>
+<circle cx="862" cy="502" r="12" fill="#b65a5a"/>
+<circle cx="312" cy="725" r="12" fill="#b65a5a"/>
+</g>
+<g class="c w z5">
+<text x="164" y="347">1</text><text x="164" y="507">2</text><text x="494" y="507">2</text><text x="862" y="347">3</text><text x="385" y="397">4</text>
+<text x="384" y="565">5</text><text x="660" y="730">5</text><text x="862" y="507">6</text><text x="312" y="730">6</text>
+</g>
+
+<!-- ================= LEGEND ================= -->
+<rect x="1130" y="130" width="440" height="660" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="1150" y="116" width="290" height="30" rx="6" fill="#5b8a7a"/><text x="1295" y="137" class="c wl">🧭 WHY EACH PIECE IS THERE</text>
+
+<g fill-opacity=".8"><circle cx="1163" cy="172" r="12" fill="#52708f"/><circle cx="1163" cy="276" r="12" fill="#a06a7c"/><circle cx="1163" cy="380" r="12" fill="#5b8a7a"/><circle cx="1163" cy="484" r="12" fill="#9a7432"/><circle cx="1163" cy="588" r="12" fill="#64748b"/><circle cx="1163" cy="692" r="12" fill="#b65a5a"/></g>
+<g class="c w z5"><text x="1163" y="177">1</text><text x="1163" y="281">2</text><text x="1163" y="385">3</text><text x="1163" y="489">4</text><text x="1163" y="593">5</text><text x="1163" y="697">6</text></g>
+
+<text x="1186" y="178" class="b s1 z6">⚡ Availability</text><rect x="1470" y="160" width="80" height="24" rx="12" class="p1"/><text x="1510" y="177" class="c b s1 z5">RTO ↓</text>
+<text x="1150" y="206" class="dk z5">standby in AZ-2 takes writes after failover</text>
+<text x="1150" y="226" class="dk z5">reads keep flowing; no cold-backup restore</text>
+<path d="M1150 244H1550" stroke="#e2e8f0"/>
+
+<text x="1186" y="282" class="b s2 z6">📚 Read scaling</text><rect x="1420" y="264" width="130" height="24" rx="12" class="p2"/><text x="1485" y="281" class="c b s2 z5">write headroom</text>
+<text x="1150" y="310" class="dk z5">heavy reads go to replicas, not the primary</text>
+<text x="1150" y="330" class="rd z5">⚠️ writes don't scale: all hit the primary</text>
+<path d="M1150 348H1550" stroke="#e2e8f0"/>
+
+<text x="1186" y="386" class="b s3 z6">🌍 Latency &amp; locality</text><rect x="1440" y="368" width="110" height="24" rx="12" class="p3"/><text x="1495" y="385" class="c b s3 z5">p99 read ↓</text>
+<text x="1150" y="414" class="dk z5">EU users read a nearby replica: short trip</text>
+<text x="1150" y="434" class="rd z5">⚠️ async lag: read after save may be stale</text>
+<path d="M1150 452H1550" stroke="#e2e8f0"/>
+
+<text x="1186" y="490" class="b am z6">🛡️ Durability</text><rect x="1470" y="472" width="80" height="24" rx="12" class="pa"/><text x="1510" y="489" class="c b am z5">RPO ↓</text>
+<text x="1150" y="518" class="dk z5">copies in 2 AZs + another region</text>
+<text x="1150" y="538" class="dk z5">sync standby → RPO ≈ 0 if a machine dies</text>
+<path d="M1150 556H1550" stroke="#e2e8f0"/>
+
+<text x="1186" y="594" class="b sl z6">🛠️ Maintenance</text><rect x="1426" y="576" width="124" height="24" rx="12" class="ps"/><text x="1488" y="593" class="c b sl z5">zero downtime</text>
+<text x="1150" y="622" class="dk z5">drain a replica to upgrade, test or reindex</text>
+<text x="1150" y="642" class="dk z5">CDC / logical repl → warehouse, migrations</text>
+<path d="M1150 660H1550" stroke="#e2e8f0"/>
+
+<text x="1186" y="698" class="b rd z6">🚫 Not a backup</text><rect x="1470" y="680" width="80" height="24" rx="12" class="pr"/><text x="1510" y="697" class="c b rd z5">PITR</text>
+<text x="1150" y="726" class="dk z5">a DROP or bad UPDATE reaches every replica</text>
+<text x="1150" y="746" class="dk z5">keep snapshots + WAL and a delayed replica</text>
+
+<!-- ================= WHAT REPLICATION DOES NOT FIX ================= -->
+<rect x="30" y="820" width="1540" height="358" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="806" width="400" height="30" rx="6" fill="#b65a5a"/><text x="250" y="827" class="c wl">🚫 WHAT REPLICATION DOES NOT FIX</text>
+
+<!-- left: bad write timeline -->
+<rect x="40" y="846" width="1040" height="280" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="56" y="866" class="b dk z5">💣 14:00 · someone runs <tspan class="rd">DROP TABLE orders</tspan> · to replication it is just another write</text>
+<g class="b g t"><text x="56" y="892">copy (from setup above)</text><text x="240" y="892">timeline</text><text x="802" y="892">clean copy left?</text></g>
+<path d="M788 880V1092" stroke="#e2e8f0" stroke-width="1.2"/>
+<g stroke="#e8edf3"><path d="M52 938H1068M52 978H1068M52 1018H1068M52 1058H1068"/></g>
+
+<!-- lane 1 primary -->
+<text x="56" y="915" class="b dk z5">✍️ primary</text><text x="56" y="930" class="g t">where the DROP runs</text>
+<rect x="250" y="910" width="270" height="16" rx="4" class="okb"/><rect x="520" y="910" width="260" height="16" class="badb"/><text x="650" y="922" class="c b rd t">✖ table gone</text>
+<rect x="802" y="906" width="262" height="24" rx="12" class="pr"/><text x="933" y="922" class="c b rd z5">❌ no</text>
+
+<!-- lane 2 standby -->
+<text x="56" y="955" class="b dk z5">🛡️ standby</text><text x="56" y="970" class="g t">sync · same commit</text>
+<rect x="250" y="950" width="270" height="16" rx="4" class="okb"/><rect x="520" y="950" width="260" height="16" class="badb"/><text x="650" y="962" class="c b rd t">✖ gone at the same instant</text>
+<rect x="802" y="946" width="262" height="24" rx="12" class="pr"/><text x="933" y="962" class="c b rd z5">❌ no</text>
+
+<!-- lane 3 replicas -->
+<text x="56" y="995" class="b dk z5">📖 read replicas</text><text x="56" y="1010" class="g t">search · analytics · EU</text>
+<rect x="250" y="990" width="284" height="16" rx="4" class="okb"/><rect x="534" y="990" width="246" height="16" class="badb"/><text x="657" y="1002" class="c b rd t">✖ gone ms – seconds later</text>
+<rect x="802" y="986" width="262" height="24" rx="12" class="pr"/><text x="933" y="1002" class="c b rd z5">❌ no</text>
+
+<!-- lane 4 delayed replica -->
+<text x="56" y="1035" class="b dk z5">🐢 delayed replica</text><text x="56" y="1050" class="g t">applies changes 1 h late</text>
+<rect x="250" y="1030" width="270" height="16" rx="4" class="okb"/><rect x="520" y="1030" width="170" height="16" class="amb"/><text x="605" y="1042" class="c b am t">⏳ not yet · ⏸ pause it</text>
+<rect x="690" y="1030" width="90" height="16" class="badb"/><text x="735" y="1042" class="c b rd t">✖ too late</text>
+<rect x="802" y="1026" width="262" height="24" rx="12" class="pg"/><text x="933" y="1042" class="c b okt z5">✅ yes · if paused in 1 h</text>
+
+<!-- lane 5 backups -->
+<text x="56" y="1075" class="b dk z5">💾 backups</text><text x="56" y="1090" class="g t">snapshots + WAL archive</text>
+<rect x="250" y="1070" width="264" height="16" rx="4" class="okb"/><text x="384" y="1082" class="c b okt t">📸 snapshot → ▶ WAL → ⏪ 13:59:59</text>
+<circle cx="250" cy="1078" r="6" fill="#9a7432" fill-opacity=".8" stroke="#fff" stroke-width="1.5"/><circle cx="514" cy="1078" r="6" fill="#4f8a62" fill-opacity=".8" stroke="#fff" stroke-width="1.5"/>
+<rect x="528" y="1070" width="252" height="16" rx="4" fill="#eef2f6"/><text x="654" y="1082" class="c g t">📜 WAL keeps archiving</text>
+<rect x="802" y="1066" width="262" height="24" rx="12" class="pg"/><text x="933" y="1082" class="c b okt z5">✅ yes · restore to 13:59:59</text>
+
+<!-- DROP marker + axis -->
+<path d="M520 900V1094" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".7" stroke-dasharray="5 4"/>
+<rect x="460" y="878" width="120" height="22" rx="11" class="pr"/><text x="520" y="893" class="c b rd t">💣 14:00 DROP</text>
+<path d="M240 1102H780" class="ag"/>
+<g class="g t"><path d="M250 1097V1107M520 1097V1107M690 1097V1107" stroke="#94a3b8"/><text x="250" y="1119" class="c">00:00</text><text x="520" y="1119" class="c b rd">14:00</text><text x="690" y="1119" class="c">15:00</text><text x="780" y="1119" class="e">time →</text></g>
+
+<!-- right top: writes don't scale -->
+<rect x="1100" y="846" width="460" height="136" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1116" y="868" class="b s2 z5">✍️ writes don't scale · see 2</text>
+<text x="1116" y="884" class="g t">every replica must replay every write</text>
+<g class="c t b">
+<rect x="1116" y="919" width="120" height="26" rx="13" class="pa"/><text x="1176" y="936" class="am">✍️ all writes</text>
+<rect x="1280" y="919" width="96" height="26" rx="13" class="ps"/><text x="1328" y="936" class="sl">primary</text>
+<rect x="1432" y="896" width="90" height="20" rx="10" class="p2"/><text x="1477" y="910" class="s2">replica</text>
+<rect x="1432" y="922" width="90" height="20" rx="10" class="p2"/><text x="1477" y="936" class="s2">replica</text>
+<rect x="1432" y="948" width="90" height="20" rx="10" class="p2"/><text x="1477" y="962" class="s2">replica</text>
+</g>
+<path d="M1240 932H1276" class="ag"/>
+<path d="M1380 932L1428 906" class="agA"/><path d="M1380 932H1428" class="agA"/><path d="M1380 932L1428 958" class="agA"/>
+<text x="1116" y="976" class="b rd t">⚠️ still one primary for all writes → shard to scale</text>
+
+<!-- right bottom: async lag -->
+<rect x="1100" y="990" width="460" height="136" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="1116" y="1012" class="b s3 z5">⏱️ async lag → stale reads · see 3</text>
+<text x="1116" y="1028" class="g t">fix: read your own writes from the primary</text>
+<g class="c t b">
+<rect x="1116" y="1038" width="150" height="24" rx="12" class="ps"/><text x="1191" y="1054" class="sl">1. save 'Bo'</text>
+<rect x="1300" y="1038" width="140" height="24" rx="12" class="ps"/><text x="1370" y="1054" class="sl">primary = 'Bo'</text>
+<rect x="1470" y="1038" width="74" height="24" rx="12" class="pg"/><text x="1507" y="1054" class="okt">✅ saved</text>
+<rect x="1116" y="1090" width="150" height="24" rx="12" class="p3"/><text x="1191" y="1106" class="s3">2. read it back</text>
+<rect x="1300" y="1090" width="140" height="24" rx="12" class="p3"/><text x="1370" y="1106" class="s3">replica = 'Al'</text>
+<rect x="1470" y="1090" width="74" height="24" rx="12" class="pr"/><text x="1507" y="1106" class="rd">❌ stale</text>
+</g>
+<path d="M1270 1050H1296" class="ag"/><path d="M1444 1050H1466" class="ag"/>
+<path d="M1270 1102H1296" class="ag"/><path d="M1444 1102H1466" class="ag"/>
+<path d="M1370 1064V1086" class="agA"/><text x="1380" y="1080" class="b am t">⏳ async lag</text>
+
+<rect x="40" y="1136" width="1520" height="30" rx="8" class="pg"/><text x="800" y="1156" class="c b okt z5">✅ replicas keep you up when a machine dies · backups and a delayed replica undo bad writes</text>
+</svg>

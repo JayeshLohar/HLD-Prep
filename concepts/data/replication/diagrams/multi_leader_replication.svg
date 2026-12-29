@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 840" width="1600" height="840" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>
+text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:700}.t{font-size:12px}.z5{font-size:14px}.z6{font-size:16px}
+.dk{fill:#1e293b}.g{fill:#64748b}.w{fill:#fff}.wl{fill:#fff;font-weight:700;font-size:14px;letter-spacing:.5px}
+.s1{fill:#52708f}.s2{fill:#a06a7c}.s3{fill:#5b8a7a}.sl{fill:#475569}.am{fill:#9a7432}.rd{fill:#b65a5a}.okt{fill:#4f8a62}
+.p1{fill:#eef3f8;stroke:#52708f;stroke-opacity:.5}.p2{fill:#f6eef1;stroke:#a06a7c;stroke-opacity:.5}.p3{fill:#edf4f1;stroke:#5b8a7a;stroke-opacity:.5}.pa{fill:#fbf5ea;stroke:#9a7432;stroke-opacity:.5}
+.ps{fill:#f1f5f9;stroke:#64748b;stroke-opacity:.5}.rw{fill:#fff;stroke:#94a3b8;stroke-opacity:.7}
+.pr{fill:#f8eeee;stroke:#b65a5a;stroke-opacity:.5}.pg{fill:#eef5f0;stroke:#4f8a62;stroke-opacity:.5}
+.okb{fill:#c4dccb;fill-opacity:.7}.amb{fill:#ecdcbf;fill-opacity:.9}
+</style>
+<defs>
+<marker id="a-gy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="s-am" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M9 1L1 5L9 9" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<symbol id="dbM" viewBox="0 0 64 72" width="64" height="72" overflow="visible"><path d="M1 8V64A31 7 0 0 0 63 64V8"/><ellipse cx="32" cy="8" rx="31" ry="7"/><path d="M1 36A31 7 0 0 0 63 36" fill="none"/></symbol>
+<symbol id="dbL" viewBox="0 0 80 90" width="80" height="90" overflow="visible"><path d="M1 10V80A39 9 0 0 0 79 80V10"/><ellipse cx="40" cy="10" rx="39" ry="9"/><path d="M1 45A39 9 0 0 0 79 45" fill="none"/></symbol>
+</defs>
+<rect width="1600" height="840" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a06a7c" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🌍 Multi-leader replication · <tspan class="s1">many writers</tspan>, <tspan class="am">sync later</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Several leaders accept writes on their own, then exchange changes with each other asynchronously or in batches.</text>
+
+<!-- ================= HOW IT FLOWS ================= -->
+<rect x="30" y="130" width="1080" height="330" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="116" width="360" height="30" rx="6" fill="#52708f"/><text x="230" y="137" class="c wl">🏗️ MANY LEADERS, ONE PER REGION</text>
+
+<!-- region frames -->
+<rect x="50" y="170" width="400" height="270" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="5 4"/>
+<rect x="690" y="170" width="400" height="270" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="5 4"/>
+<rect x="66" y="159" width="128" height="22" rx="6" fill="#fff" stroke="#52708f" stroke-opacity=".6"/><text x="130" y="175" class="c b s1 t">🏢 Region EU</text>
+<rect x="946" y="159" width="128" height="22" rx="6" fill="#fff" stroke="#a06a7c" stroke-opacity=".6"/><text x="1010" y="175" class="c b s2 t">🏢 Region US</text>
+
+<!-- EU: writes -> leader -> follower -->
+<rect x="66" y="212" width="136" height="34" rx="17" class="pa"/><text x="134" y="234" class="c b dk z5">✍️ EU writes</text>
+<text x="134" y="264" class="c g t">🏠 home region</text>
+<path d="M206 229H246" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<use xlink:href="#dbL" x="252" y="184" fill="#eef3f8" stroke="#52708f" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="292" y="294" class="c b s1 z5">👑 leader EU</text><text x="292" y="310" class="c g t">takes local writes</text>
+<path d="M292 318V340" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<use xlink:href="#dbM" x="260" y="346" fill="#edf4f1" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="334" y="376" class="b s3 z5">📖 follower</text><text x="334" y="392" class="g t">local reads</text>
+<rect x="96" y="368" width="130" height="28" rx="14" class="rw"/><text x="161" y="387" class="c b dk z5">👀 EU reads</text>
+<path d="M230 382H254" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+
+<!-- US: writes -> leader -> follower (mirrored) -->
+<rect x="938" y="212" width="136" height="34" rx="17" class="pa"/><text x="1006" y="234" class="c b dk z5">✍️ US writes</text>
+<text x="1006" y="264" class="c g t">🏠 home region</text>
+<path d="M934 229H894" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+<use xlink:href="#dbL" x="808" y="184" fill="#f6eef1" stroke="#a06a7c" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="848" y="294" class="c b s2 z5">👑 leader US</text><text x="848" y="310" class="c g t">takes local writes</text>
+<path d="M848 318V340" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<use xlink:href="#dbM" x="816" y="346" fill="#edf4f1" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".7"/>
+<text x="806" y="376" class="e b s3 z5">📖 follower</text><text x="806" y="392" class="e g t">local reads</text>
+<rect x="914" y="368" width="130" height="28" rx="14" class="rw"/><text x="979" y="387" class="c b dk z5">👀 US reads</text>
+<path d="M910 382H886" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" marker-end="url(#a-gy)"/>
+
+<!-- leader <-> leader -->
+<path d="M338 212H802" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<path d="M802 246H338" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<text x="500" y="198" class="b am t">🌍 async or in batches</text>
+<text x="570" y="233" class="c b sl t">📜 changes + metadata</text>
+<text x="500" y="272" class="b rd t">⚔️ same row → conflict</text>
+<text x="570" y="346" class="c b okt t">🔌 link cut → both sides</text>
+<text x="570" y="364" class="c g t">keep writing, sync later</text>
+
+<!-- badges -->
+<g fill-opacity=".85">
+<circle cx="228" cy="290" r="11" fill="#52708f"/><circle cx="486" cy="194" r="11" fill="#9a7432"/><circle cx="660" cy="229" r="11" fill="#64748b"/>
+<circle cx="570" cy="322" r="11" fill="#4f8a62"/><circle cx="486" cy="268" r="11" fill="#b65a5a"/><circle cx="72" cy="260" r="11" fill="#5b8a7a"/>
+</g>
+<g class="c w t b"><text x="228" y="294">1</text><text x="486" y="198">2</text><text x="660" y="233">3</text><text x="570" y="326">4</text><text x="486" y="272">5</text><text x="72" y="264">6</text></g>
+
+<!-- ================= LEGEND ================= -->
+<rect x="1130" y="130" width="440" height="676" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="1150" y="116" width="290" height="30" rx="6" fill="#5b8a7a"/><text x="1295" y="137" class="c wl">🧭 WHY EACH PART MATTERS</text>
+<circle cx="1163" cy="175" r="12" fill="#52708f" fill-opacity=".85"/><text x="1163" y="180" class="c w z5 b">1</text>
+<text x="1186" y="181" class="b s1 z6">👑 Leader per region</text><rect x="1434" y="163" width="116" height="24" rx="12" class="p1"/><text x="1492" y="180" class="c b s1 t">write nearby</text>
+<text x="1150" y="209" class="z5 dk">each region's leader accepts writes</text>
+<text x="1150" y="231" class="z5 dk">no cross-region round trip per write</text>
+<path d="M1150 257H1550" stroke="#e2e8f0"/>
+<circle cx="1163" cy="281" r="12" fill="#9a7432" fill-opacity=".85"/><text x="1163" y="286" class="c w z5 b">2</text>
+<text x="1186" y="287" class="b am z6">📜 Async exchange</text><rect x="1420" y="269" width="130" height="24" rx="12" class="pa"/><text x="1485" y="286" class="c b am t">async · batches</text>
+<text x="1150" y="315" class="z5 dk">leaders ship changes to their peers</text>
+<text x="1150" y="337" class="z5 dk">a cut link never stops local writes</text>
+<path d="M1150 363H1550" stroke="#e2e8f0"/>
+<circle cx="1163" cy="387" r="12" fill="#64748b" fill-opacity=".85"/><text x="1163" y="392" class="c w z5 b">3</text>
+<text x="1186" y="393" class="b sl z6">🧾 Change metadata</text><rect x="1450" y="375" width="100" height="24" rx="12" class="ps"/><text x="1500" y="392" class="c b sl t">apply once</text>
+<text x="1150" y="421" class="z5 dk">node ID + vector clock / version vector</text>
+<text x="1150" y="443" class="z5 dk">a duplicate is skipped, never reapplied</text>
+<path d="M1150 469H1550" stroke="#e2e8f0"/>
+<circle cx="1163" cy="493" r="12" fill="#4f8a62" fill-opacity=".85"/><text x="1163" y="498" class="c w z5 b">4</text>
+<text x="1186" y="499" class="b okt z6">🔌 Keeps writing</text><rect x="1430" y="481" width="120" height="24" rx="12" class="pg"/><text x="1490" y="498" class="c b okt t">offline-ready</text>
+<text x="1150" y="527" class="z5 dk">region down or link cut → others go on</text>
+<text x="1150" y="549" class="z5 dk">devices sync when they reconnect</text>
+<path d="M1150 575H1550" stroke="#e2e8f0"/>
+<circle cx="1163" cy="599" r="12" fill="#b65a5a" fill-opacity=".85"/><text x="1163" y="604" class="c w z5 b">5</text>
+<text x="1186" y="605" class="b rd z6">⚔️ Write conflicts</text><rect x="1430" y="587" width="120" height="24" rx="12" class="pr"/><text x="1490" y="604" class="c b rd t">needs a merge</text>
+<text x="1150" y="633" class="z5 rd">⚠️ same row edited on two leaders</text>
+<text x="1150" y="655" class="z5 dk">seats, stock, UNIQUE values can break</text>
+<path d="M1150 681H1550" stroke="#e2e8f0"/>
+<circle cx="1163" cy="705" r="12" fill="#5b8a7a" fill-opacity=".85"/><text x="1163" y="710" class="c w z5 b">6</text>
+<text x="1186" y="711" class="b s3 z6">🏠 Home-region routing</text><rect x="1420" y="693" width="130" height="24" rx="12" class="p3"/><text x="1485" y="710" class="c b s3 t">fewer conflicts</text>
+<text x="1150" y="739" class="z5 dk">each user or key writes to one region</text>
+<text x="1150" y="761" class="z5 rd">⚠️ use multi-leader only when needed</text>
+
+<!-- ================= TOPOLOGIES ================= -->
+<g transform="translate(0,-474)">
+<rect x="30" y="970" width="1080" height="310" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="956" width="400" height="30" rx="6" fill="#a06a7c"/><text x="250" y="977" class="c wl">🔁 TOPOLOGIES · WHO TALKS TO WHOM</text>
+<text x="50" y="1008" class="b dk z5">the same leaders, wired three ways</text>
+<path d="M290 1024V1222M550 1024V1222" stroke="#e8edf3"/>
+<text x="46" y="1040" class="b dk z5">⭕ circular</text>
+<text x="306" y="1040" class="b dk z5">⭐ star</text>
+<text x="566" y="1040" class="b dk z5">🕸️ all-to-all</text>
+
+<!-- circular -->
+<g transform="translate(-85,0)">
+<path d="M199 1072H290" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/><path d="M315 1096V1131" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/><path d="M291 1156H200" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/><path d="M175 1132V1097" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<g stroke-width="1.2"><circle cx="175" cy="1072" r="20" class="p1"/><circle cx="315" cy="1072" r="20" class="p2"/><circle cx="315" cy="1156" r="20" class="p3"/><circle cx="175" cy="1156" r="20" class="pa"/></g>
+<g class="c t b"><text x="175" y="1076" class="s1">EU</text><text x="315" y="1076" class="s2">US</text><text x="315" y="1160" class="s3">AP</text><text x="175" y="1160" class="am">SA</text></g>
+<circle cx="245" cy="1114" r="11" fill="#b65a5a" fill-opacity=".8"/><text x="245" y="1118" class="c w t b">B</text>
+</g>
+<!-- star -->
+<g transform="translate(-235,0)">
+<path d="M633 1104L587 1082" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-start="url(#s-am)" marker-end="url(#a-am)"/><path d="M677 1104L723 1082" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-start="url(#s-am)" marker-end="url(#a-am)"/><path d="M633 1124L587 1146" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-start="url(#s-am)" marker-end="url(#a-am)"/><path d="M677 1124L723 1146" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-start="url(#s-am)" marker-end="url(#a-am)"/>
+<g stroke-width="1.2"><circle cx="655" cy="1114" r="20" class="p1"/><circle cx="565" cy="1072" r="20" class="p2"/><circle cx="745" cy="1072" r="20" class="p3"/><circle cx="565" cy="1156" r="20" class="pa"/><circle cx="745" cy="1156" r="20" class="ps"/></g>
+<g class="c t b"><text x="655" y="1118" class="s1">EU</text><text x="565" y="1076" class="s2">US</text><text x="745" y="1076" class="s3">AP</text><text x="565" y="1160" class="am">SA</text><text x="745" y="1160" class="sl">AF</text></g>
+</g>
+<!-- all-to-all -->
+<g transform="translate(-385,0)">
+<path d="M1019 1072H1111" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-start="url(#s-am)" marker-end="url(#a-am)"/><path d="M1135 1096V1132" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-start="url(#s-am)" marker-end="url(#a-am)"/><path d="M1111 1156H1019" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-start="url(#s-am)" marker-end="url(#a-am)"/><path d="M995 1132V1096" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-start="url(#s-am)" marker-end="url(#a-am)"/><path d="M1016 1084L1114 1144" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-start="url(#s-am)" marker-end="url(#a-am)"/><path d="M1114 1084L1016 1144" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".75" stroke-dasharray="5 4" marker-start="url(#s-am)" marker-end="url(#a-am)"/>
+<g stroke-width="1.2"><circle cx="995" cy="1072" r="20" class="p1"/><circle cx="1135" cy="1072" r="20" class="p2"/><circle cx="1135" cy="1156" r="20" class="p3"/><circle cx="995" cy="1156" r="20" class="pa"/></g>
+<g class="c t b"><text x="995" y="1076" class="s1">EU</text><text x="1135" y="1076" class="s2">US</text><text x="1135" y="1160" class="s3">AP</text><text x="995" y="1160" class="am">SA</text></g>
+</g>
+
+<text x="46" y="1196" class="dk t">each passes changes to the next</text>
+<text x="46" y="1214" class="rd t">⚠️ one node down → ring stops</text>
+<text x="306" y="1196" class="dk t">the hub relays to all leaves</text>
+<text x="306" y="1214" class="rd t">⚠️ hub down → leaves cut off</text>
+<text x="566" y="1196" class="dk t">every leader sends to all</text>
+<text x="566" y="1214" class="rd t">⚠️ fast links overtake slow</text>
+<text x="46" y="1252" class="g t">changes carry the IDs of leaders they passed → already-seen ones are skipped</text>
+
+<!-- risk badges on the diagrams -->
+<g fill-opacity=".8"><circle cx="264" cy="1036" r="11" fill="#b65a5a"/><circle cx="524" cy="1036" r="11" fill="#b65a5a"/><circle cx="784" cy="1036" r="11" fill="#b65a5a"/></g>
+<g class="c w t b"><text x="264" y="1040">A</text><text x="524" y="1040">A</text><text x="784" y="1040">C</text></g>
+
+<!-- risk cards -->
+<path d="M810 994V1266" stroke="#e2e8f0" stroke-width="1.2"/>
+<g fill-opacity=".8"><circle cx="838" cy="1014" r="11" fill="#b65a5a"/><circle cx="838" cy="1106" r="11" fill="#b65a5a"/><circle cx="838" cy="1198" r="11" fill="#b65a5a"/></g>
+<g class="c w t b"><text x="838" y="1018">A</text><text x="838" y="1110">B</text><text x="838" y="1202">C</text></g>
+<rect x="822" y="996" width="272" height="84" rx="8" fill="none" stroke="#e6c6c6"/>
+<text x="856" y="1019" class="b rd z5">Broken chain</text>
+<text x="834" y="1042" class="dk t">circular / star: one leader fails</text>
+<text x="834" y="1058" class="dk t">→ changes stop flowing past it</text>
+<text x="834" y="1074" class="b okt t">fix: all-to-all · or reroute fast</text>
+<rect x="822" y="1088" width="272" height="84" rx="8" fill="none" stroke="#e6c6c6"/>
+<text x="856" y="1111" class="b rd z5">Infinite loops</text>
+<text x="834" y="1134" class="dk t">a change returns to its origin</text>
+<text x="834" y="1150" class="dk t">→ applied again and again</text>
+<text x="834" y="1166" class="b okt t">fix: tag writes with origin IDs</text>
+<rect x="822" y="1180" width="272" height="84" rx="8" fill="none" stroke="#e6c6c6"/>
+<text x="856" y="1203" class="b rd z5">Overtaking writes</text>
+<text x="834" y="1226" class="dk t">update arrives before its insert</text>
+<text x="834" y="1242" class="dk t">→ updates a row that isn't there</text>
+<text x="834" y="1258" class="b okt t">fix: version vectors order writes</text>
+</g>
+</svg>

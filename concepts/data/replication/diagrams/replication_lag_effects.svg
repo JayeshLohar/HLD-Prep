@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 1490" width="1600" height="1490" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.am{fill:#a0804e}.pk{fill:#a06a7c}.s1{fill:#5b8a7a}.s2{fill:#52708f}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.s12{font-size:12px}.s13{font-size:13px}.h{font-size:14.5px;font-weight:600}.ll{fill:none;stroke:#dbe2ea;stroke-width:1.2;stroke-dasharray:4 4}.A{fill:none;stroke-width:1.4;stroke-opacity:.6}.Ag{stroke:#64748b;marker-end:url(#a-g)}.Agr{stroke:#4f8a62;marker-end:url(#a-gr)}.Aam{stroke:#a0804e;marker-end:url(#a-am);stroke-dasharray:5 4}.Ard{stroke:#b65a5a;marker-end:url(#a-rd);stroke-dasharray:5 4}.Agrd{stroke:#4f8a62;marker-end:url(#a-gr);stroke-dasharray:5 4}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<symbol id="db" viewBox="0 0 64 72" overflow="visible"><path d="M1 8V64A31 7 0 0 0 63 64V8"/><ellipse cx="32" cy="8" rx="31" ry="7"/><path d="M1 36A31 7 0 0 0 63 36" fill="none"/></symbol>
+</defs>
+<rect width="1600" height="1490" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a0804e" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">⏱️ <tspan class="am">Replication lag</tspan> · and its effects</text>
+<text x="30" y="94" class="g" font-size="15">Followers apply the leader's log after it commits. That gap is lag, and reads from a lagging follower are stale.</text>
+
+<!-- ============ SECTION 1 ============ -->
+<rect x="30" y="140" width="1540" height="440" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="340" height="30" rx="6" fill="#a0804e"/><text x="220" y="147" class="c w">⏱️ LAG · WHY FOLLOWERS TRAIL</text>
+
+<!-- Panel A -->
+<g transform="translate(50,170)">
+<rect width="735" height="390" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="340" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h am">📜 Leader log vs follower log</text><text x="719" y="24" class="e g s12">async replication · one example</text>
+<text x="24" y="99" class="b s2 s12">👑 leader</text><text x="24" y="187" class="b am s12">📖 follower</text>
+<text x="589" y="72" class="c b s2 s12">head 106 ▼</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"><rect x="120" y="82" width="78" height="26" rx="4"/><rect x="206" y="82" width="78" height="26" rx="4"/><rect x="292" y="82" width="78" height="26" rx="4"/><rect x="378" y="82" width="78" height="26" rx="4"/><rect x="464" y="82" width="78" height="26" rx="4"/><rect x="550" y="82" width="78" height="26" rx="4"/></g>
+<g class="c s12 s2"><text x="159" y="99">101</text><text x="245" y="99">102</text><text x="331" y="99">103</text><text x="417" y="99">104</text><text x="503" y="99">105</text><text x="589" y="99" class="b">106</text></g>
+<text x="690" y="70" class="c g s12">✍️ write</text><text x="690" y="102" class="c" font-size="22">👤</text><text x="690" y="122" class="c b dk s12">user</text>
+<path d="M670 95H634" class="A Ag"/>
+<g class="A Agr" stroke-opacity=".35"><path d="M159 112V164"/><path d="M245 112V164"/><path d="M331 112V164"/></g>
+<g class="A Aam"><path d="M417 112V164"/><path d="M503 112V164"/><path d="M589 112V164"/></g>
+<text x="640" y="142" class="am s12">⏳ in flight</text>
+<g fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"><rect x="120" y="170" width="78" height="26" rx="4"/><rect x="206" y="170" width="78" height="26" rx="4"/><rect x="292" y="170" width="78" height="26" rx="4"/></g>
+<g fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5" stroke-dasharray="3 3"><rect x="378" y="170" width="78" height="26" rx="4"/><rect x="464" y="170" width="78" height="26" rx="4"/><rect x="550" y="170" width="78" height="26" rx="4"/></g>
+<g class="c s12"><text x="159" y="187" class="gr">101</text><text x="245" y="187" class="gr">102</text><text x="331" y="187" class="gr b">103</text><text x="417" y="187" class="am">104</text><text x="503" y="187" class="am">105</text><text x="589" y="187" class="am">106</text></g>
+<text x="331" y="214" class="c gr b s12">▲ applied 103</text>
+<path d="M378 204V212H628V204" fill="none" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".6"/>
+<text x="503" y="232" class="c am b s12">⏳ lag = 106 − 103 = 3 entries</text>
+<text x="503" y="248" class="c g s12">(or measured in seconds behind)</text>
+<g class="c">
+<rect x="20" y="268" width="155" height="54" rx="8" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="97" y="290" class="b s2 s13">✅ 1. commit</text><text x="97" y="309" class="g s12">leader, LSN 106</text>
+<rect x="200" y="268" width="155" height="54" rx="8" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="277" y="290" class="b am s13">🚚 2. ship log</text><text x="277" y="309" class="g s12">over the network</text>
+<rect x="380" y="268" width="155" height="54" rx="8" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="457" y="290" class="b am s13">⚙️ 3. replay</text><text x="457" y="309" class="g s12">follower applies</text>
+<rect x="560" y="268" width="155" height="54" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="637" y="290" class="b gr s13">👀 4. visible</text><text x="637" y="309" class="g s12">reads see it</text>
+</g>
+<path d="M177 295H196" class="A Ag"/><path d="M357 295H376" class="A Ag"/><path d="M537 295H556" class="A Ag"/>
+<path d="M200 330V338H535V330" fill="none" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".6"/>
+<text x="367" y="364" class="c am b s13">⏳ lag = time spent in steps 2 + 3</text>
+</g>
+
+<!-- Panel B -->
+<g transform="translate(815,170)">
+<rect width="735" height="390" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="340" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h rd">🔥 Why lag grows</text><text x="719" y="24" class="e g s12">L = leader · F = follower</text>
+<path d="M60 56V186H705" fill="none" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="24" y="64" class="g s12">lag</text><text x="705" y="202" class="e g s12">time →</text>
+<path d="M60 110H705" fill="none" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".5" stroke-dasharray="5 4"/>
+<text x="66" y="104" class="rd s12">🚨 alert threshold</text>
+<path d="M60 176L140 174L220 177L300 173L380 176L460 174L540 177L620 173L705 175" fill="none" stroke="#4f8a62" stroke-width="1.6" stroke-opacity=".6"/>
+<path d="M60 172L200 170L240 120L280 98L320 122L380 156L440 168L705 170" fill="none" stroke="#a0804e" stroke-width="1.6" stroke-opacity=".6"/>
+<path d="M60 178L200 166L340 146L480 118L620 86L705 66" fill="none" stroke="#b65a5a" stroke-width="1.6" stroke-opacity=".6"/>
+<g class="b s12"><text x="700" y="164" class="e gr">✅ healthy</text><text x="292" y="90" class="am">📦 burst · recovers</text><text x="700" y="58" class="e rd">📈 keeps rising · never catches up</text></g>
+<g fill="#fff" stroke="#cbd5e1" stroke-width="1.2"><rect x="20" y="214" width="162" height="122" rx="8"/><rect x="198" y="214" width="162" height="122" rx="8"/><rect x="376" y="214" width="162" height="122" rx="8"/><rect x="554" y="214" width="162" height="122" rx="8"/></g>
+<g class="b dk s12"><text x="30" y="234">📦 write burst</text><text x="208" y="234">🌐 slow link</text><text x="386" y="234">🔒 blocked replay</text><text x="564" y="234">🐢 busy follower</text></g>
+<!-- card 1 -->
+<g class="A Ag"><path d="M30 252H56"/><path d="M30 262H56"/><path d="M30 272H56"/></g>
+<g fill="#fbf5ea" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".6"><rect x="62" y="248" width="14" height="28" rx="2"/><rect x="78" y="248" width="14" height="28" rx="2"/><rect x="94" y="248" width="14" height="28" rx="2"/><rect x="110" y="248" width="14" height="28" rx="2"/></g>
+<path d="M128 262H158" class="A Aam"/><text x="168" y="266" class="c am b s12">F</text>
+<!-- card 2 -->
+<rect x="208" y="250" width="34" height="24" rx="4" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="225" y="266" class="c b s2 s12">L</text>
+<path d="M244 262C258 248 268 276 280 262C292 248 302 276 312 262" class="A Aam"/>
+<rect x="318" y="250" width="34" height="24" rx="4" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="335" y="266" class="c b am s12">F</text>
+<text x="280" y="294" class="c" font-size="14">🌍 🐢</text>
+<!-- card 3 -->
+<rect x="386" y="250" width="34" height="24" rx="4" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="403" y="266" class="c b s2 s12">L</text>
+<path d="M422 262H446" class="A Aam"/>
+<path d="M454 248V276" stroke="#b65a5a" stroke-width="2" stroke-opacity=".6" stroke-linecap="round"/>
+<path d="M460 262H492" fill="none" stroke="#a0804e" stroke-opacity=".3" stroke-dasharray="4 3"/>
+<rect x="496" y="250" width="34" height="24" rx="4" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="513" y="266" class="c b am s12">F</text>
+<text x="454" y="296" class="c" font-size="14">🔒</text>
+<!-- card 4 -->
+<rect x="564" y="250" width="34" height="24" rx="4" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="581" y="266" class="c b s2 s12">L</text>
+<path d="M600 262H626" class="A Aam"/>
+<rect x="632" y="250" width="34" height="24" rx="4" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="649" y="266" class="c b rd s12">F</text>
+<g class="A Ag"><path d="M708 252H672"/><path d="M708 262H672"/><path d="M708 272H672"/></g>
+<text x="690" y="294" class="c g s12">reads</text>
+<g class="c s12"><text x="101" y="314" class="dk">writes outpace</text><text x="101" y="328" class="g">one replay thread</text>
+<text x="279" y="314" class="dk">far region or</text><text x="279" y="328" class="g">congested link</text>
+<text x="457" y="314" class="dk">long query locks</text><text x="457" y="328" class="g">replay waits</text>
+<text x="635" y="314" class="dk">busy serving reads</text><text x="635" y="328" class="g">no CPU / IO left</text></g>
+<text x="367" y="364" class="c rd b s13">🚨 alert on a threshold AND on a rising trend</text>
+</g>
+
+<!-- ============ SECTION 2 · ANOMALIES ============ -->
+<rect x="30" y="620" width="1540" height="450" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="606" width="380" height="30" rx="6" fill="#52708f"/><text x="240" y="627" class="c w">👀 WHAT USERS SEE · 3 ANOMALIES</text>
+
+<!-- Read-your-writes -->
+<g transform="translate(50,650)">
+<rect width="484" height="400" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="464" height="350" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h s2">✍️ Read-your-writes</text><text x="468" y="24" class="e g s12">your save looks lost</text>
+<text x="60" y="86" class="c" font-size="22">👤</text><text x="60" y="106" class="c b dk s12">user</text>
+<use xlink:href="#db" x="224" y="54" width="32" height="36" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".5"/><text x="240" y="106" class="c b s2 s12">leader</text><text x="240" y="122" class="c gr s12">✅ latest</text>
+<use xlink:href="#db" x="384" y="54" width="32" height="36" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/><text x="400" y="106" class="c b am s12">follower</text><text x="400" y="122" class="c am s12">⏳ behind</text>
+<path class="ll" d="M60 132V292M240 132V292M400 132V292"/>
+<path d="M60 156H234" class="A Ag"/>
+<path d="M240 182H66" class="A Agrd"/>
+<path d="M240 194L394 272" class="A Aam"/>
+<path d="M60 222H394" class="A Ag"/>
+<path d="M400 250H66" class="A Ard"/>
+<circle cx="400" cy="272" r="4" fill="#a0804e" fill-opacity=".6"/>
+<g class="s12"><text x="150" y="149" class="c dk">1. save name=Ana</text><text x="150" y="176" class="c gr">✅ saved</text>
+<text x="292" y="198" class="am">⏳ replicating</text>
+<text x="130" y="215" class="c dk">2. refresh</text><text x="130" y="244" class="c rd b">❌ old name</text>
+<text x="408" y="276" class="am">arrives</text><text x="408" y="292" class="am">too late</text></g>
+<rect x="20" y="306" width="444" height="50" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="34" y="326" class="b gr s12">🛠️ read your own writes from the leader</text>
+<text x="34" y="344" class="g s12">for ~1 min, or until follower reaches your LSN</text>
+<text x="242" y="380" class="c s2 b s13">you always see your own writes</text>
+</g>
+
+<!-- Monotonic reads -->
+<g transform="translate(558,650)">
+<rect width="484" height="400" rx="10" fill="#fff" stroke="#a06a7c" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="464" height="350" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h pk">🔁 Monotonic reads</text><text x="468" y="24" class="e g s12">time goes backward</text>
+<text x="60" y="86" class="c" font-size="22">👤</text><text x="60" y="106" class="c b dk s12">user</text>
+<use xlink:href="#db" x="224" y="54" width="32" height="36" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/><text x="240" y="106" class="c b gr s12">replica A</text><text x="240" y="122" class="c gr s12">✅ up to date</text>
+<use xlink:href="#db" x="384" y="54" width="32" height="36" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/><text x="400" y="106" class="c b am s12">replica B</text><text x="400" y="122" class="c am s12">⏳ 1 behind</text>
+<path class="ll" d="M60 132V292M240 132V292M400 132V292"/>
+<path d="M60 156H234" class="A Ag"/>
+<path d="M240 182H66" class="A Agrd"/>
+<path d="M60 222H394" class="A Ag"/>
+<path d="M400 250H66" class="A Ard"/>
+<g class="s12"><text x="150" y="149" class="c dk">1. refresh</text><text x="150" y="176" class="c gr b">💬 3 comments</text>
+<text x="130" y="215" class="c dk">2. refresh</text><text x="140" y="244" class="c rd b">💬 2 comments</text>
+<text x="70" y="280" class="rd b">⏪ a comment vanished</text></g>
+<rect x="20" y="306" width="444" height="50" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="34" y="326" class="b gr s12">🛠️ same user → same replica</text>
+<text x="34" y="344" class="g s12">pick replica by hash(user id) · reroute on failure</text>
+<text x="242" y="380" class="c pk b s13">never older than what you already saw</text>
+</g>
+
+<!-- Consistent prefix -->
+<g transform="translate(1066,650)">
+<rect width="484" height="400" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="464" height="350" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="h s1">🔗 Consistent prefix</text><text x="468" y="24" class="e g s12">answer before question</text>
+<text x="50" y="86" class="c" font-size="22">👥</text><text x="50" y="106" class="c b dk s12">users</text>
+<use xlink:href="#db" x="164" y="54" width="32" height="36" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/><text x="180" y="106" class="c b am s12">P1</text><text x="180" y="122" class="c am s12">🐢 slow</text>
+<use xlink:href="#db" x="294" y="54" width="32" height="36" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/><text x="310" y="106" class="c b gr s12">P2</text><text x="310" y="122" class="c gr s12">⚡ fast</text>
+<text x="430" y="86" class="c" font-size="22">👤</text><text x="430" y="106" class="c b dk s12">reader</text>
+<path class="ll" d="M50 132V292M180 132V292M310 132V292M430 132V266"/>
+<path d="M50 156H174" class="A Ag"/>
+<path d="M50 184H304" class="A Ag"/>
+<path d="M310 214H424" class="A Agr"/>
+<path d="M180 252H424" class="A Aam"/>
+<g class="s12"><text x="115" y="149" class="c dk">1. ❓ ask</text><text x="115" y="177" class="c dk">2. 💬 reply</text>
+<text x="370" y="207" class="c gr b">💬 reply</text><text x="245" y="245" class="c am b">❓ ask (late)</text>
+<text x="430" y="284" class="c rd b">💬 before ❓</text></g>
+<rect x="20" y="306" width="444" height="50" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="34" y="326" class="b gr s12">🛠️ related writes → same partition</text>
+<text x="34" y="344" class="g s12">or track causal order (version vectors)</text>
+<text x="242" y="380" class="c s1 b s13">an answer never shows before its question</text>
+</g>
+
+<!-- ============ SECTION 3 · ROUTING ============ -->
+<rect x="30" y="1120" width="1000" height="336" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1146" width="980" height="300" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1106" width="300" height="30" rx="6" fill="#52708f"/><text x="200" y="1127" class="c w">🧭 HOW TO ROUTE READS</text>
+<g fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"><rect x="52" y="1156" width="230" height="262" rx="10"/><rect x="294" y="1156" width="230" height="262" rx="10"/><rect x="536" y="1156" width="230" height="262" rx="10"/><rect x="778" y="1156" width="230" height="262" rx="10"/></g>
+<g class="b dk s13"><text x="64" y="1180">📌 leader after write</text><text x="306" y="1180">🎟️ wait for your LSN</text><text x="548" y="1180">🧷 same replica</text><text x="790" y="1180">🚦 skip lagging ones</text></g>
+<g class="c" font-size="22"><text x="88" y="1256">👤</text><text x="330" y="1256">👤</text><text x="572" y="1256">👤</text><text x="814" y="1256">🔀</text></g>
+<g class="c b dk s12"><text x="88" y="1276">user</text><text x="330" y="1276">user</text><text x="572" y="1276">user</text><text x="814" y="1276">proxy</text></g>
+<use xlink:href="#db" x="170" y="1200" width="36" height="40" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="170" y="1266" width="36" height="40" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="412" y="1200" width="36" height="40" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="412" y="1266" width="36" height="40" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="654" y="1200" width="36" height="40" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="654" y="1266" width="36" height="40" fill="#f8fafc" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<use xlink:href="#db" x="896" y="1200" width="36" height="40" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="896" y="1266" width="36" height="40" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".5"/>
+<path d="M110 1246C142 1246 142 1220 164 1220" class="A Agr"/><path d="M110 1258C142 1258 142 1286 164 1286" class="A Ag"/>
+<path d="M352 1246C384 1246 384 1220 406 1220" class="A Ag"/><path d="M352 1258C384 1258 384 1286 406 1286" class="A Aam"/>
+<path d="M594 1246C626 1246 626 1220 648 1220" class="A Agr"/>
+<path d="M836 1246C868 1246 868 1220 890 1220" class="A Agr"/><path d="M836 1258C868 1258 868 1286 890 1286" class="A Ard"/>
+<g class="s12">
+<text x="214" y="1216" class="b s2">leader</text><text x="214" y="1232" class="g">≤ 1 min</text><text x="214" y="1282" class="b am">replica</text><text x="214" y="1298" class="g">otherwise</text>
+<text x="352" y="1214" class="am">🎟️ 106</text>
+<text x="456" y="1216" class="b gr">replica</text><text x="456" y="1232" class="g">≥ 106</text><text x="456" y="1282" class="b s2">leader</text><text x="456" y="1298" class="g">fallback</text>
+<text x="698" y="1216" class="b gr">A 📌</text><text x="698" y="1232" class="g">always</text><text x="698" y="1282" class="b g">B</text><text x="698" y="1298" class="g">unused</text>
+<text x="940" y="1216" class="b gr">R1 ✅</text><text x="940" y="1232" class="g">lag ok</text><text x="940" y="1282" class="b rd">R2 ⛔</text><text x="940" y="1298" class="rd">behind</text>
+<g class="c g"><text x="167" y="1328">for a while after a write</text><text x="409" y="1328">client sends last-write LSN</text><text x="651" y="1328">hash(user id) → replica</text><text x="893" y="1328">proxy checks lag per replica</text></g>
+</g>
+<path d="M64 1342H270M306 1342H512M548 1342H754M790 1342H996" stroke="#e2e8f0"/>
+<g class="s12">
+<text x="64" y="1364" class="gr">✅ simple, no client change</text><text x="64" y="1384" class="rd">⚠️ more load on the leader</text><text x="64" y="1406" class="b s2">fixes ✍️ read-your-writes</text>
+<text x="306" y="1364" class="gr">✅ exact freshness</text><text x="306" y="1384" class="rd">⚠️ token must flow along</text><text x="306" y="1406" class="b s2">fixes ✍️ read-your-writes</text>
+<text x="548" y="1364" class="gr">✅ never goes back</text><text x="548" y="1384" class="rd">⚠️ uneven replica load</text><text x="548" y="1406" class="b pk">fixes 🔁 monotonic reads</text>
+<text x="790" y="1364" class="gr">✅ protects every read</text><text x="790" y="1384" class="rd">⚠️ needs a good lag metric</text><text x="790" y="1406" class="b am">bounds ⏱️ staleness</text>
+<text x="52" y="1436" class="g">🌐 multi-leader: read from your home region · 🗳️ leaderless: quorum reads (R + W &gt; N) for keys that must be fresh</text>
+</g>
+
+<!-- ============ SECTION 3 · FAN-OUT ============ -->
+<rect x="1050" y="1120" width="520" height="336" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/><rect x="1060" y="1146" width="500" height="300" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="1070" y="1106" width="360" height="30" rx="6" fill="#b65a5a"/><text x="1250" y="1127" class="c w">📡 FAN-OUT &amp; WRITE AMPLIFICATION</text>
+<g class="b s12"><text x="1070" y="1172" class="s2">📤 direct</text><text x="1320" y="1172" class="am">🪜 cascade</text></g>
+<path d="M1310 1160V1290" stroke="#e2e8f0"/>
+<use xlink:href="#db" x="1075" y="1198" width="40" height="45" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="1200" y="1180" width="28" height="32" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="1200" y="1216" width="28" height="32" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="1200" y="1252" width="28" height="32" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/>
+<g class="A Aam"><path d="M1119 1212C1160 1212 1160 1196 1194 1196"/><path d="M1119 1222C1160 1222 1160 1232 1194 1232"/><path d="M1119 1232C1160 1232 1160 1268 1194 1268"/></g>
+<text x="1095" y="1262" class="c b s2 s12">leader</text><text x="1236" y="1236" class="am b s12">× 3</text>
+<use xlink:href="#db" x="1325" y="1208" width="34" height="38" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="1400" y="1208" width="34" height="38" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="1480" y="1180" width="28" height="32" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#db" x="1480" y="1244" width="28" height="32" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.4" stroke-opacity=".5"/>
+<g class="A Aam"><path d="M1363 1227H1394"/><path d="M1438 1220C1460 1220 1460 1196 1474 1196"/><path d="M1438 1234C1460 1234 1460 1260 1474 1260"/></g>
+<text x="1342" y="1264" class="c b s2 s12">leader</text><text x="1417" y="1264" class="c b am s12">relay</text>
+<text x="1070" y="1318" class="b dk s12">per write, from the leader</text>
+<g class="s12">
+<text x="1070" y="1342" class="b s2">📤 direct</text><rect x="1170" y="1332" width="150" height="12" rx="3" fill="#b65a5a" fill-opacity=".5"/><text x="1330" y="1342" class="rd">3 copies · 1 hop</text>
+<text x="1070" y="1366" class="b am">🪜 cascade</text><rect x="1170" y="1356" width="50" height="12" rx="3" fill="#4f8a62" fill-opacity=".55"/><text x="1330" y="1366" class="gr">1 copy · 2 hops</text>
+<text x="1070" y="1390" class="g">more hops → more lag on the far followers</text>
+<text x="1070" y="1414" class="rd">🌍 cross-region RTT slows sync commits</text>
+<text x="1070" y="1434" class="gr">🛠️ batch commits · compress · throttle bulk</text>
+</g>
+</svg>

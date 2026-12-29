@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 590" width="1600" height="590" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.am{fill:#9a7432}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.s{font-size:12px}.z3{font-size:13px}.h{font-size:14.5px;font-weight:600}.s1{fill:#a06a7c}.s2{fill:#52708f}.s3{fill:#5b8a7a}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<symbol id="dbL" viewBox="0 0 80 90" overflow="visible"><path d="M1 10V80A39 9 0 0 0 79 80V10"/><ellipse cx="40" cy="10" rx="39" ry="9"/><path d="M1 45A39 9 0 0 0 79 45" fill="none"/></symbol>
+<symbol id="dbM" viewBox="0 0 64 72" overflow="visible"><path d="M1 8V64A31 7 0 0 0 63 64V8"/><ellipse cx="32" cy="8" rx="31" ry="7"/><path d="M1 36A31 7 0 0 0 63 36" fill="none"/></symbol>
+</defs>
+<rect width="1600" height="590" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🔀 Replication methods · <tspan class="s2">what the leader ships</tspan></text>
+<text x="30" y="94" class="g" font-size="15">📜 statement: SQL text · 💾 WAL: raw page bytes · 🧾 logical: decoded rows · sync mode = when it acks, method = what it ships</text>
+
+<!-- ============ ONE WRITE · THREE WAYS ============ -->
+<rect x="30" y="140" width="1080" height="420" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="390" height="30" rx="6" fill="#52708f"/><text x="245" y="147" class="c w">🏗️ ONE WRITE · THREE WAYS TO SHIP IT</text>
+<text x="50" y="183" class="b dk z3">✍️ the write</text>
+<rect x="170" y="166" width="440" height="26" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-opacity=".5"/><text x="182" y="183" class="dk s">UPDATE orders SET at = NOW() WHERE status = 'new'</text>
+<text x="626" y="183" class="g s">→ touches many rows</text>
+
+<!-- app → leader -->
+<rect x="50" y="336" width="110" height="60" rx="10" fill="#fff" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/><text x="105" y="371" class="c b dk z3">🧑 app</text>
+<path d="M164 366H196" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<text x="242" y="311" class="c b s2 s">👑 leader</text>
+<use xlink:href="#dbL" x="202" y="321" width="80" height="90" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".5"/>
+<text x="242" y="433" class="c g s">commits and sets</text><text x="242" y="449" class="c g s">NOW() = t1</text>
+<path d="M288 346C320 346 318 254 344 254" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<path d="M288 366H344" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<path d="M288 386C320 386 318 478 344 478" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+
+<!-- lane 1 · statement -->
+<rect x="350" y="206" width="380" height="96" rx="10" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="366" y="230" class="h s2">📜 Statement-based</text>
+<rect x="366" y="242" width="348" height="26" rx="5" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="378" y="260" class="dk s">UPDATE orders SET at = NOW() …</text>
+<text x="366" y="290" class="g s">SQL text · 1 line for many rows</text>
+
+<!-- lane 2 · WAL -->
+<rect x="350" y="318" width="380" height="96" rx="10" fill="#fbf5ea" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="366" y="342" class="h am">💾 WAL shipping · physical</text>
+<g class="c s b">
+<g fill="#fff" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".5"><rect x="366" y="354" width="110" height="26" rx="5"/><rect x="484" y="354" width="110" height="26" rx="5"/><rect x="602" y="354" width="110" height="26" rx="5"/></g>
+<text x="421" y="372" class="am">page + bytes</text><text x="539" y="372" class="am">page + bytes</text><text x="657" y="372" class="am">page + bytes</text>
+</g>
+<text x="366" y="402" class="g s">raw byte-level disk-page changes</text>
+
+<!-- lane 3 · logical -->
+<rect x="350" y="430" width="380" height="96" rx="10" fill="#edf4f1" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="366" y="454" class="h s3">🧾 Logical · decoded rows</text>
+<g fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".5"><rect x="366" y="464" width="348" height="22" rx="5"/><rect x="366" y="492" width="348" height="22" rx="5"/></g>
+<text x="378" y="479" class="dk s">UPDATE · orders · id=1 · at=t1</text><text x="378" y="507" class="dk s">UPDATE · orders · id=2 · at=t1</text>
+
+<!-- ship → followers -->
+<path d="M734 254H792" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<path d="M734 366H792" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<path d="M734 478H792" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<use xlink:href="#dbM" x="800" y="218" width="64" height="72" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#dbM" x="800" y="330" width="64" height="72" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#dbM" x="800" y="442" width="64" height="72" fill="#edf4f1" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".5"/>
+<g class="s">
+<text x="880" y="240" class="b dk">follower re-runs the SQL</text>
+<text x="880" y="258" class="rd">⚠️ NOW() → t2, not t1</text>
+<text x="880" y="276" class="rd">⚠️ data drifts</text>
+<text x="880" y="352" class="b dk">standby copies the bytes</text>
+<text x="880" y="370" class="gr">✅ byte-for-byte copy</text>
+<text x="880" y="388" class="rd">⚠️ same version + layout</text>
+<text x="880" y="464" class="b dk">subscriber applies rows</text>
+<text x="880" y="482" class="gr">✅ own indexes, any engine</text>
+<text x="880" y="500" class="s3">📊 feeds CDC pipelines</text>
+</g>
+
+<!-- ============ POSITION & LAG ============ -->
+<rect x="1130" y="140" width="440" height="420" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="1150" y="126" width="330" height="30" rx="6" fill="#a06a7c"/><text x="1315" y="147" class="c w">📍 POSITION &amp; LAG CONTROLS</text>
+<path d="M1150 304H1550M1150 434H1550" stroke="#e2e8f0"/>
+
+<!-- resume -->
+<text x="1150" y="186" class="b dk z3">📍 resume from LSN / GTID</text>
+<g class="c s b">
+<g fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"><rect x="1150" y="204" width="44" height="26" rx="4"/><rect x="1198" y="204" width="44" height="26" rx="4"/><rect x="1246" y="204" width="44" height="26" rx="4"/><rect x="1294" y="204" width="44" height="26" rx="4"/></g>
+<g fill="#fbf5ea" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".5"><rect x="1342" y="204" width="44" height="26" rx="4"/><rect x="1390" y="204" width="44" height="26" rx="4"/></g>
+<text x="1172" y="222" class="gr">n-3</text><text x="1220" y="222" class="gr">n-2</text><text x="1268" y="222" class="gr">n-1</text><text x="1316" y="222" class="gr">n</text><text x="1364" y="222" class="am">n+1</text><text x="1412" y="222" class="am">n+2</text>
+</g>
+<text x="1446" y="222" class="rd b s">✂️ cut after n</text>
+<path d="M1364 258V236" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-gr)"/><text x="1376" y="254" class="gr b s">resumes at n+1</text>
+<g class="g s"><text x="1150" y="276">LSN = Log Sequence Number</text><text x="1150" y="292">GTID = Global Transaction Identifier</text></g>
+
+<!-- backpressure -->
+<text x="1150" y="328" class="b dk z3">🚦 backpressure when followers lag</text>
+<rect x="1150" y="345" width="92" height="30" rx="8" fill="#fff" stroke="#64748b" stroke-width="1.4" stroke-opacity=".5"/><text x="1196" y="365" class="c b dk s">📦 bulk</text>
+<path d="M1246 360H1262" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<rect x="1266" y="345" width="100" height="30" rx="8" fill="#fbf5ea" stroke="#9a7432" stroke-width="1.3" stroke-opacity=".5"/><text x="1316" y="365" class="c b am s">🚦 throttle</text>
+<path d="M1370 360H1386" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/>
+<use xlink:href="#dbM" x="1390" y="341" width="34" height="38" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".5"/>
+<path d="M1428 360H1460" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-am)"/>
+<use xlink:href="#dbM" x="1464" y="341" width="34" height="38" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/>
+<g class="c s"><text x="1407" y="396" class="s2">leader</text><text x="1481" y="396" class="gr">replica</text></g>
+<text x="1150" y="420" class="rd s">⚠️ else: disk fills, failover storms</text>
+
+<!-- new logical subscriber -->
+<text x="1150" y="458" class="b dk z3">🧾 new logical subscriber</text>
+<use xlink:href="#dbM" x="1150" y="470" width="36" height="42" fill="#eef2f7" stroke="#52708f" stroke-width="1.4" stroke-opacity=".5"/>
+<use xlink:href="#dbM" x="1500" y="470" width="36" height="42" fill="#edf4f1" stroke="#5b8a7a" stroke-width="1.4" stroke-opacity=".5"/>
+<path d="M1192 484H1494" fill="none" stroke="#64748b" stroke-width="1.4" stroke-opacity=".65" marker-end="url(#a-g)"/><text x="1343" y="478" class="c dk s">1. full snapshot</text>
+<path d="M1192 502H1494" fill="none" stroke="#9a7432" stroke-width="1.4" stroke-opacity=".65" stroke-dasharray="5 4" marker-end="url(#a-am)"/><text x="1343" y="518" class="c b am s">2. then live stream</text>
+<g class="c s"><text x="1168" y="528" class="s2">publisher</text><text x="1518" y="528" class="s3">subscriber</text></g>
+<text x="1343" y="546" class="c rd s">⚠️ DDL + sequences don't replicate</text>
+</svg>

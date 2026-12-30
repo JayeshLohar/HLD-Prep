@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 782" width="1600" height="782" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.h{font-size:14.5px;font-weight:600}.s11{font-size:11px}.s12{font-size:12px}.s13{font-size:13px}.bl{fill:#52708f}.am{fill:#9a7432}.rs{fill:#a06a7c}.sg{fill:#5b8a7a}.pu{fill:#76689a}.rd{fill:#b65a5a}.A{fill:none;stroke-width:1.4;stroke-opacity:.85;stroke-linecap:round}.Ag{stroke:#94a3b8;marker-end:url(#a-g)}.Abl{stroke:#52708f;marker-end:url(#a-bl)}.Aam{stroke:#a0804e;marker-end:url(#a-am)}.Ars{stroke:#a06a7c;marker-end:url(#a-rs)}.Asg{stroke:#5b8a7a;marker-end:url(#a-sg)}.Ard{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.pn{fill:#fff;stroke-width:1.3;stroke-opacity:.45}.in{fill:#f8fafc;stroke:#e2e8f0}.sb{fill:#fff;stroke:#cbd5e1}.o{stroke-width:1.3;stroke-opacity:.5}.fbl{fill:#eef2f7;stroke:#52708f}.fam{fill:#fbf5ea;stroke:#a0804e}.frs{fill:#f7eff2;stroke:#a06a7c}.fsg{fill:#eef5f2;stroke:#5b8a7a}.fgy{fill:#f1f5f9;stroke:#64748b}.frd{fill:#f8eeee;stroke:#b65a5a}.k1{fill:#dbe5f0}.k2{fill:#f3e6cc}.k3{fill:#efdfe5}.k4{fill:#dcebe5}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rs" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-sg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="782" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#5b8a7a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">Secondary Indexes on <tspan class="sg">Partitioned Data</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Indexing a non-shard-key column (here: users sharded by user_id, indexed on city) trades write fan-out for read fan-out.</text>
+<rect x="30" y="120" width="760" height="336" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="106" width="270" height="30" rx="6" fill="#5b8a7a"/><text x="185" y="127" class="c w">LOCAL INDEX · PER SHARD</text>
+<g transform="translate(42.5,144)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#5b8a7a"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h sg">Local index: write</text><text x="346" y="25" class="e g s11">1 shard updates</text>
+<rect x="22" y="52" width="316" height="26" rx="5" class="fbl o"/><text x="180" y="70" class="c b bl s12">INSERT u42 · city = Paris</text>
+<path d="M150 80L137 96" class="A Asg"/>
+<g class="sb"><rect x="22" y="100" width="70" height="84" rx="5"/><rect x="182" y="100" width="70" height="84" rx="5"/><rect x="262" y="100" width="70" height="84" rx="5"/></g>
+<rect x="102" y="100" width="70" height="84" rx="5" class="fsg o"/>
+<g class="c b s12"><text x="57" y="116" class="g">S1</text><text x="137" y="116" class="sg">S2</text><text x="217" y="116" class="g">S3</text><text x="297" y="116" class="g">S4</text></g>
+<g fill="#e2e8f0"><rect x="28" y="124" width="58" height="22" rx="3"/><rect x="28" y="152" width="58" height="22" rx="3"/><rect x="188" y="124" width="58" height="22" rx="3"/><rect x="188" y="152" width="58" height="22" rx="3"/><rect x="268" y="124" width="58" height="22" rx="3"/><rect x="268" y="152" width="58" height="22" rx="3"/></g>
+<rect x="108" y="124" width="58" height="22" rx="3" class="k1"/><rect x="108" y="152" width="58" height="22" rx="3" class="k4"/>
+<g class="c g s11"><text x="57" y="139">rows</text><text x="57" y="167">idx</text><text x="217" y="139">rows</text><text x="217" y="167">idx</text><text x="297" y="139">rows</text><text x="297" y="167">idx</text></g>
+<g class="c b dk s11"><text x="137" y="139">+ u42</text><text x="137" y="167">+ Paris</text></g>
+<text x="180" y="210" class="c b sg s12">row + its index entry: same shard</text>
+<text x="180" y="234" class="c g s12">1 local write, consistent at once</text>
+<text x="180" y="262" class="c g s12">each shard indexes only its own rows</text>
+<text x="180" y="286" class="c b sg s13">cheap, local, consistent writes</text>
+</g>
+<g transform="translate(417.5,144)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#5b8a7a"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h sg">Local index: read</text><text x="346" y="25" class="e g s11">scatter-gather</text>
+<rect x="22" y="52" width="316" height="26" rx="5" class="fbl o"/><text x="180" y="70" class="c b bl s12">WHERE city = 'Paris'</text>
+<path d="M180 80L60 98M180 80L139 98M180 80L221 98M180 80L298 98" class="A Abl"/>
+<g class="sb"><rect x="22" y="102" width="70" height="44" rx="5"/><rect x="102" y="102" width="70" height="44" rx="5"/><rect x="182" y="102" width="70" height="44" rx="5"/><rect x="262" y="102" width="70" height="44" rx="5"/></g>
+<g class="c b dk s12"><text x="57" y="119">S1</text><text x="137" y="119">S2</text><text x="217" y="119">S3</text><text x="297" y="119">S4</text></g>
+<g class="c s11"><text x="57" y="137" class="sg">2 hits</text><text x="137" y="137" class="sg">1 hit</text><text x="217" y="137" class="rd">0 hits</text><text x="297" y="137" class="sg">3 hits</text></g>
+<path d="M57 148V166M137 148V166M217 148V166M297 148V166" class="A Ag"/>
+<rect x="22" y="170" width="316" height="26" rx="5" class="fam o"/><text x="180" y="188" class="c b am s12">merge → 6 matches</text>
+<text x="180" y="220" class="c rd s12">all 4 shards searched, even S3 (0)</text>
+<text x="180" y="240" class="c g s11">latency = slowest shard</text>
+<text x="180" y="262" class="c g s12">secondary reads hit every shard</text>
+<text x="180" y="286" class="c b sg s13">cheap writes, fan-out reads</text>
+</g>
+<rect x="810" y="120" width="760" height="336" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="830" y="106" width="260" height="30" rx="6" fill="#a0804e"/><text x="960" y="127" class="c w">GLOBAL INDEX · BY TERM</text>
+<g transform="translate(822.5,144)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#a0804e"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h am">Global index: read</text><text x="346" y="25" class="e g s11">1 index shard</text>
+<rect x="22" y="52" width="316" height="26" rx="5" class="fbl o"/><text x="180" y="70" class="c b bl s12">WHERE city = 'Paris'</text>
+<path d="M180 80V96" class="A Aam"/>
+<g class="sb"><rect x="22" y="100" width="100" height="44" rx="5"/><rect x="238" y="100" width="100" height="44" rx="5"/></g>
+<rect x="130" y="100" width="100" height="44" rx="5" class="fam o"/>
+<g class="c b s12"><text x="72" y="118" class="g">idx a–h</text><text x="180" y="118" class="am">idx i–p</text><text x="288" y="118" class="g">idx q–z</text></g>
+<g class="c s11"><text x="72" y="135" class="g">Berlin…</text><text x="180" y="135" class="dk">Paris→u42,u7</text><text x="288" y="135" class="g">Rome…</text></g>
+<path d="M164 146L112 166M196 146L248 166" class="A Ag"/>
+<rect x="40" y="170" width="120" height="26" rx="5" class="fsg o"/><rect x="200" y="170" width="120" height="26" rx="5" class="fsg o"/>
+<g class="c b sg s12"><text x="100" y="188">S2 · row u42</text><text x="260" y="188">S4 · row u7</text></g>
+<text x="180" y="220" class="c b sg s12">1 index hop, then fetch by id</text>
+<text x="180" y="240" class="c g s11">index partitioned by city, not user_id</text>
+<text x="180" y="262" class="c g s12">index split by the indexed value</text>
+<text x="180" y="286" class="c b am s13">single-hop secondary reads</text>
+</g>
+<g transform="translate(1197.5,144)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#a0804e"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h am">Global index: write</text><text x="346" y="25" class="e g s11">touches other shards</text>
+<rect x="22" y="52" width="316" height="26" rx="5" class="fbl o"/><text x="180" y="70" class="c b bl s12">UPDATE u42 city: Paris → Berlin</text>
+<path d="M180 80L72 104M180 80V104M180 80L288 104" class="A Ard"/>
+<rect x="22" y="108" width="100" height="44" rx="5" class="fsg o"/><rect x="130" y="108" width="100" height="44" rx="5" class="fam o"/><rect x="238" y="108" width="100" height="44" rx="5" class="frd o"/>
+<g class="c b s12"><text x="72" y="126" class="sg">S2</text><text x="180" y="126" class="am">idx a–h</text><text x="288" y="126" class="rd">idx i–p</text></g>
+<g class="c s11"><text x="72" y="143" class="dk">row update</text><text x="180" y="143" class="dk">+ Berlin</text><text x="288" y="143" class="dk">− Paris</text></g>
+<text x="180" y="180" class="c b rd s12">1 write → 3 shards</text>
+<text x="22" y="206" class="b g s12">sync:</text><text x="70" y="206" class="dk s12">slower, can fail midway</text>
+<text x="22" y="230" class="b am s12">async:</text><text x="70" y="230" class="dk s12">fast, index lags briefly</text>
+<text x="180" y="262" class="c g s12">writes fan out to index shards</text>
+<text x="180" y="286" class="c b am s13">often updated asynchronously</text>
+</g>
+<rect x="30" y="486" width="1540" height="266" rx="14" fill="#fff" stroke="#64748b" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="472" width="250" height="30" rx="6" fill="#64748b"/><text x="175" y="493" class="c w">CHOOSE &amp; WATCH-OUT</text>
+<g transform="translate(42.5,510)">
+<rect width="495" height="230" rx="10" class="pn" stroke="#52708f"/><rect x="10" y="40" width="475" height="182" rx="8" class="in"/>
+<text x="14" y="25" class="h bl">Local vs global</text><text x="481" y="25" class="e g s11">at a glance</text>
+<g class="c b s12"><text x="262" y="62" class="sg">local</text><text x="400" y="62" class="am">global</text></g>
+<g class="sb"><rect x="18" y="70" width="459" height="26" rx="4"/><rect x="18" y="100" width="459" height="26" rx="4"/><rect x="18" y="130" width="459" height="26" rx="4"/><rect x="18" y="160" width="459" height="26" rx="4"/></g>
+<g class="b dk s12"><text x="28" y="87">write</text><text x="28" y="117">secondary read</text><text x="28" y="147">consistency</text><text x="28" y="177">best for</text></g>
+<g class="c s12"><text x="262" y="87" class="sg">1 shard ✓</text><text x="400" y="87" class="rd">several shards ✗</text><text x="262" y="117" class="rd">all shards ✗</text><text x="400" y="117" class="sg">1 index shard ✓</text><text x="262" y="147" class="sg">immediate ✓</text><text x="400" y="147" class="am">often lags ~</text><text x="262" y="177" class="dk">write-heavy</text><text x="400" y="177" class="dk">lookup-heavy</text></g>
+<text x="247.5" y="212" class="c b bl s13">pay the fan-out on writes or on reads</text>
+</g>
+<g transform="translate(552.5,510)">
+<rect width="495" height="230" rx="10" class="pn" stroke="#a0804e"/><rect x="10" y="40" width="475" height="182" rx="8" class="in"/>
+<text x="14" y="25" class="h am">Async global index</text><text x="481" y="25" class="e g s11">read-your-writes gap</text>
+<g class="c b s12"><text x="80" y="70" class="sg">row write commits</text><text x="330" y="70" class="am">index caught up</text></g>
+<path d="M30 114H465" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="80" y="102" width="250" height="24" rx="3" class="frd o"/><text x="205" y="118" class="c rd s11">replication lag</text>
+<circle cx="80" cy="114" r="6" fill="#5b8a7a"/><circle cx="330" cy="114" r="6" fill="#a0804e"/>
+<path d="M80 76V104M330 76V104" stroke="#94a3b8" stroke-width="1.2" class="d"/>
+<path d="M180 128V146M420 128V146" class="A Ag"/>
+<rect x="110" y="148" width="140" height="28" rx="5" class="frd o"/><text x="180" y="167" class="c b rd s12">read: old city ✗</text>
+<rect x="350" y="148" width="130" height="28" rx="5" class="fsg o"/><text x="415" y="167" class="c b sg s12">read: Berlin ✓</text>
+<text x="247.5" y="194" class="c g s12">sync index update closes the gap, costs latency</text>
+<text x="247.5" y="214" class="c b am s13">fresh writes may briefly be missing</text>
+</g>
+<g transform="translate(1062.5,510)">
+<rect width="495" height="230" rx="10" class="pn" stroke="#76689a"/><rect x="10" y="40" width="475" height="182" rx="8" class="in"/>
+<text x="14" y="25" class="h pu">Watch-out</text><text x="481" y="25" class="e g s11">pick by workload</text>
+<rect x="137" y="52" width="220" height="30" rx="6" class="fam o"/><text x="247" y="72" class="c b am s12">what matters more?</text>
+<path d="M200 84L140 106M294 84L354 106" class="A Ag"/>
+<rect x="22" y="110" width="215" height="66" rx="8" class="fsg o"/><rect x="258" y="110" width="215" height="66" rx="8" class="fam o"/>
+<g class="c s12"><text x="129" y="130" class="dk">fast writes +</text><text x="129" y="146" class="dk">read-your-writes</text><text x="365" y="130" class="dk">single-hop lookups</text><text x="365" y="146" class="dk">(slight lag is OK)</text></g>
+<g class="c b s13"><text x="129" y="166" class="sg">→ local index</text><text x="365" y="166" class="am">→ global index</text></g>
+<text x="247.5" y="196" class="c g s12">local: scatter reads · global: extra writes</text>
+<text x="247.5" y="214" class="c b pu s13">match the index to your hot path</text>
+</g>
+</svg>

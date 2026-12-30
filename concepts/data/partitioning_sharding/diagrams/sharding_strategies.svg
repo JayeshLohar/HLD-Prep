@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1820" width="1600" height="1820" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.h{font-size:14.5px;font-weight:600}.s11{font-size:11px}.s12{font-size:12px}.s13{font-size:13px}.bl{fill:#52708f}.am{fill:#9a7432}.rs{fill:#a06a7c}.sg{fill:#5b8a7a}.pu{fill:#76689a}.rd{fill:#b65a5a}.A{fill:none;stroke-width:1.4;stroke-opacity:.85;stroke-linecap:round}.Ag{stroke:#94a3b8;marker-end:url(#a-g)}.Abl{stroke:#52708f;marker-end:url(#a-bl)}.Aam{stroke:#a0804e;marker-end:url(#a-am)}.Ars{stroke:#a06a7c;marker-end:url(#a-rs)}.Asg{stroke:#5b8a7a;marker-end:url(#a-sg)}.Ard{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.pn{fill:#fff;stroke-width:1.3;stroke-opacity:.45}.in{fill:#f8fafc;stroke:#e2e8f0}.sb{fill:#fff;stroke:#cbd5e1}.o{stroke-width:1.3;stroke-opacity:.5}.fbl{fill:#eef2f7;stroke:#52708f}.fam{fill:#fbf5ea;stroke:#a0804e}.frs{fill:#f7eff2;stroke:#a06a7c}.fsg{fill:#eef5f2;stroke:#5b8a7a}.fgy{fill:#f1f5f9;stroke:#64748b}.frd{fill:#f8eeee;stroke:#b65a5a}.k1{fill:#dbe5f0}.k2{fill:#f3e6cc}.k3{fill:#efdfe5}.k4{fill:#dcebe5}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rs" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-sg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1820" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">Sharding <tspan class="bl">Strategies</tspan></text>
+<text x="30" y="94" class="g" font-size="15">One dataset split across many machines. Every strategy answers one question: which shard owns this key?</text>
+
+<!-- BAND 1 : SPLIT BY THE KEY -->
+<rect x="30" y="140" width="1540" height="380" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="300" height="30" rx="6" fill="#52708f"/><text x="200" y="147" class="c w">SPLIT BY THE KEY ITSELF</text>
+
+<g transform="translate(50,170)">
+<rect width="735" height="330" rx="10" class="pn" stroke="#52708f"/><rect x="10" y="42" width="715" height="280" rx="8" class="in"/>
+<text x="16" y="24" class="h bl">Range-based</text><text x="719" y="24" class="e g s12">each shard owns one span of sorted keys</text>
+<text x="24" y="62" class="b dk s12">keys sorted A → Z, cut into spans</text><text x="705" y="62" class="e g s12">map: A–F→1 · G–M→2 · N–Z→3</text>
+<rect x="30" y="70" width="225" height="30" class="k1"/><rect x="255" y="70" width="225" height="30" class="k2"/><rect x="480" y="70" width="225" height="30" class="k3"/>
+<rect x="30" y="70" width="675" height="30" fill="none" stroke="#64748b" stroke-width="1.2"/><path d="M255 70V100M480 70V100" stroke="#64748b" stroke-width="1.2"/>
+<g class="c b s13"><text x="142.5" y="90" class="bl">A – F</text><text x="367.5" y="90" class="am">G – M</text><text x="592.5" y="90" class="rs">N – Z</text></g>
+<path d="M142.5 104V132" class="A Abl"/><path d="M367.5 104V132" class="A Aam"/><path d="M592.5 104V132" class="A Ars"/>
+<rect x="42.5" y="136" width="200" height="40" rx="8" class="fbl o"/><rect x="267.5" y="136" width="200" height="40" rx="8" class="fam o"/><rect x="492.5" y="136" width="200" height="40" rx="8" class="frs o"/>
+<g class="c b s13"><text x="142.5" y="161" class="bl">shard 1 · Adams</text><text x="367.5" y="161" class="am">shard 2 · Lee</text><text x="592.5" y="161" class="rs">shard 3 · Wu</text></g>
+<rect x="24" y="190" width="336" height="102" rx="8" class="sb"/><rect x="375" y="190" width="336" height="102" rx="8" class="sb"/>
+<text x="38" y="210" class="b dk s12">split a range that gets too big</text>
+<rect x="40" y="226" width="130" height="24" rx="4" class="k3" stroke="#a06a7c" stroke-opacity=".5"/><text x="105" y="242" class="c b rs s12">N – Z</text>
+<path d="M176 238H206" class="A Ag"/>
+<rect x="212" y="226" width="68" height="24" rx="4" class="k3" stroke="#a06a7c" stroke-opacity=".5"/><rect x="284" y="226" width="62" height="24" rx="4" class="k4" stroke="#5b8a7a" stroke-opacity=".6"/>
+<g class="c b s12"><text x="246" y="242" class="rs">N – S</text><text x="315" y="242" class="sg">T – Z</text></g>
+<text x="105" y="268" class="c g s11">too big or too hot</text><text x="279" y="268" class="c b sg s11">T – Z → new shard 4</text>
+<text x="192" y="284" class="c g s11">small neighbours can merge back</text>
+<text x="389" y="210" class="b dk s12">ever-growing keys: ids, timestamps</text>
+<rect x="389" y="232" width="100" height="24" class="k1"/><rect x="489" y="232" width="100" height="24" class="k2"/><rect x="589" y="232" width="108" height="24" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3"/>
+<g class="c b s11"><text x="439" y="248" class="bl">1 – 300</text><text x="539" y="248" class="am">301 – 600</text><text x="643" y="248" class="rd">601 →</text></g>
+<g class="c g s11"><text x="439" y="274">cold</text><text x="539" y="274">cold</text></g>
+<path d="M615 284V262M643 284V262M671 284V262" class="A Ard"/>
+<text x="600" y="282" class="e b rd s11">every new row</text>
+<text x="367.5" y="310" class="c b bl s13">neighbours stay together → a range scan reads one shard</text>
+</g>
+
+<g transform="translate(815,170)">
+<rect width="735" height="330" rx="10" class="pn" stroke="#52708f"/><rect x="10" y="42" width="715" height="280" rx="8" class="in"/>
+<text x="16" y="24" class="h bl">Hash-based</text><text x="719" y="24" class="e g s12">shard = hash(key) % N</text>
+<text x="24" y="62" class="b dk s12">sequential ids</text><text x="705" y="62" class="e g s12">neighbours land on different shards</text>
+<g class="sb"><rect x="46" y="70" width="80" height="24" rx="5"/><rect x="165" y="70" width="80" height="24" rx="5"/><rect x="284" y="70" width="80" height="24" rx="5"/><rect x="403" y="70" width="80" height="24" rx="5"/><rect x="522" y="70" width="80" height="24" rx="5"/><rect x="641" y="70" width="80" height="24" rx="5"/></g>
+<g class="c b dk s12"><text x="86" y="86">101</text><text x="205" y="86">102</text><text x="324" y="86">103</text><text x="443" y="86">104</text><text x="562" y="86">105</text><text x="681" y="86">106</text></g>
+<rect x="30" y="102" width="691" height="26" rx="6" class="fam o"/><text x="375.5" y="119" class="c b am s12">id % 3  →  remainder 0, 1 or 2</text>
+<path d="M86 130L540 158" class="A Ars"/><path d="M205 130L110 158" class="A Abl"/><path d="M324 130L330 158" class="A Aam"/><path d="M443 130L592 158" class="A Ars"/><path d="M562 130L190 158" class="A Abl"/><path d="M681 130L420 158" class="A Aam"/>
+<rect x="42.5" y="162" width="200" height="44" rx="8" class="fbl o"/><rect x="267.5" y="162" width="200" height="44" rx="8" class="fam o"/><rect x="492.5" y="162" width="200" height="44" rx="8" class="frs o"/>
+<g class="c"><text x="142.5" y="180" class="b bl s13">shard 1 <tspan class="g s11">(% 3 = 0)</tspan></text><text x="142.5" y="197" class="dk s12">102 · 105</text><text x="367.5" y="180" class="b am s13">shard 2 <tspan class="g s11">(% 3 = 1)</tspan></text><text x="367.5" y="197" class="dk s12">103 · 106</text><text x="592.5" y="180" class="b rs s13">shard 3 <tspan class="g s11">(% 3 = 2)</tspan></text><text x="592.5" y="197" class="dk s12">101 · 104</text></g>
+<rect x="24" y="216" width="336" height="80" rx="8" class="sb"/><rect x="375" y="216" width="336" height="80" rx="8" class="sb"/>
+<text x="38" y="236" class="b dk s12">range 101–103 → ask every shard</text>
+<rect x="38" y="252" width="72" height="26" rx="5" class="fgy o"/><text x="74" y="269" class="c dk s12">101–103</text>
+<path d="M112 265H136" class="A Ag"/>
+<rect x="140" y="252" width="100" height="26" rx="5" class="sb"/><text x="190" y="269" class="c b s12"><tspan class="bl">s1</tspan> <tspan class="am">s2</tspan> <tspan class="rs">s3</tspan></text>
+<path d="M242 265H266" class="A Ag"/>
+<rect x="270" y="252" width="76" height="26" rx="5" class="frd o"/><text x="308" y="269" class="c b rd s12">merge</text>
+<text x="389" y="236" class="b dk s12">% 3 → % 4 : every key here moves</text>
+<text x="389" y="261" class="b g s11">% 3</text><text x="389" y="285" class="b g s11">% 4</text>
+<g stroke="#fff"><rect x="420" y="248" width="40" height="18" rx="3" class="k3"/><rect x="466" y="248" width="40" height="18" rx="3" class="k1"/><rect x="512" y="248" width="40" height="18" rx="3" class="k2"/><rect x="558" y="248" width="40" height="18" rx="3" class="k3"/><rect x="604" y="248" width="40" height="18" rx="3" class="k1"/><rect x="650" y="248" width="40" height="18" rx="3" class="k2"/></g>
+<g stroke="#b65a5a" stroke-width="1.6"><rect x="420" y="272" width="40" height="18" rx="3" class="k2"/><rect x="466" y="272" width="40" height="18" rx="3" class="k3"/><rect x="512" y="272" width="40" height="18" rx="3" class="k4"/><rect x="558" y="272" width="40" height="18" rx="3" class="k1"/><rect x="604" y="272" width="40" height="18" rx="3" class="k2"/><rect x="650" y="272" width="40" height="18" rx="3" class="k3"/></g>
+<g class="c dk s11"><text x="440" y="261">101</text><text x="486" y="261">102</text><text x="532" y="261">103</text><text x="578" y="261">104</text><text x="624" y="261">105</text><text x="670" y="261">106</text><text x="440" y="285">101</text><text x="486" y="285">102</text><text x="532" y="285">103</text><text x="578" y="285">104</text><text x="624" y="285">105</text><text x="670" y="285">106</text></g>
+<text x="367.5" y="310" class="c b bl s13">even spread, one-shard lookups · resize moves most keys (~75%)</text>
+</g>
+
+<!-- BAND 2 : CONSISTENT HASHING -->
+<rect x="30" y="560" width="1540" height="380" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="546" width="420" height="30" rx="6" fill="#76689a"/><text x="260" y="567" class="c w">CONSISTENT HASHING · RING + VNODES</text>
+
+<g transform="translate(50,590)">
+<rect width="735" height="330" rx="10" class="pn" stroke="#76689a"/><rect x="10" y="42" width="715" height="280" rx="8" class="in"/>
+<text x="16" y="24" class="h pu">The ring · adding a node</text><text x="719" y="24" class="e g s12">a key belongs to the next node clockwise</text>
+<g class="c b s13"><text x="190" y="64" class="dk">before</text><text x="550" y="64" class="sg">after: + node 4</text></g>
+<circle cx="190" cy="165" r="82" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+<path d="M190 83A82 82 0 0 1 261.01 206" fill="none" stroke="#a0804e" stroke-width="12" stroke-opacity=".28"/>
+<text x="190" y="174" class="c g" font-size="26">↻</text>
+<g stroke="#fff" stroke-width="2"><circle cx="190" cy="83" r="14" fill="#52708f"/><circle cx="261.01" cy="206" r="14" fill="#a0804e"/><circle cx="118.99" cy="206" r="14" fill="#a06a7c"/></g>
+<g class="c b s13" fill="#fff"><text x="190" y="88">1</text><text x="261.01" y="211">2</text><text x="118.99" y="211">3</text></g>
+<g stroke="#fff" stroke-width="2"><circle cx="261.01" cy="124" r="7" fill="#a0804e"/><circle cx="190" cy="247" r="7" fill="#a06a7c"/><circle cx="118.99" cy="124" r="7" fill="#52708f"/></g>
+<g class="b s12"><text x="273" y="120" class="am">k1</text><text x="190" y="234" class="c rs">k2</text><text x="107" y="120" class="e bl">k3</text></g>
+<text x="370" y="152" class="c b sg s12">+ node 4</text>
+<path d="M292 165H448" class="A Asg"/>
+<text x="370" y="190" class="c g s11">a node leaves?</text><text x="370" y="204" class="c g s11">its arc joins the next ↻</text>
+<circle cx="550" cy="165" r="82" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+<path d="M550 83A82 82 0 0 1 632 165" fill="none" stroke="#5b8a7a" stroke-width="12" stroke-opacity=".4"/>
+<path d="M632 165A82 82 0 0 1 621.01 206" fill="none" stroke="#a0804e" stroke-width="12" stroke-opacity=".28"/>
+<text x="550" y="174" class="c g" font-size="26">↻</text>
+<g stroke="#fff" stroke-width="2"><circle cx="550" cy="83" r="14" fill="#52708f"/><circle cx="621.01" cy="206" r="14" fill="#a0804e"/><circle cx="478.99" cy="206" r="14" fill="#a06a7c"/><circle cx="632" cy="165" r="14" fill="#5b8a7a"/></g>
+<g class="c b s13" fill="#fff"><text x="550" y="88">1</text><text x="621.01" y="211">2</text><text x="478.99" y="211">3</text><text x="632" y="170">4</text></g>
+<g stroke="#fff" stroke-width="2"><circle cx="621.01" cy="124" r="7" fill="#5b8a7a"/><circle cx="550" cy="247" r="7" fill="#a06a7c"/><circle cx="478.99" cy="124" r="7" fill="#52708f"/></g>
+<g class="b s12"><text x="633" y="120" class="sg">k1</text><text x="550" y="234" class="c rs">k2</text><text x="467" y="120" class="e bl">k3</text></g>
+<g class="c s12"><text x="190" y="284" class="dk"><tspan class="b am">k1→2</tspan> · <tspan class="rs">k2→3</tspan> · <tspan class="bl">k3→1</tspan></text>
+<text x="550" y="284" class="dk"><tspan class="b sg">k1→4</tspan> · <tspan class="rs">k2→3</tspan> · <tspan class="bl">k3→1</tspan> · <tspan class="b sg">only k1 moved</tspan></text></g>
+<text x="367.5" y="310" class="c b pu s13">add or remove a node → only ~1/N of keys move (% N moves most)</text>
+</g>
+
+<g transform="translate(815,590)">
+<rect width="735" height="330" rx="10" class="pn" stroke="#76689a"/><rect x="10" y="42" width="715" height="280" rx="8" class="in"/>
+<text x="16" y="24" class="h pu">Virtual nodes · weights · replicas</text><text x="719" y="24" class="e g s12">many ring points per machine</text>
+<circle cx="165" cy="172" r="88" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+<path d="M183.12 104.39A70 70 0 0 1 228.44 201.58" class="A Asg"/>
+<text x="165" y="170" class="c b dk s12">R = 3</text><text x="165" y="186" class="c g s11">walk ↻</text>
+<circle cx="187.78" cy="87" r="5" fill="#334155" stroke="#fff" stroke-width="1.5"/><text x="194" y="74" class="c b dk s11">key</text>
+<g stroke="#fff" stroke-width="1.5">
+<circle cx="165" cy="84" r="11" fill="#a06a7c"/><circle cx="209" cy="95.79" r="11" fill="#52708f"/><circle cx="241.21" cy="128" r="11" fill="#52708f"/><circle cx="253" cy="172" r="11" fill="#a0804e"/>
+<circle cx="241.21" cy="216" r="11" fill="#a06a7c"/><circle cx="209" cy="248.21" r="11" fill="#52708f"/><circle cx="165" cy="260" r="11" fill="#a0804e"/><circle cx="121" cy="248.21" r="11" fill="#a06a7c"/>
+<circle cx="88.79" cy="216" r="11" fill="#52708f"/><circle cx="77" cy="172" r="11" fill="#a0804e"/><circle cx="88.79" cy="128" r="11" fill="#52708f"/><circle cx="121" cy="95.79" r="11" fill="#a0804e"/></g>
+<g class="c b s11" fill="#fff"><text x="165" y="88">C</text><text x="209" y="99.8">A</text><text x="241.21" y="132">A</text><text x="253" y="176">B</text><text x="241.21" y="220">C</text><text x="209" y="252.2">A</text><text x="165" y="264">B</text><text x="121" y="252.2">C</text><text x="88.79" y="220">A</text><text x="77" y="176">B</text><text x="88.79" y="132">A</text><text x="121" y="99.8">B</text></g>
+<g class="b s11"><text x="226" y="90" class="sg">copy 1</text><text x="258" y="132" class="g">skip, A again</text><text x="270" y="176" class="sg">copy 2</text><text x="258" y="220" class="sg">copy 3</text></g>
+<text x="360" y="64" class="b dk s12">1. one machine → many points on the ring</text>
+<g class="s12"><circle cx="372" cy="87" r="8" fill="#52708f"/><text x="372" y="91" class="c b s11" fill="#fff">A</text><text x="388" y="91" class="dk">64 GB</text>
+<g fill="#52708f" fill-opacity=".55"><rect x="460" y="80" width="14" height="14" rx="2"/><rect x="478" y="80" width="14" height="14" rx="2"/><rect x="496" y="80" width="14" height="14" rx="2"/><rect x="514" y="80" width="14" height="14" rx="2"/><rect x="532" y="80" width="14" height="14" rx="2"/></g><text x="560" y="91" class="g">5 points</text>
+<circle cx="372" cy="111" r="8" fill="#a0804e"/><text x="372" y="115" class="c b s11" fill="#fff">B</text><text x="388" y="115" class="dk">32 GB</text>
+<g fill="#a0804e" fill-opacity=".55"><rect x="460" y="104" width="14" height="14" rx="2"/><rect x="478" y="104" width="14" height="14" rx="2"/><rect x="496" y="104" width="14" height="14" rx="2"/><rect x="514" y="104" width="14" height="14" rx="2"/></g><text x="560" y="115" class="g">4 points</text>
+<circle cx="372" cy="135" r="8" fill="#a06a7c"/><text x="372" y="139" class="c b s11" fill="#fff">C</text><text x="388" y="139" class="dk">16 GB</text>
+<g fill="#a06a7c" fill-opacity=".55"><rect x="460" y="128" width="14" height="14" rx="2"/><rect x="478" y="128" width="14" height="14" rx="2"/><rect x="496" y="128" width="14" height="14" rx="2"/></g><text x="560" y="139" class="g">3 points</text></g>
+<text x="360" y="164" class="g s12">bigger machine → more points → more keys</text>
+<text x="360" y="196" class="b dk s12">2. replicas: walk ↻, skip repeats</text>
+<text x="360" y="216" class="dk s12">key → copies on A, B and C</text>
+<text x="360" y="234" class="g s12">lose one machine → 2 copies left</text>
+<text x="360" y="262" class="rd s12">too few vnodes → uneven load</text>
+<text x="360" y="280" class="rd s12">too many → big routing map</text>
+<text x="367.5" y="310" class="c b pu s13">vnodes even out load and let big machines take more</text>
+</g>
+
+<!-- BAND 3 : LOOKUP OR PLACE -->
+<rect x="30" y="980" width="1540" height="380" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="966" width="360" height="30" rx="6" fill="#5b8a7a"/><text x="230" y="987" class="c w">SPLIT BY A LOOKUP OR A PLACE</text>
+
+<g transform="translate(50,1010)">
+<rect width="735" height="330" rx="10" class="pn" stroke="#5b8a7a"/><rect x="10" y="42" width="715" height="280" rx="8" class="in"/>
+<text x="16" y="24" class="h sg">Directory / lookup</text><text x="719" y="24" class="e g s12">a table says where each key lives</text>
+<rect x="24" y="52" width="110" height="26" rx="5" class="fgy o"/><text x="79" y="70" class="c b dk s12">get(acme)</text>
+<path d="M136 65H166" class="A Ag"/>
+<rect x="170" y="52" width="240" height="118" rx="6" class="sb"/>
+<rect x="171" y="53" width="238" height="21" rx="5" fill="#f1f5f9"/><rect x="171" y="75" width="238" height="22" fill="#dbe5f0" fill-opacity=".7"/>
+<path d="M170 74H410M170 98H410M170 122H410M170 146H410M270 52V170M350 52V170" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="b g s11"><text x="180" y="67">key</text><text x="310" y="67" class="c">shard</text><text x="380" y="67" class="c">epoch</text></g>
+<g class="s12"><text x="180" y="90" class="b bl">acme</text><text x="310" y="90" class="c b bl">1</text><text x="380" y="90" class="c g">7</text>
+<text x="180" y="114" class="dk">globex</text><text x="310" y="114" class="c dk">3</text><text x="380" y="114" class="c g">7</text>
+<text x="180" y="138" class="dk">initech</text><text x="310" y="138" class="c dk">2</text><text x="380" y="138" class="c g">7</text>
+<text x="180" y="162" class="b sg">vip-co</text><text x="310" y="162" class="c b sg">4</text><text x="380" y="162" class="c g">7</text></g>
+<path d="M168 86H97.5V182" class="A Abl"/>
+<text x="440" y="64" class="b dk s12">moving a tenant</text>
+<g class="dk s12"><text x="440" y="86">1. copy its rows to the new shard</text><text x="440" y="106">2. flip its row in the table</text><text x="440" y="126">3. bump the epoch 7 → 8</text></g>
+<text x="440" y="150" class="rd s12">stale router (epoch 7) → rejected</text>
+<rect x="20" y="186" width="155" height="30" rx="6" class="fbl o"/><rect x="195" y="186" width="155" height="30" rx="6" class="fam o"/><rect x="370" y="186" width="155" height="30" rx="6" class="frs o"/><rect x="545" y="186" width="155" height="30" rx="6" class="fsg o"/>
+<g class="c b s12"><text x="97.5" y="206" class="bl">shard 1 · acme</text><text x="272.5" y="206" class="am">shard 2 · initech</text><text x="447.5" y="206" class="rs">shard 3 · globex</text><text x="622.5" y="206" class="sg">shard 4 · vip-co</text></g>
+<text x="622.5" y="180" class="c sg s11">VIP pinned alone</text>
+<rect x="20" y="226" width="680" height="66" rx="8" class="sb"/>
+<rect x="34" y="238" width="130" height="42" rx="6" class="fgy o"/><text x="99" y="256" class="c b dk s12">router</text><text x="99" y="272" class="c g s11">cached map</text>
+<path d="M166 259H222" class="A Ag d"/><text x="194" y="252" class="c g s11">miss</text>
+<g class="fsg o"><rect x="226" y="242" width="88" height="34" rx="5"/><rect x="322" y="242" width="88" height="34" rx="5"/><rect x="418" y="242" width="88" height="34" rx="5"/></g>
+<g class="c s11"><text x="270" y="256" class="b sg">directory</text><text x="270" y="270" class="g">AZ-a</text><text x="366" y="256" class="b sg">directory</text><text x="366" y="270" class="g">AZ-b</text><text x="462" y="256" class="b sg">directory</text><text x="462" y="270" class="g">AZ-c</text></g>
+<text x="520" y="256" class="rd s12">+1 hop on a miss</text><text x="520" y="274" class="g s12">3 copies → no SPOF</text>
+<text x="367.5" y="310" class="c b sg s13">place, pin or move any tenant by editing one row</text>
+</g>
+
+<g transform="translate(815,1010)">
+<rect width="735" height="330" rx="10" class="pn" stroke="#5b8a7a"/><rect x="10" y="42" width="715" height="280" rx="8" class="in"/>
+<text x="16" y="24" class="h sg">Geo-based</text><text x="719" y="24" class="e g s12">a region tag picks the home shard</text>
+<rect x="20" y="50" width="220" height="176" rx="10" class="fbl o d"/><rect x="252" y="50" width="220" height="176" rx="10" class="fam o d"/><rect x="484" y="50" width="220" height="176" rx="10" class="frs o d"/>
+<g class="c b s13"><text x="130" y="70" class="bl">Europe</text><text x="362" y="70" class="am">Americas</text><text x="594" y="70" class="rs">Asia-Pacific</text></g>
+<g class="sb"><rect x="54" y="80" width="72" height="22" rx="5"/><rect x="134" y="80" width="72" height="22" rx="5"/><rect x="286" y="80" width="72" height="22" rx="5"/><rect x="366" y="80" width="72" height="22" rx="5"/><rect x="518" y="80" width="72" height="22" rx="5"/><rect x="598" y="80" width="72" height="22" rx="5"/></g>
+<g class="c dk s12"><text x="90" y="95">Adams</text><text x="170" y="95">Patel</text><text x="322" y="95">Baker</text><text x="402" y="95">Diaz</text><text x="554" y="95">Lee</text><text x="634" y="95">Wu</text></g>
+<path d="M130 106V130" class="A Abl"/><path d="M362 106V130" class="A Aam"/><path d="M594 106V130" class="A Ars"/>
+<rect x="60" y="134" width="140" height="40" rx="8" fill="#fff" stroke="#52708f" stroke-width="1.3"/><rect x="292" y="134" width="140" height="40" rx="8" fill="#fff" stroke="#a0804e" stroke-width="1.3"/><rect x="524" y="134" width="140" height="40" rx="8" fill="#fff" stroke="#a06a7c" stroke-width="1.3"/>
+<g class="c"><text x="130" y="151" class="b bl s13">shard 1</text><text x="130" y="167" class="g s11">eu-west</text><text x="362" y="151" class="b am s13">shard 2</text><text x="362" y="167" class="g s11">us-east</text><text x="594" y="151" class="b rs s13">shard 3</text><text x="594" y="167" class="g s11">ap-south</text></g>
+<g class="c s11"><text x="130" y="196" class="b bl">EU data stays in EU</text><text x="130" y="213" class="g">local reads, fast</text><text x="362" y="196" class="b am">US data stays in US</text><text x="362" y="213" class="g">local reads, fast</text><text x="594" y="196" class="b rs">APAC data stays here</text><text x="594" y="213" class="g">local reads, fast</text></g>
+<rect x="20" y="236" width="336" height="60" rx="8" class="sb"/><rect x="368" y="236" width="336" height="60" rx="8" class="sb"/>
+<text x="34" y="256" class="b dk s12">cross-region query</text>
+<rect x="34" y="266" width="60" height="22" rx="5" class="fam o"/><text x="64" y="281" class="c am s12">Baker</text>
+<path d="M98 277H222" class="A Ard d"/><text x="160" y="271" class="c b rd s11">slow</text>
+<rect x="226" y="266" width="118" height="22" rx="5" class="fbl o"/><text x="285" y="281" class="c bl s12">eu-west row</text>
+<text x="382" y="256" class="b dk s12">a user moves country</text>
+<rect x="382" y="266" width="70" height="22" rx="5" class="fbl o"/><text x="417" y="281" class="c bl s12">Patel</text>
+<path d="M456 277H500" class="A Ag"/>
+<rect x="504" y="266" width="70" height="22" rx="5" class="fam o"/><text x="539" y="281" class="c am s12">Patel</text>
+<text x="584" y="281" class="rd s12">migrate rows</text>
+<text x="367.5" y="310" class="c b sg s13">fast local reads + data residency · uneven regions skew load</text>
+</g>
+
+<!-- BAND 4 : COMBINE RULES -->
+<rect x="30" y="1400" width="1540" height="380" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1386" width="260" height="30" rx="6" fill="#a06a7c"/><text x="180" y="1407" class="c w">COMBINE TWO RULES</text>
+
+<g transform="translate(50,1430)">
+<rect width="735" height="330" rx="10" class="pn" stroke="#a06a7c"/><rect x="10" y="42" width="715" height="280" rx="8" class="in"/>
+<text x="16" y="24" class="h rs">Composite key</text><text x="719" y="24" class="e g s12">two parts, two jobs</text>
+<rect x="150" y="54" width="210" height="30" class="k1" stroke="#52708f" stroke-opacity=".6"/><rect x="360" y="54" width="225" height="30" class="k2" stroke="#a0804e" stroke-opacity=".6"/>
+<text x="140" y="74" class="e b g s12">key =</text>
+<g class="c b s13"><text x="255" y="74" class="bl">tenant_id = acme</text><text x="472.5" y="74" class="am">created_at = Mar 14</text></g>
+<g class="c b s12"><text x="255" y="102" class="bl">1. picks the shard</text><text x="472.5" y="102" class="am">2. sorts rows inside it</text></g>
+<path d="M230 108L158 132" class="A Abl"/>
+<rect x="42.5" y="136" width="200" height="118" rx="8" class="fbl o"/><rect x="267.5" y="136" width="200" height="118" rx="8" class="fam o"/><rect x="492.5" y="136" width="200" height="118" rx="8" class="frs o"/>
+<g class="c b s13"><text x="142.5" y="156" class="bl">shard 1 · acme</text><text x="367.5" y="156" class="am">shard 2 · globex</text><text x="592.5" y="156" class="rs">shard 3 · initech</text></g>
+<g class="sb"><rect x="56" y="166" width="150" height="22" rx="4"/><rect x="56" y="192" width="150" height="22" rx="4"/><rect x="281" y="166" width="150" height="22" rx="4"/><rect x="281" y="192" width="150" height="22" rx="4"/><rect x="506" y="166" width="150" height="22" rx="4"/></g>
+<rect x="56" y="218" width="150" height="22" rx="4" fill="#fbf5ea" stroke="#a0804e" stroke-width="1.3"/>
+<g class="c s12"><text x="131" y="181" class="dk">Jan 05</text><text x="131" y="207" class="dk">Feb 11</text><text x="131" y="233" class="b am">Mar 14 · new</text><text x="356" y="181" class="dk">Jan 09</text><text x="356" y="207" class="dk">Feb 02</text><text x="581" y="181" class="dk">Jan 20</text></g>
+<path d="M222 170V236" class="A Aam"/><path d="M447 170V210" class="A Aam"/><path d="M672 170V184" class="A Aam"/>
+<g class="s11 am"><text x="228" y="206">time</text><text x="453" y="194">time</text></g>
+<text x="24" y="274" class="sg s12">"acme, last 30 days" → one shard, one sorted read</text>
+<text x="24" y="292" class="rd s12">one huge tenant still fills one shard</text>
+<text x="367.5" y="310" class="c b rs s13">a tenant's rows stay together, in time order</text>
+</g>
+
+<g transform="translate(815,1430)">
+<rect width="735" height="330" rx="10" class="pn" stroke="#a06a7c"/><rect x="10" y="42" width="715" height="280" rx="8" class="in"/>
+<text x="16" y="24" class="h rs">Locality-aware hybrid</text><text x="719" y="24" class="e g s12">place coarse, then split fine</text>
+<rect x="137.5" y="54" width="100" height="24" rx="5" class="fbl o"/><text x="187.5" y="71" class="c b bl s12">Adams · EU</text>
+<rect x="497.5" y="54" width="100" height="24" rx="5" class="fam o"/><text x="547.5" y="71" class="c b am s12">Baker · US</text>
+<text x="367.5" y="71" class="c b dk s12">1. region picks the group</text>
+<path d="M187.5 80V102" class="A Abl"/><path d="M547.5 80V102" class="A Aam"/>
+<rect x="20" y="106" width="335" height="146" rx="10" class="fbl o d"/><rect x="380" y="106" width="335" height="146" rx="10" class="fam o d"/>
+<g class="b s13"><text x="34" y="126" class="bl">EU group</text><text x="394" y="126" class="am">US group</text></g>
+<rect x="34" y="136" width="307" height="26" rx="5" class="sb"/><text x="187.5" y="153" class="c b dk s12">2. hash(user_id) % 3</text>
+<rect x="394" y="136" width="307" height="26" rx="5" class="sb"/><text x="547.5" y="153" class="c b dk s12">2. range by created_at</text>
+<path d="M81.5 166V182M187.5 166V182M293.5 166V182" class="A Abl"/><path d="M441.5 166V182M547.5 166V182M653.5 166V182" class="A Aam"/>
+<g class="k1" stroke="#52708f" stroke-opacity=".5"><rect x="34" y="186" width="95" height="50" rx="6"/><rect x="140" y="186" width="95" height="50" rx="6"/><rect x="246" y="186" width="95" height="50" rx="6"/></g>
+<g class="k2" stroke="#a0804e" stroke-opacity=".5"><rect x="394" y="186" width="95" height="50" rx="6"/><rect x="500" y="186" width="95" height="50" rx="6"/><rect x="606" y="186" width="95" height="50" rx="6"/></g>
+<g class="c"><g class="b bl s12"><text x="81.5" y="207">eu-1</text><text x="187.5" y="207">eu-2</text><text x="293.5" y="207">eu-3</text></g><g class="g s11"><text x="81.5" y="224">% = 0</text><text x="187.5" y="224">% = 1</text><text x="293.5" y="224">% = 2</text></g>
+<g class="b am s12"><text x="441.5" y="207">us-1</text><text x="547.5" y="207">us-2</text><text x="653.5" y="207">us-3</text></g><g class="g s11"><text x="441.5" y="224">Jan–Apr</text><text x="547.5" y="224">May–Aug</text><text x="653.5" y="224">Sep–Dec</text></g></g>
+<text x="24" y="274" class="sg s12">reads stay in region · each group balances itself</text>
+<text x="24" y="292" class="rd s12">strict locality → no rebalancing across groups</text>
+<text x="367.5" y="310" class="c b rs s13">coarse placement first, hash or range inside</text>
+</g>
+
+</svg>

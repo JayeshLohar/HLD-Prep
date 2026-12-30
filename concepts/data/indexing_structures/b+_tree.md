@@ -34,6 +34,10 @@ Start at the root â†’ binary search routing keys in the current internal node â†
   <img src="diagrams/b+_tree_concept.svg" width="1200" />
 </div>
 
+<br>
+
+---
+
 ## How insertion works and what happens on overflow
 
 1. Descend through internal routing nodes to the target leaf where the new key belongs in sorted order.
@@ -80,6 +84,8 @@ Start at the root â†’ binary search routing keys in the current internal node â†
 </div>
 
 <br>
+
+---
 
 ## How deletion works and what happens on underflow
 

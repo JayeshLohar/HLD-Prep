@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1028" width="1600" height="1028" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.h{font-size:14.5px;font-weight:600}.s11{font-size:11px}.s12{font-size:12px}.s13{font-size:13px}.bl{fill:#52708f}.am{fill:#9a7432}.rs{fill:#a06a7c}.sg{fill:#5b8a7a}.pu{fill:#76689a}.rd{fill:#b65a5a}.A{fill:none;stroke-width:1.4;stroke-opacity:.85;stroke-linecap:round}.Ag{stroke:#94a3b8;marker-end:url(#a-g)}.Abl{stroke:#52708f;marker-end:url(#a-bl)}.Aam{stroke:#a0804e;marker-end:url(#a-am)}.Ars{stroke:#a06a7c;marker-end:url(#a-rs)}.Asg{stroke:#5b8a7a;marker-end:url(#a-sg)}.Ard{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.pn{fill:#fff;stroke-width:1.3;stroke-opacity:.45}.in{fill:#f8fafc;stroke:#e2e8f0}.sb{fill:#fff;stroke:#cbd5e1}.o{stroke-width:1.3;stroke-opacity:.5}.fbl{fill:#eef2f7;stroke:#52708f}.fam{fill:#fbf5ea;stroke:#a0804e}.frs{fill:#f7eff2;stroke:#a06a7c}.fsg{fill:#eef5f2;stroke:#5b8a7a}.fgy{fill:#f1f5f9;stroke:#64748b}.frd{fill:#f8eeee;stroke:#b65a5a}.k1{fill:#dbe5f0}.k2{fill:#f3e6cc}.k3{fill:#efdfe5}.k4{fill:#dcebe5}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rs" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-sg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1028" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">Request <tspan class="bl">Routing</tspan></text>
+<text x="30" y="94" class="g" font-size="15">How an incoming read or write finds the shard that owns its key, and what happens when the map is out of date.</text>
+<rect x="30" y="120" width="1540" height="296" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="106" width="190" height="30" rx="6" fill="#52708f"/><text x="145" y="127" class="c w">ROUTING MODELS</text>
+<g transform="translate(42.5,144)">
+<rect width="495" height="260" rx="10" class="pn" stroke="#52708f"/><rect x="10" y="40" width="475" height="212" rx="8" class="in"/>
+<text x="14" y="25" class="h bl">Client-aware routing</text><text x="481" y="25" class="e g s11">map inside the client library</text>
+<rect x="22" y="56" width="150" height="80" rx="8" class="fbl o"/><text x="97" y="76" class="c b bl s12">app + client lib</text>
+<rect x="34" y="88" width="126" height="34" rx="5" class="fam o"/><text x="97" y="104" class="c b am s12">shard map v8</text><text x="97" y="117" class="c am s11">u42 → S2</text>
+<g class="fgy o"><rect x="340" y="56" width="130" height="26" rx="5"/><rect x="340" y="124" width="130" height="26" rx="5"/></g>
+<rect x="340" y="90" width="130" height="26" rx="5" class="fsg o"/>
+<g class="c b s12"><text x="405" y="74" class="dk">S1</text><text x="405" y="108" class="sg">S2 · owns u42</text><text x="405" y="142" class="dk">S3</text></g>
+<path d="M174 100H336" class="A Asg"/><text x="255" y="92" class="c sg s11">direct · 0 extra hops</text>
+<text x="247.5" y="172" class="c sg s12">✓ fastest path, no router in between</text>
+<text x="247.5" y="196" class="c rd s12">✗ every client must refresh its map when shards move</text>
+<text x="247.5" y="222" class="c g s12">the client library knows the shard map</text>
+<text x="247.5" y="246" class="c b bl s13">zero hops, harder upgrades</text>
+</g>
+<g transform="translate(552.5,144)">
+<rect width="495" height="260" rx="10" class="pn" stroke="#52708f"/><rect x="10" y="40" width="475" height="212" rx="8" class="in"/>
+<text x="14" y="25" class="h bl">Proxy / routing tier</text><text x="481" y="25" class="e g s11">stateless routers</text>
+<g class="fbl o"><rect x="22" y="54" width="70" height="26" rx="5"/><rect x="22" y="90" width="70" height="26" rx="5"/><rect x="22" y="126" width="70" height="26" rx="5"/></g>
+<g class="c b bl s12"><text x="57" y="72">app</text><text x="57" y="108">app</text><text x="57" y="144">app</text></g>
+<path d="M94 67L162 94M94 103H162M94 139L162 112" class="A Abl"/>
+<rect x="166" y="60" width="140" height="86" rx="8" class="fam o"/>
+<text x="236" y="82" class="c b am s13">router tier</text>
+<g class="c am s11"><text x="236" y="102">conn pooling</text><text x="236" y="118">retries</text><text x="236" y="134">scatter-gather merge</text></g>
+<path d="M308 103L336 70M308 103H336M308 103L336 136" class="A Aam"/>
+<g class="fgy o"><rect x="340" y="56" width="130" height="26" rx="5"/><rect x="340" y="90" width="130" height="26" rx="5"/><rect x="340" y="124" width="130" height="26" rx="5"/></g>
+<g class="c b dk s12"><text x="405" y="74">S1</text><text x="405" y="108">S2</text><text x="405" y="142">S3</text></g>
+<text x="247.5" y="172" class="c sg s12">✓ clients never see the topology</text>
+<text x="247.5" y="196" class="c rd s12">✗ one extra network hop per request</text>
+<text x="247.5" y="222" class="c g s12">a router layer sits between clients and shards</text>
+<text x="247.5" y="246" class="c b bl s13">simple clients, +1 hop</text>
+</g>
+<g transform="translate(1062.5,144)">
+<rect width="495" height="260" rx="10" class="pn" stroke="#52708f"/><rect x="10" y="40" width="475" height="212" rx="8" class="in"/>
+<text x="14" y="25" class="h bl">Coordinator-based</text><text x="481" y="25" class="e g s11">ZooKeeper / etcd</text>
+<rect x="137" y="52" width="220" height="40" rx="8" class="fgy o"/><text x="247" y="69" class="c b pu s12">coordinator</text><text x="247" y="85" class="c g s11">authoritative map · v8 → v9</text>
+<path d="M200 94L100 118M247 94V118M294 94L394 118" class="A Abl d"/>
+<g class="fbl o"><rect x="40" y="122" width="120" height="28" rx="5"/><rect x="187" y="122" width="120" height="28" rx="5"/><rect x="334" y="122" width="120" height="28" rx="5"/></g>
+<g class="c b bl s12"><text x="100" y="141">router A</text><text x="247" y="141">router B</text><text x="394" y="141">client lib</text></g>
+<text x="247.5" y="172" class="c bl s12">watchers get notified when ownership changes</text>
+<text x="247.5" y="196" class="c sg s12">✓ one source of truth for who owns what</text>
+<text x="247.5" y="222" class="c g s12">a metadata service stores the shard map</text>
+<text x="247.5" y="246" class="c b bl s13">routers follow the coordinator</text>
+</g>
+<rect x="30" y="446" width="760" height="336" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="432" width="270" height="30" rx="6" fill="#5b8a7a"/><text x="185" y="453" class="c w">KEEPING THE MAP CURRENT</text>
+<g transform="translate(42.5,470)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#5b8a7a"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h sg">Push refresh</text><text x="346" y="25" class="e g s11">coordinator notifies</text>
+<rect x="20" y="52" width="100" height="26" rx="5" class="fgy o"/><text x="70" y="70" class="c b pu s12">coordinator</text>
+<rect x="240" y="52" width="100" height="26" rx="5" class="fbl o"/><text x="290" y="70" class="c b bl s12">router</text>
+<path d="M70 80V240M290 80V240" stroke="#cbd5e1" stroke-width="1.2" class="d"/>
+<text x="180" y="100" class="c sg s11">S2 range moved to S5 (v9)</text>
+<path d="M74 108H284" class="A Asg"/>
+<rect x="246" y="124" width="88" height="26" rx="5" class="fam o"/><text x="290" y="142" class="c b am s12">cache v9</text>
+<text x="70" y="142" class="c g s11">v8 → v9</text>
+<rect x="222" y="172" width="116" height="26" rx="5" class="fsg o"/><text x="280" y="190" class="c b sg s12">next u42 → S5</text>
+<text x="180" y="226" class="c g s11">updated before the next request arrives</text>
+<text x="180" y="262" class="c g s12">subscribers refresh on every change</text>
+<text x="180" y="286" class="c b sg s13">proactive: few misses</text>
+</g>
+<g transform="translate(417.5,470)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#5b8a7a"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h sg">Reactive redirect</text><text x="346" y="25" class="e g s11">shard says "moved"</text>
+<rect x="22" y="52" width="90" height="26" rx="5" class="fbl o"/><rect x="135" y="52" width="90" height="26" rx="5" class="fgy o"/><rect x="248" y="52" width="90" height="26" rx="5" class="fsg o"/>
+<g class="c b s12"><text x="67" y="70" class="bl">router</text><text x="180" y="70" class="dk">S2 (old)</text><text x="293" y="70" class="sg">S5 (new)</text></g>
+<path d="M67 80V244M180 80V244M293 80V244" stroke="#cbd5e1" stroke-width="1.2" class="d"/>
+<text x="124" y="96" class="c bl s11">GET u42 · v8</text><path d="M71 102H176" class="A Abl"/>
+<text x="124" y="122" class="c rd s11">MOVED → S5 · v9</text><path d="M176 128H71" class="A Ard"/>
+<rect x="22" y="142" width="90" height="24" rx="5" class="fam o"/><text x="67" y="159" class="c b am s11">refresh map</text>
+<text x="180" y="186" class="c bl s11">GET u42 · v9</text><path d="M71 192H289" class="A Abl"/>
+<text x="180" y="216" class="c sg s11">200 OK</text><path d="M289 222H71" class="A Asg"/>
+<text x="180" y="262" class="c g s12">refresh on rejection, then retry</text>
+<text x="180" y="286" class="c b sg s13">lazy: one extra round-trip</text>
+</g>
+<rect x="810" y="446" width="760" height="336" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="830" y="432" width="220" height="30" rx="6" fill="#b65a5a"/><text x="940" y="453" class="c w">STALE-MAP FAILURES</text>
+<g transform="translate(822.5,470)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#b65a5a"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h rd">What goes wrong</text><text x="346" y="25" class="e g s11">map lags behind moves</text>
+<rect x="22" y="54" width="120" height="44" rx="6" class="fbl o"/><text x="82" y="73" class="c b bl s12">router</text><text x="82" y="89" class="c rd s11">map v8 (stale)</text>
+<rect x="218" y="54" width="120" height="44" rx="6" class="frd o"/><text x="278" y="73" class="c b rd s12">S2</text><text x="278" y="89" class="c rd s11">u42 moved away</text>
+<path d="M144 76H214" class="A Ard"/><text x="179" y="70" class="c rd s11">u42</text>
+<g class="frd o"><rect x="22" y="114" width="316" height="28" rx="5"/><rect x="22" y="148" width="316" height="28" rx="5"/><rect x="22" y="182" width="316" height="28" rx="5"/></g>
+<g class="s12"><text x="34" y="133"><tspan class="b rd">failed lookup</tspan><tspan class="dk"> · key not found</tspan></text><text x="34" y="167"><tspan class="b rd">retry storm</tspan><tspan class="dk"> · same wrong shard</tspan></text><text x="34" y="201"><tspan class="b rd">split-brain</tspan><tspan class="dk"> · old + new both write</tspan></text></g>
+<text x="180" y="234" class="c g s11">most likely in the middle of a migration</text>
+<text x="180" y="262" class="c g s12">a lagging map picks the wrong shard</text>
+<text x="180" y="286" class="c b rd s13">wrong shard, silent damage</text>
+</g>
+<g transform="translate(1197.5,470)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#5b8a7a"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h sg">Epoch fencing</text><text x="346" y="25" class="e g s11">reject old map versions</text>
+<rect x="22" y="66" width="140" height="30" rx="6" class="frd o"/><text x="92" y="86" class="c b rd s12">req · epoch 8</text>
+<rect x="22" y="140" width="140" height="30" rx="6" class="fsg o"/><text x="92" y="160" class="c b sg s12">req · epoch 9</text>
+<rect x="224" y="56" width="114" height="124" rx="8" class="fgy o"/>
+<text x="281" y="76" class="c b dk s13">S5</text><text x="281" y="94" class="c g s11">owns g–m</text>
+<rect x="236" y="104" width="90" height="26" rx="5" class="fam o"/><text x="281" y="122" class="c b am s12">epoch 9</text>
+<text x="281" y="156" class="c g s11">accept if</text><text x="281" y="170" class="c g s11">req ≥ 9</text>
+<path d="M164 81L220 92" class="A Ard"/><path d="M164 155L220 146" class="A Asg"/>
+<text x="22" y="208" class="rd s12">epoch 8 → rejected: STALE_EPOCH</text>
+<text x="22" y="232" class="sg s12">epoch 9 → accepted ✓</text>
+<text x="180" y="262" class="c g s12">shards check the map version</text>
+<text x="180" y="286" class="c b sg s13">reject old epochs, no corruption</text>
+</g>
+<rect x="30" y="812" width="1540" height="186" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="798" width="140" height="30" rx="6" fill="#76689a"/><text x="120" y="819" class="c w">WATCH-OUT</text>
+<g transform="translate(42.5,836)">
+<rect width="1515" height="150" rx="10" class="pn" stroke="#76689a"/><rect x="10" y="40" width="1495" height="102" rx="8" class="in"/>
+<text x="14" y="25" class="h pu">Stale-map rejection</text><text x="1501" y="25" class="e g s11">refresh the map, don't retry blindly</text>
+<rect x="22" y="74" width="190" height="34" rx="6" class="fbl o"/><text x="117" y="96" class="c b bl s12">client sends · map v8</text>
+<path d="M214 91H246" class="A Ag"/>
+<rect x="250" y="74" width="230" height="34" rx="6" class="frd o"/><text x="365" y="96" class="c b rd s12">shard: STALE_EPOCH (now v9)</text>
+<path d="M482 86L556 66" class="A Asg"/><path d="M482 96L556 118" class="A Ard"/>
+<rect x="560" y="50" width="250" height="30" rx="6" class="fsg o"/><text x="685" y="70" class="c b sg s12">refresh map from coordinator</text>
+<rect x="560" y="104" width="250" height="30" rx="6" class="frd o"/><text x="685" y="124" class="c b rd s12">blind retry to the old shard</text>
+<path d="M812 65H846" class="A Asg"/><path d="M812 119H846" class="A Ard"/>
+<rect x="850" y="50" width="250" height="30" rx="6" class="fsg o"/><text x="975" y="70" class="c b sg s12">retry to S5 ✓ · 1 extra trip</text>
+<rect x="850" y="104" width="250" height="30" rx="6" class="frd o"/><text x="975" y="124" class="c b rd s12">rejected again → retry storm ✗</text>
+<path d="M1130 52V132" stroke="#cbd5e1" stroke-width="1.2" class="d"/>
+<text x="1316" y="78" class="c b pu s13">make stale-map rejections explicit</text>
+<text x="1316" y="102" class="c g s12">so clients refresh their metadata</text>
+<text x="1316" y="120" class="c g s12">instead of hammering the old shard</text>
+</g>
+</svg>

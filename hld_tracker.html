@@ -501,19 +501,19 @@ const SECTIONS = [
    {
     "n": "Replication topologies",
     "p": "X",
-    "h": "Covers: Why replicate; Single-leader (master–slave / primary–replica); Multi-leader (master–master); Leaderless (Dynamo-style); Synchronous vs asynchronous vs semi-synchronous replication.",
+    "h": "Covers: Why replicate; Single-leader (master–slave / primary–replica); Multi-leader (master–master); Leaderless (Dynamo-style); Topology comparison; Synchronous vs asynchronous vs semi-synchronous replication; Replication methods (statement-based, WAL shipping, logical).",
     "d": "concepts/data/replication/replication_topologies.md"
    },
    {
     "n": "Lag, failover and conflicts",
     "p": "X",
-    "h": "Covers: Replication lag and its effects; Failover; Split brain; Conflict resolution.",
+    "h": "Covers: Replication lag and its effects (read-your-writes, monotonic reads, consistent prefix reads, read-routing patterns, write amplification and fan-out); Failover (including thundering herd); Split brain (fencing tokens, leases, quorum elections, STONITH); Conflict resolution (LWW, version vectors, CRDTs, application-level merge, multi-leader traps).",
     "d": "concepts/data/replication/lag_failover_and_conflicts.md"
    },
    {
     "n": "Quorums and repair",
     "p": "X",
-    "h": "Covers: Quorum reads and writes (R + W > N), sloppy quorum, hinted handoff; Read repair, anti-entropy with Merkle trees; Replication methods.",
+    "h": "Covers: Quorum reads and writes (R + W > N), sloppy quorum, hinted handoff; Why quorum math breaks in production; Tombstones; Read repair, anti-entropy with Merkle trees.",
     "d": "concepts/data/replication/quorums_and_repair.md"
    }
   ]
@@ -526,7 +526,7 @@ const SECTIONS = [
    {
     "n": "Sharding strategies",
     "p": "X",
-    "h": "Covers: Vertical vs horizontal partitioning; Range-based sharding; Hash-based sharding; Consistent hashing, virtual nodes; Directory / lookup-based sharding; Geo-based sharding.",
+    "h": "Covers: Vertical vs horizontal partitioning; Database federation; Range-based sharding; Hash-based sharding; Consistent hashing, virtual nodes; Directory / lookup-based sharding; Geo-based sharding.",
     "d": "concepts/data/partitioning_sharding/sharding_strategies.md"
    },
    {
@@ -538,7 +538,7 @@ const SECTIONS = [
    {
     "n": "Querying and routing",
     "p": "X",
-    "h": "Covers: Cross-shard queries and joins; Secondary indexes on partitioned data; Request routing; Database federation.",
+    "h": "Covers: Cross-shard queries and joins; Secondary indexes on partitioned data; Request routing.",
     "d": "concepts/data/partitioning_sharding/querying_and_routing.md"
    }
   ]

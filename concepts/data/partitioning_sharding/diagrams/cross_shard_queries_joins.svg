@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 852" width="1600" height="852" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.h{font-size:14.5px;font-weight:600}.s11{font-size:11px}.s12{font-size:12px}.s13{font-size:13px}.bl{fill:#52708f}.am{fill:#9a7432}.rs{fill:#a06a7c}.sg{fill:#5b8a7a}.pu{fill:#76689a}.rd{fill:#b65a5a}.A{fill:none;stroke-width:1.4;stroke-opacity:.85;stroke-linecap:round}.Ag{stroke:#94a3b8;marker-end:url(#a-g)}.Abl{stroke:#52708f;marker-end:url(#a-bl)}.Aam{stroke:#a0804e;marker-end:url(#a-am)}.Ars{stroke:#a06a7c;marker-end:url(#a-rs)}.Asg{stroke:#5b8a7a;marker-end:url(#a-sg)}.Ard{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.pn{fill:#fff;stroke-width:1.3;stroke-opacity:.45}.in{fill:#f8fafc;stroke:#e2e8f0}.sb{fill:#fff;stroke:#cbd5e1}.o{stroke-width:1.3;stroke-opacity:.5}.fbl{fill:#eef2f7;stroke:#52708f}.fam{fill:#fbf5ea;stroke:#a0804e}.frs{fill:#f7eff2;stroke:#a06a7c}.fsg{fill:#eef5f2;stroke:#5b8a7a}.fgy{fill:#f1f5f9;stroke:#64748b}.frd{fill:#f8eeee;stroke:#b65a5a}.k1{fill:#dbe5f0}.k2{fill:#f3e6cc}.k3{fill:#efdfe5}.k4{fill:#dcebe5}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rs" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-sg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="852" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#b65a5a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">Cross-Shard Queries &amp; <tspan class="rd">Joins</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Without the shard key, the router asks every shard, then merges, sorts and paginates the combined results.</text>
+<rect x="30" y="120" width="760" height="336" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="106" width="180" height="30" rx="6" fill="#b65a5a"/><text x="140" y="127" class="c w">SCATTER-GATHER</text>
+<g transform="translate(42.5,144)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#b65a5a"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h rd">Scatter-gather</text><text x="346" y="25" class="e g s11">no shard key in query</text>
+<rect x="22" y="52" width="316" height="26" rx="5" class="fbl o"/><text x="180" y="70" class="c b bl s12">WHERE email = ? · no shard key</text>
+<path d="M180 80V92" class="A Abl"/>
+<rect x="130" y="94" width="100" height="24" rx="5" class="fam o"/><text x="180" y="111" class="c b am s12">router</text>
+<path d="M180 120L60 134M180 120L139 134M180 120L221 134M180 120L298 134" class="A Ag"/>
+<g class="sb"><rect x="22" y="138" width="70" height="34" rx="5"/><rect x="102" y="138" width="70" height="34" rx="5"/><rect x="182" y="138" width="70" height="34" rx="5"/></g>
+<rect x="262" y="138" width="70" height="34" rx="5" class="frd o"/>
+<g class="c b s12"><text x="57" y="152" class="dk">S1</text><text x="137" y="152" class="dk">S2</text><text x="217" y="152" class="dk">S3</text><text x="297" y="152" class="rd">S4</text></g>
+<g class="c s11"><text x="57" y="166" class="g">12 ms</text><text x="137" y="166" class="g">15 ms</text><text x="217" y="166" class="g">11 ms</text><text x="297" y="166" class="b rd">90 ms</text></g>
+<path d="M57 174V192M137 174V192M217 174V192M297 174V192" class="A Ag"/>
+<rect x="22" y="196" width="316" height="26" rx="5" class="fam o"/><text x="180" y="214" class="c b am s12">merge → sort → paginate</text>
+<text x="180" y="242" class="c rd s12">response ready at 90 ms (slowest)</text>
+<text x="180" y="262" class="c g s12">router waits for every shard</text>
+<text x="180" y="286" class="c b rd s13">tail latency = slowest shard</text>
+</g>
+<g transform="translate(417.5,144)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#b65a5a"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h rd">Pagination cost</text><text x="346" y="25" class="e g s11">page 10 · 20 rows · 4 shards</text>
+<text x="22" y="64" class="b rd s12">OFFSET 180 LIMIT 20</text><text x="338" y="64" class="e g s11">rows each shard returns</text>
+<g class="g s12"><text x="22" y="83">S1</text><text x="22" y="103">S2</text><text x="22" y="123">S3</text><text x="22" y="143">S4</text></g>
+<g fill="#b65a5a" fill-opacity=".6"><rect x="52" y="73" width="220" height="13" rx="2"/><rect x="52" y="93" width="220" height="13" rx="2"/><rect x="52" y="113" width="220" height="13" rx="2"/><rect x="52" y="133" width="220" height="13" rx="2"/></g>
+<g class="rd s12"><text x="280" y="84">200</text><text x="280" y="104">200</text><text x="280" y="124">200</text><text x="280" y="144">200</text></g>
+<text x="22" y="168" class="rd s12">router sorts 800 rows, keeps 20</text>
+<text x="22" y="192" class="b sg s12">keyset: WHERE id &gt; :last LIMIT 20</text>
+<text x="22" y="219" class="g s12">offset</text><rect x="84" y="210" width="200" height="11" rx="2" fill="#b65a5a" fill-opacity=".7"/><text x="290" y="219" class="b rd s12">800</text>
+<text x="22" y="241" class="g s12">keyset</text><rect x="84" y="232" width="20" height="11" rx="2" fill="#5b8a7a" fill-opacity=".7"/><text x="112" y="241" class="b sg s12">80 rows read</text>
+<text x="180" y="262" class="c g s12">OFFSET makes every shard over-fetch</text>
+<text x="180" y="286" class="c b rd s13">use keyset (cursor) pagination</text>
+</g>
+<rect x="810" y="120" width="760" height="336" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="830" y="106" width="260" height="30" rx="6" fill="#5b8a7a"/><text x="960" y="127" class="c w">JOINS · KEEP THEM LOCAL</text>
+<g transform="translate(822.5,144)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#5b8a7a"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h sg">Co-location</text><text x="346" y="25" class="e g s11">same shard key</text>
+<rect x="22" y="52" width="150" height="132" rx="6" class="sb"/><rect x="188" y="52" width="150" height="132" rx="6" class="sb"/>
+<g class="b dk s12"><text x="34" y="70">S1 · customer c7</text><text x="200" y="70">S2 · customer c9</text></g>
+<rect x="34" y="78" width="126" height="22" rx="3" class="k1"/><rect x="200" y="78" width="126" height="22" rx="3" class="k1"/>
+<g class="k4"><rect x="34" y="106" width="126" height="22" rx="3"/><rect x="34" y="132" width="126" height="22" rx="3"/><rect x="200" y="106" width="126" height="22" rx="3"/><rect x="200" y="132" width="126" height="22" rx="3"/></g>
+<g class="c dk s12"><text x="97" y="93">customers c7</text><text x="97" y="121">orders c7·o1</text><text x="97" y="147">orders c7·o2</text><text x="263" y="93">customers c9</text><text x="263" y="121">orders c9·o1</text><text x="263" y="147">orders c9·o2</text></g>
+<g class="c b sg s11"><text x="97" y="174">JOIN runs here</text><text x="263" y="174">JOIN runs here</text></g>
+<text x="180" y="210" class="c g s12">both tables sharded by customer_id</text>
+<text x="180" y="234" class="c b sg s12">join = 1 shard, no network hop</text>
+<text x="180" y="262" class="c g s12">shard related tables on the same key</text>
+<text x="180" y="286" class="c b sg s13">joins stay local</text>
+</g>
+<g transform="translate(1197.5,144)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#5b8a7a"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h sg">Broadcast small tables</text><text x="346" y="25" class="e g s11">copy to every shard</text>
+<rect x="90" y="52" width="180" height="28" rx="6" class="fam o"/><text x="180" y="71" class="c b am s12">currencies · 180 rows</text>
+<path d="M180 82L60 100M180 82L139 100M180 82L221 100M180 82L298 100" class="A Aam"/>
+<g class="sb"><rect x="22" y="104" width="70" height="66" rx="5"/><rect x="102" y="104" width="70" height="66" rx="5"/><rect x="182" y="104" width="70" height="66" rx="5"/><rect x="262" y="104" width="70" height="66" rx="5"/></g>
+<g class="c b dk s12"><text x="57" y="121">S1</text><text x="137" y="121">S2</text><text x="217" y="121">S3</text><text x="297" y="121">S4</text></g>
+<g class="fam o"><rect x="29" y="132" width="56" height="26" rx="4"/><rect x="109" y="132" width="56" height="26" rx="4"/><rect x="189" y="132" width="56" height="26" rx="4"/><rect x="269" y="132" width="56" height="26" rx="4"/></g>
+<g class="c am s11"><text x="57" y="149">copy</text><text x="137" y="149">copy</text><text x="217" y="149">copy</text><text x="297" y="149">copy</text></g>
+<text x="180" y="194" class="c b sg s12">orders ⋈ currencies stays local</text>
+<text x="180" y="216" class="c g s11">tax rates · feature flags · countries</text>
+<text x="180" y="240" class="c am s12">cost: each update hits all shards</text>
+<text x="180" y="262" class="c g s12">tiny, rarely changing reference data</text>
+<text x="180" y="286" class="c b sg s13">replicate it, never join remote</text>
+</g>
+<rect x="30" y="486" width="760" height="336" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="472" width="260" height="30" rx="6" fill="#a0804e"/><text x="180" y="493" class="c w">JOINS · AVOID OR STITCH</text>
+<g transform="translate(42.5,510)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#a0804e"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h am">Denormalize</text><text x="346" y="25" class="e g s11">copy hot fields onto row</text>
+<text x="22" y="66" class="b rd s12">before</text>
+<rect x="22" y="76" width="120" height="28" rx="5" class="fgy o"/><text x="82" y="95" class="c b dk s12">orders · S1</text>
+<rect x="218" y="76" width="120" height="28" rx="5" class="fgy o"/><text x="278" y="95" class="c b dk s12">customers · S3</text>
+<path d="M144 90H214" class="A Ard d"/><text x="180" y="84" class="c rd s11">join</text>
+<text x="22" y="132" class="b sg s12">after</text>
+<rect x="22" y="142" width="316" height="28" rx="5" class="fsg o"/>
+<text x="180" y="161" class="c s12"><tspan class="dk">order_id · total · </tspan><tspan class="b sg">cust_name</tspan></text>
+<text x="180" y="194" class="c b sg s12">read = 1 row, no join</text>
+<text x="180" y="216" class="c am s12">name change → update the copies</text>
+<text x="180" y="238" class="c g s11">keep copied fields few and slow-changing</text>
+<text x="180" y="262" class="c g s12">duplicate a few read-hot fields</text>
+<text x="180" y="286" class="c b am s13">skip the join entirely</text>
+</g>
+<g transform="translate(417.5,510)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#a0804e"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h am">Application-side join</text><text x="346" y="25" class="e g s11">no shared key</text>
+<rect x="22" y="100" width="78" height="40" rx="6" class="fbl o"/><text x="61" y="125" class="c b bl s12">service</text>
+<rect x="132" y="60" width="100" height="30" rx="5" class="fgy o"/><text x="182" y="80" class="c b dk s12">S1 · users</text>
+<rect x="132" y="150" width="100" height="30" rx="5" class="fgy o"/><text x="182" y="170" class="c b dk s12">S4 · orders</text>
+<path d="M102 112L128 80M102 128L128 160" class="A Abl"/>
+<g class="bl s11"><text x="104" y="90">1</text><text x="104" y="160">2</text></g>
+<path d="M234 76L256 108M234 164L256 132" class="A Ag"/>
+<rect x="258" y="98" width="80" height="44" rx="6" class="fam o"/><text x="298" y="117" class="c b am s12">stitch</text><text x="298" y="133" class="c am s11">in code</text>
+<text x="180" y="210" class="c am s12">2 round-trips + merge logic</text>
+<text x="180" y="234" class="c rd s12">per-row lookups → N+1 calls</text>
+<text x="180" y="262" class="c g s12">fetch per shard, combine in service</text>
+<text x="180" y="286" class="c b am s13">flexible, but more hops</text>
+</g>
+<rect x="810" y="486" width="760" height="336" rx="14" fill="#fff" stroke="#64748b" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="830" y="472" width="230" height="30" rx="6" fill="#64748b"/><text x="945" y="493" class="c w">WRITES &amp; WATCH-OUT</text>
+<g transform="translate(822.5,510)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#b65a5a"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h rd">Cross-shard writes</text><text x="346" y="25" class="e g s11">atomic across shards</text>
+<text x="180" y="66" class="c dk s12">move $50: account A (S1) → B (S3)</text>
+<rect x="120" y="78" width="120" height="28" rx="6" class="fbl o"/><text x="180" y="97" class="c b bl s12">coordinator</text>
+<path d="M150 108L92 136M210 108L268 136" class="A Abl"/>
+<g class="bl s11"><text x="70" y="124">prepare</text><text x="244" y="124">prepare</text></g>
+<rect x="22" y="140" width="140" height="30" rx="5" class="frd o"/><text x="92" y="160" class="c b rd s12">S1 · A − $50</text>
+<rect x="198" y="140" width="140" height="30" rx="5" class="frd o"/><text x="268" y="160" class="c b rd s12">S3 · B + $50</text>
+<text x="180" y="194" class="c g s12">all yes → commit · any no → abort</text>
+<text x="180" y="216" class="c rd s12">one shard's local txn can't cover both</text>
+<text x="180" y="238" class="c am s11">2PC / sagas add latency + failure modes</text>
+<text x="180" y="262" class="c g s12">needs a distributed transaction</text>
+<text x="180" y="286" class="c b rd s13">avoid multi-shard writes</text>
+</g>
+<g transform="translate(1197.5,510)">
+<rect width="360" height="300" rx="10" class="pn" stroke="#76689a"/><rect x="10" y="40" width="340" height="252" rx="8" class="in"/>
+<text x="14" y="25" class="h pu">Watch-out</text><text x="346" y="25" class="e g s11">anchor hot paths</text>
+<rect x="22" y="52" width="316" height="28" rx="6" class="fgy o"/><text x="180" y="71" class="c b dk s12">hot read / write path</text>
+<path d="M180 82V94" class="A Ag"/>
+<rect x="70" y="96" width="220" height="30" rx="6" class="fam o"/><text x="180" y="116" class="c b am s12">filters on the shard key?</text>
+<path d="M140 128L98 148M220 128L262 148" class="A Ag"/>
+<text x="100" y="142" class="e b sg s12">yes</text><text x="260" y="142" class="b rd s12">no</text>
+<rect x="22" y="150" width="150" height="30" rx="6" class="fsg o"/><text x="97" y="170" class="c b sg s12">1 shard ✓</text>
+<rect x="188" y="150" width="150" height="30" rx="6" class="frd o"/><text x="263" y="170" class="c b rd s12">scatter-gather ✗</text>
+<text x="180" y="208" class="c g s12">fan-out is fine for rare reports</text>
+<text x="180" y="232" class="c pu s12">else add key, index or denormalize</text>
+<text x="180" y="262" class="c g s12">scatter-gather should be rare</text>
+<text x="180" y="286" class="c b pu s13">hot paths use the shard key</text>
+</g>
+</svg>

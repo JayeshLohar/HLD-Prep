@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 490" width="1600" height="490" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.h{font-size:14.5px;font-weight:600}.s11{font-size:11px}.s12{font-size:12px}.s13{font-size:13px}.bl{fill:#52708f}.am{fill:#9a7432}.rs{fill:#a06a7c}.sg{fill:#5b8a7a}.pu{fill:#76689a}.rd{fill:#b65a5a}.A{fill:none;stroke-width:1.4;stroke-opacity:.85;stroke-linecap:round}.Ag{stroke:#94a3b8;marker-end:url(#a-g)}.Abl{stroke:#52708f;marker-end:url(#a-bl)}.Aam{stroke:#a0804e;marker-end:url(#a-am)}.Ars{stroke:#a06a7c;marker-end:url(#a-rs)}.Asg{stroke:#5b8a7a;marker-end:url(#a-sg)}.Ard{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.pn{fill:#fff;stroke-width:1.3;stroke-opacity:.45}.in{fill:#f8fafc;stroke:#e2e8f0}.sb{fill:#fff;stroke:#cbd5e1}.o{stroke-width:1.3;stroke-opacity:.5}.fbl{fill:#eef2f7;stroke:#52708f}.fam{fill:#fbf5ea;stroke:#a0804e}.frs{fill:#f7eff2;stroke:#a06a7c}.fsg{fill:#eef5f2;stroke:#5b8a7a}.fgy{fill:#f1f5f9;stroke:#64748b}.frd{fill:#f8eeee;stroke:#b65a5a}.k1{fill:#dbe5f0}.k2{fill:#f3e6cc}.k3{fill:#efdfe5}.k4{fill:#dcebe5}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rs" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-sg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="490" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#a06a7c" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">Composite &amp; Locality-aware <tspan class="rs">Sharding</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Combine routing rules when one pure strategy leaves gaps in ordering, balance or locality.</text>
+
+<!-- LEFT : PATTERNS -->
+<rect x="30" y="120" width="760" height="340" rx="14" fill="#fff" stroke="#a06a7c" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="106" width="140" height="30" rx="6" fill="#a06a7c"/><text x="120" y="127" class="c w">PATTERNS</text>
+
+<g transform="translate(42.5,144)">
+<rect width="360" height="304" rx="10" class="pn" stroke="#a06a7c"/><rect x="10" y="40" width="340" height="256" rx="8" class="in"/>
+<text x="14" y="25" class="h rs">Composite key</text><text x="346" y="25" class="e g s11">(tenant_id, created_at)</text>
+<rect x="24" y="52" width="150" height="26" rx="6" class="fam o"/><text x="99" y="69" class="c b am s12">tenant_id</text>
+<rect x="186" y="52" width="150" height="26" rx="6" class="fbl o"/><text x="261" y="69" class="c b bl s12">created_at</text>
+<text x="99" y="94" class="c am s11">picks the shard</text><text x="261" y="94" class="c bl s11">orders rows inside</text>
+<rect x="24" y="104" width="150" height="136" rx="7" class="sb"/><rect x="186" y="104" width="150" height="136" rx="7" class="sb"/>
+<text x="99" y="122" class="c b dk s11">shard 1 · tenant A</text><text x="261" y="122" class="c b dk s11">shard 2 · tenant B</text>
+<g><rect x="36" y="132" width="126" height="22" rx="4" class="k2"/><rect x="36" y="160" width="126" height="22" rx="4" class="k2"/><rect x="36" y="188" width="126" height="22" rx="4" class="k2"/><rect x="198" y="132" width="126" height="22" rx="4" class="k3"/><rect x="198" y="160" width="126" height="22" rx="4" class="k3"/><rect x="198" y="188" width="126" height="22" rx="4" class="k3"/></g>
+<g class="c dk s11"><text x="99" y="147">A · 2024-01-03</text><text x="99" y="175">A · 2024-01-07</text><text x="99" y="203">A · 2024-02-11</text><text x="261" y="147">B · 2024-01-02</text><text x="261" y="175">B · 2024-01-09</text><text x="261" y="203">B · 2024-03-14</text></g>
+<g class="c bl s11"><text x="99" y="228">oldest → newest</text><text x="261" y="228">oldest → newest</text></g>
+<text x="180" y="262" class="c g s11">one tenant's history = one ordered scan</text>
+<text x="180" y="290" class="c b rs s12">route by tenant, order by time</text>
+</g>
+
+<g transform="translate(417.5,144)">
+<rect width="360" height="304" rx="10" class="pn" stroke="#a06a7c"/><rect x="10" y="40" width="340" height="256" rx="8" class="in"/>
+<text x="14" y="25" class="h rs">Locality-aware hybrid</text><text x="346" y="25" class="e g s11">coarse + local rule</text>
+<rect x="24" y="52" width="150" height="132" rx="7" class="fbl o"/><rect x="186" y="52" width="150" height="132" rx="7" class="fam o"/>
+<g class="c"><text x="99" y="72" class="b bl s12">EU shard</text><text x="99" y="88" class="g s11">local hash</text><text x="261" y="72" class="b am s12">US shard</text><text x="261" y="88" class="g s11">local range</text></g>
+<g class="sb"><rect x="34" y="98" width="40" height="24" rx="4"/><rect x="124" y="98" width="40" height="24" rx="4"/><rect x="196" y="98" width="40" height="24" rx="4"/><rect x="286" y="98" width="40" height="24" rx="4"/></g>
+<rect x="79" y="98" width="40" height="24" rx="4" fill="#dbe5f0" stroke="#52708f" stroke-width="1.4"/><rect x="241" y="98" width="40" height="24" rx="4" fill="#f3e6cc" stroke="#a0804e" stroke-width="1.4"/>
+<g class="c b s11"><text x="54" y="114" class="bl">p0</text><text x="99" y="114" class="bl">p1</text><text x="144" y="114" class="bl">p2</text><text x="216" y="114" class="am">Jan</text><text x="261" y="114" class="am">Feb</text><text x="306" y="114" class="am">Mar</text></g>
+<g class="c s11"><text x="99" y="146" class="dk">id 7 % 3 = 1 → p1</text><text x="99" y="166" class="sg">even spread inside</text><text x="261" y="146" class="dk">Feb order → Feb</text><text x="261" y="166" class="sg">fast time scans</text></g>
+<text x="24" y="212" class="b dk s11">1. coarse: region or tenant → shard</text>
+<text x="24" y="232" class="b dk s11">2. fine: hash or range inside it</text>
+<text x="180" y="262" class="c g s11">two rules, each doing what it is good at</text>
+<text x="180" y="290" class="c b rs s12">coarse placement + local partitions</text>
+</g>
+
+<!-- RIGHT : WATCH-OUTS -->
+<rect x="810" y="120" width="760" height="340" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="830" y="106" width="160" height="30" rx="6" fill="#b65a5a"/><text x="910" y="127" class="c w">WATCH-OUTS</text>
+
+<g transform="translate(822.5,144)">
+<rect width="360" height="304" rx="10" class="pn" stroke="#b65a5a"/><rect x="10" y="40" width="340" height="256" rx="8" class="in"/>
+<text x="14" y="25" class="h rd">Oversized tenant</text><text x="346" y="25" class="e g s11">skew on composite keys</text>
+<rect x="24" y="54" width="180" height="40" rx="7" class="fgy o"/><text x="114" y="71" class="c b dk s12">other tenants</text><text x="114" y="86" class="c g s11">(tenant_id, t) keys</text>
+<rect x="240" y="54" width="96" height="40" rx="7" class="frd" stroke-width="1.5"/><text x="288" y="71" class="c b rd s12">megacorp</text><text x="288" y="86" class="c rd s11">80% of rows</text>
+<path d="M90 98L74 150M114 98L176 150M138 98L274 150" class="A Ag"/>
+<path d="M288 98V144" stroke="#b65a5a" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/><path d="M288 98V150" class="A Ard"/>
+<rect x="24" y="154" width="96" height="40" rx="7" class="fbl o"/><rect x="132" y="154" width="96" height="40" rx="7" class="fam o"/><rect x="240" y="154" width="96" height="40" rx="7" class="frd" stroke-width="1.6"/>
+<g class="c"><text x="72" y="171" class="b bl s12">shard 1</text><text x="72" y="186" class="g s11">light</text><text x="180" y="171" class="b am s12">shard 2</text><text x="180" y="186" class="g s11">light</text><text x="288" y="171" class="b rd s12">shard 3</text><text x="288" y="186" class="b rd s11">overloaded</text></g>
+<rect x="24" y="204" width="96" height="12" rx="3" fill="#52708f" fill-opacity=".2"/><rect x="24" y="204" width="10" height="12" rx="3" fill="#52708f" fill-opacity=".6"/>
+<rect x="132" y="204" width="96" height="12" rx="3" fill="#a0804e" fill-opacity=".2"/><rect x="132" y="204" width="10" height="12" rx="3" fill="#a0804e" fill-opacity=".6"/>
+<rect x="240" y="204" width="96" height="12" rx="3" fill="#b65a5a" fill-opacity=".2"/><rect x="240" y="204" width="84" height="12" rx="3" fill="#b65a5a" fill-opacity=".75"/>
+<text x="180" y="242" class="c g s11">every megacorp row has one tenant_id</text>
+<text x="180" y="260" class="c g s11">created_at can't split it across shards</text>
+<text x="180" y="290" class="c b rd s12">a giant tenant still skews one shard</text>
+</g>
+
+<g transform="translate(1197.5,144)">
+<rect width="360" height="304" rx="10" class="pn" stroke="#b65a5a"/><rect x="10" y="40" width="340" height="256" rx="8" class="in"/>
+<text x="14" y="25" class="h rd">Rigid locality</text><text x="346" y="25" class="e g s11">limits rebalancing</text>
+<rect x="24" y="54" width="150" height="70" rx="7" class="frd o"/><text x="99" y="74" class="c b rd s12">EU shard</text>
+<rect x="36" y="84" width="126" height="10" rx="2" fill="#b65a5a" fill-opacity=".2"/><rect x="36" y="84" width="120" height="10" rx="2" fill="#b65a5a" fill-opacity=".75"/><text x="99" y="112" class="c rd s11">95% busy</text>
+<rect x="186" y="54" width="150" height="70" rx="7" class="fsg o"/><text x="261" y="74" class="c b sg s12">US shard</text>
+<rect x="198" y="84" width="126" height="10" rx="2" fill="#5b8a7a" fill-opacity=".2"/><rect x="198" y="84" width="25" height="10" rx="2" fill="#5b8a7a" fill-opacity=".6"/><text x="261" y="112" class="c g s11">20% busy</text>
+<text x="180" y="144" class="c rd s11">move EU rows to US?</text>
+<path d="M100 158H260" class="A Ard d"/>
+<path d="M173 151L187 165M187 151L173 165" stroke="#b65a5a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="180" y="190" class="c b rd s11">blocked: EU rows must stay in EU</text>
+<text x="180" y="212" class="c g s11">idle US capacity can't help</text>
+<text x="180" y="234" class="c g s11">rebalance only inside each region</text>
+<text x="180" y="290" class="c b rd s12">strict locality limits rebalancing</text>
+</g>
+</svg>

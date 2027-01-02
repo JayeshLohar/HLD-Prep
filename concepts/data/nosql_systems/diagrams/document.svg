@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1540" width="1600" height="1540" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.z1{font-size:13px}.z2{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.gr1{stroke:#4f8a62;marker-end:url(#a-gr)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.s1{fill:#76689a}.s11{stroke:#76689a;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#a0804e}.s31{stroke:#a0804e;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1540" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">📄 <tspan class="s2">Document</tspan> Databases: Nested, Self-Contained Records</text>
+<text x="30" y="94" class="g" font-size="15">JSON/BSON records hold nested objects, arrays and varying fields. Related data lives together in one document, not across many tables.</text>
+
+<rect x="30" y="140" width="1540" height="470" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="360" height="30" rx="6" fill="#52708f"/><text x="230" y="147" class="c w">🧱 DOCUMENT MODEL &amp; QUERYING</text>
+
+<g transform="translate(50,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">📄 One entity, one document</text><text x="719" y="24" class="e m g z2">nested objects · arrays · varying fields</text>
+<text x="20" y="60" class="b dk z5">🗂️ relational: one user across 3 tables</text><text x="470" y="60" class="b dk z5">📄 document: 1 record</text>
+<g class="c m z5">
+<rect x="20" y="70" width="128" height="20" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><text x="84" y="84" class="s2 b">users</text>
+<rect x="20" y="90" width="128" height="20" fill="#fff" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/><text x="84" y="104" class="g">id · name</text>
+<rect x="20" y="110" width="128" height="20" fill="#fff" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/><text x="84" y="124" class="dk">u42 · Ana</text>
+<rect x="156" y="70" width="140" height="20" fill="#f8f3ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="226" y="84" class="s3 b">addresses</text>
+<rect x="156" y="90" width="140" height="20" fill="#fff" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/><text x="226" y="104" class="g">user_id · city</text>
+<rect x="156" y="110" width="140" height="20" fill="#fff" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/><text x="226" y="124" class="dk">u42 · Paris</text>
+<rect x="304" y="70" width="128" height="20" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="368" y="84" class="gr b">orders</text>
+<rect x="304" y="90" width="128" height="20" fill="#fff" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/><text x="368" y="104" class="g">user_id · total</text>
+<rect x="304" y="110" width="128" height="20" fill="#fff" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/><text x="368" y="124" class="dk">u42 · 30</text>
+</g>
+<path d="M84 132C84 150 226 150 226 132M84 132C84 166 368 166 368 132" fill="none" stroke="#b65a5a" stroke-width="1.3" stroke-dasharray="4 3" stroke-opacity=".6"/>
+<path d="M436 120H465" class="A g1"/>
+<rect x="470" y="68" width="245" height="108" rx="6" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="486" y="105" width="222" height="17" rx="3" fill="#f8f3ea" stroke-width="1.2" stroke="#a0804e" stroke-opacity=".5"/>
+<rect x="486" y="124" width="222" height="48" rx="3" fill="#eef5f0" stroke-width="1.2" stroke="#4f8a62" stroke-opacity=".5"/>
+<g class="m z5 dk"><text x="478" y="85">{ _id: "u42",</text><text x="492" y="101">name: "Ana",</text><text x="492" y="117" class="s3">address: { city: "Paris" },</text><text x="492" y="137" class="gr">orders: [</text><text x="506" y="152" class="gr">{ id: 1, total: 30 },</text><text x="506" y="167" class="gr">{ id: 2, total: 12 } ] }</text></g>
+<text x="20" y="192" class="rd z5">🔗 2 JOINs to rebuild one user</text><text x="470" y="192" class="gr b z5">✅ 1 read, no JOINs</text>
+<text x="20" y="224" class="b dk z5">🛡️ flexible schema ≠ unvalidated: rules still guard quality</text>
+<g class="m z5">
+<rect x="20" y="234" width="200" height="24" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><text x="30" y="250" class="dk">{sku, name, price, color}</text>
+<rect x="20" y="264" width="200" height="24" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><text x="30" y="280" class="dk">{sku, name, price, size}</text>
+<rect x="20" y="294" width="200" height="24" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="30" y="310" class="rd">{name, price}</text>
+</g>
+<path d="M222 246H262" class="A g1"/><path d="M222 276H262" class="A g1"/><path d="M222 306H262" class="A g1"/>
+<rect x="266" y="234" width="200" height="84" rx="8" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="366" y="252" class="c b s3 z5">🧾 $jsonSchema validator</text>
+<g class="c m z5"><text x="366" y="272" class="dk">required: sku, name</text><text x="366" y="290" class="dk">price: number ≥ 0</text><text x="366" y="308" class="g">+ index conventions</text></g>
+<path d="M468 246H508" class="A gr1"/><path d="M468 276H508" class="A gr1"/><path d="M468 306H508" class="A rd1"/>
+<g class="c z5">
+<rect x="512" y="234" width="203" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="613" y="250" class="gr b">✅ stored</text>
+<rect x="512" y="264" width="203" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="613" y="280" class="gr b">✅ stored</text>
+<rect x="512" y="294" width="203" height="24" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="613" y="310" class="rd b">❌ rejected: no sku</text>
+</g>
+<text x="20" y="342" class="g z5">🧬 shapes may differ per record (color vs size); the required core stays fixed</text>
+<g class="c z5">
+<rect x="20" y="354" width="200" height="26" rx="5" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="120" y="371" class="dk">🧑‍💻 app struct / JSON</text>
+<rect x="266" y="354" width="200" height="26" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><text x="366" y="371" class="s2 b">📄 stored document</text>
+</g>
+<path d="M224 367H262" class="A g1" marker-start="url(#a-g)"/>
+<text x="512" y="371" class="gr z5">✅ little mapping code</text>
+<text x="367" y="407" class="c s2 z1">📄 keep together what the app reads together · validate the core fields</text>
+</g>
+
+<g transform="translate(815,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🔍 Rich queries &amp; secondary indexes</text><text x="719" y="24" class="e g z2">any field, not just _id</text>
+<text x="20" y="60" class="b dk z5">🔎 predicates reach inside the document</text>
+<g class="m z5 dk">
+<rect x="20" y="68" width="480" height="22" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="30" y="83">{ "address.city": "Paris" }</text>
+<rect x="20" y="94" width="480" height="22" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="30" y="109">{ tags: "sale" }</text>
+<rect x="20" y="120" width="480" height="22" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="30" y="135">{ price: { $gt: 10, $lt: 50 } }</text>
+<rect x="20" y="146" width="480" height="22" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="30" y="161">{ $text: { $search: "trail shoe" } }</text>
+<rect x="20" y="172" width="480" height="22" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="30" y="187">{ loc: { $near: [2.35, 48.85] } }</text>
+</g>
+<g class="c z5">
+<rect x="508" y="68" width="207" height="22" rx="5" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="611" y="83" class="s1 b">🧩 nested path</text>
+<rect x="508" y="94" width="207" height="22" rx="5" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="611" y="109" class="s1 b">📚 array element</text>
+<rect x="508" y="120" width="207" height="22" rx="5" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="611" y="135" class="s1 b">📏 range</text>
+<rect x="508" y="146" width="207" height="22" rx="5" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="611" y="161" class="s1 b">🔤 full text</text>
+<rect x="508" y="172" width="207" height="22" rx="5" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="611" y="187" class="s1 b">🌍 geo</text>
+</g>
+<text x="20" y="220" class="b dk z5">🧮 aggregation pipeline: multi-stage, runs on the server</text>
+<g class="c m z5">
+<rect x="20" y="230" width="110" height="26" rx="5" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="75" y="247" class="s1 b">$match</text>
+<rect x="150" y="230" width="110" height="26" rx="5" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="205" y="247" class="s1 b">$unwind</text>
+<rect x="280" y="230" width="110" height="26" rx="5" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="335" y="247" class="s1 b">$group</text>
+<rect x="410" y="230" width="110" height="26" rx="5" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="465" y="247" class="s1 b">$sort</text>
+<rect x="540" y="230" width="175" height="26" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="627" y="247" class="gr b">✅ top cities</text>
+</g>
+<path d="M131 243H147" class="A s11"/><path d="M261 243H277" class="A s11"/><path d="M391 243H407" class="A s11"/><path d="M521 243H537" class="A s11"/>
+<text x="20" y="276" class="g z5">🧭 filter → flatten arrays → group → order, like WHERE / GROUP BY / ORDER BY</text>
+<text x="20" y="304" class="b dk z5">⚖️ every secondary index is paid for on every write</text>
+<rect x="20" y="314" width="110" height="56" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="75" y="346" class="c s2 b z5">✍️ INSERT</text>
+<path d="M132 342L172 323" class="A g1"/><path d="M132 342H172" class="A g1"/><path d="M132 342L172 361" class="A g1"/>
+<g class="m z5">
+<rect x="176" y="314" width="160" height="18" rx="3" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="184" y="327" class="dk">_id (always)</text>
+<rect x="176" y="334" width="160" height="18" rx="3" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="184" y="347" class="s1">address.city</text>
+<rect x="176" y="354" width="160" height="18" rx="3" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="184" y="367" class="s1">tags (multikey)</text>
+</g>
+<g class="z5"><text x="356" y="327" class="rd">✍️ 3 index updates per write</text><text x="356" y="347" class="rd">🧠 each index wants RAM</text><text x="356" y="367" class="gr">✅ index only real query paths</text></g>
+<text x="367" y="407" class="c s2 z1">🎯 query any field · each index speeds reads but taxes writes &amp; RAM</text>
+</g>
+
+<rect x="30" y="670" width="1540" height="470" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="656" width="380" height="30" rx="6" fill="#76689a"/><text x="240" y="677" class="c w">⚙️ SYSTEMS: MONGODB &amp; COUCHBASE</text>
+
+<g transform="translate(50,700)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🍃 MongoDB: replicas, shards, transactions</text><text x="719" y="24" class="e m g z2">oplog · mongos · ACID</text>
+<text x="20" y="60" class="b dk z5">🔁 replica set: one primary, secondaries tail the oplog</text>
+<rect x="20" y="72" width="100" height="30" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="70" y="91" class="c s2 b z5">✍️ write</text>
+<path d="M122 87H158" class="A s21"/>
+<rect x="162" y="68" width="170" height="72" rx="8" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="247" y="86" class="c gr b z5">👑 PRIMARY</text>
+<g class="c m z5">
+<rect x="172" y="94" width="46" height="18" rx="3" fill="#fff" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/><text x="195" y="107" class="dk">ins</text>
+<rect x="224" y="94" width="46" height="18" rx="3" fill="#fff" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/><text x="247" y="107" class="dk">upd</text>
+<rect x="276" y="94" width="46" height="18" rx="3" fill="#fff" stroke-width="1" stroke="#cbd5e1" stroke-opacity=".5"/><text x="299" y="107" class="dk">del</text>
+</g>
+<text x="247" y="131" class="c g z5">📜 oplog</text>
+<rect x="420" y="68" width="150" height="30" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/><text x="495" y="87" class="c dk b z5">🪞 secondary 1</text>
+<rect x="420" y="110" width="150" height="30" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/><text x="495" y="129" class="c dk b z5">🪞 secondary 2</text>
+<path d="M334 83H416" class="A g1" stroke-dasharray="4 3"/><path d="M334 125H416" class="A g1" stroke-dasharray="4 3"/><text x="375" y="108" class="c g z5">📜 tail</text>
+<g class="z5"><text x="582" y="87" class="g">📖 optional reads</text><text x="582" y="129" class="g">⏳ may lag</text></g>
+<g class="c z5">
+<rect x="20" y="154" width="150" height="24" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="95" y="170" class="rd b">💥 primary down</text>
+<rect x="212" y="154" width="120" height="24" rx="5" fill="#f8f3ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="272" y="170" class="s3 b">🗳️ election</text>
+<rect x="374" y="154" width="200" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="474" y="170" class="gr b">👑 secondary 1 → primary</text>
+</g>
+<path d="M172 166H208" class="A s31"/><path d="M334 166H370" class="A gr1"/>
+<text x="586" y="170" class="g z5">⚡ auto failover</text>
+<text x="20" y="204" class="b dk z5">🧩 sharding: shard key → chunks → shards, routed by mongos</text>
+<rect x="20" y="216" width="90" height="30" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="65" y="235" class="c s2 b z5">🧑‍💻 app</text>
+<path d="M112 231H148" class="A s21"/>
+<rect x="152" y="212" width="140" height="38" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="222" y="228" class="c s1 b z5">🧭 mongos</text><text x="222" y="243" class="c g z5">router</text>
+<path d="M294 231H330" class="A g1" stroke-dasharray="4 3"/>
+<rect x="334" y="212" width="180" height="38" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/><text x="424" y="228" class="c dk b z5">⚙️ config servers</text><text x="424" y="243" class="c g z5">chunk → shard map</text>
+<g class="z5"><text x="530" y="228" class="gr">🎯 with key → 1 shard</text><text x="530" y="246" class="rd">📡 no key → all shards</text></g>
+<rect x="20" y="260" width="225" height="46" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".7"/>
+<rect x="255" y="260" width="225" height="46" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/>
+<rect x="490" y="260" width="225" height="46" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".7"/>
+<g class="z5"><text x="30" y="276" class="b dk">🗄️ shard A</text><text x="265" y="276" class="b gr">🗄️ shard B · 🎯 targeted</text><text x="500" y="276" class="b dk">🗄️ shard C</text></g>
+<g class="c m z5">
+<rect x="30" y="282" width="100" height="16" rx="3" fill="#f1f5f9" stroke-width="1" stroke="#cbd5e1"/><text x="80" y="294" class="dk">a–d</text>
+<rect x="135" y="282" width="100" height="16" rx="3" fill="#f1f5f9" stroke-width="1" stroke="#cbd5e1"/><text x="185" y="294" class="dk">e–h</text>
+<rect x="265" y="282" width="100" height="16" rx="3" fill="#4f8a62" fill-opacity=".25" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".6"/><text x="315" y="294" class="gr b">i–m</text>
+<rect x="370" y="282" width="100" height="16" rx="3" fill="#f1f5f9" stroke-width="1" stroke="#cbd5e1"/><text x="420" y="294" class="dk">n–q</text>
+<rect x="500" y="282" width="100" height="16" rx="3" fill="#f1f5f9" stroke-width="1" stroke="#cbd5e1"/><text x="550" y="294" class="dk">r–u</text>
+<rect x="605" y="282" width="100" height="16" rx="3" fill="#f1f5f9" stroke-width="1" stroke="#cbd5e1"/><text x="655" y="294" class="dk">v–z</text>
+</g>
+<text x="20" y="324" class="g z5">📦 ranged → range scans · #️⃣ hashed → even spread · ⚖️ balancer migrates chunks</text>
+<text x="20" y="348" class="b dk z5">🔒 transactions</text>
+<g class="c z5">
+<rect x="20" y="356" width="150" height="26" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="95" y="373" class="gr b">⚡ single-doc</text>
+<rect x="375" y="356" width="150" height="26" rx="5" fill="#f8f3ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="450" y="373" class="s3 b">🔗 multi-doc</text>
+</g>
+<g class="z5"><text x="182" y="373" class="gr">✅ atomic, fastest</text><text x="537" y="373" class="s3">⚖️ ACID, costlier</text></g>
+<text x="367" y="407" class="c s1 z1">🍃 failover via replica sets · scale via shard key · prefer single-doc writes</text>
+</g>
+
+<g transform="translate(815,700)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🛋️ Couchbase: memory-first KV + documents</text><text x="719" y="24" class="e m g z2">GSI · SQL++ · XDCR</text>
+<text x="20" y="60" class="b dk z5">🪣 isolation: bucket → scope → collection</text><text x="370" y="60" class="b dk z5">⚡ memory-first write path</text>
+<rect x="20" y="70" width="330" height="118" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<text x="32" y="88" class="b dk z5">🪣 bucket: shop</text>
+<rect x="32" y="96" width="306" height="82" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="44" y="114" class="g z5">📁 scope: eu</text>
+<g class="c z5">
+<rect x="44" y="124" width="135" height="42" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="111" y="149" class="rd b">📄 orders</text>
+<rect x="191" y="124" width="135" height="42" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="258" y="149" class="rd b">📄 users</text>
+</g>
+<rect x="370" y="76" width="90" height="28" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="415" y="94" class="c s2 b z5">✍️ write</text>
+<path d="M462 90H494" class="A rd1"/>
+<rect x="498" y="70" width="217" height="40" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="606" y="86" class="c rd b z5">🧠 RAM · managed cache</text><text x="606" y="102" class="c gr z5">✅ ack from memory</text>
+<path d="M606 112V140" class="A g1" stroke-dasharray="4 3"/><text x="616" y="130" class="g z5">async</text>
+<path d="M556 150V176A50 6 0 0 0 656 176V150" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/>
+<ellipse cx="606" cy="150" rx="50" ry="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".7"/>
+<text x="606" y="174" class="c dk b z5">💾 disk</text>
+<text x="370" y="168" class="g z5">⏱️ persisted later</text>
+<text x="20" y="214" class="b dk z5">🔎 SQL++ queries via Global Secondary Indexes (GSI)</text>
+<rect x="20" y="224" width="230" height="26" rx="5" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/><text x="30" y="241" class="m dk z5">SELECT … WHERE city='Paris'</text>
+<path d="M252 237H288" class="A s31"/>
+<rect x="292" y="224" width="130" height="26" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="357" y="241" class="c s3 b z5">🗂️ GSI</text>
+<path d="M424 237H460" class="A gr1"/>
+<rect x="464" y="224" width="251" height="26" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/><text x="589" y="241" class="c gr b z5">✅ fetch docs by key</text>
+<text x="20" y="276" class="g z5">🧱 query, index and data services scale on separate nodes</text>
+<text x="20" y="304" class="b dk z5">🌍 XDCR: cross-datacenter replication</text>
+<rect x="20" y="314" width="170" height="40" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="105" y="331" class="c rd b z5">🌎 us-east</text><text x="105" y="347" class="c g z5">cluster A</text>
+<rect x="545" y="314" width="170" height="40" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".5"/><text x="630" y="331" class="c rd b z5">🌍 eu-west</text><text x="630" y="347" class="c g z5">cluster B</text>
+<path d="M194 334H541" class="A rd1" marker-start="url(#a-rd)"/>
+<text x="367" y="326" class="c rd b z5">🔁 XDCR · async, bi-directional</text><text x="367" y="350" class="c g z5">⚠️ conflicts resolved per doc</text>
+<text x="20" y="378" class="g z5">📍 local reads and writes in each region; survives a region outage</text>
+<text x="367" y="407" class="c s1 z1">🛋️ RAM-speed KV · SQL++ on GSI · multi-region via XDCR</text>
+</g>
+
+<rect x="30" y="1180" width="760" height="330" rx="14" fill="#fff" stroke="#4f8a62" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1206" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1166" width="320" height="30" rx="6" fill="#4f8a62"/><text x="210" y="1187" class="c w">🧭 FIT VS POOR FIT</text>
+<text x="50" y="1226" class="gr b z5">✅ good fit: fields vary or nest naturally</text><text x="420" y="1226" class="rd b z5">❌ poor fit: relationships dominate</text>
+<g class="z5">
+<rect x="50" y="1236" width="350" height="36" rx="6" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="62" y="1251" class="b dk">🛒 product catalogs</text><text x="62" y="1266" class="g">attributes differ per SKU</text>
+<rect x="50" y="1280" width="350" height="36" rx="6" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="62" y="1295" class="b dk">📰 CMS articles</text><text x="62" y="1310" class="g">nested blocks, tags, authors</text>
+<rect x="50" y="1324" width="350" height="36" rx="6" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="62" y="1339" class="b dk">📨 event payloads</text><text x="62" y="1354" class="g">schema drifts by version</text>
+<rect x="50" y="1368" width="350" height="36" rx="6" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="62" y="1383" class="b dk">👤 customer profiles</text><text x="62" y="1398" class="g">embedded prefs and addresses</text>
+<rect x="420" y="1236" width="350" height="36" rx="6" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="432" y="1251" class="b dk">🕸️ heavy many-to-many</text><text x="432" y="1266" class="g">users ⇄ groups ⇄ roles</text>
+<rect x="420" y="1280" width="350" height="36" rx="6" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="432" y="1295" class="b dk">🔗 frequent ad-hoc joins</text><text x="432" y="1310" class="g">$lookup on most reads</text>
+<rect x="420" y="1324" width="350" height="36" rx="6" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="432" y="1339" class="b dk">🔒 strict cross-entity rules</text><text x="432" y="1354" class="g">under high write concurrency</text>
+<rect x="420" y="1368" width="350" height="36" rx="6" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="432" y="1383" class="b dk">↪️ better choice</text><text x="432" y="1398" class="g">RDBMS, or a graph DB</text>
+</g>
+<text x="50" y="1436" class="dk b z5">🎯 model each document around how the app reads it</text>
+<text x="50" y="1462" class="g z5">📌 embed: owned, bounded, read together · 🔗 reference: shared, unbounded, many-to-many</text>
+
+<rect x="810" y="1180" width="760" height="330" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="1206" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="1166" width="280" height="30" rx="6" fill="#b65a5a"/><text x="970" y="1187" class="c w">⚠️ WATCH-OUTS</text>
+<path d="M1190 1218V1488" fill="none" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="830" y="1226" class="rd b z5">📈 unbounded arrays</text>
+<g class="m g z5"><text x="830" y="1252">day 1</text><text x="830" y="1280">month 6</text><text x="830" y="1308">year 2</text></g>
+<g fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"><rect x="900" y="1238" width="40" height="20" rx="3"/><rect x="900" y="1266" width="40" height="20" rx="3"/><rect x="900" y="1294" width="40" height="20" rx="3"/></g>
+<rect x="942" y="1238" width="30" height="20" rx="3" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/>
+<rect x="942" y="1266" width="120" height="20" rx="3" fill="#f8f3ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/>
+<rect x="942" y="1294" width="220" height="20" rx="3" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/>
+<g class="c m z5"><text x="1002" y="1281" class="s3">comments[…]</text><text x="1052" y="1309" class="rd b">comments[………]</text></g>
+<path d="M1168 1232V1320" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-dasharray="4 3" stroke-opacity=".7"/>
+<text x="1178" y="1336" class="e rd b z5">🧱 16 MB doc cap</text>
+<text x="830" y="1360" class="rd z5">💾 rewritten on disk as it grows</text>
+<text x="830" y="1378" class="rd z5">🧠 bloats the RAM working set</text>
+<text x="830" y="1406" class="gr b z5">✅ bucket pattern: cap the array</text>
+<g class="c m z5">
+<rect x="830" y="1416" width="80" height="24" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><text x="870" y="1432" class="s2 b">📄 post</text>
+<rect x="940" y="1416" width="70" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="975" y="1432" class="gr">page 1</text>
+<rect x="1016" y="1416" width="70" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="1051" y="1432" class="gr">page 2</text>
+<rect x="1092" y="1416" width="70" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="1127" y="1432" class="gr">page 3</text>
+</g>
+<path d="M912 1428H936" class="A gr1"/>
+<text x="830" y="1466" class="g z5">📏 bounded arrays · overflow to child docs</text>
+<text x="1200" y="1226" class="rd b z5">📡 accidental scatter-gather</text>
+<rect x="1200" y="1238" width="350" height="24" rx="5" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/><text x="1210" y="1254" class="m dk z5">🔍 find({status:'open'}) · no shard key</text>
+<path d="M1375 1264V1280" class="A g1"/>
+<rect x="1315" y="1284" width="120" height="26" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="1375" y="1301" class="c s1 b z5">🧭 mongos</text>
+<path d="M1375 1312L1234 1336" class="A rd1"/><path d="M1375 1312L1320 1336" class="A rd1"/><path d="M1375 1312L1402 1336" class="A rd1"/><path d="M1375 1312L1488 1336" class="A rd1"/>
+<g fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"><rect x="1200" y="1340" width="64" height="24" rx="5"/><rect x="1286" y="1340" width="64" height="24" rx="5"/><rect x="1372" y="1340" width="64" height="24" rx="5"/><rect x="1458" y="1340" width="64" height="24" rx="5"/></g>
+<g class="c rd b z5"><text x="1232" y="1356">S1</text><text x="1318" y="1356">S2</text><text x="1404" y="1356">S3</text><text x="1490" y="1356">S4</text></g>
+<g class="c z5"><text x="1375" y="1388" class="rd">🧠 merge + sort in mongos memory</text><text x="1375" y="1408" class="g">🐢 latency = slowest shard</text><text x="1375" y="1436" class="gr b">✅ include the shard key → 1 shard</text><text x="1375" y="1466" class="g">📈 cost grows with shard count</text></g>
+</svg>

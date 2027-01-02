@@ -1,0 +1,302 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2320" width="1600" height="2320" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,monospace}.dk{fill:#334155}.g{fill:#5b6b80}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.s1{fill:#52708f}.s2{fill:#76689a}.s3{fill:#a0804e}.s4{fill:#5b8a7a}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.wt{fill:#fff;font-weight:700}.z0{font-size:11px}.z1{font-size:15px}.z2{font-size:13px}.z5{font-size:14px}.z6{font-size:17px}.A{fill:none;stroke-width:1.5;stroke-linecap:round}.g1{stroke:#94a3b8;marker-end:url(#mg)}.s11{stroke:#52708f;marker-end:url(#m1)}.s21{stroke:#76689a;marker-end:url(#m2)}.s31{stroke:#a0804e;marker-end:url(#m3)}.s41{stroke:#5b8a7a;marker-end:url(#m4)}</style>
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="pA" width="22" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="12" rx="2" fill="#52708f" fill-opacity=".5"/></pattern>
+<pattern id="pB" width="22" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="12" rx="2" fill="#e2e8f0"/></pattern>
+</defs>
+<rect width="1600" height="2320" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🧭 Vector Databases · <tspan class="s1">Search by Meaning</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Store high-dimensional embeddings and retrieve the closest matches by meaning, not by exact keyword overlap.</text>
+
+<!-- ============ EMBEDDINGS · SIMILARITY · NN ============ -->
+<rect x="30" y="140" width="1540" height="500" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="540" height="30" rx="6" fill="#52708f"/><text x="320" y="147" class="c w">🧬 EMBEDDINGS · SIMILARITY · NEAREST NEIGHBOUR</text>
+
+<g transform="translate(50,180)">
+<rect width="490" height="440" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="390" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🧬 Embeddings</text><text x="474" y="24" class="e g z2">meaning → numbers</text>
+<text x="20" y="66" class="b dk z5">🔢 content → model → vector</text>
+<rect x="20" y="78" width="120" height="34" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="80" y="100" class="c dk z2">📄 text·image</text>
+<path d="M142 95H164" class="A g1"/>
+<rect x="168" y="78" width="150" height="34" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.5"/><text x="243" y="100" class="c b s1 z2">🤖 embedding model</text>
+<path d="M320 95H342" class="A s11"/>
+<rect x="346" y="78" width="124" height="34" rx="5" fill="#fff" stroke="#52708f" stroke-opacity=".6"/><text x="408" y="99" class="c m s1 z0">[0.12, -0.8, …]</text>
+<text x="20" y="132" class="g z2">▲ hundreds to thousands of floats per item</text>
+<text x="20" y="162" class="b dk z5">🗺️ similar meaning → nearby points</text>
+<rect x="20" y="172" width="450" height="170" rx="6" fill="#fff" stroke="#e2e8f0"/>
+<text x="462" y="188" class="e g z0">2-D sketch · real: 100s–1000s dims</text>
+<ellipse cx="110" cy="250" rx="80" ry="55" fill="#52708f" fill-opacity=".07" stroke="#52708f" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<ellipse cx="375" cy="285" rx="75" ry="45" fill="#76689a" fill-opacity=".07" stroke="#76689a" stroke-opacity=".5" stroke-dasharray="4 3"/>
+<g fill="#52708f"><circle cx="70" cy="215" r="5"/><circle cx="120" cy="250" r="5"/><circle cx="60" cy="290" r="5"/></g>
+<g fill="#76689a"><circle cx="330" cy="292" r="5"/><circle cx="370" cy="258" r="5"/><circle cx="400" cy="312" r="5"/></g>
+<circle cx="240" cy="320" r="5" fill="#94a3b8"/>
+<circle cx="190" cy="200" r="14" fill="none" stroke="#a0804e" stroke-dasharray="3 3"/><circle cx="190" cy="200" r="6" fill="#a0804e"/>
+<g class="z0"><text x="78" y="219" class="s1">✈️ flights</text><text x="128" y="254" class="s1">🏨 hotels</text><text x="68" y="294" class="s1">🧳 trip</text><text x="338" y="296" class="s2">🐕 dog</text><text x="378" y="262" class="s2">🐶 puppy</text><text x="408" y="316" class="s2">🐱 cat</text><text x="248" y="324" class="g">📄 invoice</text><text x="210" y="204" class="b s3">query: cheap airfare</text></g>
+<text x="20" y="368" class="gr z2">✅ search by meaning, not exact keywords</text>
+<text x="20" y="390" class="g z2">💬 "cheap airfare" lands near "flights"</text>
+<text x="245" y="422" class="c s1 z1">🧬 meaning becomes geometry</text>
+</g>
+
+<g transform="translate(555,180)">
+<rect width="490" height="440" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="390" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">📐 Similarity metrics</text><text x="474" y="24" class="e g z2">how close is measured</text>
+<g fill="#fff" stroke="#e2e8f0"><rect x="20" y="52" width="120" height="96" rx="5"/><rect x="20" y="160" width="120" height="96" rx="5"/><rect x="20" y="268" width="120" height="96" rx="5"/></g>
+<path d="M34 136L122 76" class="A s11"/><path d="M34 136L124 122" class="A s41"/>
+<path d="M63.6 131.4A30 30 0 0 0 58.8 119.1" fill="none" stroke="#a0804e" stroke-width="1.5"/>
+<text x="70" y="128" class="b s3 z0">θ</text><text x="112" y="70" class="b s1 z0">a</text><text x="126" y="116" class="b s4 z0">b</text>
+<text x="156" y="70" class="b s1 z5">🧭 Cosine similarity</text>
+<text x="156" y="92" class="g z2">angle only, ignores length</text>
+<text x="156" y="112" class="m dk z2">a·b / (|a|·|b|)</text>
+<text x="156" y="134" class="gr z2">✅ common default for text</text>
+<path d="M34 244L126 196" class="A s11"/><path d="M34 244L92 230" class="A s41"/>
+<text x="114" y="192" class="b s1 z0">a</text><text x="96" y="228" class="b s4 z0">b</text>
+<text x="156" y="178" class="b s1 z5">✖️ Dot product</text>
+<text x="156" y="200" class="g z2">multiply coords, then sum</text>
+<text x="156" y="220" class="m dk z2">Σ aᵢ·bᵢ</text>
+<text x="156" y="242" class="gr z2">✅ fast; = cosine if normalized</text>
+<path d="M51 336L115 290" stroke="#a0804e" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="46" cy="340" r="5" fill="#52708f"/><circle cx="120" cy="286" r="5" fill="#5b8a7a"/>
+<text x="90" y="328" class="b s3 z0">d</text><text x="36" y="330" class="b s1 z0">a</text><text x="112" y="304" class="b s4 z0">b</text>
+<text x="156" y="286" class="b s1 z5">📏 Euclidean (L2)</text>
+<text x="156" y="308" class="g z2">straight-line distance</text>
+<text x="156" y="328" class="m dk z2">√Σ (aᵢ − bᵢ)²</text>
+<text x="156" y="350" class="rd z2">⚠️ smaller = closer · scale-sensitive</text>
+<text x="20" y="392" class="g z2">🧭 cosine ignores length · dot and L2 don't</text>
+<text x="245" y="422" class="c s1 z1">📐 closeness = angle, product or distance</text>
+</g>
+
+<g transform="translate(1060,180)">
+<rect width="490" height="440" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="390" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🎯 Exact vs ANN</text><text x="474" y="24" class="e g z2">recall ↔ latency</text>
+<text x="20" y="66" class="b dk z5">🐢 exact k-NN: compare against every vector</text>
+<g transform="translate(20,78)"><rect width="440" height="28" fill="url(#pA)"/></g>
+<text x="20" y="124" class="g z2">✅ 100% recall · ⚠️ cost grows linearly</text>
+<text x="20" y="154" class="b dk z5">⚡ ANN: an index skips most vectors</text>
+<g transform="translate(20,166)"><rect width="440" height="28" fill="url(#pB)"/>
+<g fill="#4f8a62"><rect x="264" y="0" width="16" height="12" rx="2"/><rect x="286" y="0" width="16" height="12" rx="2"/><rect x="264" y="16" width="16" height="12" rx="2"/><rect x="286" y="16" width="16" height="12" rx="2"/><rect x="308" y="16" width="16" height="12" rx="2"/></g></g>
+<text x="20" y="212" class="g z2">🔍 check only promising candidates</text>
+<text x="20" y="240" class="b dk z5">⏱️ query latency</text><text x="470" y="240" class="e g z0">illustrative</text>
+<g class="g z2"><text x="20" y="262">exact</text><text x="20" y="286">ANN</text><text x="20" y="338">exact</text><text x="20" y="362">ANN</text></g>
+<rect x="80" y="250" width="360" height="16" rx="2" fill="#b65a5a" fill-opacity=".6"/><text x="432" y="262" class="e wt z2">slow at millions</text>
+<rect x="80" y="274" width="36" height="16" rx="2" fill="#4f8a62" fill-opacity=".75"/><text x="124" y="286" class="b gr z2">fast</text>
+<text x="20" y="316" class="b dk z5">🎯 recall</text><text x="470" y="316" class="e g z0">illustrative</text>
+<rect x="80" y="326" width="360" height="16" rx="2" fill="#4f8a62" fill-opacity=".7"/><text x="432" y="338" class="e wt z2">100%</text>
+<rect x="80" y="350" width="330" height="16" rx="2" fill="#a0804e" fill-opacity=".65"/><text x="402" y="362" class="e wt z2">slightly lower · tunable</text>
+<text x="20" y="392" class="gr z2">⚖️ trade a little recall for big speed</text>
+<text x="245" y="422" class="c s1 z1">🎯 ANN makes millions searchable</text>
+</g>
+
+<!-- ============ INDEX TYPES · FILTERING ============ -->
+<rect x="30" y="690" width="1540" height="520" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="676" width="420" height="30" rx="6" fill="#5b8a7a"/><text x="260" y="697" class="c w">🗂️ INDEX TYPES · METADATA FILTERING</text>
+
+<g transform="translate(50,730)">
+<rect width="490" height="460" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s4 z6">🕸️ HNSW</text><text x="474" y="24" class="e g z2">layered proximity graphs</text>
+<text x="20" y="66" class="b dk z5">🛣️ upper layers = highways, L0 = streets</text>
+<g fill="#edf4f1" stroke="#5b8a7a" stroke-opacity=".35"><rect x="20" y="82" width="450" height="36" rx="5"/><rect x="20" y="130" width="450" height="36" rx="5"/><rect x="20" y="178" width="450" height="36" rx="5"/></g>
+<g class="b s4 z0"><text x="30" y="104">L2</text><text x="30" y="152">L1</text><text x="30" y="200">L0</text></g>
+<g stroke="#94a3b8" stroke-width="1.2"><path d="M300 100H420"/><path d="M110 148H390"/><path d="M70 196H440"/><path d="M130 196Q190 176 250 196"/></g>
+<g stroke="#cbd5e1" stroke-dasharray="3 3"><path d="M110 105V143"/><path d="M420 105V191"/></g>
+<path d="M116 100H292" class="A s41"/>
+<path d="M300 106V142M300 154V190" stroke="#5b8a7a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M306 196H332" class="A s41"/>
+<g fill="#fff" stroke="#5b8a7a" stroke-width="1.5"><circle cx="110" cy="100" r="5"/><circle cx="300" cy="100" r="5"/><circle cx="420" cy="100" r="5"/><circle cx="110" cy="148" r="5"/><circle cx="210" cy="148" r="5"/><circle cx="300" cy="148" r="5"/><circle cx="390" cy="148" r="5"/><circle cx="70" cy="196" r="5"/><circle cx="130" cy="196" r="5"/><circle cx="190" cy="196" r="5"/><circle cx="250" cy="196" r="5"/><circle cx="300" cy="196" r="5"/><circle cx="390" cy="196" r="5"/><circle cx="440" cy="196" r="5"/></g>
+<circle cx="340" cy="196" r="6" fill="#4f8a62"/>
+<text x="110" y="115" class="c g z0">entry</text>
+<text x="20" y="232" class="g z0">⬇️ greedy hops, drop a layer, repeat</text><text x="340" y="232" class="c b gr z0">🎯 nearest</text>
+<text x="20" y="262" class="b dk z5">🎛️ knobs</text>
+<g class="m s1 z2"><text x="20" y="284">M</text><text x="20" y="304">ef_search</text><text x="20" y="324">ef_construction</text></g>
+<g class="g z2"><text x="150" y="284">links per node → RAM, recall</text><text x="150" y="304">bigger → recall ↑, latency ↑</text><text x="150" y="324">build quality vs build time</text></g>
+<text x="20" y="356" class="gr z2">✅ very low latency, high recall</text>
+<text x="20" y="376" class="rd z2">⚠️ more RAM · slower to build</text>
+<text x="20" y="408" class="g z2">🧩 offered by Milvus and pgvector</text>
+<text x="245" y="442" class="c s4 z1">🕸️ hop the highways, then zoom in</text>
+</g>
+
+<g transform="translate(555,730)">
+<rect width="490" height="460" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s4 z6">🫧 IVF</text><text x="474" y="24" class="e g z2">inverted file · clusters</text>
+<text x="20" y="66" class="b dk z5">🧺 vectors grouped around centroids</text>
+<rect x="20" y="78" width="450" height="170" rx="6" fill="#fff" stroke="#e2e8f0"/>
+<g fill="none" stroke="#cbd5e1" stroke-dasharray="4 3"><circle cx="90" cy="135" r="42"/><circle cx="420" cy="205" r="40"/></g>
+<g fill="#4f8a62" fill-opacity=".1" stroke="#4f8a62" stroke-opacity=".7"><circle cx="215" cy="195" r="42"/><circle cx="330" cy="125" r="42"/></g>
+<g fill="#94a3b8"><circle cx="70" cy="123" r="3"/><circle cx="108" cy="117" r="3"/><circle cx="76" cy="151" r="3"/><circle cx="106" cy="149" r="3"/><circle cx="94" cy="109" r="3"/><circle cx="400" cy="193" r="3"/><circle cx="438" cy="187" r="3"/><circle cx="406" cy="221" r="3"/><circle cx="436" cy="219" r="3"/><circle cx="424" cy="179" r="3"/></g>
+<g fill="#5b8a7a"><circle cx="195" cy="183" r="3"/><circle cx="233" cy="177" r="3"/><circle cx="201" cy="211" r="3"/><circle cx="231" cy="209" r="3"/><circle cx="219" cy="169" r="3"/><circle cx="310" cy="113" r="3"/><circle cx="348" cy="107" r="3"/><circle cx="316" cy="141" r="3"/><circle cx="346" cy="139" r="3"/><circle cx="334" cy="99" r="3"/></g>
+<g fill="#334155"><rect x="85" y="130" width="10" height="10"/><rect x="415" y="200" width="10" height="10"/></g>
+<g fill="#4f8a62"><rect x="210" y="190" width="10" height="10"/><rect x="325" y="120" width="10" height="10"/></g>
+<path d="M266 172L224 192M284 160L330 130" stroke="#4f8a62" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="275" cy="166" r="6" fill="#a0804e"/><text x="275" y="154" class="c b s3 z0">query</text>
+<text x="40" y="238" class="g z0">■ centroid · 🟢 probed · dashed = skipped</text>
+<text x="20" y="270" class="g z2">⭐ probe the 2 nearest clusters (nprobe)</text>
+<text x="20" y="290" class="g z2">⏭️ skip the rest of the dataset</text>
+<text x="20" y="320" class="b dk z5">🗜️ often paired with quantization</text><text x="470" y="320" class="e g z0">illustrative</text>
+<rect x="20" y="332" width="300" height="16" rx="2" fill="#52708f" fill-opacity=".55"/><text x="30" y="344" class="wt z0">768 × float32 ≈ 3 KB</text>
+<rect x="20" y="354" width="24" height="16" rx="2" fill="#4f8a62" fill-opacity=".75"/><text x="52" y="366" class="g z0">PQ codes ≈ 96 B</text>
+<text x="20" y="396" class="gr z2">✅ lower memory use</text>
+<text x="20" y="416" class="rd z2">⚠️ slight recall dip · tune nlist / nprobe</text>
+<text x="245" y="442" class="c s4 z1">🫧 search a few clusters, not all</text>
+</g>
+
+<g transform="translate(1060,730)">
+<rect width="490" height="460" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s4 z6">🏷️ Metadata filtering</text><text x="474" y="24" class="e g z2">similarity + rules</text>
+<text x="20" y="66" class="b dk z5">🔐 nearest AND tenant / ACL / date</text>
+<rect x="20" y="76" width="450" height="46" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m dk z2"><text x="30" y="95">nearest(q, k=10)</text><text x="30" y="113">WHERE tenant='acme' AND date &gt; '2024'</text></g>
+<text x="20" y="148" class="b s4 z2">1. pre-filter</text>
+<text x="20" y="224" class="b s4 z2">2. post-filter</text>
+<text x="20" y="300" class="b s4 z2">3. fused (during traversal)</text>
+<g fill="#fff" stroke="#5b8a7a" stroke-opacity=".6"><rect x="20" y="156" width="130" height="24" rx="4"/><rect x="178" y="156" width="160" height="24" rx="4"/><rect x="20" y="232" width="130" height="24" rx="4"/><rect x="178" y="232" width="160" height="24" rx="4"/><rect x="20" y="308" width="318" height="24" rx="4"/></g>
+<g fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".7"><rect x="366" y="156" width="104" height="24" rx="4"/><rect x="366" y="308" width="104" height="24" rx="4"/></g>
+<rect x="366" y="232" width="104" height="24" rx="4" fill="#fbf0f0" stroke="#b65a5a" stroke-opacity=".7"/>
+<path d="M152 168H174M340 168H362M152 244H174M340 244H362M340 320H362" class="A g1"/>
+<g class="c z0"><text x="85" y="172" class="s4">🏷️ filter</text><text x="258" y="172" class="s4">🧭 ANN on subset</text><text x="418" y="172" class="gr">✅ top-k</text>
+<text x="85" y="248" class="s4">🧭 ANN top-k</text><text x="258" y="248" class="s4">🏷️ filter</text><text x="418" y="248" class="rd">⚠️ &lt; k left</text>
+<text x="179" y="324" class="s4">🧭 ANN + 🏷️ filter in one pass</text><text x="418" y="324" class="gr">✅ top-k</text></g>
+<text x="20" y="198" class="g z0">exact rules · tiny subset can slow ANN</text>
+<text x="20" y="274" class="g z0">fast · filter may drop most hits</text>
+<text x="20" y="350" class="g z0">rules applied while walking the index</text>
+<text x="20" y="384" class="g z2">💡 real apps rarely want similarity alone</text>
+<text x="20" y="406" class="gr z2">✅ access rules and constraints stay accurate</text>
+<text x="245" y="442" class="c s4 z1">🏷️ similarity within the rules</text>
+</g>
+
+<!-- ============ DEDICATED VS EXISTING ============ -->
+<rect x="30" y="1260" width="1540" height="440" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1246" width="500" height="30" rx="6" fill="#a0804e"/><text x="300" y="1267" class="c w">⚖️ DEDICATED STORES VS EXISTING DATABASES</text>
+
+<g transform="translate(50,1300)">
+<rect width="490" height="380" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="330" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🎯 Typical uses</text><text x="474" y="24" class="e g z2">where vectors pay off</text>
+<g fill="#fff" stroke="#a0804e" stroke-opacity=".5"><rect x="20" y="54" width="143" height="70" rx="6"/><rect x="173" y="54" width="144" height="70" rx="6"/><rect x="327" y="54" width="143" height="70" rx="6"/></g>
+<g class="c"><text x="91" y="76" class="b s3 z2">🔎 semantic</text><text x="245" y="76" class="b s3 z2">🛍️ recommend</text><text x="398" y="76" class="b s3 z2">👯 near-dupes</text>
+<text x="91" y="96" class="g z0">search by</text><text x="91" y="111" class="g z0">meaning</text><text x="245" y="96" class="g z0">similar products</text><text x="245" y="111" class="g z0">or media</text><text x="398" y="96" class="g z0">distance below</text><text x="398" y="111" class="g z0">a threshold</text></g>
+<text x="20" y="152" class="b dk z5">🤖 RAG: retrieval-augmented generation</text>
+<g fill="#fff" stroke="#cbd5e1"><rect x="20" y="164" width="120" height="34" rx="5"/><rect x="170" y="164" width="120" height="34" rx="5"/><rect x="170" y="230" width="120" height="34" rx="5"/><rect x="20" y="230" width="120" height="34" rx="5"/></g>
+<rect x="320" y="164" width="150" height="34" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.5"/>
+<rect x="320" y="230" width="150" height="34" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-opacity=".6"/>
+<g class="c z2"><text x="80" y="186" class="dk">❓ question</text><text x="230" y="186" class="dk">🧬 embed</text><text x="395" y="186" class="b s3">🗄️ vector DB</text><text x="395" y="252" class="s3">📚 top-k chunks</text><text x="230" y="252" class="dk">🧠 LLM</text><text x="80" y="252" class="b gr">💬 answer</text></g>
+<path d="M142 181H166M292 181H316" class="A g1"/><path d="M395 200V226" class="A s31"/><path d="M318 247H294M168 247H144" class="A s31"/>
+<text x="20" y="292" class="g z2">📎 relevant context fed into the prompt</text>
+<text x="20" y="312" class="gr z2">✅ LLM answers use your own data</text>
+<text x="20" y="332" class="g z2">🔁 same core op: find nearest vectors</text>
+<text x="245" y="362" class="c s3 z1">🎯 search · recommend · dedupe · RAG</text>
+</g>
+
+<g transform="translate(555,1300)">
+<rect width="490" height="380" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="330" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🚀 Dedicated vector DB</text><text x="474" y="24" class="e g z2">purpose-built</text>
+<text x="20" y="66" class="b dk z5">🏗️ a second store beside your primary</text>
+<rect x="20" y="108" width="100" height="36" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="70" y="131" class="c dk z2">📱 app</text>
+<rect x="200" y="78" width="140" height="34" rx="5" fill="#eef2f7" stroke="#52708f" stroke-opacity=".6"/><text x="270" y="100" class="c b s1 z2">🐘 primary DB</text>
+<rect x="200" y="142" width="140" height="34" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.5"/><text x="270" y="164" class="c b s3 z2">🚀 vector DB</text>
+<path d="M122 120L196 98M122 132L196 156" class="A g1"/>
+<path d="M270 114V138" class="A s31" stroke-dasharray="4 3"/>
+<text x="352" y="124" class="b rd z0">🔁 sync pipeline</text><text x="352" y="140" class="rd z0">2 stores to run</text>
+<text x="20" y="206" class="b dk z5">⚡ strengths</text>
+<g fill="#f8f3ea" stroke="#a0804e" stroke-opacity=".5"><rect x="20" y="216" width="137" height="24" rx="12"/><rect x="167" y="216" width="192" height="24" rx="12"/><rect x="20" y="248" width="168" height="24" rx="12"/><rect x="198" y="248" width="168" height="24" rx="12"/></g>
+<g class="c s3 z2"><text x="88.5" y="233">distributed ANN</text><text x="263" y="233">multi-tenant isolation</text><text x="104" y="265">vector quantization</text><text x="282" y="265">high-QPS similarity</text></g>
+<text x="20" y="300" class="gr z2">✅ specialization for big vector workloads</text>
+<text x="20" y="320" class="rd z2">⚠️ one more store to run or pay for</text>
+<text x="20" y="340" class="rd z2">⚠️ keep it in sync with the primary</text>
+<text x="245" y="362" class="c s3 z1">🚀 scale-first, one more system</text>
+</g>
+
+<g transform="translate(1060,1300)">
+<rect width="490" height="380" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="330" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🔌 Bolted-on extension</text><text x="474" y="24" class="e g z2">existing DB + vectors</text>
+<text x="20" y="66" class="b dk z5">🗃️ one database, vectors as a column</text>
+<rect x="20" y="112" width="90" height="34" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="65" y="134" class="c dk z2">📱 app</text>
+<path d="M112 129H136" class="A g1"/>
+<rect x="140" y="78" width="330" height="102" rx="6" fill="#eef2f7" stroke="#52708f" stroke-opacity=".6"/>
+<text x="305" y="96" class="c b s1 z2">🗄️ relational / search engine</text>
+<rect x="340" y="104" width="120" height="68" rx="3" fill="#76689a" fill-opacity=".15"/>
+<g class="m z0"><text x="150" y="120" class="b g">id</text><text x="190" y="120" class="b g">title</text><text x="270" y="120" class="b g">price</text><text x="350" y="120" class="b s2">embedding</text>
+<text x="150" y="142" class="dk">7</text><text x="190" y="142" class="dk">mug</text><text x="270" y="142" class="dk">12</text><text x="350" y="142" class="s2">[0.1, …]</text>
+<text x="150" y="162" class="dk">9</text><text x="190" y="162" class="dk">cup</text><text x="270" y="162" class="dk">9</text><text x="350" y="162" class="s2">[0.3, …]</text></g>
+<text x="20" y="206" class="b dk z5">🧰 what you keep</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-opacity=".5"><rect x="20" y="216" width="106" height="24" rx="12"/><rect x="134" y="216" width="60" height="24" rx="12"/><rect x="202" y="216" width="80" height="24" rx="12"/><rect x="290" y="216" width="130" height="24" rx="12"/></g>
+<g class="c s1 z2"><text x="73" y="233">joins + FKs</text><text x="164" y="233">ACID</text><text x="242" y="233">backups</text><text x="355" y="233">access control</text></g>
+<text x="20" y="270" class="gr z2">✅ simpler ops · no sync pipeline</text>
+<text x="20" y="290" class="gr z2">✅ works well until extreme vector scale</text>
+<text x="20" y="320" class="rd z2">⚠️ extreme scale or dedicated tuning</text>
+<text x="44" y="340" class="rd z2">may force a split</text>
+<text x="245" y="362" class="c s3 z1">🔌 one database to operate</text>
+</g>
+
+<!-- ============ ENGINES ============ -->
+<rect x="30" y="1750" width="1540" height="540" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1736" width="480" height="30" rx="6" fill="#76689a"/><text x="290" y="1757" class="c w">🗄️ ENGINES: PINECONE · MILVUS · PGVECTOR</text>
+
+<g transform="translate(50,1790)">
+<rect width="490" height="480" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="430" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🌲 Pinecone</text><text x="474" y="24" class="e g z2">fully managed · serverless</text>
+<text x="20" y="66" class="b dk z5">☁️ you call an API, they run the index</text>
+<rect x="20" y="118" width="90" height="34" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="65" y="140" class="c dk z2">📱 app</text>
+<path d="M112 135H136" class="A s21"/><text x="124" y="128" class="c g z0">API</text>
+<rect x="140" y="78" width="330" height="118" rx="8" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-dasharray="5 3"/>
+<text x="305" y="97" class="c b s2 z2">☁️ managed index</text>
+<g fill="#fff" stroke="#76689a" stroke-opacity=".6"><rect x="152" y="106" width="96" height="30" rx="4"/><rect x="257" y="106" width="96" height="30" rx="4"/><rect x="362" y="106" width="96" height="30" rx="4"/></g>
+<g class="c s2 z0"><text x="200" y="125">ns: acme</text><text x="305" y="125">ns: globex</text><text x="410" y="125">ns: initech</text></g>
+<text x="152" y="160" class="g z0">🗂️ namespaces = per-tenant partitions</text>
+<text x="152" y="178" class="g z0">🏷️ metadata filter · ⚡ low latency</text>
+<text x="20" y="226" class="b dk z5">🙈 handled for you</text>
+<g class="gr z2"><text x="20" y="248">✅ no cluster sizing</text><text x="20" y="268">✅ no shard management</text><text x="20" y="288">✅ no index maintenance</text></g>
+<text x="20" y="318" class="b dk z5">⚖️ trade-offs</text>
+<text x="20" y="340" class="rd z2">⚠️ less control than self-hosting</text>
+<text x="20" y="360" class="rd z2">⚠️ managed cloud · usage-based billing</text>
+<text x="20" y="390" class="b dk z5">🎯 best fit</text>
+<g fill="#f2f0f7" stroke="#76689a" stroke-opacity=".5"><rect x="20" y="400" width="98" height="24" rx="12"/><rect x="128" y="400" width="153" height="24" rx="12"/><rect x="291" y="400" width="129" height="24" rx="12"/></g>
+<g class="c s2 z2"><text x="69" y="417">serverless</text><text x="204.5" y="417">managed retrieval</text><text x="355.5" y="417">no index infra</text></g>
+<text x="245" y="456" class="c s2 z1">🌲 vector search as a service</text>
+</g>
+
+<g transform="translate(555,1790)">
+<rect width="490" height="480" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="430" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🌀 Milvus</text><text x="474" y="24" class="e g z2">open source · distributed</text>
+<text x="20" y="66" class="b dk z5">🏗️ components scale separately</text>
+<rect x="20" y="76" width="450" height="28" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="245" y="95" class="c b s2 z2">🚪 SDK / proxy access layer</text>
+<path d="M127 106V120M363 106V120" class="A s21"/>
+<g fill="#fff" stroke="#76689a" stroke-opacity=".6"><rect x="20" y="122" width="215" height="44" rx="5"/><rect x="255" y="122" width="215" height="44" rx="5"/></g>
+<g class="c"><text x="127" y="141" class="b s2 z2">🔍 query nodes</text><text x="127" y="157" class="g z0">search loaded segments</text><text x="363" y="141" class="b s2 z2">🛠️ index builders</text><text x="363" y="157" class="g z0">build indexes off-path</text></g>
+<path d="M127 168V184M363 168V184" class="A s31"/>
+<rect x="20" y="186" width="450" height="30" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".6"/><text x="245" y="206" class="c b s3 z2">🪣 object storage · segments</text>
+<text x="20" y="246" class="b dk z5">🧩 index choices</text>
+<g fill="#f2f0f7" stroke="#76689a" stroke-opacity=".5"><rect x="20" y="256" width="56" height="24" rx="12"/><rect x="84" y="256" width="48" height="24" rx="12"/><rect x="140" y="256" width="110" height="24" rx="12"/></g>
+<g class="c s2 z2"><text x="48" y="273">HNSW</text><text x="108" y="273">IVF</text><text x="195" y="273">disk-backed</text></g>
+<text x="20" y="304" class="g z2">🔀 horizontal sharding</text>
+<text x="20" y="324" class="g z2">🚀 strong throughput at billion-vector scale</text>
+<text x="20" y="348" class="gr z2">✅ flexible, tunable indexes</text>
+<text x="20" y="368" class="rd z2">⚠️ more ops effort than a DB extension</text>
+<text x="20" y="390" class="b dk z5">🎯 best fit</text>
+<g fill="#f2f0f7" stroke="#76689a" stroke-opacity=".5"><rect x="20" y="400" width="121" height="24" rx="12"/><rect x="151" y="400" width="106" height="24" rx="12"/><rect x="267" y="400" width="121" height="24" rx="12"/></g>
+<g class="c s2 z2"><text x="80.5" y="417">billion-scale</text><text x="204" y="417">self-hosted</text><text x="327.5" y="417">custom tuning</text></g>
+<text x="245" y="456" class="c s2 z1">🌀 built for billion-vector scale</text>
+</g>
+
+<g transform="translate(1060,1790)">
+<rect width="490" height="480" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="430" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🐘 pgvector</text><text x="474" y="24" class="e g z2">PostgreSQL extension</text>
+<text x="20" y="66" class="b dk z5">🧩 vectors inside normal tables</text>
+<rect x="20" y="76" width="450" height="122" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m dk z2"><text x="30" y="96">CREATE EXTENSION vector;</text><text x="30" y="114">CREATE TABLE items (</text><text x="46" y="132">id bigint, title text,</text><text x="46" y="150">embedding vector(768));</text><text x="30" y="168">CREATE INDEX ON items</text><text x="46" y="186">USING hnsw (embedding vector_cosine_ops);</text></g>
+<text x="20" y="224" class="b dk z5">🔎 query with distance operators</text>
+<text x="20" y="246" class="m s2 z2">… ORDER BY embedding &lt;=&gt; $q LIMIT 5;</text>
+<text x="20" y="266" class="g z0">&lt;=&gt; cosine · &lt;-&gt; L2 · &lt;#&gt; inner product</text>
+<text x="20" y="294" class="gr z2">✅ join embeddings with rows · full ACID</text>
+<text x="20" y="314" class="gr z2">✅ HNSW + IVFFlat · no sync pipeline</text>
+<text x="20" y="342" class="rd z2">⚠️ huge vector counts → RAM pressure</text>
+<text x="20" y="362" class="rd z2">⚠️ heavy writes → vacuum / index tuning</text>
+<text x="20" y="390" class="b dk z5">🎯 best fit</text>
+<g fill="#f2f0f7" stroke="#76689a" stroke-opacity=".5"><rect x="20" y="400" width="176" height="24" rx="12"/><rect x="206" y="400" width="114" height="24" rx="12"/><rect x="330" y="400" width="129" height="24" rx="12"/></g>
+<g class="c s2 z2"><text x="108" y="417">relational + vectors</text><text x="263" y="417">one database</text><text x="394.5" y="417">Postgres teams</text></g>
+<text x="245" y="456" class="c s2 z1">🐘 vectors next to your rows</text>
+</g>
+</svg>

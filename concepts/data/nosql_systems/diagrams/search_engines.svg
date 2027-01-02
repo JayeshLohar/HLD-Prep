@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2310" width="1600" height="2310" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.wt{fill:#fff}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.z1{font-size:13px}.z2{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#76689a}.s3{fill:#a0804e}.s31{stroke:#a0804e;marker-end:url(#a-s3)}.s4{fill:#5b8a7a}.s41{stroke:#5b8a7a;marker-end:url(#a-s4)}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="2310" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#76689a" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">🔎 Search <tspan class="s2">engines</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Inverted indexes match words, typos, prefixes, facets and hybrid signals across huge collections in milliseconds, instead of scanning raw rows.</text>
+
+<rect x="30" y="130" width="1540" height="480" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="116" width="330" height="30" rx="6" fill="#52708f"/><text x="215" y="137" class="c w">📚 DOCUMENT + INVERTED INDEX</text>
+
+<g transform="translate(50,160)">
+<rect width="735" height="430" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="380" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🔡 Analysis pipeline</text><text x="719" y="24" class="e g z2">text → normalized terms</text>
+<text x="20" y="66" class="b dk z5">📄 incoming text</text>
+<rect x="20" y="74" width="695" height="30" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="32" y="94" class="m dk z1">"The Running Dogs ran to the PARK!"</text>
+<path d="M105 106V114" class="A s11"/>
+<g fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"><rect x="20" y="116" width="170" height="28" rx="5"/><rect x="20" y="156" width="170" height="28" rx="5"/><rect x="20" y="196" width="170" height="28" rx="5"/><rect x="20" y="236" width="170" height="28" rx="5"/><rect x="20" y="276" width="170" height="28" rx="5"/></g>
+<path d="M105 146V154M105 186V194M105 226V234M105 266V274" class="A s11"/>
+<g class="c b s1 z2"><text x="105" y="135">✂️ tokenize</text><text x="105" y="175">🔡 lowercase</text><text x="105" y="215">🚫 stop words</text><text x="105" y="255">🌱 stem / lemmatize</text><text x="105" y="295">🔁 synonyms</text></g>
+<g fill="#fff" stroke="#cbd5e1"><rect x="210" y="116" width="505" height="28" rx="5"/><rect x="210" y="156" width="505" height="28" rx="5"/><rect x="210" y="196" width="505" height="28" rx="5"/><rect x="210" y="236" width="505" height="28" rx="5"/><rect x="210" y="276" width="505" height="28" rx="5"/></g>
+<path d="M194 130H206M194 170H206M194 210H206M194 250H206M194 290H206" stroke="#94a3b8" stroke-width="1.2"/>
+<g class="m z2 dk">
+<text x="222" y="135">The · Running · Dogs · ran · to · the · PARK</text>
+<text x="222" y="175">the · running · dogs · ran · to · the · park</text>
+<text x="222" y="215"><tspan class="rd" text-decoration="line-through">the</tspan> · running · dogs · ran · <tspan class="rd" text-decoration="line-through">to</tspan> · <tspan class="rd" text-decoration="line-through">the</tspan> · park</text>
+<text x="222" y="255" class="s1 b">run · dog · run · park</text>
+<text x="222" y="295" class="s1 b">run · dog<tspan class="gr">|hound</tspan> · run · park</text>
+</g>
+<g class="e g z2"><text x="705" y="135">7 tokens</text><text x="705" y="175">case folded</text><text x="705" y="215" class="rd">−3 stop words</text><text x="705" y="255">root forms</text><text x="705" y="295" class="gr">+ hound</text></g>
+<text x="20" y="336" class="b dk z5">🎯 the query goes through the same analyzer</text>
+<rect x="20" y="346" width="140" height="30" rx="5" fill="#fff" stroke="#cbd5e1"/>
+<rect x="190" y="346" width="140" height="30" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="360" y="346" width="140" height="30" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="530" y="346" width="185" height="30" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<path d="M162 361H186M332 361H356M502 361H526" class="A s11"/>
+<g class="c b z2"><text x="90" y="365" class="m dk">🔎 "RUNS"</text><text x="260" y="365" class="s1">🔡 analyzer</text><text x="430" y="365" class="m s2">🔑 term: run</text><text x="622" y="365" class="gr">✅ hits doc 1</text></g>
+<text x="367" y="412" class="c s1 z1">🔡 index normalized terms; analyze queries the same way</text>
+</g>
+
+<g transform="translate(815,160)">
+<rect width="735" height="430" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="380" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">📚 Inverted index</text><text x="719" y="24" class="e g z2">term → sorted postings list</text>
+<text x="20" y="66" class="b dk z5">📄 documents</text>
+<g fill="#fff" stroke="#cbd5e1"><rect x="20" y="76" width="225" height="54" rx="6"/><rect x="255" y="76" width="225" height="54" rx="6"/><rect x="490" y="76" width="225" height="54" rx="6"/></g>
+<g class="b s1 z5"><text x="32" y="96">📄 doc 1</text><text x="267" y="96">📄 doc 2</text><text x="502" y="96">📄 doc 3</text></g>
+<g class="m g z2"><text x="32" y="118">running dogs ran to the park</text><text x="267" y="118">a dog in the garden</text><text x="502" y="118">cats run fast</text></g>
+<path d="M367 134V160" class="A s11"/><text x="380" y="152" class="b s1 z2">analyze + invert</text>
+<text x="20" y="182" class="b dk z5">🔑 term → postings (doc ids, sorted)</text>
+<rect x="20" y="192" width="400" height="124" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m z2" xml:space="preserve"><text x="32" y="214"><tspan class="s2 b">dog   </tspan> → [1, 2]</text><text x="32" y="236"><tspan class="s2 b">run   </tspan> → [1×2, 3]</text><text x="32" y="258"><tspan class="s2 b">park  </tspan> → [1]</text><text x="32" y="280"><tspan class="s2 b">cat   </tspan> → [3]</text><text x="32" y="302"><tspan class="s2 b">garden</tspan> → [2]</text></g>
+<g class="g z2"><text x="250" y="236">×2 = term freq</text><text x="250" y="258">+ positions</text><text x="250" y="280">→ phrase queries</text></g>
+<text x="440" y="206" class="b dk z5">🔎 dog AND run</text>
+<text x="440" y="228" class="m s2 z2">[1, 2] ∩ [1, 3]</text>
+<text x="440" y="250" class="m b gr z2">→ [1]  intersection</text>
+<text x="440" y="278" class="b dk z5">🔎 dog OR cat</text>
+<text x="440" y="300" class="m s2 z2">[1, 2] ∪ [3]</text>
+<text x="440" y="322" class="m b gr z2">→ [1, 2, 3]  union</text>
+<text x="20" y="352" class="gr z2">📑 sorted postings → linear-time merge</text>
+<text x="715" y="352" class="e gr z2">🚫 no scan of raw text / JSON</text>
+<text x="20" y="376" class="g z2">🗜️ doc ids delta-encoded · skip lists jump ahead</text>
+<text x="367" y="412" class="c s1 z1">📚 full-text lookup becomes set intersection and union</text>
+</g>
+
+<rect x="30" y="670" width="1540" height="520" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="656" width="440" height="30" rx="6" fill="#a0804e"/><text x="270" y="677" class="c w">⚡ NEAR-REAL-TIME INDEXING · RELEVANCE</text>
+
+<g transform="translate(50,700)">
+<rect width="367" height="460" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="347" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🧾 Segments &amp; refresh</text><text x="351" y="24" class="e g z2">near-real-time</text>
+<text x="20" y="66" class="b dk z5">✍️ index a document</text>
+<rect x="250" y="52" width="97" height="22" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="298" y="67" class="c dk z2">📄 new doc</text>
+<path d="M280 76L112 98" class="A s31"/><path d="M300 76L275 98" class="A s31"/>
+<rect x="20" y="100" width="158" height="42" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="189" y="100" width="158" height="42" rx="6" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c"><text x="99" y="118" class="b s1 z5">🧠 memory buffer</text><text x="99" y="134" class="g z2">not searchable yet</text><text x="268" y="118" class="b s3 z5">📜 translog (WAL)</text><text x="268" y="134" class="g z2">durable on ack</text></g>
+<path d="M99 144V176" class="A s11"/><text x="110" y="164" class="b s1 z2">🔄 refresh · ~1s</text>
+<g fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"><rect x="20" y="180" width="100" height="34" rx="5"/><rect x="130" y="180" width="100" height="34" rx="5"/></g>
+<rect x="240" y="180" width="107" height="34" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.5"/>
+<g class="c b z2"><text x="70" y="201" class="g">🧱 seg 1</text><text x="180" y="201" class="g">🧱 seg 2</text><text x="293" y="201" class="gr">✨ seg 3</text></g>
+<text x="20" y="238" class="gr z2">🔎 searchable · immutable · no index lock</text>
+<text x="20" y="270" class="b dk z5">⏱️ refresh lag</text>
+<path d="M20 306H340" class="A g1"/>
+<path d="M80 298V314M180 298V314M280 298V314" stroke="#4f8a62" stroke-width="2"/>
+<circle cx="110" cy="306" r="5" fill="#a0804e"/>
+<text x="110" y="294" class="c s3 z2">✍️ write</text><text x="196" y="294" class="c gr z2">👀 visible</text>
+<path d="M110 318V322H180V318" fill="none" stroke="#b65a5a" stroke-width="1.3"/>
+<text x="145" y="336" class="c rd z2">⏳ lag</text><text x="347" y="336" class="e g z2">ticks = refresh</text>
+<text x="20" y="362" class="g z2">💾 flush: fsync segments, trim translog</text>
+<text x="20" y="384" class="rd z2">⚠️ reads lag writes until refresh</text>
+<text x="20" y="406" class="g z2">🎚️ bulk loads: longer refresh interval</text>
+<text x="183" y="442" class="c s3 z1">🧾 buffer, refresh, then searchable</text>
+</g>
+
+<g transform="translate(427,700)">
+<rect width="367" height="460" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="347" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🧩 Background merges</text><text x="351" y="24" class="e g z2">tiered merging</text>
+<text x="20" y="66" class="b dk z5">🧱 many small segments</text>
+<g fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"><rect x="20" y="76" width="46" height="30" rx="4"/><rect x="74" y="76" width="46" height="30" rx="4"/><rect x="128" y="76" width="46" height="30" rx="4"/><rect x="182" y="76" width="46" height="30" rx="4"/><rect x="236" y="76" width="46" height="30" rx="4"/><rect x="290" y="76" width="46" height="30" rx="4"/></g>
+<g class="c g z2"><text x="43" y="95">s1<tspan class="rd">✕</tspan></text><text x="97" y="95">s2</text><text x="151" y="95">s3<tspan class="rd">✕</tspan></text><text x="205" y="95">s4</text><text x="259" y="95">s5<tspan class="rd">✕</tspan></text><text x="313" y="95">s6</text></g>
+<path d="M43 108L123 146M97 108L147 146M151 108L171 146M205 108L195 146M259 108L219 146M313 108L243 146" class="A g1"/>
+<rect x="63" y="150" width="240" height="36" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.5"/>
+<text x="183" y="173" class="c b gr z2">🧱 one bigger segment · ✕ purged</text>
+<text x="20" y="214" class="b dk z5">🗑️ deletes &amp; updates</text>
+<g class="z2"><text x="20" y="236" class="g">❌ delete = mark in a live-docs bitset</text><text x="20" y="256" class="g">🔁 update = delete old + index new</text><text x="20" y="276" class="gr">🧹 merge drops marked docs → disk back</text></g>
+<text x="20" y="308" class="b dk z5">📉 segments a query must visit</text>
+<text x="20" y="330" class="g z2">before</text><rect x="90" y="319" width="240" height="15" rx="2" fill="#b65a5a" fill-opacity=".6"/><text x="324" y="331" class="e wt b z2">12</text>
+<text x="20" y="352" class="g z2">after</text><rect x="90" y="341" width="60" height="15" rx="2" fill="#4f8a62" fill-opacity=".75"/><text x="158" y="353" class="gr b z2">3</text>
+<text x="20" y="384" class="rd z2">⚠️ merges cost I/O + CPU (throttled)</text>
+<text x="20" y="406" class="g z2">🚫 force-merge read-only indices only</text>
+<text x="183" y="442" class="c s3 z1">🧩 fewer, bigger segments read faster</text>
+</g>
+
+<g transform="translate(804,700)">
+<rect width="367" height="460" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="347" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🏆 Relevance &amp; scoring</text><text x="351" y="24" class="e g z2">BM25 + boosts</text>
+<text x="20" y="66" class="b dk z5">🧮 BM25, summed over query terms</text>
+<rect x="20" y="74" width="327" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="30" y="94" class="m dk z2">score(d) = Σ IDF(t) × TFnorm(t,d)</text>
+<text x="30" y="112" class="m g z2">TFnorm saturates · long docs damped</text>
+<text x="20" y="148" class="b dk z5">🎚️ ranking signals</text>
+<g class="g z2"><text x="20" y="170">📈 term frequency, with saturation</text><text x="20" y="190">💎 rare terms weigh more (IDF)</text><text x="20" y="210">📏 length normalization</text><text x="20" y="230">🏷️ field boosts: title^3 over body</text><text x="20" y="250">📍 proximity / exact phrase</text><text x="20" y="270" class="s2">🤖 learning-to-rank · vector / hybrid</text></g>
+<text x="20" y="298" class="b dk z5">📈 tf saturation</text>
+<path d="M30 306V378H210" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M30 378L200 310" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M30 378Q70 322 200 320" fill="none" stroke="#4f8a62" stroke-width="2.2"/>
+<text x="214" y="314" class="g z2">raw tf</text><text x="214" y="330" class="b gr z2">BM25</text>
+<text x="210" y="394" class="e g z2">tf →</text>
+<text x="20" y="416" class="g z2">🔁 10× the word ≠ 10× the score</text>
+<text x="183" y="442" class="c s3 z1">🏆 rank how well, not just whether</text>
+</g>
+
+<g transform="translate(1181,700)">
+<rect width="367" height="460" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="347" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🔬 Filters vs queries</text><text x="351" y="24" class="e g z2">score vs yes/no</text>
+<text x="20" y="66" class="b dk z5">🧾 one bool query, two contexts</text>
+<rect x="20" y="74" width="327" height="118" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m z2 dk" xml:space="preserve"><text x="28" y="94">{"bool": {</text><text x="28" y="112" class="s3">  "must":   [{"match": {"title": "dog"}}],</text><text x="28" y="130" class="s1">  "filter": [</text><text x="28" y="148" class="s1">    {"term":  {"status": "active"}},</text><text x="28" y="166" class="s1">    {"range": {"price": {"lte": 50}}}</text><text x="28" y="184">]}}</text></g>
+<rect x="20" y="206" width="158" height="56" rx="6" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="189" y="206" width="158" height="56" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c z2"><text x="99" y="225" class="b s3">🏆 query context</text><text x="99" y="241" class="g">how well? scored</text><text x="99" y="255" class="g">BM25 per hit</text><text x="268" y="225" class="b s1">🔬 filter context</text><text x="268" y="241" class="g">yes / no only</text><text x="268" y="255" class="g">cached bitset</text></g>
+<text x="20" y="290" class="b dk z5">🧮 filters = bitsets, ANDed</text>
+<rect x="20" y="298" width="327" height="66" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m z2" xml:space="preserve"><text x="30" y="318" class="s1">status=active  1 0 1 1 0 1</text><text x="30" y="336" class="s1">price ≤ 50     1 1 0 1 0 1</text><text x="30" y="356" class="b gr">AND →          1 0 0 1 0 1</text></g>
+<text x="20" y="392" class="gr z2">✅ filter first, score the survivors</text>
+<text x="20" y="412" class="g z2">🎯 no ranking needed? filter only</text>
+<text x="183" y="442" class="c s3 z1">🔬 cheap yes/no before costly scoring</text>
+</g>
+
+<rect x="30" y="1250" width="1540" height="430" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1236" width="420" height="30" rx="6" fill="#5b8a7a"/><text x="260" y="1257" class="c w">🧭 SCALING · SECONDARY-INDEX LIMITS</text>
+
+<g transform="translate(50,1280)">
+<rect width="735" height="380" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="330" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s4 z6">🧭 Shards &amp; replicas</text><text x="719" y="24" class="e g z2">scatter-gather</text>
+<text x="20" y="66" class="b dk z5">🔀 index "products": 3 primaries × 1 replica</text>
+<rect x="20" y="170" width="90" height="36" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="65" y="193" class="c b dk z2">👤 client</text>
+<path d="M112 188H136" class="A s41"/>
+<rect x="140" y="160" width="120" height="56" rx="6" fill="#edf4f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".6"/>
+<g class="c z2"><text x="200" y="183" class="b s4">🧭 coord node</text><text x="200" y="203" class="g">scatter · gather</text></g>
+<path d="M262 180L316 112M262 188H316M262 196L316 270" class="A s41"/>
+<g fill="#fff" stroke="#94a3b8" stroke-width="1.2"><rect x="320" y="80" width="180" height="62" rx="6"/><rect x="320" y="160" width="180" height="62" rx="6"/><rect x="320" y="240" width="180" height="62" rx="6"/></g>
+<g class="b dk z2"><text x="330" y="98">🖥️ node 1</text><text x="330" y="178">🖥️ node 2</text><text x="330" y="258">🖥️ node 3</text></g>
+<g fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3"><rect x="330" y="108" width="74" height="24" rx="4"/><rect x="330" y="188" width="74" height="24" rx="4"/><rect x="330" y="268" width="74" height="24" rx="4"/></g>
+<g fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-dasharray="4 3"><rect x="414" y="108" width="76" height="24" rx="4"/><rect x="414" y="188" width="76" height="24" rx="4"/><rect x="414" y="268" width="76" height="24" rx="4"/></g>
+<g class="c b z2"><text x="367" y="125" class="s3">P0</text><text x="452" y="125" class="s1">R1</text><text x="367" y="205" class="s3">P1</text><text x="452" y="205" class="s1">R2</text><text x="367" y="285" class="s3">P2</text><text x="452" y="285" class="s1">R0</text></g>
+<text x="520" y="96" class="b dk z5">🔁 request flow</text>
+<g class="g z2"><text x="520" y="118">① send to every shard</text><text x="520" y="138">② each returns top-k ids</text><text x="520" y="158">③ merge → global top-k</text><text x="520" y="178">④ fetch the winning docs</text></g>
+<text x="520" y="214" class="b dk z5">🧩 roles</text>
+<g class="z2"><text x="520" y="236" class="s3">🅿️ primary: takes writes</text><text x="520" y="256" class="s1">🔁 replica: reads, failover</text><text x="520" y="276" class="g">🔒 P &amp; R never share a node</text></g>
+<text x="20" y="332" class="rd z2">⚠️ primary count set at creation · too many tiny shards = heap + fan-out overhead</text>
+<text x="367" y="362" class="c s4 z1">🧭 primaries add capacity; replicas add read throughput and failover</text>
+</g>
+
+<g transform="translate(815,1280)">
+<rect width="735" height="380" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="330" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">⚠️ Not the source of truth</text><text x="719" y="24" class="e g z2">derived · rebuildable</text>
+<text x="20" y="66" class="b dk z5">🔁 system of record → derived index</text>
+<rect x="20" y="78" width="200" height="52" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="267" y="78" width="200" height="52" rx="6" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="515" y="78" width="200" height="52" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<path d="M222 104H263M469 104H511" class="A g1"/>
+<g class="c z2"><text x="120" y="99" class="b s1">🗄️ Postgres</text><text x="120" y="118" class="g">ACID · canonical</text><text x="367" y="99" class="b s3">📨 CDC / outbox</text><text x="367" y="118" class="g">async events</text><text x="615" y="99" class="b s2">🔎 search index</text><text x="615" y="118" class="g">derived · rebuildable</text></g>
+<text x="20" y="170" class="b rd z5">⏳ where lag and gaps creep in</text>
+<g class="rd z2"><text x="20" y="192">⏱️ refresh lag: not yet searchable</text><text x="20" y="212">🔄 async replicas briefly disagree</text><text x="20" y="232">🧾 no multi-document ACID transactions</text><text x="20" y="252">💥 dropped events → index drifts</text></g>
+<text x="420" y="170" class="b dk z5">🕐 one write's journey</text>
+<path d="M430 182V262" stroke="#cbd5e1" stroke-width="2"/>
+<g fill="#fff" stroke-width="1.6"><circle cx="430" cy="188" r="5" stroke="#52708f"/><circle cx="430" cy="212" r="5" stroke="#a0804e"/><circle cx="430" cy="236" r="5" stroke="#76689a"/><circle cx="430" cy="260" r="5" stroke="#4f8a62"/></g>
+<g class="z2"><text x="444" y="192" class="s1">t0 ✅ committed in DB</text><text x="444" y="216" class="s3">t1 📨 event queued</text><text x="444" y="240" class="s2">t2 🔎 indexed (in buffer)</text><text x="444" y="264" class="gr">t3 👀 refresh → visible</text></g>
+<text x="20" y="292" class="b gr z5">✅ safe patterns</text>
+<g class="gr z2"><text x="20" y="314">🔁 reindex from the DB any time</text><text x="380" y="314">🏷️ alias swap: build v2, flip</text><text x="20" y="334">🔎 read-your-writes: get by id from DB</text><text x="380" y="334">🧹 periodic drift check vs DB</text></g>
+<text x="367" y="362" class="c rd z1">⚠️ the DB is canonical; search is a fast, rebuildable copy</text>
+</g>
+
+<rect x="30" y="1740" width="1540" height="540" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1726" width="520" height="30" rx="6" fill="#76689a"/><text x="310" y="1747" class="c w">⚙️ SYSTEMS: ELASTICSEARCH · OPENSEARCH · SOLR</text>
+
+<g transform="translate(50,1770)">
+<rect width="490" height="490" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="440" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🟡 Elasticsearch</text><text x="474" y="24" class="e g z2">Lucene · Query DSL · ES|QL</text>
+<text x="20" y="66" class="b dk z5">💾 per shard: Lucene segments</text>
+<rect x="20" y="76" width="146" height="30" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="172" y="76" width="146" height="30" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="324" y="76" width="146" height="30" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c b z2"><text x="93" y="95" class="s1">📚 inverted index</text><text x="245" y="95" class="s3">📊 doc values</text><text x="397" y="95" class="s2">🧮 HNSW vectors</text></g>
+<g class="c g z2"><text x="93" y="124">text match</text><text x="245" y="124">sort · filter · aggs</text><text x="397" y="124">kNN / semantic</text></g>
+<text x="20" y="156" class="b dk z5">🗣️ three ways to ask</text>
+<rect x="20" y="164" width="450" height="76" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m b s2 z2"><text x="30" y="184">DSL</text><text x="30" y="206">ES|QL</text><text x="30" y="228">SQL</text></g>
+<g class="m z2 dk"><text x="90" y="184">{"query":{"match":{"msg":"timeout"}}}</text><text x="90" y="206">FROM logs | WHERE code &gt;= 500 | STATS count() BY host</text><text x="90" y="228">SELECT host, COUNT(*) FROM logs GROUP BY host</text></g>
+<text x="20" y="268" class="b dk z5">🔁 ILM: roll over, then age out</text>
+<rect x="20" y="276" width="100" height="28" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="134" y="276" width="100" height="28" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="248" y="276" width="100" height="28" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="362" y="276" width="108" height="28" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-dasharray="4 3"/>
+<path d="M122 290H130M236 290H244M350 290H358" class="A g1"/>
+<g class="c b z2"><text x="70" y="294" class="s3">🔥 hot</text><text x="184" y="294" class="g">🌤️ warm</text><text x="298" y="294" class="s1">🧊 cold</text><text x="416" y="294" class="rd">🗑️ delete</text></g>
+<text x="20" y="326" class="g z2">⏫ rollover by size / age · searchable snapshots</text>
+<text x="20" y="356" class="s1 z2">🧩 Kibana: dashboards · logs · observability</text>
+<text x="20" y="392" class="gr z2">✅ fast start: dynamic mapping · quick aggs</text>
+<text x="20" y="414" class="rd z2">⚠️ plan shard size + heap headroom as data grows</text>
+<text x="245" y="474" class="c s2 z1">🟡 search + analytics on Lucene</text>
+</g>
+
+<g transform="translate(555,1770)">
+<rect width="490" height="490" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="440" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🔵 OpenSearch</text><text x="474" y="24" class="e g z2">Lucene · DSL · SQL · PPL</text>
+<text x="20" y="66" class="b dk z5">🧩 node roles scale independently</text>
+<g fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"><rect x="20" y="76" width="106" height="48" rx="5"/><rect x="134" y="76" width="106" height="48" rx="5"/><rect x="248" y="76" width="106" height="48" rx="5"/><rect x="362" y="76" width="108" height="48" rx="5"/></g>
+<g class="c b s2 z2"><text x="73" y="96">👑 manager</text><text x="187" y="96">💾 data</text><text x="301" y="96">📥 ingest</text><text x="416" y="96">🧭 coord</text></g>
+<g class="c g z2"><text x="73" y="114">cluster state</text><text x="187" y="114">holds shards</text><text x="301" y="114">pipelines</text><text x="416" y="114">route + merge</text></g>
+<text x="20" y="152" class="b dk z5">🗣️ same REST DSL + SQL, plus PPL</text>
+<rect x="20" y="160" width="450" height="50" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="30" y="180" class="m b s2 z2">PPL</text>
+<g class="m z2 dk"><text x="70" y="180">source=logs | where status &gt;= 500</text><text x="70" y="200">| stats count() by host</text></g>
+<text x="20" y="238" class="b dk z5">🔁 ISM: state-based policies</text>
+<rect x="20" y="246" width="100" height="28" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="134" y="246" width="100" height="28" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="248" y="246" width="100" height="28" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="362" y="246" width="108" height="28" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.3" stroke-dasharray="4 3"/>
+<path d="M122 260H130M236 260H244M350 260H358" class="A g1"/>
+<g class="c b z2"><text x="70" y="264" class="s3">🔥 hot</text><text x="184" y="264" class="g">🌤️ warm</text><text x="298" y="264" class="s1">📦 snapshot</text><text x="416" y="264" class="rd">🗑️ delete</text></g>
+<text x="20" y="296" class="g z2">⏫ transitions by age, size or doc count</text>
+<g fill="#fff" stroke="#cbd5e1"><rect x="20" y="314" width="220" height="26" rx="5"/><rect x="250" y="314" width="220" height="26" rx="5"/><rect x="20" y="346" width="220" height="26" rx="5"/><rect x="250" y="346" width="220" height="26" rx="5"/></g>
+<g class="c z2 dk"><text x="130" y="331">🧮 k-NN vector search</text><text x="360" y="331">🗜️ compression codecs</text><text x="130" y="363">🔔 built-in alerting</text><text x="360" y="363">📊 OpenSearch Dashboards</text></g>
+<text x="20" y="400" class="gr z2">✅ AWS-managed or self-hosted · Apache 2.0</text>
+<text x="20" y="422" class="rd z2">⚠️ newer features diverge from Elasticsearch</text>
+<text x="245" y="474" class="c s2 z1">🔵 open-source fork, role-based scaling</text>
+</g>
+
+<g transform="translate(1060,1770)">
+<rect width="490" height="490" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="440" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🟠 Solr</text><text x="474" y="24" class="e g z2">Lucene · schema-first · SolrCloud</text>
+<text x="20" y="66" class="b dk z5">📐 explicit schema up front</text>
+<rect x="20" y="74" width="450" height="64" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m z2 dk" xml:space="preserve"><text x="30" y="93">&lt;field name="title" type="text_en" indexed="true"/&gt;</text><text x="30" y="111">&lt;field name="price" type="pfloat" docValues="true"/&gt;</text><text x="30" y="129">&lt;field name="loc"   type="location"/&gt;</text></g>
+<text x="20" y="164" class="b dk z5">🗂️ faceting: counts per value</text>
+<rect x="20" y="172" width="450" height="24" rx="5" fill="#fff" stroke="#cbd5e1"/>
+<text x="30" y="188" class="m s1 z2">q=laptop&amp;facet=true&amp;facet.field=brand</text>
+<g class="m g z2"><text x="20" y="217">Dell</text><text x="20" y="237">HP</text><text x="20" y="257">Lenovo</text><text x="20" y="277">Apple</text></g>
+<g fill="#a0804e" fill-opacity=".6"><rect x="80" y="206" width="200" height="14" rx="2"/><rect x="80" y="226" width="174" height="14" rx="2"/><rect x="80" y="246" width="144" height="14" rx="2"/><rect x="80" y="266" width="91" height="14" rx="2"/></g>
+<g class="b s3 z2"><text x="288" y="217">412</text><text x="262" y="237">358</text><text x="232" y="257">297</text><text x="179" y="277">188</text></g>
+<g class="z2"><text x="330" y="217" class="g">👆 click a facet</text><text x="330" y="237" class="m s1">fq=brand:Dell</text><text x="330" y="257" class="gr">counts recomputed</text></g>
+<text x="20" y="302" class="b dk z5">☁️ SolrCloud</text>
+<rect x="20" y="310" width="150" height="56" rx="6" fill="#edf4f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".6"/>
+<g class="c z2"><text x="95" y="332" class="b s4">🦓 ZooKeeper</text><text x="95" y="352" class="g">state · leaders</text></g>
+<path d="M172 338H206" class="A s41"/>
+<g fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"><rect x="210" y="310" width="80" height="56" rx="5"/><rect x="300" y="310" width="80" height="56" rx="5"/><rect x="390" y="310" width="80" height="56" rx="5"/></g>
+<g class="c z2"><text x="250" y="332" class="b s2">🖥️ node 1</text><text x="340" y="332" class="b s2">🖥️ node 2</text><text x="430" y="332" class="b s2">🖥️ node 3</text><text x="250" y="352" class="m dk">s1★ s3</text><text x="340" y="352" class="m dk">s2★ s1</text><text x="430" y="352" class="m dk">s3★ s2</text></g>
+<text x="210" y="382" class="g z2">★ = shard leader · auto failover</text>
+<text x="20" y="404" class="gr z2">✅ catalogs &amp; enterprise docs · low memory</text>
+<text x="20" y="424" class="rd z2">⚠️ logs &amp; monitoring need extra external tools</text>
+<text x="245" y="474" class="c s2 z1">🟠 schema-first search, best-in-class facets</text>
+</g>
+</svg>

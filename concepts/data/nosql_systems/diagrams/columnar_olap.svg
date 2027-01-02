@@ -1,0 +1,320 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2440" width="1600" height="2440" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,monospace}.dk{fill:#334155}.g{fill:#5b6b80}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.s1{fill:#52708f}.s2{fill:#76689a}.s3{fill:#a0804e}.s4{fill:#5b8a7a}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.wt{fill:#fff;font-weight:700}.z0{font-size:11px}.z1{font-size:15px}.z2{font-size:13px}.z5{font-size:14px}.z6{font-size:17px}.A{fill:none;stroke-width:1.5;stroke-linecap:round}.g1{stroke:#94a3b8;marker-end:url(#mg)}.s11{stroke:#52708f;marker-end:url(#m1)}.s21{stroke:#76689a;marker-end:url(#m2)}.s31{stroke:#a0804e;marker-end:url(#m3)}.s41{stroke:#5b8a7a;marker-end:url(#m4)}</style>
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<linearGradient id="gsp" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#5b8a7a"/><stop offset="1" stop-color="#52708f"/></linearGradient>
+</defs>
+<rect width="1600" height="2440" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">📊 Columnar OLAP · <tspan class="s1">Read Columns, Not Rows</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Store tables by column: analytic scans touch only the columns they need, compressed tight and processed in batches.</text>
+
+<!-- ============ WHY COLUMNAR WINS ============ -->
+<rect x="30" y="140" width="1540" height="530" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#52708f"/><text x="240" y="147" class="c w">📦 WHY COLUMNAR LAYOUT WINS</text>
+
+<g transform="translate(50,180)">
+<rect width="490" height="470" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="420" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🎯 Column pruning</text><text x="474" y="24" class="e g z2">read only what you use</text>
+<text x="20" y="66" class="b dk z5">🧾 one analytic query</text>
+<rect x="20" y="74" width="450" height="50" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="30" y="94" class="m dk z2">SELECT <tspan class="b s1">region</tspan>, AVG(<tspan class="b s1">price</tspan>) FROM sales</text>
+<text x="30" y="114" class="m dk z2">WHERE <tspan class="b s1">year</tspan> = 2024 GROUP BY <tspan class="b s1">region</tspan></text>
+<text x="20" y="150" class="b rd z2">🐢 row store</text><text x="254" y="150" class="b gr z2">🚀 column store</text>
+<g class="c g z0"><text x="38" y="166">id</text><text x="74" y="166">reg</text><text x="110" y="166">price</text><text x="146" y="166">year</text><text x="182" y="166">notes</text><text x="218" y="166">img</text><text x="270" y="166">id</text><text x="306" y="166" class="b gr">reg</text><text x="342" y="166" class="b gr">price</text><text x="378" y="166" class="b gr">year</text><text x="414" y="166">notes</text><text x="450" y="166">img</text></g>
+<g fill="#b65a5a" fill-opacity=".3" stroke="#b65a5a" stroke-opacity=".5"><rect x="20" y="172" width="216" height="14" rx="2"/><rect x="20" y="189" width="216" height="14" rx="2"/><rect x="20" y="206" width="216" height="14" rx="2"/><rect x="20" y="223" width="216" height="14" rx="2"/><rect x="20" y="240" width="216" height="14" rx="2"/></g>
+<path d="M56 172V254M92 172V254M128 172V254M164 172V254M200 172V254" stroke="#fff" stroke-width="2"/>
+<g fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="4 3"><rect x="254" y="172" width="32" height="82" rx="3"/><rect x="398" y="172" width="32" height="82" rx="3"/><rect x="434" y="172" width="32" height="82" rx="3"/></g>
+<g fill="#4f8a62" fill-opacity=".55" stroke="#4f8a62"><rect x="290" y="172" width="32" height="82" rx="3"/><rect x="326" y="172" width="32" height="82" rx="3"/><rect x="362" y="172" width="32" height="82" rx="3"/></g>
+<text x="20" y="274" class="rd z2">❌ reads all 6 columns</text><text x="254" y="274" class="gr z2">✅ reads 3 of 6</text>
+<text x="20" y="304" class="b dk z5">💾 bytes read</text><text x="470" y="304" class="e g z0">illustrative</text>
+<text x="20" y="326" class="g z2">row</text><rect x="100" y="314" width="340" height="16" rx="2" fill="#b65a5a" fill-opacity=".6"/><text x="434" y="326" class="e wt z2">100%</text>
+<text x="20" y="350" class="g z2">column</text><rect x="100" y="338" width="40" height="16" rx="2" fill="#4f8a62" fill-opacity=".75"/><text x="148" y="350" class="b gr z2">~12% · wide text/img skipped</text>
+<text x="20" y="384" class="gr z2">✅ wide tables, few columns per query → big win</text>
+<text x="20" y="406" class="rd z2">⚠️ SELECT * gives most of the benefit back</text>
+<text x="245" y="452" class="c s1 z1">🎯 skip I/O on unused attributes</text>
+</g>
+
+<g transform="translate(555,180)">
+<rect width="490" height="470" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="420" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🗜️ Strong compression</text><text x="474" y="24" class="e g z2">one type per column</text>
+<text x="20" y="66" class="b dk z5">🔤 encodings per column</text>
+<rect x="20" y="74" width="450" height="132" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="b s1 z2"><text x="30" y="96">📖 dict</text><text x="30" y="124">🔁 RLE</text><text x="30" y="152">➖ delta</text><text x="30" y="180">🗜️ zstd</text></g>
+<g class="m dk z2"><text x="130" y="96">US DE US US FR</text><text x="130" y="124">A A A A B B B</text><text x="130" y="152">1000 1003 1004</text><text x="130" y="180">encoded bytes</text></g>
+<path d="M282 92H300M282 120H300M282 148H300M282 176H300" class="A g1"/>
+<g class="m gr b z2"><text x="308" y="96">0 1 0 0 2 +dict</text><text x="308" y="124">A×4 B×3</text><text x="308" y="152">1000 +3 +1</text><text x="308" y="180">packed block</text></g>
+<text x="20" y="232" class="b dk z5">💾 size on disk</text><text x="470" y="232" class="e g z0">illustrative</text>
+<text x="20" y="254" class="g z2">raw rows</text><rect x="110" y="242" width="330" height="16" rx="2" fill="#b65a5a" fill-opacity=".55"/><text x="434" y="255" class="e wt z2">100%</text>
+<text x="20" y="278" class="g z2">columnar</text><rect x="110" y="266" width="66" height="16" rx="2" fill="#4f8a62" fill-opacity=".75"/><text x="184" y="279" class="b gr z2">~20%</text>
+<text x="20" y="310" class="b dk z5">🧠 cache density</text><text x="470" y="310" class="e g z0">one 64 B cache line</text>
+<text x="20" y="332" class="g z2">row</text>
+<rect x="100" y="320" width="318" height="14" rx="2" fill="#f1f5f9" stroke="#cbd5e1"/>
+<g fill="#4f8a62" fill-opacity=".6"><rect x="100" y="320" width="18" height="14"/><rect x="180" y="320" width="18" height="14"/><rect x="260" y="320" width="18" height="14"/><rect x="340" y="320" width="18" height="14"/></g>
+<text x="426" y="332" class="rd b z2">4/16</text>
+<text x="20" y="354" class="g z2">column</text>
+<rect x="100" y="342" width="318" height="14" rx="2" fill="#4f8a62" fill-opacity=".6"/>
+<path d="M119 320v14M139 320v14M159 320v14M179 320v14M199 320v14M219 320v14M239 320v14M259 320v14M279 320v14M299 320v14M319 320v14M339 320v14M359 320v14M379 320v14M399 320v14M119 342v14M139 342v14M159 342v14M179 342v14M199 342v14M219 342v14M239 342v14M259 342v14M279 342v14M299 342v14M319 342v14M339 342v14M359 342v14M379 342v14M399 342v14" stroke="#fff" stroke-width="2"/>
+<text x="426" y="354" class="gr b z2">16/16</text>
+<text x="20" y="384" class="gr z2">✅ sorted, low-cardinality columns shrink most</text>
+<text x="20" y="406" class="rd z2">⚠️ UUIDs &amp; free text compress poorly</text>
+<text x="245" y="452" class="c s1 z1">🗜️ similar values side by side shrink fast</text>
+</g>
+
+<g transform="translate(1060,180)">
+<rect width="490" height="470" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="420" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">⚡ Vectorised execution</text><text x="474" y="24" class="e g z2">batches, not tuples</text>
+<text x="20" y="66" class="b rd z5">🐢 tuple-at-a-time</text>
+<g fill="#fff" stroke="#cbd5e1"><rect x="20" y="76" width="64" height="26" rx="4"/><rect x="108" y="76" width="64" height="26" rx="4"/><rect x="196" y="76" width="64" height="26" rx="4"/><rect x="284" y="76" width="64" height="26" rx="4"/><rect x="372" y="76" width="64" height="26" rx="4"/></g>
+<g class="c dk z2"><text x="52" y="94">row 1</text><text x="140" y="94">row 2</text><text x="228" y="94">row 3</text><text x="316" y="94">row 4</text><text x="404" y="94">row 5</text></g>
+<path d="M86 89H104M174 89H192M262 89H280M350 89H368" class="A g1"/>
+<text x="446" y="94" class="g b z2">…</text>
+<text x="20" y="124" class="g z2">🔁 1 value per call · a branch per row</text>
+<text x="20" y="156" class="b gr z5">⚡ vectorised: batch of 1,024 values</text>
+<rect x="20" y="166" width="450" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g fill="#eef5f0" stroke="#4f8a62"><rect x="28" y="171" width="51" height="24" rx="3"/><rect x="83" y="171" width="51" height="24" rx="3"/><rect x="138" y="171" width="51" height="24" rx="3"/><rect x="193" y="171" width="51" height="24" rx="3"/><rect x="248" y="171" width="51" height="24" rx="3"/><rect x="303" y="171" width="51" height="24" rx="3"/><rect x="358" y="171" width="51" height="24" rx="3"/><rect x="413" y="171" width="51" height="24" rx="3"/></g>
+<g class="c m dk z2"><text x="53.5" y="188">120</text><text x="108.5" y="188">35</text><text x="163.5" y="188">410</text><text x="218.5" y="188">99</text><text x="273.5" y="188">250</text><text x="328.5" y="188">18</text><text x="383.5" y="188">175</text><text x="438.5" y="188">300</text></g>
+<text x="245" y="215" class="c m s1 z2">▼ price &gt; 100 · one SIMD op, 8 lanes ▼</text>
+<g fill="#4f8a62" fill-opacity=".6"><rect x="28" y="222" width="51" height="20" rx="3"/><rect x="138" y="222" width="51" height="20" rx="3"/><rect x="248" y="222" width="51" height="20" rx="3"/><rect x="358" y="222" width="51" height="20" rx="3"/><rect x="413" y="222" width="51" height="20" rx="3"/></g>
+<g fill="#f1f5f9" stroke="#cbd5e1"><rect x="83" y="222" width="51" height="20" rx="3"/><rect x="193" y="222" width="51" height="20" rx="3"/><rect x="303" y="222" width="51" height="20" rx="3"/></g>
+<g class="c m b z2"><text x="53.5" y="237" class="wt">1</text><text x="108.5" y="237" class="g">0</text><text x="163.5" y="237" class="wt">1</text><text x="218.5" y="237" class="g">0</text><text x="273.5" y="237" class="wt">1</text><text x="328.5" y="237" class="g">0</text><text x="383.5" y="237" class="wt">1</text><text x="438.5" y="237" class="wt">1</text></g>
+<text x="20" y="270" class="m gr b z2">Σ SUM(price where mask) = 1,255</text>
+<text x="20" y="302" class="b dk z5">🎯 why it's faster</text>
+<g class="g z2"><text x="20" y="324">📉 tiny per-row interpreter overhead</text><text x="20" y="344">🔀 fewer branch misses (masks, not ifs)</text><text x="20" y="364">🧠 tight loops stay hot in L1/L2 cache</text><text x="20" y="384">🗜️ can work on still-encoded values</text></g>
+<text x="20" y="412" class="rd z2">⚠️ row-by-row UDFs break the batch</text>
+<text x="245" y="452" class="c s1 z1">⚡ one instruction, many values</text>
+</g>
+
+<!-- ============ OLTP VS OLAP ============ -->
+<rect x="30" y="730" width="1540" height="460" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="716" width="360" height="30" rx="6" fill="#a0804e"/><text x="230" y="737" class="c w">⚖️ OLTP vs OLAP WORKLOADS</text>
+
+<g transform="translate(50,770)">
+<rect width="735" height="400" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="350" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🔍 Access shape</text><text x="719" y="24" class="e g z2">point lookups vs big scans</text>
+<rect x="20" y="52" width="340" height="226" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="36" y="74" class="b s1 z5">🏦 OLTP · row-oriented</text>
+<text x="36" y="96" class="m dk z2">SELECT * FROM orders</text><text x="36" y="114" class="m dk z2">WHERE id = 42;</text>
+<g fill="#fff" stroke="#cbd5e1"><rect x="40" y="126" width="300" height="14" rx="2"/><rect x="40" y="144" width="300" height="14" rx="2"/><rect x="40" y="180" width="300" height="14" rx="2"/><rect x="40" y="198" width="300" height="14" rx="2"/><rect x="40" y="216" width="300" height="14" rx="2"/></g>
+<rect x="40" y="162" width="300" height="14" rx="2" fill="#52708f" fill-opacity=".6" stroke="#52708f"/>
+<text x="190" y="173" class="c wt z0">id 42 · every column</text>
+<text x="36" y="252" class="g z2">⏱️ ~ms · 1–100 rows · all columns</text>
+<text x="36" y="270" class="g z2">👥 thousands of tiny tx / sec</text>
+<rect x="375" y="52" width="340" height="226" rx="6" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="391" y="74" class="b s3 z5">📊 OLAP · column-oriented</text>
+<text x="391" y="96" class="m dk z2">SELECT month, SUM(amount)</text><text x="391" y="114" class="m dk z2">FROM orders GROUP BY month</text>
+<g fill="#fff" stroke="#cbd5e1"><rect x="395" y="126" width="44" height="104" rx="3"/><rect x="495" y="126" width="44" height="104" rx="3"/><rect x="595" y="126" width="44" height="104" rx="3"/><rect x="645" y="126" width="44" height="104" rx="3"/></g>
+<g fill="#a0804e" fill-opacity=".6" stroke="#a0804e"><rect x="445" y="126" width="44" height="104" rx="3"/><rect x="545" y="126" width="44" height="104" rx="3"/></g>
+<g class="c z0"><text x="417" y="142" class="g">id</text><text x="467" y="142" class="wt">month</text><text x="517" y="142" class="g">cust</text><text x="567" y="142" class="wt">amount</text><text x="617" y="142" class="g">addr</text><text x="667" y="142" class="g">notes</text><text x="467" y="190" class="wt">scan ↓</text><text x="567" y="190" class="wt">scan ↓</text></g>
+<text x="391" y="252" class="g z2">⏱️ s–min · millions+ rows · few cols</text>
+<text x="391" y="270" class="g z2">👤 fewer users, heavy scans &amp; joins</text>
+<g class="b dk z2"><text x="20" y="302">🗂️ index</text><text x="20" y="324">📦 storage</text><text x="20" y="346">🎯 goal</text></g>
+<g class="s1 z2"><text x="130" y="302">B-tree on keys</text><text x="130" y="324">whole rows packed in pages</text><text x="130" y="346">low latency per transaction</text></g>
+<g class="s3 z2"><text x="391" y="302">sort key + min/max per block</text><text x="391" y="324">compressed column blocks</text><text x="391" y="346">high throughput per scan</text></g>
+<text x="367" y="378" class="c s3 z1">🔍 OLTP finds a row; OLAP sweeps a column</text>
+</g>
+
+<g transform="translate(815,770)">
+<rect width="735" height="400" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="350" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">✍️ Write model</text><text x="719" y="24" class="e g z2">update in place vs append</text>
+<rect x="20" y="52" width="340" height="226" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="36" y="74" class="b s1 z5">🏦 row store: update in place</text>
+<text x="36" y="96" class="m dk z2">UPDATE orders SET qty=3 WHERE id=42</text>
+<rect x="36" y="108" width="120" height="40" rx="5" fill="#fff" stroke="#52708f" stroke-opacity=".7"/>
+<text x="96" y="125" class="c b s1 z2">📜 WAL</text><text x="96" y="141" class="c g z0">append first</text>
+<path d="M158 128H192" class="A s11"/>
+<rect x="196" y="108" width="148" height="76" rx="5" fill="#fff" stroke="#52708f" stroke-opacity=".7"/>
+<text x="206" y="124" class="b s1 z2">📄 B-tree page</text>
+<rect x="206" y="132" width="128" height="12" rx="2" fill="#f1f5f9"/><rect x="206" y="148" width="128" height="12" rx="2" fill="#52708f" fill-opacity=".6"/><rect x="206" y="164" width="128" height="12" rx="2" fill="#f1f5f9"/>
+<text x="270" y="158" class="c wt z0">id 42 ✎ qty=3</text>
+<text x="36" y="212" class="g z2">🔒 row/page locks · MVCC versions</text>
+<text x="36" y="234" class="gr z2">✅ single-row change: cheap, instant</text>
+<text x="36" y="256" class="rd z2">⚠️ big scans compete with writers</text>
+<rect x="375" y="52" width="340" height="226" rx="6" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="391" y="74" class="b s3 z5">📊 columnar: append + merge</text>
+<text x="391" y="96" class="m dk z2">INSERT 100k rows per batch</text>
+<g fill="#fff" stroke="#a0804e" stroke-opacity=".7"><rect x="391" y="110" width="56" height="24" rx="4"/><rect x="455" y="110" width="56" height="24" rx="4"/><rect x="519" y="110" width="56" height="24" rx="4"/><rect x="583" y="110" width="56" height="24" rx="4"/></g>
+<g class="c s3 z0"><text x="419" y="126">part 1</text><text x="483" y="126">part 2</text><text x="547" y="126">part 3</text><text x="611" y="126">part 4</text></g>
+<text x="647" y="126" class="g z0">🔒 frozen</text>
+<path d="M419 136L485 164M483 136L525 164M547 136L561 164M611 136L599 164" class="A g1"/>
+<rect x="431" y="168" width="220" height="26" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.5"/>
+<text x="541" y="186" class="c b gr z2">🧱 merged part (sorted)</text>
+<text x="391" y="212" class="g z2">🔁 background merges, no row locks</text>
+<text x="391" y="234" class="gr z2">✅ readers never wait on writers</text>
+<text x="391" y="256" class="rd z2">⚠️ row UPDATE/DELETE = rewrite a part</text>
+<text x="20" y="304" class="b dk z5">⚖️ what you trade</text>
+<text x="20" y="328" class="s1 z2">🏦 row store: fast small writes, slower wide scans</text>
+<text x="20" y="350" class="s3 z2">📊 columnar: fast wide scans, writes batched &amp; merged later</text>
+<text x="367" y="378" class="c s3 z1">✍️ batch writes so reads never fight row locks</text>
+</g>
+
+<!-- ============ REAL-TIME OLAP VS CLOUD WAREHOUSES ============ -->
+<rect x="30" y="1250" width="1540" height="500" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1236" width="480" height="30" rx="6" fill="#5b8a7a"/><text x="290" y="1257" class="c w">⚡ REAL-TIME OLAP vs ☁️ CLOUD WAREHOUSES</text>
+
+<g transform="translate(50,1290)">
+<rect width="490" height="440" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="390" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s4 z6">🌊 Ingestion style</text><text x="474" y="24" class="e g z2">stream vs batch</text>
+<text x="20" y="66" class="b s4 z5">⚡ real-time OLAP</text>
+<g fill="#edf4f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".6"><rect x="20" y="76" width="120" height="40" rx="5"/><rect x="170" y="76" width="130" height="40" rx="5"/><rect x="330" y="76" width="140" height="40" rx="5"/></g>
+<g class="c"><text x="80" y="94" class="b s4 z2">📨 Kafka topic</text><text x="80" y="110" class="g z0">event stream</text><text x="235" y="94" class="b s4 z2">🧲 consumer</text><text x="235" y="110" class="g z0">pulls &amp; indexes</text><text x="400" y="94" class="b s4 z2">🧱 live segment</text><text x="400" y="110" class="g z0">query-ready</text></g>
+<path d="M142 96H166M302 96H326" class="A s41"/>
+<text x="20" y="138" class="gr z2">⏱️ fresh in sub-second to a few seconds</text>
+<text x="20" y="172" class="b s1 z5">☁️ cloud warehouse</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"><rect x="20" y="182" width="120" height="40" rx="5"/><rect x="170" y="182" width="130" height="40" rx="5"/><rect x="330" y="182" width="140" height="40" rx="5"/></g>
+<g class="c"><text x="80" y="200" class="b s1 z2">📁 files</text><text x="80" y="216" class="g z0">stage · S3/GCS</text><text x="235" y="200" class="b s1 z2">📥 bulk load</text><text x="235" y="216" class="g z0">micro-batch / COPY</text><text x="400" y="200" class="b s1 z2">🗄️ table</text><text x="400" y="216" class="g z0">or Iceberg scan</text></g>
+<path d="M142 202H166M302 202H326" class="A s11"/>
+<text x="20" y="244" class="g z2">⏱️ fresh in minutes (batch interval)</text>
+<text x="20" y="270" class="b dk z5">🕐 event → queryable</text><text x="470" y="270" class="e g z0">illustrative</text>
+<rect x="30" y="282" width="60" height="10" rx="2" fill="#4f8a62" fill-opacity=".75"/><text x="98" y="291" class="b gr z2">⚡ ~1 s</text>
+<rect x="30" y="300" width="320" height="10" rx="2" fill="#52708f" fill-opacity=".6"/><text x="358" y="309" class="b s1 z2">☁️ minutes</text>
+<path d="M30 322H460" class="A g1"/>
+<text x="30" y="340" class="g z0">event</text><text x="460" y="340" class="e g z0">time →</text>
+<text x="20" y="372" class="gr z2">✅ pick real-time when users act on fresh data</text>
+<text x="20" y="394" class="g z2">🧊 open tables let many engines read one copy</text>
+<text x="245" y="424" class="c s4 z1">🌊 stream in vs load in batches</text>
+</g>
+
+<g transform="translate(555,1290)">
+<rect width="490" height="440" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="390" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s4 z6">🎯 Concurrency &amp; latency</text><text x="474" y="24" class="e g z2">QPS vs isolation</text>
+<text x="20" y="66" class="b dk z5">📋 side by side</text><text x="190" y="66" class="b s4 z2">⚡ real-time</text><text x="340" y="66" class="b s1 z2">☁️ warehouse</text>
+<rect x="20" y="76" width="450" height="124" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g fill="#f1f5f9"><rect x="21" y="102" width="448" height="24"/><rect x="21" y="150" width="448" height="24"/></g>
+<g class="g z2"><text x="30" y="95">QPS</text><text x="30" y="119">p99 target</text><text x="30" y="143">users</text><text x="30" y="167">query shape</text><text x="30" y="191">cost model</text></g>
+<g class="s4 z2"><text x="190" y="95">1,000s+</text><text x="190" y="119">sub-second</text><text x="190" y="143">app end-users</text><text x="190" y="167">known, filtered</text><text x="190" y="191">fixed cluster</text></g>
+<g class="s1 z2"><text x="340" y="95">10s–100s</text><text x="340" y="119">seconds+</text><text x="340" y="143">analysts · ETL</text><text x="340" y="167">ad-hoc joins</text><text x="340" y="191">per credit/scan</text></g>
+<text x="20" y="226" class="b dk z5">📊 dashboard latency</text><text x="470" y="226" class="e g z0">illustrative</text>
+<g class="g z2"><text x="20" y="250">p50</text><text x="20" y="272">p95</text><text x="20" y="294">p99</text></g>
+<g fill="#4f8a62" fill-opacity=".75"><rect x="70" y="236" width="20" height="8" rx="2"/><rect x="70" y="258" width="40" height="8" rx="2"/><rect x="70" y="280" width="60" height="8" rx="2"/></g>
+<g fill="#52708f" fill-opacity=".6"><rect x="70" y="246" width="90" height="8" rx="2"/><rect x="70" y="268" width="200" height="8" rx="2"/><rect x="70" y="290" width="330" height="8" rx="2"/></g>
+<rect x="20" y="309" width="12" height="10" rx="2" fill="#4f8a62" fill-opacity=".75"/><text x="38" y="318" class="g z2">real-time</text>
+<rect x="150" y="309" width="12" height="10" rx="2" fill="#52708f" fill-opacity=".6"/><text x="168" y="318" class="g z2">warehouse</text>
+<text x="20" y="342" class="b dk z2">🧱 warehouses isolate teams instead</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"><rect x="20" y="350" width="100" height="24" rx="4"/><rect x="130" y="350" width="100" height="24" rx="4"/><rect x="240" y="350" width="100" height="24" rx="4"/></g>
+<g class="c b s1 z2"><text x="70" y="367">🖥️ ETL</text><text x="180" y="367">🖥️ BI</text><text x="290" y="367">🖥️ DS</text></g>
+<path d="M70 374V384M180 374V384M290 374V384" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="20" y="384" width="320" height="22" rx="4" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="180" y="399" class="c b s3 z2">💾 one shared storage</text>
+<g class="g z2"><text x="356" y="364">no noisy</text><text x="356" y="382">neighbours</text><text x="356" y="400">across teams</text></g>
+<text x="245" y="424" class="c s4 z1">🎯 tight p99 at high QPS vs isolated heavy work</text>
+</g>
+
+<g transform="translate(1060,1290)">
+<rect width="490" height="440" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="390" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s4 z6">🗺️ Engine families</text><text x="474" y="24" class="e g z2">who sits where</text>
+<text x="20" y="66" class="b s4 z5">⚡ real-time OLAP</text>
+<g fill="#edf4f2" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".6"><rect x="20" y="76" width="140" height="46" rx="5"/><rect x="175" y="76" width="140" height="46" rx="5"/><rect x="330" y="76" width="140" height="46" rx="5"/></g>
+<g class="c"><text x="90" y="96" class="b s4 z2">🟡 ClickHouse ★</text><text x="90" y="113" class="g z0">MergeTree parts</text><text x="245" y="96" class="b s4 z2">🟣 Apache Druid</text><text x="245" y="113" class="g z0">time-chunk segments</text><text x="400" y="96" class="b s4 z2">🔴 Apache Pinot</text><text x="400" y="113" class="g z0">user-facing apps</text></g>
+<text x="20" y="152" class="b s1 z5">☁️ cloud warehouses</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"><rect x="20" y="162" width="140" height="46" rx="5"/><rect x="175" y="162" width="140" height="46" rx="5"/><rect x="330" y="162" width="140" height="46" rx="5"/></g>
+<g class="c"><text x="90" y="182" class="b s1 z2">❄️ Snowflake ★</text><text x="90" y="199" class="g z0">micro-partitions</text><text x="245" y="182" class="b s1 z2">🔷 BigQuery ★</text><text x="245" y="199" class="g z0">serverless slots</text><text x="400" y="182" class="b s1 z2">🟥 Redshift</text><text x="400" y="199" class="g z0">AWS managed MPP</text></g>
+<text x="20" y="236" class="b dk z5">🧭 spectrum</text>
+<g class="c z0"><text x="44" y="253" class="s4">Pinot</text><text x="96" y="253" class="s4">Druid</text><text x="166" y="253" class="s4">ClickHouse</text><text x="292" y="253" class="s1">Redshift</text><text x="366" y="253" class="s1">Snowflake</text><text x="438" y="253" class="s1">BigQuery</text></g>
+<rect x="20" y="258" width="450" height="14" rx="7" fill="url(#gsp)" fill-opacity=".55"/>
+<g fill="#fff" stroke-width="2"><circle cx="44" cy="265" r="4" stroke="#5b8a7a"/><circle cx="96" cy="265" r="4" stroke="#5b8a7a"/><circle cx="166" cy="265" r="4" stroke="#5b8a7a"/><circle cx="292" cy="265" r="4" stroke="#52708f"/><circle cx="366" cy="265" r="4" stroke="#52708f"/><circle cx="438" cy="265" r="4" stroke="#52708f"/></g>
+<text x="20" y="292" class="s4 z2">⚡ freshness, QPS</text><text x="470" y="292" class="e s1 z2">heavy joins, BI ☁️</text>
+<text x="20" y="320" class="g z2">★ = deep dive below</text>
+<text x="20" y="348" class="gr z2">✅ real-time: product &amp; user-facing analytics</text>
+<text x="20" y="370" class="gr z2">✅ warehouse: BI, ETL, data science</text>
+<text x="20" y="392" class="g z2">🔀 many stacks run both side by side</text>
+<text x="245" y="424" class="c s4 z1">🗺️ freshness-first vs flexibility-first</text>
+</g>
+
+<!-- ============ ENGINES ============ -->
+<rect x="30" y="1810" width="1540" height="600" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1796" width="520" height="30" rx="6" fill="#76689a"/><text x="310" y="1817" class="c w">⚙️ ENGINES: CLICKHOUSE · SNOWFLAKE · BIGQUERY</text>
+
+<g transform="translate(50,1850)">
+<rect width="490" height="540" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="490" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🟡 ClickHouse</text><text x="474" y="24" class="e g z2">MergeTree · granules</text>
+<text x="20" y="66" class="b dk z5">🧱 one part, sorted by ORDER BY key</text>
+<rect x="20" y="76" width="450" height="34" rx="5" fill="#fff" stroke="#cbd5e1"/>
+<g fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="4 3"><rect x="25" y="80" width="52" height="26" rx="3"/><rect x="80" y="80" width="52" height="26" rx="3"/><rect x="245" y="80" width="52" height="26" rx="3"/><rect x="300" y="80" width="52" height="26" rx="3"/><rect x="355" y="80" width="52" height="26" rx="3"/><rect x="410" y="80" width="52" height="26" rx="3"/></g>
+<g fill="#4f8a62" fill-opacity=".6" stroke="#4f8a62"><rect x="135" y="80" width="52" height="26" rx="3"/><rect x="190" y="80" width="52" height="26" rx="3"/></g>
+<g class="c z0"><text x="51" y="97" class="g">g0</text><text x="106" y="97" class="g">g1</text><text x="161" y="97" class="wt">g2</text><text x="216" y="97" class="wt">g3</text><text x="271" y="97" class="g">g4</text><text x="326" y="97" class="g">g5</text><text x="381" y="97" class="g">g6</text><text x="436" y="97" class="g">g7</text></g>
+<text x="20" y="128" class="g z2">▲ granule = 8,192 rows · one mark each</text>
+<text x="20" y="150" class="m s2 z2">WHERE ts BETWEEN '10:00' AND '10:05'</text>
+<text x="20" y="170" class="gr z2">🔎 marks + skip indexes → read g2, g3 only</text>
+<text x="20" y="198" class="b dk z5">🔁 ingest → parts → merge</text>
+<g fill="#fff" stroke="#76689a" stroke-opacity=".6"><rect x="20" y="208" width="40" height="22" rx="4"/><rect x="68" y="208" width="40" height="22" rx="4"/><rect x="116" y="208" width="40" height="22" rx="4"/><rect x="164" y="208" width="40" height="22" rx="4"/><rect x="212" y="208" width="40" height="22" rx="4"/></g>
+<g class="c s2 z0"><text x="40" y="223">p1</text><text x="88" y="223">p2</text><text x="136" y="223">p3</text><text x="184" y="223">p4</text><text x="232" y="223">p5</text></g>
+<path d="M258 219H290" class="A g1"/>
+<rect x="296" y="204" width="174" height="30" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.5"/>
+<text x="383" y="224" class="c b gr z2">🧱 bigger sorted part</text>
+<text x="20" y="262" class="b dk z5">🧬 variants (act at merge time)</text>
+<g class="m s2 b z0"><text x="20" y="284">ReplacingMergeTree</text><text x="20" y="304">SummingMergeTree</text><text x="20" y="324">CollapsingMergeTree</text></g>
+<g class="g z2"><text x="152" y="284">keep latest row per key</text><text x="152" y="304">add up numbers per key</text><text x="152" y="324">+1 / −1 sign rows cancel</text></g>
+<text x="20" y="348" class="rd z2">⏳ dedupe is eventual; FINAL forces it (slower)</text>
+<text x="20" y="376" class="gr z2">✅ fast, high QPS on modest servers</text>
+<text x="20" y="396" class="rd z2">⚠️ pick shard keys carefully</text>
+<text x="20" y="416" class="rd z2">⚠️ keep CPU + disk headroom for merges</text>
+<text x="20" y="448" class="b dk z5">🎯 best fit</text>
+<g fill="#f2f0f7" stroke="#76689a" stroke-opacity=".5"><rect x="20" y="458" width="145" height="24" rx="12"/><rect x="177" y="458" width="50" height="24" rx="12"/><rect x="239" y="458" width="84" height="24" rx="12"/><rect x="335" y="458" width="130" height="24" rx="12"/></g>
+<g class="c s2 z2"><text x="92.5" y="475">product analytics</text><text x="202" y="475">logs</text><text x="281" y="475">telemetry</text><text x="400" y="475">live dashboards</text></g>
+<text x="245" y="516" class="c s2 z1">🟡 real-time columnar on MergeTree</text>
+</g>
+
+<g transform="translate(555,1850)">
+<rect width="490" height="540" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="490" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">❄️ Snowflake</text><text x="474" y="24" class="e g z2">storage · compute · services</text>
+<text x="20" y="66" class="b dk z5">🏗️ three decoupled layers</text>
+<rect x="20" y="76" width="450" height="40" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="245" y="93" class="c b s2 z2">🧠 cloud services</text><text x="245" y="109" class="c g z0">auth · optimizer · metadata · transactions</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"><rect x="20" y="126" width="142" height="52" rx="5"/><rect x="174" y="126" width="142" height="52" rx="5"/><rect x="328" y="126" width="142" height="52" rx="5"/></g>
+<g class="c"><text x="91" y="147" class="b s1 z2">🖥️ ETL wh · L</text><text x="91" y="166" class="g z0">nightly loads</text><text x="245" y="147" class="b s1 z2">🖥️ BI wh · M</text><text x="245" y="166" class="g z0">dashboards</text><text x="399" y="147" class="b s1 z2">🖥️ DS wh · XL</text><text x="399" y="166" class="g z0">ad-hoc science</text></g>
+<rect x="20" y="188" width="450" height="40" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="245" y="205" class="c b s3 z2">💾 storage: columnar micro-partitions</text><text x="245" y="221" class="c g z0">50–500 MB uncompressed each · object storage</text>
+<text x="20" y="254" class="b dk z5">✂️ pruning by min/max metadata</text>
+<text x="20" y="274" class="m s2 z2">WHERE order_date = '2024-06-03'</text>
+<g fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="4 3"><rect x="20" y="284" width="84" height="40" rx="4"/><rect x="111" y="284" width="84" height="40" rx="4"/><rect x="293" y="284" width="84" height="40" rx="4"/><rect x="384" y="284" width="84" height="40" rx="4"/></g>
+<rect x="202" y="284" width="84" height="40" rx="4" fill="#4f8a62" fill-opacity=".6" stroke="#4f8a62"/>
+<g class="c z0"><text x="62" y="300" class="b g">mp1</text><text x="62" y="316" class="g">Jan–Feb</text><text x="153" y="300" class="b g">mp2</text><text x="153" y="316" class="g">Mar–Apr</text><text x="244" y="300" class="wt">mp3</text><text x="244" y="316" class="wt">May–Jun</text><text x="335" y="300" class="b g">mp4</text><text x="335" y="316" class="g">Jul–Aug</text><text x="426" y="300" class="b g">mp5</text><text x="426" y="316" class="g">Sep–Oct</text></g>
+<text x="20" y="344" class="gr z2">✅ 1 of 5 scanned · 4 pruned by metadata</text>
+<text x="20" y="372" class="b dk z5">📝 copy-on-write updates</text>
+<rect x="20" y="384" width="96" height="26" rx="4" fill="#f1f5f9" stroke="#94a3b8"/><text x="68" y="401" class="c g z2">mp3 v1</text>
+<text x="146" y="391" class="c m s2 z0">UPDATE</text><path d="M120 398H170" class="A s21"/>
+<rect x="176" y="384" width="96" height="26" rx="4" fill="#eef5f0" stroke="#4f8a62"/><text x="224" y="401" class="c b gr z2">mp3 v2</text>
+<text x="286" y="393" class="s2 z2">⏪ Time Travel</text><text x="286" y="411" class="s2 z2">🧬 zero-copy clone</text>
+<text x="20" y="430" class="g z2">💳 size · auto-suspend · clustering → credits</text>
+<text x="20" y="448" class="b dk z5">🎯 best fit</text>
+<g fill="#f2f0f7" stroke="#76689a" stroke-opacity=".5"><rect x="20" y="458" width="113" height="24" rx="12"/><rect x="145" y="458" width="113" height="24" rx="12"/><rect x="270" y="458" width="121" height="24" rx="12"/><rect x="403" y="458" width="67" height="24" rx="12"/></g>
+<g class="c s2 z2"><text x="76.5" y="475">enterprise BI</text><text x="201.5" y="475">ETL isolation</text><text x="330.5" y="475">JSON / VARIANT</text><text x="436.5" y="475">sharing</text></g>
+<text x="245" y="516" class="c s2 z1">❄️ decoupled layers, governed sharing</text>
+</g>
+
+<g transform="translate(1060,1850)">
+<rect width="490" height="540" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="490" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🔷 BigQuery</text><text x="474" y="24" class="e g z2">serverless · slots</text>
+<text x="20" y="66" class="b dk z5">🧮 compute and storage, separate</text>
+<rect x="20" y="104" width="90" height="34" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="65" y="126" class="c b dk z2">🧾 SQL</text>
+<path d="M112 121H134" class="A s21"/>
+<rect x="138" y="76" width="180" height="90" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="228" y="94" class="c b s2 z2">⚙️ slots (parallel)</text>
+<g fill="#76689a" fill-opacity=".55"><rect x="150" y="104" width="14" height="12" rx="2"/><rect x="170" y="104" width="14" height="12" rx="2"/><rect x="190" y="104" width="14" height="12" rx="2"/><rect x="210" y="104" width="14" height="12" rx="2"/><rect x="230" y="104" width="14" height="12" rx="2"/><rect x="250" y="104" width="14" height="12" rx="2"/><rect x="270" y="104" width="14" height="12" rx="2"/><rect x="290" y="104" width="14" height="12" rx="2"/><rect x="150" y="122" width="14" height="12" rx="2"/><rect x="170" y="122" width="14" height="12" rx="2"/><rect x="190" y="122" width="14" height="12" rx="2"/><rect x="210" y="122" width="14" height="12" rx="2"/><rect x="230" y="122" width="14" height="12" rx="2"/><rect x="250" y="122" width="14" height="12" rx="2"/><rect x="150" y="140" width="14" height="12" rx="2"/><rect x="170" y="140" width="14" height="12" rx="2"/><rect x="190" y="140" width="14" height="12" rx="2"/><rect x="210" y="140" width="14" height="12" rx="2"/></g>
+<g fill="#fff" stroke="#cbd5e1"><rect x="270" y="122" width="14" height="12" rx="2"/><rect x="290" y="122" width="14" height="12" rx="2"/><rect x="230" y="140" width="14" height="12" rx="2"/><rect x="250" y="140" width="14" height="12" rx="2"/><rect x="270" y="140" width="14" height="12" rx="2"/><rect x="290" y="140" width="14" height="12" rx="2"/></g>
+<path d="M320 112H352M352 130H320" class="A s21"/>
+<rect x="356" y="76" width="114" height="90" rx="6" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="413" y="100" class="c b s3 z2">💾 storage</text>
+<g class="c g z0"><text x="413" y="120">columnar</text><text x="413" y="136">durable</text><text x="413" y="152">replicated</text></g>
+<text x="20" y="190" class="g z2">🔌 slots stream columns over a fast internal net</text>
+<text x="20" y="212" class="gr z2">🔓 no clusters to size · scales per query</text>
+<text x="20" y="240" class="b dk z5">✂️ partition + cluster pruning</text><text x="470" y="240" class="e g z0">illustrative</text>
+<text x="20" y="260" class="m s2 z2">WHERE day = '2024-06-03' AND cust = 7</text>
+<text x="20" y="284" class="g z2">full scan</text><rect x="130" y="272" width="320" height="14" rx="2" fill="#b65a5a" fill-opacity=".6"/><text x="444" y="284" class="e wt z2">100%</text>
+<text x="20" y="306" class="g z2">+ partition</text><rect x="130" y="294" width="40" height="14" rx="2" fill="#52708f" fill-opacity=".6"/><text x="178" y="306" class="b s1 z2">one day</text>
+<text x="20" y="328" class="g z2">+ cluster</text><rect x="130" y="316" width="10" height="14" rx="2" fill="#4f8a62" fill-opacity=".75"/><text x="148" y="328" class="b gr z2">a few blocks</text>
+<text x="20" y="356" class="g z2">📥 streaming · batch loads · external tables</text>
+<text x="20" y="380" class="g z2">💳 on-demand: pay per byte scanned</text>
+<text x="20" y="400" class="g z2">📦 or reserved slots (capacity pricing)</text>
+<text x="20" y="420" class="rd z2">⚠️ unpruned SELECT * → sharp cost spike</text>
+<text x="20" y="448" class="b dk z5">🎯 best fit</text>
+<g fill="#f2f0f7" stroke="#76689a" stroke-opacity=".5"><rect x="20" y="458" width="90" height="24" rx="12"/><rect x="122" y="458" width="113" height="24" rx="12"/><rect x="247" y="458" width="67" height="24" rx="12"/><rect x="326" y="458" width="106" height="24" rx="12"/></g>
+<g class="c s2 z2"><text x="65" y="475">ad-hoc SQL</text><text x="178.5" y="475">bursty spikes</text><text x="280.5" y="475">low-ops</text><text x="379" y="475">Google Cloud</text></g>
+<text x="245" y="516" class="c s2 z1">🔷 serverless scans, pay for what you read</text>
+</g>
+</svg>

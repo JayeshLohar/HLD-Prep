@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1188" width="1600" height="1188" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.h{font-size:14.5px;font-weight:600}.s11{font-size:11px}.s12{font-size:12px}.s13{font-size:13px}.bl{fill:#52708f}.am{fill:#9a7432}.rs{fill:#a06a7c}.sg{fill:#5b8a7a}.pu{fill:#76689a}.rd{fill:#b65a5a}.A{fill:none;stroke-width:1.4;stroke-opacity:.85;stroke-linecap:round}.Ag{stroke:#94a3b8;marker-end:url(#a-g)}.Abl{stroke:#52708f;marker-end:url(#a-bl)}.Aam{stroke:#a0804e;marker-end:url(#a-am)}.Ars{stroke:#a06a7c;marker-end:url(#a-rs)}.Asg{stroke:#5b8a7a;marker-end:url(#a-sg)}.Ard{stroke:#b65a5a;marker-end:url(#a-rd)}.d{stroke-dasharray:5 4}.pn{fill:#fff;stroke-width:1.3;stroke-opacity:.45}.in{fill:#f8fafc;stroke:#e2e8f0}.sb{fill:#fff;stroke:#cbd5e1}.o{stroke-width:1.3;stroke-opacity:.5}.fbl{fill:#eef2f7;stroke:#52708f}.fam{fill:#fbf5ea;stroke:#a0804e}.frs{fill:#f7eff2;stroke:#a06a7c}.fsg{fill:#eef5f2;stroke:#5b8a7a}.fgy{fill:#f1f5f9;stroke:#64748b}.frd{fill:#f8eeee;stroke:#b65a5a}.k1{fill:#dbe5f0}.k2{fill:#f3e6cc}.k3{fill:#efdfe5}.k4{fill:#dcebe5}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-bl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rs" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a06a7c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-sg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="pb" width="8" height="10" patternUnits="userSpaceOnUse"><rect width="5" height="10" fill="#cbd5e1"/></pattern>
+<pattern id="pk" width="16" height="14" patternUnits="userSpaceOnUse"><rect width="12" height="10" rx="2" fill="#b65a5a" fill-opacity=".35"/></pattern>
+</defs>
+<rect width="1600" height="1188" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">Key-Value <tspan class="bl">Stores</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Each record is a key plus an opaque value: one key → one partition → one fast lookup.</text>
+<rect x="30" y="120" width="1540" height="326" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="106" width="170" height="30" rx="6" fill="#76689a"/><text x="135" y="127" class="c w">HOW IT WORKS</text>
+<g transform="translate(42.5,144)">
+<rect width="495" height="290" rx="10" class="pn" stroke="#52708f"/><rect x="10" y="40" width="475" height="242" rx="8" class="in"/>
+<text x="14" y="25" class="h bl">Key → opaque value</text><text x="481" y="25" class="e g s11">GET · PUT · DELETE by key</text>
+<g class="c b g s11"><text x="235" y="64">key</text><text x="377" y="64">value (opaque bytes)</text></g>
+<g class="sb"><rect x="190" y="72" width="90" height="26" rx="4"/><rect x="190" y="136" width="90" height="26" rx="4"/><rect x="190" y="168" width="90" height="26" rx="4"/></g>
+<rect x="190" y="104" width="90" height="26" rx="4" class="fsg o"/>
+<g fill="url(#pb)"><rect x="284" y="72" width="186" height="26" rx="4"/><rect x="284" y="104" width="186" height="26" rx="4"/><rect x="284" y="136" width="186" height="26" rx="4"/><rect x="284" y="168" width="186" height="26" rx="4"/></g>
+<rect x="284" y="104" width="186" height="26" rx="4" fill="none" stroke="#5b8a7a" stroke-width="1.8"/>
+<g class="c dk s12"><text x="235" y="89">user:41</text><text x="235" y="153">user:43</text><text x="235" y="185">user:44</text></g><text x="235" y="121" class="c b sg s12">user:42</text>
+<rect x="22" y="90" width="90" height="56" rx="8" class="fbl o"/><text x="67" y="123" class="c b bl s13">app</text>
+<path d="M114 112H184" class="A Asg"/><text x="150" y="106" class="c b sg s11">GET user:42</text>
+<path d="M184 126H118" class="A Asg d"/><text x="150" y="140" class="c sg s11">bytes</text>
+<text x="22" y="168" class="rd s11">WHERE city = ?</text>
+<path d="M100 148L168 210" class="A Ard"/>
+<circle cx="178" cy="220" r="10" class="frd o"/><text x="178" y="224" class="c b rd s12">✗</text>
+<text x="196" y="224" class="rd s11">can't look inside the value</text>
+<text x="247.5" y="272" class="c b bl s13">the store keeps bytes; the app decodes them</text>
+</g>
+<g transform="translate(552.5,144)">
+<rect width="495" height="290" rx="10" class="pn" stroke="#76689a"/><rect x="10" y="40" width="475" height="242" rx="8" class="in"/>
+<text x="14" y="25" class="h pu">Single-key routing</text><text x="481" y="25" class="e g s11">hash(key) → one partition</text>
+<rect x="22" y="70" width="110" height="30" rx="6" class="fbl o"/><text x="77" y="90" class="c b bl s12">cart:c7</text>
+<path d="M77 102V120" class="A Abl"/>
+<rect x="22" y="124" width="110" height="30" rx="6" class="fam o"/><text x="77" y="144" class="c b am s12">hash(key)</text>
+<g fill="none" stroke-width="18"><path d="M341.8 80.0A70 70 0 0 1 399.7 113.4" stroke="#52708f" stroke-opacity=".5"/><path d="M401.5 116.6A70 70 0 0 1 401.5 183.4" stroke="#a0804e" stroke-opacity=".5"/><path d="M399.7 186.6A70 70 0 0 1 341.8 220.0" stroke="#a06a7c" stroke-opacity=".5"/><path d="M338.2 220.0A70 70 0 0 1 280.3 186.6" stroke="#5b8a7a" stroke-opacity=".5"/><path d="M278.5 183.4A70 70 0 0 1 278.5 116.6" stroke="#76689a" stroke-opacity="1"/><path d="M280.3 113.4A70 70 0 0 1 338.2 80.0" stroke="#b65a5a" stroke-opacity=".5"/></g>
+<path d="M268.8 188.6A81 81 0 0 1 268.8 111.4" fill="none" stroke="#76689a" stroke-width="1.5"/>
+<g class="c b s12"><text x="389.0" y="69.1" fill="#52708f">P1</text><text x="438.0" y="154.0" fill="#a0804e">P2</text><text x="389.0" y="238.9" fill="#a06a7c">P3</text><text x="291.0" y="238.9" fill="#5b8a7a">P4</text><text x="243.4" y="179.9" fill="#76689a">P5</text><text x="291.0" y="69.1" fill="#b65a5a">P6</text></g>
+<path d="M134 141L263.4 129.9" class="A Aam"/>
+<circle cx="272.4" cy="131.9" r="6" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="200" y="122" class="c b am s11">key lands in P5</text>
+<text x="340" y="146" class="c b pu s13">one hop</text><text x="340" y="164" class="c g s11">P5 only</text>
+<text x="247.5" y="272" class="c b pu s13">know the key → one partition, predictable latency</text>
+</g>
+<g transform="translate(1062.5,144)">
+<rect width="495" height="290" rx="10" class="pn" stroke="#a0804e"/><rect x="10" y="40" width="475" height="242" rx="8" class="in"/>
+<text x="14" y="25" class="h am">Atomic ops &amp; TTL</text><text x="481" y="25" class="e g s11">INCR · CAS · per-key TTL</text>
+<rect x="22" y="56" width="64" height="24" rx="5" class="fbl o"/><text x="54" y="72" class="c b bl s12">A: +1</text>
+<rect x="22" y="96" width="64" height="24" rx="5" class="fbl o"/><text x="54" y="112" class="c b bl s12">B: +1</text>
+<path d="M88 68L116 82M88 108L116 94" class="A Abl"/>
+<rect x="120" y="64" width="90" height="48" rx="6" class="fam o"/><text x="165" y="84" class="c b am s12">INCR</text><text x="165" y="100" class="c am s11">views:p9</text>
+<path d="M212 88H226" class="A Ag"/>
+<rect x="230" y="74" width="44" height="28" rx="5" class="sb"/><rect x="294" y="74" width="44" height="28" rx="5" class="fam o"/><rect x="358" y="74" width="44" height="28" rx="5" class="fsg o"/>
+<g class="c b s13"><text x="252" y="93" class="g">41</text><text x="316" y="93" class="am">42</text><text x="380" y="93" class="sg">43</text></g>
+<path d="M276 88H290M340 88H354" class="A Ag"/>
+<text x="410" y="93" class="b sg s12">✓ safe</text>
+<g class="c g s11"><text x="252" y="118">start</text><text x="316" y="118">after A</text><text x="380" y="118">after B</text></g>
+<path d="M22 134H473" stroke="#e2e8f0" stroke-width="1.2" class="d"/>
+<rect x="22" y="152" width="90" height="26" rx="5" class="fbl o"/><text x="67" y="170" class="c b bl s12">sess:ab</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-width="1.2"><rect x="136" y="152" width="56" height="26" rx="5"/><rect x="206" y="152" width="56" height="26" rx="5" opacity=".65"/><rect x="276" y="152" width="56" height="26" rx="5" opacity=".35"/><rect x="346" y="152" width="56" height="26" rx="5" opacity=".12"/></g>
+<g class="c bl s11"><text x="164" y="169">key</text><text x="234" y="169" opacity=".65">key</text><text x="304" y="169" opacity=".35">key</text><text x="374" y="169" opacity=".15">key</text></g>
+<circle cx="440" cy="165" r="11" class="frd o"/><text x="440" y="169" class="c b rd s12">✗</text>
+<path d="M124 196H450" class="A Ag"/>
+<g class="c g s11"><text x="164" y="214">0</text><text x="234" y="214">10m</text><text x="304" y="214">20m</text><text x="374" y="214">29m</text></g><text x="440" y="214" class="c b rd s11">30m</text>
+<text x="247.5" y="240" class="c sg s11">expired keys vanish, no sweep job</text>
+<text x="247.5" y="272" class="c b am s13">atomic counters, self-cleaning keys</text>
+</g>
+<rect x="30" y="476" width="1540" height="346" rx="14" fill="#fff" stroke="#64748b" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="462" width="210" height="30" rx="6" fill="#64748b"/><text x="155" y="483" class="c w">SYSTEM COMPARISON</text>
+<g transform="translate(42.5,500)">
+<rect width="495" height="310" rx="10" class="pn" stroke="#b65a5a"/><rect x="10" y="40" width="475" height="262" rx="8" class="in"/>
+<text x="14" y="25" class="h rd">Redis</text><text x="481" y="25" class="e g s11">in-memory primary + replicas</text>
+<rect x="22" y="74" width="64" height="30" rx="6" class="fbl o"/><text x="54" y="94" class="c b bl s12">write</text>
+<path d="M88 89H118" class="A Abl"/>
+<rect x="122" y="52" width="150" height="96" rx="8" class="frd o"/><text x="197" y="70" class="c b rd s12">primary · RAM</text>
+<g class="sb"><rect x="134" y="80" width="60" height="22" rx="4"/><rect x="202" y="80" width="58" height="22" rx="4"/><rect x="134" y="112" width="60" height="22" rx="4"/><rect x="202" y="112" width="58" height="22" rx="4"/></g>
+<g class="c dk s11"><text x="164" y="95">string</text><text x="231" y="95">hash</text><text x="164" y="127">zset</text><text x="231" y="127">stream</text></g>
+<rect x="330" y="52" width="143" height="36" rx="6" class="fgy o"/><text x="401.5" y="75" class="c b dk s12">replica</text>
+<path d="M274 70H326" class="A Ag d"/><text x="300" y="64" class="c g s11">async</text>
+<path d="M330 110V138A71.5 7 0 0 0 473 138V110" fill="#f1f5f9" stroke="#64748b" stroke-opacity=".6" stroke-width="1.3"/>
+<ellipse cx="401.5" cy="110" rx="71.5" ry="7" fill="#f8fafc" stroke="#64748b" stroke-opacity=".6" stroke-width="1.3"/>
+<text x="401.5" y="134" class="c b dk s12">RDB / AOF</text>
+<path d="M274 124H326" class="A Ag"/><text x="300" y="118" class="c g s11">persist</text>
+<text x="197" y="166" class="c rd s11">⚡ crash → unsynced writes lost</text>
+<text x="247.5" y="188" class="c g s11">Redis Cluster · 16,384 hash slots</text>
+<rect x="22" y="194" width="150" height="18" rx="3" class="k1"/><rect x="172" y="194" width="150" height="18" rx="3" class="k2"/><rect x="322" y="194" width="151" height="18" rx="3" class="k3"/>
+<g class="c dk s11"><text x="97" y="207">0–5460</text><text x="247" y="207">5461–10922</text><text x="397" y="207">10923–16383</text></g>
+<path d="M97 214L77 230M247 214L227 230M397 214L377 230" class="A Ag"/>
+<g class="frd o"><rect x="39" y="232" width="70" height="26" rx="5"/><rect x="189" y="232" width="70" height="26" rx="5"/><rect x="339" y="232" width="70" height="26" rx="5"/></g>
+<g class="fgy o"><rect x="113" y="232" width="42" height="26" rx="5"/><rect x="263" y="232" width="42" height="26" rx="5"/><rect x="413" y="232" width="42" height="26" rx="5"/></g>
+<g class="c b rd s12"><text x="74" y="250">M1</text><text x="224" y="250">M2</text><text x="374" y="250">M3</text></g>
+<g class="c dk s12"><text x="134" y="250">R</text><text x="284" y="250">R</text><text x="434" y="250">R</text></g>
+<text x="247.5" y="292" class="c b rd s13">sub-ms speed; durability is optional</text>
+</g>
+<g transform="translate(552.5,500)">
+<rect width="495" height="310" rx="10" class="pn" stroke="#a0804e"/><rect x="10" y="40" width="475" height="262" rx="8" class="in"/>
+<text x="14" y="25" class="h am">DynamoDB</text><text x="481" y="25" class="e g s11">managed · auto-partitioned</text>
+<rect x="22" y="52" width="170" height="96" rx="8" class="fam o"/><text x="107" y="70" class="c b am s12">PK = user#42</text>
+<g class="k2"><rect x="34" y="78" width="140" height="16" rx="3"/><rect x="34" y="98" width="140" height="16" rx="3"/><rect x="34" y="118" width="140" height="16" rx="3"/></g>
+<g class="c dk s11"><text x="104" y="90">SK order#01</text><text x="104" y="110">SK order#02</text><text x="104" y="130">SK order#03</text></g>
+<path d="M182 80V130" class="A Aam"/>
+<path d="M194 100H226" class="A Aam"/><text x="210" y="94" class="c b am s11">×3</text>
+<g class="sb"><rect x="230" y="52" width="76" height="96" rx="6"/><rect x="312" y="52" width="76" height="96" rx="6"/><rect x="394" y="52" width="76" height="96" rx="6"/></g>
+<g class="c b g s11"><text x="268" y="68">AZ-a</text><text x="350" y="68">AZ-b</text><text x="432" y="68">AZ-c</text></g>
+<g class="k2"><rect x="242" y="78" width="52" height="8" rx="2"/><rect x="242" y="90" width="52" height="8" rx="2"/><rect x="242" y="102" width="52" height="8" rx="2"/><rect x="324" y="78" width="52" height="8" rx="2"/><rect x="324" y="90" width="52" height="8" rx="2"/><rect x="324" y="102" width="52" height="8" rx="2"/><rect x="406" y="78" width="52" height="8" rx="2"/><rect x="406" y="90" width="52" height="8" rx="2"/><rect x="406" y="102" width="52" height="8" rx="2"/></g>
+<text x="268" y="134" class="c b am s11">leader</text><text x="350" y="134" class="c g s11">replica</text><text x="432" y="134" class="c g s11">replica</text>
+<rect x="228" y="196" width="80" height="28" rx="6" class="fbl o"/><text x="268" y="214" class="c b bl s12">client</text>
+<path d="M262 194V152" class="A Abl"/>
+<path d="M300 194L426 152" class="A Asg d"/>
+<rect x="22" y="180" width="44" height="26" rx="5" class="fam o"/><text x="44" y="198" class="c b am s12">P</text>
+<path d="M68 188L96 178M68 198L96 208" class="A Aam"/>
+<rect x="100" y="164" width="44" height="24" rx="5" class="fam o"/><rect x="100" y="198" width="44" height="24" rx="5" class="fam o"/>
+<g class="c b am s12"><text x="122" y="181">P′</text><text x="122" y="215">P″</text></g>
+<text x="22" y="242" class="s11"><tspan class="g">auto split · </tspan><tspan class="rd">bad key → throttled</tspan></text>
+<path d="M22 262H44" class="A Abl"/><text x="50" y="266" class="bl s11">strong read · latest</text>
+<path d="M200 262H222" class="A Asg d"/><text x="228" y="266" class="sg s11">eventual read · cheaper/faster</text>
+<text x="247.5" y="292" class="c b am s13">hands-off scaling; pick partition keys well</text>
+</g>
+<g transform="translate(1062.5,500)">
+<rect width="495" height="310" rx="10" class="pn" stroke="#5b8a7a"/><rect x="10" y="40" width="475" height="262" rx="8" class="in"/>
+<text x="14" y="25" class="h sg">Riak</text><text x="481" y="25" class="e g s11">leaderless ring · tunable quorum</text>
+<g fill="none" stroke-width="9" stroke-opacity=".6"><path d="M123.3 79.4A64 64 0 0 1 157.6 99.2" stroke="#5b8a7a"/><path d="M170.9 122.2A64 64 0 0 1 170.9 161.8" stroke="#a06a7c"/><path d="M157.6 184.8A64 64 0 0 1 123.3 204.6" stroke="#a0804e"/><path d="M96.7 204.6A64 64 0 0 1 62.4 184.8" stroke="#76689a"/><path d="M49.1 161.8A64 64 0 0 1 49.1 122.2" stroke="#64748b"/><path d="M62.4 99.2A64 64 0 0 1 96.7 79.4" stroke="#52708f"/></g>
+<circle cx="110.0" cy="78.0" r="12" fill="#52708f"/><text x="110.0" y="82.0" class="c b s12" fill="#fff">A</text>
+<circle cx="165.4" cy="110.0" r="16" fill="none" stroke="#5b8a7a" stroke-width="1.5" stroke-dasharray="3 2"/>
+<circle cx="165.4" cy="110.0" r="12" fill="#5b8a7a"/><text x="165.4" y="114.0" class="c b s12" fill="#fff">B</text>
+<circle cx="165.4" cy="174.0" r="16" fill="none" stroke="#5b8a7a" stroke-width="1.5" stroke-dasharray="3 2"/>
+<circle cx="165.4" cy="174.0" r="12" fill="#f8eeee" stroke="#b65a5a" stroke-width="2"/><text x="165.4" y="178.0" class="c b rd s12">✗</text>
+<circle cx="110.0" cy="206.0" r="16" fill="none" stroke="#5b8a7a" stroke-width="1.5" stroke-dasharray="3 2"/>
+<circle cx="110.0" cy="206.0" r="12" fill="#a0804e"/><text x="110.0" y="210.0" class="c b s12" fill="#fff">D</text>
+<circle cx="54.6" cy="174.0" r="12" fill="#76689a"/><text x="54.6" y="178.0" class="c b s12" fill="#fff">E</text>
+<circle cx="54.6" cy="110.0" r="12" fill="#64748b"/><text x="54.6" y="114.0" class="c b s12" fill="#fff">F</text>
+<circle cx="142.0" cy="86.6" r="5" fill="#fff" stroke="#334155" stroke-width="2"/><text x="150.0" y="78.6" class="b dk s11">key</text>
+<text x="110" y="136" class="c b dk s12">N = 3</text>
+<text x="110" y="156" class="c am s11">hinted handoff</text>
+<path d="M68 180Q110 194 150 180" class="A Aam d"/>
+<text x="184" y="106" class="b sg s11">copy 1</text>
+<text x="184" y="170" class="b rd s11">C down</text><text x="184" y="184" class="sg s11">copy 2</text>
+<text x="130" y="226" class="b sg s11">copy 3</text>
+<text x="54.6" y="202" class="c b am s11">holds hint</text>
+<text x="22" y="248" class="g s11">key → next 3 nodes clockwise</text>
+<text x="22" y="264" class="g s11">E keeps C's write until C is back</text>
+<rect x="236" y="60" width="64" height="30" rx="6" class="fbl o"/><text x="268" y="80" class="c b bl s12">write</text>
+<path d="M302 75L326 65M302 75L326 97M302 75L326 129" class="A Ag"/>
+<g class="sb"><rect x="330" y="52" width="143" height="26" rx="5"/><rect x="330" y="84" width="143" height="26" rx="5"/><rect x="330" y="116" width="143" height="26" rx="5"/></g>
+<g class="dk s12"><text x="340" y="70">replica 1</text><text x="340" y="102">replica 2</text><text x="340" y="134">replica 3</text></g>
+<g class="e b s13"><text x="463" y="70" class="sg">✓</text><text x="463" y="102" class="sg">✓</text><text x="463" y="134" class="g">…</text></g>
+<text x="236" y="160" class="b sg s11">W = 2 acks → write OK</text>
+<rect x="236" y="190" width="46" height="24" rx="5" class="fgy o"/><text x="259" y="206" class="c b dk s11">v1</text>
+<rect x="306" y="172" width="70" height="24" rx="5" class="frs o"/><rect x="306" y="210" width="70" height="24" rx="5" class="frs o"/>
+<g class="c b rs s11"><text x="341" y="188">+shoe</text><text x="341" y="226">+hat</text></g>
+<rect x="400" y="190" width="73" height="24" rx="5" class="fsg o"/><text x="436.5" y="206" class="c b sg s11">both</text>
+<path d="M284 198L302 186M284 206L302 220" class="A Ars"/><path d="M378 184L396 196M378 222L396 208" class="A Asg"/>
+<text x="354" y="254" class="c g s11">siblings merged via vector clocks</text>
+<text x="247.5" y="292" class="c b sg s13">always writable; conflicts resolved later</text>
+</g>
+<rect x="30" y="852" width="760" height="306" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="838" width="160" height="30" rx="6" fill="#5b8a7a"/><text x="130" y="859" class="c w">TYPICAL USES</text>
+<g transform="translate(42.5,876)">
+<rect width="735" height="270" rx="10" class="pn" stroke="#5b8a7a"/><rect x="10" y="40" width="715" height="222" rx="8" class="in"/>
+<text x="14" y="25" class="h sg">Where key-value fits</text><text x="721" y="25" class="e g s11">one known key per request</text>
+<g transform="translate(22,52)">
+<rect width="345" height="88" rx="8" class="sb"/><circle cx="44" cy="44" r="28" fill="#eef2f7"/>
+<circle cx="44" cy="44" r="16" fill="#fff" stroke="#52708f" stroke-width="1.6"/><path d="M44 44V34M44 44L52 48" stroke="#52708f" stroke-width="1.8" stroke-linecap="round"/>
+<text x="88" y="30" class="b bl s12">Sessions &amp; auth state</text>
+<rect x="88" y="42" width="112" height="24" rx="5" class="fbl o"/><text x="144" y="58" class="c b bl s11">session:9f2a</text>
+<path d="M202 54H218" class="A Ag"/>
+<rect x="222" y="42" width="111" height="24" rx="5" class="fgy o"/><text x="277.5" y="58" class="c dk s11">uid 42 · TTL 30m</text>
+</g>
+<g transform="translate(368,52)">
+<rect width="345" height="88" rx="8" class="sb"/><circle cx="44" cy="44" r="28" fill="#fbf5ea"/>
+<path d="M28 32H33L38 52H56L60 38H35" fill="none" stroke="#a0804e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="41" cy="57" r="2.6" fill="#a0804e"/><circle cx="53" cy="57" r="2.6" fill="#a0804e"/>
+<text x="88" y="30" class="b am s12">Profiles &amp; shopping carts</text>
+<rect x="88" y="42" width="112" height="24" rx="5" class="fbl o"/><text x="144" y="58" class="c b bl s11">cart:cust_7</text>
+<path d="M202 54H218" class="A Ag"/>
+<rect x="222" y="42" width="111" height="24" rx="5" class="fam o"/><text x="277.5" y="58" class="c am s11">{sku: qty, …}</text>
+</g>
+<g transform="translate(22,148)">
+<rect width="345" height="88" rx="8" class="sb"/><circle cx="44" cy="44" r="28" fill="#eef5f2"/>
+<path d="M28 52A16 16 0 0 1 60 52" fill="none" stroke="#5b8a7a" stroke-width="4" stroke-linecap="round"/><path d="M44 52L53 40" stroke="#b65a5a" stroke-width="2" stroke-linecap="round"/><circle cx="44" cy="52" r="3" fill="#334155"/>
+<text x="88" y="30" class="b sg s12">Counters &amp; rate limits</text>
+<rect x="88" y="42" width="112" height="24" rx="5" class="fbl o"/><text x="144" y="58" class="c b bl s11">rl:ip:12:05</text>
+<path d="M202 54H218" class="A Ag"/>
+<rect x="222" y="42" width="111" height="24" rx="5" class="fsg o"/><text x="277.5" y="58" class="c sg s11">INCR → 87 · 60s</text>
+</g>
+<g transform="translate(368,148)">
+<rect width="345" height="88" rx="8" class="sb"/><circle cx="44" cy="44" r="28" fill="#f7eff2"/>
+<rect x="26" y="35" width="36" height="18" rx="9" fill="#5b8a7a" fill-opacity=".7"/><circle cx="53" cy="44" r="7" fill="#fff" stroke="#5b8a7a"/>
+<text x="88" y="30" class="b rs s12">Feature flags</text>
+<rect x="88" y="42" width="112" height="24" rx="5" class="fbl o"/><text x="144" y="58" class="c b bl s11">flag:checkout</text>
+<path d="M202 54H218" class="A Ag"/>
+<rect x="222" y="42" width="111" height="24" rx="5" class="fsg o"/><text x="277.5" y="58" class="c sg s11">on · cached</text>
+</g>
+<text x="367.5" y="254" class="c b sg s13">small values, always fetched by a known key</text>
+</g>
+<rect x="810" y="852" width="760" height="306" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="830" y="838" width="150" height="30" rx="6" fill="#b65a5a"/><text x="905" y="859" class="c w">WATCH-OUTS</text>
+<g transform="translate(822.5,876)">
+<rect width="360" height="270" rx="10" class="pn" stroke="#b65a5a"/><rect x="10" y="40" width="340" height="222" rx="8" class="in"/>
+<text x="14" y="25" class="h rd">Hot keys</text><text x="346" y="25" class="e g s11">one key, one shard</text>
+<g fill="#b65a5a" fill-opacity=".55"><circle cx="30" cy="62" r="4"/><circle cx="50" cy="62" r="4"/><circle cx="70" cy="62" r="4"/><circle cx="90" cy="62" r="4"/><circle cx="110" cy="62" r="4"/><circle cx="130" cy="62" r="4"/><circle cx="150" cy="62" r="4"/><circle cx="170" cy="62" r="4"/></g>
+<rect x="196" y="50" width="142" height="24" rx="5" class="frd o"/><text x="267" y="67" class="c b rd s12">product:p1 · 50k/s</text>
+<path d="M40 70L132 98M80 70L134 98M120 70L137 98M160 70L140 98" class="A Ard"/>
+<g class="sb"><rect x="22" y="102" width="70" height="26" rx="5"/><rect x="182" y="102" width="70" height="26" rx="5"/><rect x="262" y="102" width="70" height="26" rx="5"/></g>
+<rect x="102" y="102" width="70" height="26" rx="5" class="frd o"/>
+<g class="c b s12"><text x="57" y="120" class="dk">S1</text><text x="137" y="120" class="rd">S2</text><text x="217" y="120" class="dk">S3</text><text x="297" y="120" class="dk">S4</text></g>
+<g fill="#5b8a7a" fill-opacity=".55"><rect x="42" y="199" width="30" height="15"/><rect x="202" y="202" width="30" height="12"/><rect x="282" y="205" width="30" height="9"/></g>
+<rect x="122" y="154" width="30" height="60" fill="#b65a5a" fill-opacity=".75"/>
+<path d="M22 214H338" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M22 190H338" stroke="#5b8a7a" stroke-width="1.2" class="d"/><text x="338" y="184" class="e sg s11">avg 40%</text>
+<g class="c g s11"><text x="57" y="228">25%</text><text x="217" y="228">20%</text><text x="297" y="228">15%</text></g><text x="137" y="228" class="c b rd s11">100%</text>
+<text x="180" y="254" class="c b rd s13">averages hide one saturated shard</text>
+</g>
+<g transform="translate(1197.5,876)">
+<rect width="360" height="270" rx="10" class="pn" stroke="#b65a5a"/><rect x="10" y="40" width="340" height="222" rx="8" class="in"/>
+<text x="14" y="25" class="h rd">Multi-key scans</text><text x="346" y="25" class="e g s11">defeats key routing</text>
+<rect x="22" y="54" width="160" height="56" fill="url(#pk)"/>
+<text x="22" y="126" class="b rd s11">5,000 GETs</text>
+<path d="M186 82H200" class="A Ard"/>
+<polygon points="204,56 284,56 256,100 232,100" fill="#f8eeee" stroke="#b65a5a" stroke-opacity=".5" stroke-width="1.3"/>
+<g class="c rd s11"><text x="244" y="72">filter</text><text x="244" y="86">in app</text></g>
+<path d="M244 102V114" class="A Ard"/>
+<g fill="#5b8a7a" fill-opacity=".7"><rect x="224" y="116" width="12" height="10" rx="2"/><rect x="238" y="116" width="12" height="10" rx="2"/><rect x="252" y="116" width="12" height="10" rx="2"/></g>
+<text x="272" y="126" class="sg s11">3 hits</text>
+<circle cx="322" cy="78" r="14" class="frd o"/><text x="322" y="83" class="c b rd s13">✗</text>
+<path d="M22 144H338" stroke="#cbd5e1" stroke-width="1.2" class="d"/>
+<text x="22" y="164" class="b sg s12">✓ add a key or an index</text>
+<rect x="22" y="174" width="150" height="24" rx="5" class="fbl o"/><text x="97" y="190" class="c b bl s11">GET city:paris</text>
+<path d="M174 186H190" class="A Asg"/>
+<rect x="194" y="174" width="144" height="24" rx="5" class="fsg o"/><text x="266" y="190" class="c b sg s11">[u42, u7, u9]</text>
+<rect x="22" y="206" width="150" height="24" rx="5" class="fam o"/><text x="97" y="222" class="c b am s11">search index</text>
+<path d="M174 218H190" class="A Aam"/>
+<rect x="194" y="206" width="144" height="24" rx="5" class="fsg o"/><text x="266" y="222" class="c sg s11">ids → GET each</text>
+<text x="180" y="254" class="c b rd s13">don't scan keys; design for the query</text>
+</g>
+</svg>

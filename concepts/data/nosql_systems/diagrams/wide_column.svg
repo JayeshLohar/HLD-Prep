@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1540" width="1600" height="1540" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.sl{fill:#475569}.z1{font-size:13px}.z2{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.o{stroke-opacity:.5;stroke-width:1.3}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.gr1{stroke:#4f8a62;marker-end:url(#a-gr)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.s1{fill:#76689a}.s11{stroke:#76689a;marker-end:url(#a-s1)}.s2{fill:#52708f}.s21{stroke:#52708f;marker-end:url(#a-s2)}.s3{fill:#a0804e}.s31{stroke:#a0804e;marker-end:url(#a-s3)}.ok{fill:#2f6b47}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1540" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">🗃️ <tspan class="s2">Wide-Column</tspan> Stores: Partitioned, Sorted, Sparse</text>
+<text x="30" y="94" class="g" font-size="15">Rows grouped by a partition key, sorted on disk by clustering keys, and stored sparsely so each row keeps only the columns it has.</text>
+
+<rect x="30" y="140" width="1540" height="470" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="360" height="30" rx="6" fill="#52708f"/><text x="230" y="147" class="c w">🧱 DATA MODEL &amp; WRITE PATH</text>
+
+<g transform="translate(50,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🗂️ Rows grouped, sorted, sparse</text><text x="719" y="24" class="e m g z2">PRIMARY KEY ((customer_id), order_date)</text>
+<text x="20" y="60" class="b dk z5">🧭 partition key → which node owns the row</text>
+<rect x="20" y="70" width="150" height="28" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><text x="95" y="88" class="c m s2 b z5">customer_id = 42</text>
+<path d="M172 84H198" class="A g1"/>
+<rect x="202" y="70" width="100" height="28" rx="5" fill="#f8f3ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="252" y="88" class="c s3 b z5">#️⃣ hash</text>
+<path d="M304 84H330" class="A s31"/>
+<rect x="334" y="70" width="95" height="28" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/>
+<rect x="429" y="70" width="95" height="28" fill="#eef5f0" stroke-width="1.4" stroke="#4f8a62" stroke-opacity=".6"/>
+<rect x="524" y="70" width="95" height="28" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/>
+<rect x="619" y="70" width="96" height="28" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/>
+<g class="c z5"><text x="381" y="88" class="dk">🖥️ N1</text><text x="476" y="88" class="gr b">🖥️ N2 ✅</text><text x="571" y="88" class="dk">🖥️ N3</text><text x="667" y="88" class="dk">🖥️ N4</text></g>
+<text x="20" y="124" class="g z5">🏘️ all rows for customer 42 live together on N2 → single-partition lookup</text>
+<text x="20" y="156" class="b dk z5">🔢 clustering key → on-disk sort order inside the partition</text>
+<g class="m b z5"><text x="20" y="181" class="s2">order_date</text><text x="20" y="207" class="g">total</text></g>
+<g stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5" fill="#f1f5f9"><rect x="120" y="166" width="82" height="22"/><rect x="205" y="166" width="82" height="22"/><rect x="630" y="166" width="82" height="22"/><rect x="120" y="192" width="82" height="22"/><rect x="205" y="192" width="82" height="22"/><rect x="630" y="192" width="82" height="22"/></g>
+<g stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5" fill="#eef5f0"><rect x="290" y="166" width="82" height="22"/><rect x="375" y="166" width="82" height="22"/><rect x="460" y="166" width="82" height="22"/><rect x="545" y="166" width="82" height="22"/><rect x="290" y="192" width="82" height="22"/><rect x="375" y="192" width="82" height="22"/><rect x="460" y="192" width="82" height="22"/><rect x="545" y="192" width="82" height="22"/></g>
+<g class="c m z5"><text x="161" y="181" class="dk">11-03</text><text x="246" y="181" class="dk">11-21</text><text x="331" y="181" class="gr b">12-02</text><text x="416" y="181" class="gr b">12-09</text><text x="501" y="181" class="gr b">12-17</text><text x="586" y="181" class="gr b">12-28</text><text x="671" y="181" class="dk">01-04</text>
+<text x="161" y="207" class="g">$30</text><text x="246" y="207" class="g">$12</text><text x="331" y="207" class="gr">$55</text><text x="416" y="207" class="gr">$8</text><text x="501" y="207" class="gr">$41</text><text x="586" y="207" class="gr">$19</text><text x="671" y="207" class="g">$27</text></g>
+<path d="M290 220v6H627v-6" fill="none" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".6"/>
+<text x="458" y="242" class="c gr b z5">📅 December slice = 1 sequential read</text>
+<text x="20" y="242" class="g z5">⏩ sorted ascending</text>
+<text x="20" y="272" class="b dk z5">🕳️ sparse columns: store only the values a row has</text>
+<g class="c m z5 g"><text x="115" y="292">id</text><text x="189" y="292">email</text><text x="263" y="292">phone</text><text x="337" y="292">promo</text><text x="411" y="292">gift</text><text x="485" y="292">ref</text></g>
+<g class="m g z5"><text x="20" y="315">row 1</text><text x="20" y="337">row 2</text><text x="20" y="359">row 3</text></g>
+<g fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"><rect x="80" y="300" width="70" height="20" rx="3"/><rect x="154" y="300" width="70" height="20" rx="3"/><rect x="80" y="322" width="70" height="20" rx="3"/><rect x="228" y="322" width="70" height="20" rx="3"/><rect x="302" y="322" width="70" height="20" rx="3"/><rect x="80" y="344" width="70" height="20" rx="3"/><rect x="154" y="344" width="70" height="20" rx="3"/><rect x="376" y="344" width="70" height="20" rx="3"/><rect x="450" y="344" width="70" height="20" rx="3"/></g>
+<g fill="none" stroke-width="1" stroke="#cbd5e1" stroke-dasharray="3 3"><rect x="228" y="300" width="70" height="20" rx="3"/><rect x="302" y="300" width="70" height="20" rx="3"/><rect x="376" y="300" width="70" height="20" rx="3"/><rect x="450" y="300" width="70" height="20" rx="3"/><rect x="154" y="322" width="70" height="20" rx="3"/><rect x="376" y="322" width="70" height="20" rx="3"/><rect x="450" y="322" width="70" height="20" rx="3"/><rect x="228" y="344" width="70" height="20" rx="3"/><rect x="302" y="344" width="70" height="20" rx="3"/></g>
+<g class="c m z5 s1"><text x="115" y="315">u1</text><text x="189" y="315">a@x</text><text x="115" y="337">u2</text><text x="263" y="337">555-01</text><text x="337" y="337">SPRING</text><text x="115" y="359">u3</text><text x="189" y="359">c@x</text><text x="411" y="359">wrap</text><text x="485" y="359">ad:7</text></g>
+<g class="z5"><text x="540" y="315" class="gr">✅ blank = not stored</text><text x="540" y="337" class="g">🧩 rows differ freely</text><text x="540" y="359" class="g">💾 no empty slots</text></g>
+<text x="367" y="407" class="c s2 z1">🗂️ partition key = where · clustering key = order · sparse = only what exists</text>
+</g>
+
+<g transform="translate(815,170)">
+<rect width="735" height="420" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">✍️ Write path: log, memtable, SSTables</text><text x="719" y="24" class="e g z2">LSM tree</text>
+<text x="20" y="60" class="b dk z5">📥 every write: append to the log, then insert in memory</text>
+<rect x="20" y="86" width="90" height="40" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="65" y="111" class="c s2 b z5">✍️ write</text>
+<path d="M112 98L166 86" class="A s21"/><path d="M112 114L166 126" class="A s21"/>
+<rect x="170" y="70" width="250" height="30" rx="6" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="295" y="90" class="c s3 b z5">📜 1 · commit log (WAL)</text>
+<rect x="170" y="112" width="250" height="30" rx="6" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="295" y="132" class="c s1 b z5">🧠 2 · memtable (RAM)</text>
+<g class="z5"><text x="436" y="90" class="g">💾 durable, for crash recovery</text><text x="436" y="132" class="g">⚡ fast absorb, sorted in RAM</text></g>
+<text x="20" y="168" class="b dk z5">🧊 memtable full → flush to an immutable SSTable (HFile)</text>
+<rect x="20" y="178" width="140" height="28" rx="5" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="90" y="196" class="c s1 b z5">🧠 memtable full</text>
+<path d="M162 192H188" class="A gr1"/>
+<rect x="192" y="178" width="150" height="28" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="267" y="196" class="c gr b z5">🆕 SSTable 4</text>
+<text x="356" y="196" class="g z5">🔒 immutable · never edited in place</text>
+<text x="20" y="232" class="b dk z5">🧹 compaction: merge SSTables, drop tombstones</text>
+<g class="m z5">
+<rect x="20" y="242" width="150" height="22" rx="4" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="30" y="257" class="dk">SST 1 · k1 k3</text>
+<rect x="20" y="268" width="150" height="22" rx="4" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="30" y="283" class="dk">SST 2 · k1′ k5</text>
+<rect x="20" y="294" width="150" height="22" rx="4" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="30" y="309" class="dk">SST 3 · k3 🪦</text>
+<rect x="20" y="320" width="150" height="22" rx="4" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="30" y="335" class="gr">SST 4 · k7</text>
+</g>
+<path d="M172 253C192 253 192 292 210 292M172 279C192 279 192 292 210 292M172 305C192 305 192 292 210 292M172 331C192 331 192 292 210 292" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-opacity=".85"/><path d="M210 292H237" class="A g1"/>
+<rect x="241" y="268" width="170" height="48" rx="8" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="326" y="288" class="c s3 b z5">⚙️ merge-sort</text><text x="326" y="306" class="c g z5">by key, newest wins</text>
+<path d="M413 292H449" class="A gr1"/>
+<rect x="453" y="274" width="262" height="36" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.4" stroke-opacity=".5"/><text x="584" y="297" class="c gr b z5">✅ 1 compact SSTable</text>
+<g class="z5"><text x="453" y="332" class="g">🪦 tombstones dropped</text><text x="453" y="350" class="g">💾 space reclaimed</text><text x="453" y="368" class="gr">📖 fewer files per read</text></g>
+<text x="367" y="407" class="c s2 z1">✍️ sequential appends absorb heavy writes · compaction keeps reads fast</text>
+</g>
+
+<rect x="30" y="670" width="1540" height="470" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="656" width="440" height="30" rx="6" fill="#76689a"/><text x="270" y="677" class="c w">⚙️ SYSTEMS: CASSANDRA · HBASE · BIGTABLE</text>
+
+<g transform="translate(50,700)">
+<rect width="490" height="420" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">💍 Cassandra: masterless ring</text><text x="474" y="24" class="e g z2">LSM · tunable CL</text>
+<text x="20" y="60" class="b dk z5">🔁 peer-to-peer, replication factor 3</text>
+<rect x="20" y="86" width="80" height="28" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><text x="60" y="104" class="c s2 b z5">🧑‍💻 client</text>
+<path d="M102 100H128" class="A s21"/>
+<rect x="132" y="82" width="120" height="36" rx="6" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="192" y="98" class="c s1 b z5">🧭 coordinator</text><text x="192" y="112" class="c g z5">any node</text>
+<path d="M254 100L296 76" class="A s11"/><path d="M254 100L296 104" class="A s11"/><path d="M254 100L296 132" class="A s11"/>
+<g class="c z5">
+<rect x="300" y="64" width="170" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="385" y="80" class="gr b">🖥️ replica 1 ✅</text>
+<rect x="300" y="92" width="170" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="385" y="108" class="gr b">🖥️ replica 2 ✅</text>
+<rect x="300" y="120" width="170" height="24" rx="5" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="385" y="136" class="dk">🖥️ replica 3 ⏳</text>
+</g>
+<text x="20" y="168" class="g z5">👑 no leader: any node takes any request</text>
+<text x="20" y="194" class="b dk z5">🎚️ consistency level, chosen per query</text>
+<g class="c m z5">
+<rect x="20" y="204" width="130" height="22" rx="4" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="85" y="219" class="s1 b">ONE</text>
+<rect x="20" y="230" width="130" height="22" rx="4" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="85" y="245" class="s1 b">QUORUM</text>
+<rect x="20" y="256" width="130" height="22" rx="4" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="85" y="271" class="s1 b">LOCAL_QUORUM</text>
+<rect x="20" y="282" width="130" height="22" rx="4" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="85" y="297" class="s1 b">ALL</text>
+</g>
+<g class="m dk z5"><text x="162" y="219">1/3 acks</text><text x="162" y="245">2/3 acks</text><text x="162" y="271">2/3 in DC</text><text x="162" y="297">3/3 acks</text></g>
+<g class="z5"><text x="270" y="219" class="s3">⚡ fastest, may be stale</text><text x="270" y="245" class="gr">⚖️ balanced, R+W &gt; RF</text><text x="270" y="271" class="gr">🌍 no cross-DC wait</text><text x="270" y="297" class="rd">🐢 freshest, fragile</text></g>
+<text x="20" y="328" class="b dk z5">🩹 replicas converge through repair</text>
+<g class="c z5">
+<rect x="20" y="338" width="145" height="24" rx="5" fill="#f8f3ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="92" y="354" class="s3 b">💌 hinted handoff</text>
+<rect x="172" y="338" width="125" height="24" rx="5" fill="#f8f3ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="234" y="354" class="s3 b">📖 read repair</text>
+<rect x="304" y="338" width="166" height="24" rx="5" fill="#f8f3ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="387" y="354" class="s3 b">🔄 anti-entropy</text>
+</g>
+<text x="20" y="384" class="g z5">✍️ LSM write path absorbs heavy write load</text>
+<text x="245" y="407" class="c s1 z1">💍 always writable · tune latency vs staleness</text>
+</g>
+
+<g transform="translate(555,700)">
+<rect width="490" height="420" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🐘 HBase: regions on HDFS</text><text x="474" y="24" class="e g z2">strong single-row</text>
+<text x="20" y="60" class="b dk z5">🧩 table split into ordered key ranges (regions)</text>
+<g stroke-width="1.3" stroke="#76689a" stroke-opacity=".5" fill="#f2f0f7"><rect x="20" y="70" width="150" height="26"/><rect x="170" y="70" width="150" height="26"/><rect x="320" y="70" width="150" height="26"/></g>
+<g class="c m z5 s1 b"><text x="95" y="87">R1 · a–h</text><text x="245" y="87">R2 · i–p</text><text x="395" y="87">R3 · q–z</text></g>
+<path d="M95 98V120" class="A s11"/><path d="M245 98V120" class="A s11"/><path d="M395 98V120" class="A s11"/>
+<g class="c z5">
+<rect x="30" y="124" width="130" height="30" rx="6" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="95" y="143" class="dk b">🖥️ RS 1</text>
+<rect x="180" y="124" width="130" height="30" rx="6" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="245" y="143" class="dk b">🖥️ RS 2</text>
+<rect x="330" y="124" width="130" height="30" rx="6" fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"/><text x="395" y="143" class="dk b">🖥️ RS 3</text>
+</g>
+<path d="M95 156V170" class="A g1"/><path d="M245 156V170" class="A g1"/><path d="M395 156V170" class="A g1"/>
+<rect x="20" y="174" width="450" height="40" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/><text x="245" y="191" class="c dk b z5">🗄️ HDFS · HFiles + WAL</text><text x="245" y="206" class="c g z5">replicated blocks</text>
+<text x="20" y="240" class="b dk z5">🔒 one region server owns each key range</text>
+<rect x="20" y="250" width="80" height="28" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><text x="60" y="268" class="c s2 b z5">🧑‍💻 client</text>
+<path d="M102 264H128" class="A s21"/>
+<rect x="132" y="250" width="160" height="28" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="212" y="268" class="c gr b z5">🖥️ RS 2 · owns i–p</text>
+<text x="304" y="268" class="g z5">👑 single writer</text>
+<text x="20" y="298" class="gr z5">✅ strongly consistent single-row reads &amp; writes</text>
+<text x="20" y="324" class="b dk z5">💥 failover = region reassignment</text>
+<g class="c z5">
+<rect x="20" y="334" width="120" height="24" rx="5" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/><text x="80" y="350" class="rd b">💥 RS 2 down</text>
+<rect x="172" y="334" width="150" height="24" rx="5" fill="#f8f3ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/><text x="247" y="350" class="s3 b">🧭 master reassigns</text>
+<rect x="354" y="334" width="116" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="412" y="350" class="gr b">🖥️ RS 3</text>
+</g>
+<path d="M142 346H168" class="A s31"/><path d="M324 346H350" class="A gr1"/>
+<text x="20" y="384" class="g z5">⏳ region briefly unavailable during the move</text>
+<text x="245" y="407" class="c s1 z1">🐘 ordered regions · strong per-row · HDFS storage</text>
+</g>
+
+<g transform="translate(1060,700)">
+<rect width="490" height="420" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="370" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">☁️ Bigtable: tablets, shared storage</text><text x="474" y="24" class="e g z2">compute ≠ storage</text>
+<text x="20" y="60" class="b dk z5">🧱 compute nodes serve tablets; storage is shared</text>
+<g class="c z5">
+<rect x="20" y="70" width="140" height="30" rx="6" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="90" y="89" class="s1 b">🖥️ node 1</text>
+<rect x="175" y="70" width="140" height="30" rx="6" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="245" y="89" class="s1 b">🖥️ node 2</text>
+<rect x="330" y="70" width="140" height="30" rx="6" fill="#f2f0f7" stroke-width="1.3" stroke="#76689a" stroke-opacity=".5"/><text x="400" y="89" class="s1 b">🖥️ node 3</text>
+</g>
+<path d="M90 102V136" class="A s11"/><path d="M245 102V136" class="A s11"/><path d="M400 102V136" class="A s11"/>
+<g class="g z5"><text x="98" y="128">serves</text><text x="253" y="128">serves</text><text x="408" y="128">serves</text></g>
+<rect x="20" y="140" width="450" height="68" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/>
+<g class="c m z5">
+<rect x="45" y="150" width="90" height="22" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".6"/><text x="90" y="165" class="dk">T1 · a–h</text>
+<rect x="200" y="150" width="90" height="22" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".6"/><text x="245" y="165" class="dk">T2 · i–p</text>
+<rect x="355" y="150" width="90" height="22" rx="4" fill="#fff" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".6"/><text x="400" y="165" class="dk">T3 · q–z</text>
+</g>
+<text x="245" y="196" class="c dk b z5">🗄️ distributed storage (Colossus)</text>
+<text x="20" y="232" class="g z5">🔀 rebalance = reassign a tablet, no data copy</text>
+<text x="20" y="258" class="b dk z5">🔒 strong single-row operations</text>
+<g class="c z5">
+<rect x="20" y="268" width="220" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="130" y="284" class="gr b">✍️ atomic row mutation</text>
+<rect x="250" y="268" width="220" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="360" y="284" class="gr b">➕ read-modify-write</text>
+</g>
+<text x="20" y="318" class="b dk z5">📏 predictable low-latency range scans</text>
+<g stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5" fill="#f1f5f9"><rect x="20" y="328" width="52" height="20" rx="3"/><rect x="76" y="328" width="52" height="20" rx="3"/><rect x="356" y="328" width="52" height="20" rx="3"/><rect x="412" y="328" width="52" height="20" rx="3"/></g>
+<g stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5" fill="#eef5f0"><rect x="132" y="328" width="52" height="20" rx="3"/><rect x="188" y="328" width="52" height="20" rx="3"/><rect x="244" y="328" width="52" height="20" rx="3"/><rect x="300" y="328" width="52" height="20" rx="3"/></g>
+<g class="c m z5"><text x="46" y="342" class="dk">a</text><text x="102" y="342" class="dk">c</text><text x="158" y="342" class="gr b">f</text><text x="214" y="342" class="gr b">h</text><text x="270" y="342" class="gr b">k</text><text x="326" y="342" class="gr b">m</text><text x="382" y="342" class="dk">p</text><text x="438" y="342" class="dk">s</text></g>
+<path d="M132 352v6H352v-6" fill="none" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".6"/>
+<text x="242" y="376" class="c gr z5">✅ scan f → m: one contiguous range</text>
+<text x="245" y="407" class="c s1 z1">☁️ no disk pinning · fast rebalance · strong per-row</text>
+</g>
+
+<rect x="30" y="1180" width="760" height="330" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/><rect x="40" y="1206" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="50" y="1166" width="360" height="30" rx="6" fill="#a0804e"/><text x="230" y="1187" class="c w">🎯 QUERY-FIRST TABLE DESIGN</text>
+<text x="50" y="1226" class="b dk z5">📋 one table per query: write the same order twice</text>
+<rect x="50" y="1264" width="140" height="56" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="120" y="1288" class="c s2 b z5">🧾 new order</text><text x="120" y="1306" class="c g z5">1 app write</text>
+<path d="M192 1292L246 1268" class="A s31"/><path d="M192 1292L246 1324" class="A s31"/>
+<rect x="250" y="1240" width="330" height="48" rx="6" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="262" y="1259" class="m s3 b z5">📦 orders_by_customer</text><text x="262" y="1278" class="m g z5">((customer_id), order_date)</text>
+<rect x="250" y="1300" width="330" height="48" rx="6" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/><text x="262" y="1319" class="m s3 b z5">📅 orders_by_date</text><text x="262" y="1338" class="m g z5">((order_date), order_id)</text>
+<g class="z5"><text x="594" y="1262" class="gr">🔍 cust 42's orders</text><text x="594" y="1280" class="g">1 partition</text><text x="594" y="1322" class="gr">🔍 all orders on 12-09</text><text x="594" y="1340" class="g">1 partition</text></g>
+<text x="50" y="1384" class="rd b z5">🚫 expensive here</text><text x="420" y="1384" class="gr b z5">✅ do instead</text>
+<g class="z5"><text x="50" y="1408" class="rd">🔀 ad-hoc filters across partitions</text><text x="50" y="1428" class="rd">🔗 joins: none at the server</text><text x="50" y="1448" class="rd">🗂️ secondary indexes hit every node</text>
+<text x="420" y="1408" class="dk">📋 list access patterns first</text><text x="420" y="1428" class="dk">🧬 duplicate data per query</text><text x="420" y="1448" class="dk">✍️ writes are cheap; make reads cheap</text></g>
+<text x="410" y="1484" class="c s3 z1">🎯 design tables from queries · duplication is the norm, not a smell</text>
+
+<rect x="810" y="1180" width="760" height="330" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/><rect x="820" y="1206" width="740" height="294" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="830" y="1166" width="280" height="30" rx="6" fill="#b65a5a"/><text x="970" y="1187" class="c w">⚠️ WATCH-OUTS</text>
+<path d="M1190 1218V1488" fill="none" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="830" y="1226" class="rd b z5">📈 unbounded partitions</text><text x="1180" y="1226" class="e m g z5">((sensor_id))</text>
+<g class="m g z5"><text x="830" y="1252">day 1</text><text x="830" y="1280">month 6</text><text x="830" y="1308">year 2</text></g>
+<rect x="900" y="1238" width="30" height="20" rx="3" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/>
+<rect x="900" y="1266" width="120" height="20" rx="3" fill="#f8f3ea" stroke-width="1.3" stroke="#a0804e" stroke-opacity=".5"/>
+<rect x="900" y="1294" width="270" height="20" rx="3" fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"/>
+<g class="c m z5"><text x="960" y="1281" class="s3">sensor 7</text><text x="1035" y="1309" class="rd b">sensor 7 · never stops growing</text></g>
+<g class="z5"><text x="830" y="1342" class="rd">🧹 heavy compactions</text><text x="830" y="1360" class="rd">🧠 memory pressure</text><text x="830" y="1378" class="rd">📖 high read amplification</text></g>
+<text x="830" y="1406" class="gr b z5">✅ add a time bucket to the key</text>
+<rect x="830" y="1416" width="150" height="24" rx="5" fill="#eef2f7" stroke-width="1.3" stroke="#52708f" stroke-opacity=".5"/><text x="905" y="1432" class="c m s2 b z5">((sensor_id, day))</text>
+<path d="M982 1428H1006" class="A gr1"/>
+<g class="c m z5">
+<rect x="1010" y="1416" width="50" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="1035" y="1432" class="gr">d1</text>
+<rect x="1065" y="1416" width="50" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="1090" y="1432" class="gr">d2</text>
+<rect x="1120" y="1416" width="50" height="24" rx="5" fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".5"/><text x="1145" y="1432" class="gr">d3</text>
+</g>
+<text x="830" y="1466" class="g z5">📏 every partition stays bounded</text>
+
+<text x="1200" y="1226" class="rd b z5">🌊 wide-row fan-out</text>
+<rect x="1200" y="1238" width="350" height="24" rx="5" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-opacity=".5"/><text x="1210" y="1254" class="m dk z5">SELECT * WHERE sensor_id = 7</text>
+<text x="1200" y="1282" class="rd z5">❌ no bounds → scan the whole row</text>
+<g fill="#f8eeee" stroke-width="1.3" stroke="#b65a5a" stroke-opacity=".5"><rect x="1200" y="1290" width="31" height="18" rx="2"/><rect x="1235" y="1290" width="31" height="18" rx="2"/><rect x="1270" y="1290" width="31" height="18" rx="2"/><rect x="1305" y="1290" width="31" height="18" rx="2"/><rect x="1340" y="1290" width="31" height="18" rx="2"/><rect x="1375" y="1290" width="31" height="18" rx="2"/><rect x="1410" y="1290" width="31" height="18" rx="2"/><rect x="1445" y="1290" width="31" height="18" rx="2"/><rect x="1480" y="1290" width="31" height="18" rx="2"/><rect x="1515" y="1290" width="35" height="18" rx="2"/></g>
+<g class="z5"><text x="1200" y="1332" class="rd">🐢 p99 tail latency stalls</text><text x="1200" y="1350" class="rd">🧵 worker threads tied up</text></g>
+<text x="1200" y="1378" class="gr b z5">✅ bound the slice + page it</text>
+<rect x="1200" y="1388" width="350" height="24" rx="5" fill="#fff" stroke="#4f8a62" stroke-width="1.2" stroke-opacity=".5"/><text x="1210" y="1404" class="m dk z5">… AND ts &gt; now-1h LIMIT 100</text>
+<g fill="#f1f5f9" stroke-width="1.2" stroke="#94a3b8" stroke-opacity=".5"><rect x="1200" y="1420" width="31" height="18" rx="2"/><rect x="1235" y="1420" width="31" height="18" rx="2"/><rect x="1270" y="1420" width="31" height="18" rx="2"/><rect x="1305" y="1420" width="31" height="18" rx="2"/><rect x="1340" y="1420" width="31" height="18" rx="2"/><rect x="1375" y="1420" width="31" height="18" rx="2"/><rect x="1410" y="1420" width="31" height="18" rx="2"/><rect x="1445" y="1420" width="31" height="18" rx="2"/></g>
+<g fill="#eef5f0" stroke-width="1.3" stroke="#4f8a62" stroke-opacity=".6"><rect x="1480" y="1420" width="31" height="18" rx="2"/><rect x="1515" y="1420" width="35" height="18" rx="2"/></g>
+<text x="1200" y="1466" class="gr z5">⚡ short sequential read · steady latency</text>
+</svg>

@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2330" width="1600" height="2330" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,monospace}.dk{fill:#334155}.g{fill:#5b6b80}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.s1{fill:#52708f}.s2{fill:#76689a}.s3{fill:#a0804e}.s4{fill:#5b8a7a}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.wt{fill:#fff;font-weight:700}.z0{font-size:11px}.z1{font-size:15px}.z2{font-size:13px}.z5{font-size:14px}.z6{font-size:17px}.A{fill:none;stroke-width:1.5;stroke-linecap:round}.g1{stroke:#94a3b8;marker-end:url(#mg)}.s11{stroke:#52708f;marker-end:url(#m1)}.s21{stroke:#76689a;marker-end:url(#m2)}.s31{stroke:#a0804e;marker-end:url(#m3)}.s41{stroke:#5b8a7a;marker-end:url(#m4)}</style>
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="m4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="2330" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk" font-size="30" font-weight="700">🌐 NewSQL · <tspan class="s1">SQL + ACID, Scaled Out</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Keep SQL and ACID transactions while scaling writes and storage across nodes: distribution lives in storage + consensus, not in your app.</text>
+
+<!-- ============ CORE DISTRIBUTED MECHANICS ============ -->
+<rect x="30" y="140" width="1540" height="530" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="126" width="380" height="30" rx="6" fill="#52708f"/><text x="240" y="147" class="c w">⚙️ CORE DISTRIBUTED MECHANICS</text>
+
+<g transform="translate(50,180)">
+<rect width="490" height="470" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="420" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🧩 Automatic sharding</text><text x="474" y="24" class="e g z2">auto-split · auto-move</text>
+<text x="20" y="66" class="b dk z5">🔑 key space split into contiguous ranges</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-opacity=".6"><rect x="20" y="76" width="110" height="36" rx="4"/><rect x="133" y="76" width="110" height="36" rx="4"/><rect x="246" y="76" width="110" height="36" rx="4"/><rect x="359" y="76" width="110" height="36" rx="4"/></g>
+<g class="c"><text x="75" y="91" class="b s1 z2">R1</text><text x="75" y="106" class="g z0">a – f</text><text x="188" y="91" class="b s1 z2">R2</text><text x="188" y="106" class="g z0">f – m</text><text x="301" y="91" class="b s1 z2">R3</text><text x="301" y="106" class="g z0">m – s</text><text x="414" y="91" class="b s1 z2">R4</text><text x="414" y="106" class="g z0">s – z</text></g>
+<text x="20" y="132" class="g z2">▲ each range ≈ one shard, replicated on its own</text>
+<text x="20" y="162" class="b dk z5">📈 range grows → split → rebalance</text>
+<text x="20" y="196" class="g z0">before</text><text x="20" y="254" class="g z0">after</text>
+<path d="M36 204V236" class="A s11"/>
+<g fill="#fff" stroke="#cbd5e1"><rect x="70" y="172" width="125" height="40" rx="5"/><rect x="203" y="172" width="125" height="40" rx="5"/><rect x="336" y="172" width="125" height="40" rx="5"/><rect x="70" y="230" width="125" height="40" rx="5"/><rect x="203" y="230" width="125" height="40" rx="5"/><rect x="336" y="230" width="125" height="40" rx="5"/></g>
+<g class="b g z0"><text x="78" y="184">N1</text><text x="211" y="184">N2</text><text x="344" y="184">N3</text><text x="78" y="242">N1</text><text x="211" y="242">N2</text><text x="344" y="242">N3</text></g>
+<g fill="#eef2f7" stroke="#52708f" stroke-opacity=".6"><rect x="78" y="188" width="36" height="16" rx="3"/><rect x="211" y="188" width="36" height="16" rx="3"/><rect x="344" y="188" width="36" height="16" rx="3"/><rect x="78" y="246" width="36" height="16" rx="3"/><rect x="118" y="246" width="44" height="16" rx="3"/><rect x="211" y="246" width="36" height="16" rx="3"/><rect x="344" y="246" width="36" height="16" rx="3"/></g>
+<rect x="118" y="188" width="70" height="16" rx="3" fill="#b65a5a" fill-opacity=".25" stroke="#b65a5a"/>
+<rect x="251" y="246" width="44" height="16" rx="3" fill="#4f8a62" fill-opacity=".55" stroke="#4f8a62"/>
+<g class="c z0"><text x="96" y="200" class="s1">R1</text><text x="153" y="200" class="b rd">R2 🔥 big</text><text x="229" y="200" class="s1">R3</text><text x="362" y="200" class="s1">R4</text><text x="96" y="258" class="s1">R1</text><text x="140" y="258" class="s1">R2a</text><text x="229" y="258" class="s1">R3</text><text x="273" y="258" class="wt">R2b</text><text x="362" y="258" class="s1">R4</text></g>
+<text x="20" y="292" class="g z2">✂️ hot R2 splits; R2b moves to quieter N2</text>
+<text x="20" y="324" class="b dk z5">🔀 two ways to partition</text>
+<text x="20" y="348" class="b s1 z2">📏 range</text><text x="110" y="348" class="g z2">ordered scans · serial keys → hot tail</text>
+<text x="20" y="370" class="b s1 z2">#️⃣ hash</text><text x="110" y="370" class="g z2">even writes · range scans fan out</text>
+<text x="20" y="402" class="gr z2">✅ no shard map or resharding code in the app</text>
+<text x="20" y="424" class="rd z2">⚠️ key choice still decides hot spots</text>
+<text x="245" y="452" class="c s1 z1">🧩 data spreads out as it grows</text>
+</g>
+
+<g transform="translate(555,180)">
+<rect width="490" height="470" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="420" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🗳️ Consensus replication</text><text x="474" y="24" class="e g z2">Raft / Paxos</text>
+<text x="20" y="66" class="b dk z5">👑 one shard = one replica group</text>
+<rect x="20" y="84" width="96" height="30" rx="5" fill="#fff" stroke="#cbd5e1"/><text x="68" y="104" class="c dk z2">📱 client</text>
+<path d="M118 99H176" class="A g1"/><text x="147" y="92" class="c g z0">write</text>
+<rect x="180" y="78" width="130" height="42" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.5"/>
+<text x="245" y="96" class="c b s1 z2">👑 leader</text><text x="245" y="112" class="c g z0">zone A</text>
+<path d="M222 122L150 176M268 122L340 176" class="A s11"/>
+<text x="245" y="140" class="c s1 z0">1. replicate</text>
+<text x="245" y="156" class="c s1 z0">2. 2 of 3 ack</text><text x="245" y="172" class="c s1 z0">3. commit</text>
+<g fill="#fff" stroke="#52708f" stroke-opacity=".6"><rect x="60" y="180" width="130" height="42" rx="6"/><rect x="300" y="180" width="130" height="42" rx="6"/></g>
+<g class="c"><text x="125" y="198" class="b s1 z2">follower</text><text x="125" y="214" class="g z0">zone B</text><text x="365" y="198" class="b s1 z2">follower</text><text x="365" y="214" class="g z0">zone C</text></g>
+<text x="20" y="250" class="g z2">💥 lose zone C → A + B still a majority ✅</text>
+<text x="20" y="282" class="b dk z5">🧮 quorum math</text>
+<g class="g z0"><text x="30" y="302">replicas</text><text x="180" y="302">majority</text><text x="330" y="302">survives</text></g>
+<g fill="#fff" stroke="#e2e8f0"><rect x="20" y="308" width="450" height="22" rx="4"/><rect x="20" y="334" width="450" height="22" rx="4"/></g>
+<g class="b s1 z2"><text x="30" y="324">3</text><text x="180" y="324">2</text><text x="330" y="324">1 failure</text><text x="30" y="350">5</text><text x="180" y="350">3</text><text x="330" y="350">2 failures</text></g>
+<text x="20" y="382" class="gr z2">✅ reads + writes survive node or zone loss</text>
+<text x="20" y="402" class="gr z2">✅ leader dies → followers elect a new one</text>
+<text x="20" y="424" class="rd z2">⚠️ every write waits for a majority round trip</text>
+<text x="245" y="452" class="c s1 z1">🗳️ majority vote keeps data alive</text>
+</g>
+
+<g transform="translate(1060,180)">
+<rect width="490" height="470" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="420" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🔗 Distributed transactions</text><text x="474" y="24" class="e g z2">multi-shard ACID</text>
+<text x="20" y="66" class="b dk z5">💳 one transfer, two shards</text>
+<rect x="20" y="76" width="450" height="90" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m dk z2"><text x="30" y="96">BEGIN;</text><text x="30" y="116">UPDATE acct SET bal=bal-100 WHERE id=7;</text><text x="30" y="136">UPDATE acct SET bal=bal+100 WHERE id=912;</text><text x="30" y="156">COMMIT;</text></g>
+<g class="e b s1 z0"><text x="462" y="116">shard A</text><text x="462" y="136">shard B</text></g>
+<text x="20" y="194" class="b dk z5">🔁 coordinator flow</text>
+<rect x="20" y="222" width="130" height="46" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.5"/>
+<text x="85" y="242" class="c b s1 z2">🧭 coordinator</text><text x="85" y="258" class="c g z0">gateway node</text>
+<g fill="#fff" stroke="#52708f" stroke-opacity=".6"><rect x="330" y="204" width="140" height="34" rx="5"/><rect x="330" y="254" width="140" height="34" rx="5"/></g>
+<text x="400" y="226" class="c b s1 z2">🧱 shard A</text><text x="400" y="276" class="c b s1 z2">🧱 shard B</text>
+<path d="M152 238L326 222M152 254L326 270" class="A s11"/>
+<text x="240" y="218" class="c s1 z0">1. prepare on each shard</text>
+<text x="240" y="284" class="c s1 z0">2. commit once all say yes</text>
+<text x="20" y="324" class="b dk z5">🛡️ isolation levels</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-opacity=".5"><rect x="20" y="334" width="186" height="24" rx="12"/><rect x="214" y="334" width="196" height="24" rx="12"/></g>
+<g class="c s1 z2"><text x="113" y="351">serializable snapshot</text><text x="312" y="351">strict serializability</text></g>
+<text x="20" y="390" class="gr z2">✅ all shards commit, or none do</text>
+<text x="20" y="412" class="rd z2">⚠️ more shards touched → more round trips</text>
+<text x="245" y="452" class="c s1 z1">🔗 ACID without app-side locks</text>
+</g>
+
+<!-- ============ GLOBAL CONSISTENCY CLOCKS ============ -->
+<rect x="30" y="720" width="1540" height="440" rx="14" fill="#fff" stroke="#5b8a7a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="706" width="380" height="30" rx="6" fill="#5b8a7a"/><text x="240" y="727" class="c w">🕰️ GLOBAL CONSISTENCY CLOCKS</text>
+
+<g transform="translate(50,760)">
+<rect width="740" height="320" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="270" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s4 z6">🛰️ TrueTime</text><text x="724" y="24" class="e g z2">bounded uncertainty · hardware clocks</text>
+<text x="20" y="66" class="b dk z5">⏱️ TT.now() = [earliest, latest]</text>
+<g class="c g z0"><text x="70" y="92">earliest</text><text x="170" y="92">latest</text><text x="270" y="92">earliest</text><text x="370" y="92">latest</text></g>
+<rect x="70" y="100" width="100" height="26" rx="3" fill="#5b8a7a" fill-opacity=".18" stroke="#5b8a7a"/>
+<rect x="270" y="100" width="100" height="26" rx="3" fill="#4f8a62" fill-opacity=".15" stroke="#4f8a62"/>
+<text x="120" y="118" class="c b s4 z5">ε</text><text x="320" y="118" class="c b gr z5">ε</text>
+<path d="M30 140H384" class="A g1"/>
+<path d="M170 96V148" stroke="#a0804e" stroke-width="2"/><path d="M270 96V148" stroke="#4f8a62" stroke-width="2"/>
+<text x="170" y="162" class="c b s3 z0">s = commit ts</text><text x="270" y="162" class="c b gr z0">✅ visible</text>
+<text x="384" y="162" class="e g z0">time</text>
+<path d="M174 184H266" class="A s31"/><text x="220" y="202" class="c b s3 z2">⏳ commit-wait</text>
+<text x="20" y="236" class="m dk z2">wait until TT.now().earliest &gt; s</text>
+<text x="20" y="258" class="g z2">→ every node sees s as past ⇒ one order</text>
+<line x1="400" y1="54" x2="400" y2="276" stroke="#e2e8f0"/>
+<text x="420" y="66" class="b dk z5">🛰️ hardware-backed clocks</text>
+<text x="420" y="90" class="g z2">GPS + atomic clocks per datacenter</text>
+<text x="420" y="110" class="g z2">keep ε small and bounded</text>
+<text x="420" y="142" class="gr z2">✅ global order across regions</text>
+<text x="420" y="164" class="gr z2">✅ minimal lock wait</text>
+<text x="420" y="196" class="rd z2">⚠️ every commit waits out ε</text>
+<text x="420" y="218" class="rd z2">⚠️ special hardware → Spanner only</text>
+<rect x="420" y="234" width="196" height="24" rx="12" fill="#edf4f1" stroke="#5b8a7a" stroke-opacity=".5"/><text x="518" y="251" class="c s4 z2">🌐 Google Cloud Spanner</text>
+<text x="370" y="302" class="c s4 z1">🛰️ wait out the uncertainty, then commit</text>
+</g>
+
+<g transform="translate(810,760)">
+<rect width="740" height="320" rx="10" fill="#fff" stroke="#5b8a7a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="720" height="270" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s4 z6">🧮 Hybrid logical clocks (HLC)</text><text x="724" y="24" class="e g z2">wall time + logical counter</text>
+<text x="20" y="66" class="b dk z5">🔁 timestamp = (wall ms . counter)</text>
+<text x="20" y="114" class="b s4 z2">node A</text><text x="20" y="204" class="b s4 z2">node B</text>
+<path d="M80 110H384M80 200H384" class="A g1"/>
+<g fill="#5b8a7a"><circle cx="130" cy="110" r="5"/><circle cx="200" cy="110" r="5"/><circle cx="150" cy="200" r="5"/></g>
+<circle cx="290" cy="200" r="6" fill="#4f8a62"/>
+<g class="c m z0"><text x="130" y="98" class="dk">100.0</text><text x="200" y="98" class="dk">101.0 send</text><text x="150" y="220" class="dk">98.0</text><text x="290" y="220" class="b gr">101.1 recv</text></g>
+<path d="M203 114L286 194" class="A s41"/><text x="258" y="150" class="s4 z0">msg · 101.0</text>
+<text x="20" y="246" class="g z2">🐢 B's wall clock lags (99) but HLC jumps</text>
+<text x="20" y="266" class="g z2">to 101.1 → receive stays after send ✅</text>
+<line x1="400" y1="54" x2="400" y2="276" stroke="#e2e8f0"/>
+<text x="420" y="66" class="b dk z5">⚙️ update rules</text>
+<g class="m dk z2"><text x="420" y="90">local: max(wall, last)</text><text x="420" y="110">recv: max(wall, last, msg)</text><text x="420" y="130">same wall → counter + 1</text></g>
+<text x="420" y="162" class="gr z2">✅ commodity hardware, no GPS</text>
+<text x="420" y="184" class="gr z2">✅ tracks causality: A → B</text>
+<text x="420" y="216" class="rd z2">⚠️ needs NTP skew &lt; max offset</text>
+<rect x="420" y="234" width="150" height="24" rx="12" fill="#edf4f1" stroke="#5b8a7a" stroke-opacity=".5"/><text x="495" y="251" class="c s4 z2">🪳 CockroachDB</text>
+<text x="370" y="302" class="c s4 z1">🧮 causality on commodity clusters</text>
+</g>
+
+<rect x="50" y="1096" width="1500" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="70" y="1124" class="b s4 z5">⏱️ clock source by engine</text>
+<text x="400" y="1124" class="dk z5">🌐 Spanner → <tspan class="b s4">TrueTime</tspan></text>
+<text x="760" y="1124" class="dk z5">🪳 CockroachDB → <tspan class="b s4">HLC</tspan></text>
+<text x="1080" y="1124" class="dk z5">🐬 TiDB → <tspan class="b s4">central timestamp oracle (PD)</tspan></text>
+
+<!-- ============ TRADE-OFFS ============ -->
+<rect x="30" y="1210" width="1540" height="440" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1196" width="420" height="30" rx="6" fill="#a0804e"/><text x="260" y="1217" class="c w">⚖️ TRADE-OFFS · WHEN TO PICK NEWSQL</text>
+
+<g transform="translate(50,1250)">
+<rect width="490" height="380" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="330" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🌍 Cross-region write latency</text><text x="474" y="24" class="e g z2">+ RTT</text>
+<text x="20" y="66" class="b dk z5">🗺️ 3-region consensus group</text>
+<rect x="20" y="96" width="120" height="44" rx="6" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.5"/>
+<text x="80" y="114" class="c b s3 z2">👑 us-east</text><text x="80" y="130" class="c g z0">leader</text>
+<g fill="#fff" stroke="#a0804e" stroke-opacity=".6"><rect x="330" y="78" width="140" height="36" rx="6"/><rect x="330" y="128" width="140" height="36" rx="6"/></g>
+<text x="400" y="101" class="c b s3 z2">us-west</text><text x="400" y="151" class="c b s3 z2">eu-west</text>
+<path d="M142 112L326 96M142 124L326 146" class="A s31"/>
+<text x="234" y="94" class="c s3 z0">~60 ms RTT</text><text x="234" y="152" class="c s3 z0">~80 ms RTT</text>
+<text x="20" y="190" class="b dk z5">⏱️ commit latency</text><text x="470" y="190" class="e g z0">illustrative</text>
+<g class="g z2"><text x="20" y="214">single primary</text><text x="20" y="236">multi-zone</text><text x="20" y="258">multi-region</text></g>
+<rect x="150" y="202" width="12" height="16" rx="2" fill="#4f8a62" fill-opacity=".75"/><text x="170" y="214" class="b gr z2">1–5 ms</text>
+<rect x="150" y="224" width="30" height="16" rx="2" fill="#a0804e" fill-opacity=".6"/><text x="188" y="236" class="b s3 z2">2–10 ms</text>
+<rect x="150" y="246" width="300" height="16" rx="2" fill="#b65a5a" fill-opacity=".6"/><text x="444" y="258" class="e wt z2">60–150 ms</text>
+<text x="20" y="290" class="b dk z5">🩹 soften it</text>
+<text x="20" y="312" class="g z2">📍 pin rows near users (geo-partition)</text>
+<text x="20" y="332" class="g z2">📖 stale / follower reads where OK</text>
+<text x="245" y="362" class="c s3 z1">🌍 strict global writes cost latency</text>
+</g>
+
+<g transform="translate(555,1250)">
+<rect width="490" height="380" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="330" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">💸 Operational cost</text><text x="474" y="24" class="e g z2">vs one relational server</text>
+<text x="20" y="66" class="b dk z5">🏗️ what you run</text>
+<rect x="20" y="80" width="130" height="80" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="85" y="114" class="c b dk z2">🖥️ 1 primary</text><text x="85" y="132" class="c g z0">(+ optional replica)</text>
+<g class="c g z0"><text x="226" y="92">zone A</text><text x="324" y="92">zone B</text><text x="422" y="92">zone C</text></g>
+<g fill="#f8f3ea" stroke="#a0804e" stroke-opacity=".6"><rect x="188" y="100" width="76" height="16" rx="3"/><rect x="188" y="120" width="76" height="16" rx="3"/><rect x="188" y="140" width="76" height="16" rx="3"/><rect x="286" y="100" width="76" height="16" rx="3"/><rect x="286" y="120" width="76" height="16" rx="3"/><rect x="286" y="140" width="76" height="16" rx="3"/><rect x="384" y="100" width="76" height="16" rx="3"/><rect x="384" y="120" width="76" height="16" rx="3"/><rect x="384" y="140" width="76" height="16" rx="3"/></g>
+<path d="M266 128H284M364 128H382" stroke="#76689a" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="85" y="180" class="c g z2">1 box</text><text x="324" y="180" class="c g z2">3 zones × N nodes</text>
+<text x="20" y="210" class="b dk z5">💸 infra bill</text><text x="470" y="210" class="e g z0">illustrative</text>
+<g class="g z2"><text x="20" y="234">single server</text><text x="20" y="256">NewSQL</text></g>
+<rect x="150" y="222" width="60" height="16" rx="2" fill="#a0804e" fill-opacity=".5"/><text x="218" y="234" class="b s3 z2">1×</text>
+<rect x="150" y="244" width="150" height="16" fill="#a0804e" fill-opacity=".6"/><rect x="300" y="244" width="40" height="16" fill="#76689a" fill-opacity=".6"/><rect x="340" y="244" width="30" height="16" fill="#52708f" fill-opacity=".6"/>
+<text x="378" y="256" class="b rd z2">≈ 3–5×</text>
+<g fill-opacity=".6"><rect x="150" y="268" width="10" height="10" fill="#a0804e"/><rect x="236" y="268" width="10" height="10" fill="#76689a"/><rect x="336" y="268" width="10" height="10" fill="#52708f"/></g>
+<g class="g z0"><text x="164" y="277">replicas</text><text x="250" y="277">consensus</text><text x="350" y="277">coordinators</text></g>
+<text x="20" y="312" class="gr z2">✅ buys auto-failover, no reshard projects</text>
+<text x="20" y="332" class="rd z2">⚠️ overkill if one box fits the load</text>
+<text x="245" y="362" class="c s3 z1">💸 resilience paid in hardware</text>
+</g>
+
+<g transform="translate(1060,1250)">
+<rect width="490" height="380" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="330" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">✅ Beats manual sharding</text><text x="474" y="24" class="e g z2">vs app-level shards</text>
+<text x="20" y="66" class="b rd z5">🔧 manual shards</text><text x="254" y="66" class="b gr z5">🌐 NewSQL</text>
+<g fill="#fff" stroke="#e2e8f0"><rect x="20" y="76" width="450" height="22" rx="4"/><rect x="20" y="100" width="450" height="22" rx="4"/><rect x="20" y="124" width="450" height="22" rx="4"/><rect x="20" y="148" width="450" height="22" rx="4"/></g>
+<line x1="244" y1="76" x2="244" y2="170" stroke="#e2e8f0"/>
+<g class="rd z2"><text x="28" y="92">❌ cross-shard FKs break</text><text x="28" y="116">❌ resharding = migration</text><text x="28" y="140">❌ DIY region failover</text><text x="28" y="164">❌ routing in app code</text></g>
+<g class="gr z2"><text x="254" y="92">✅ FKs + joins span shards</text><text x="254" y="116">✅ ranges split + move</text><text x="254" y="140">✅ consensus failover</text><text x="254" y="164">✅ one SQL endpoint</text></g>
+<text x="20" y="200" class="b dk z5">🧭 decide</text>
+<rect x="20" y="210" width="220" height="64" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-opacity=".7"/>
+<rect x="250" y="210" width="220" height="64" rx="6" fill="#fbf0f0" stroke="#b65a5a" stroke-opacity=".7"/>
+<text x="30" y="230" class="b gr z2">✅ pick NewSQL</text><text x="260" y="230" class="b rd z2">🛑 stay single-node</text>
+<g class="g z0"><text x="30" y="248">outgrew one primary</text><text x="30" y="264">needs multi-region HA</text><text x="260" y="248">fits one box + replica</text><text x="260" y="264">one region · cost-first</text></g>
+<text x="20" y="312" class="gr z2">✅ keeps SQL + ACID, drops shard plumbing</text>
+<text x="20" y="332" class="rd z2">⚠️ still design keys to avoid hot ranges</text>
+<text x="245" y="362" class="c s3 z1">✅ earns its keep past one primary</text>
+</g>
+
+<!-- ============ ENGINES ============ -->
+<rect x="30" y="1700" width="1540" height="600" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1686" width="480" height="30" rx="6" fill="#76689a"/><text x="290" y="1707" class="c w">🗄️ ENGINES: SPANNER · COCKROACHDB · TIDB</text>
+
+<g transform="translate(50,1740)">
+<rect width="490" height="540" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="490" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🌐 Google Cloud Spanner</text><text x="474" y="24" class="e g z2">Paxos splits · TrueTime</text>
+<text x="20" y="66" class="b dk z5">🏗️ layers</text>
+<rect x="20" y="76" width="450" height="34" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="245" y="98" class="c b s2 z2">🧾 GoogleSQL · PostgreSQL interface</text>
+<rect x="20" y="118" width="450" height="34" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/><text x="245" y="140" class="c b s1 z2">🧠 distributed query + transactions</text>
+<rect x="20" y="160" width="450" height="100" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="245" y="178" class="c b s3 z2">💾 splits · auto split + rebalance</text>
+<g fill="#fff" stroke="#a0804e" stroke-opacity=".5"><rect x="30" y="186" width="130" height="64" rx="5"/><rect x="180" y="186" width="130" height="64" rx="5"/><rect x="330" y="186" width="130" height="64" rx="5"/></g>
+<g class="c b s3 z2"><text x="95" y="204">split 1</text><text x="245" y="204">split 2</text><text x="395" y="204">split 3</text></g>
+<g fill="#76689a"><circle cx="65" cy="220" r="6"/><circle cx="245" cy="220" r="6"/><circle cx="425" cy="220" r="6"/></g>
+<g fill="#fff" stroke="#76689a"><circle cx="95" cy="220" r="6"/><circle cx="125" cy="220" r="6"/><circle cx="215" cy="220" r="6"/><circle cx="275" cy="220" r="6"/><circle cx="365" cy="220" r="6"/><circle cx="395" cy="220" r="6"/></g>
+<g class="c g z0"><text x="95" y="242">Paxos × 3 zones</text><text x="245" y="242">Paxos × 3 zones</text><text x="395" y="242">Paxos × 3 zones</text></g>
+<text x="20" y="284" class="b s4 z2">🛰️ TrueTime timestamps every commit</text>
+<text x="20" y="312" class="b dk z5">🛡️ external consistency</text>
+<text x="20" y="332" class="g z2">= strict serializability across regions</text>
+<text x="20" y="352" class="g z2">⏳ commit-wait → reads see global order</text>
+<text x="20" y="378" class="gr z2">✅ no shard mgmt · clean regional failover</text>
+<text x="20" y="398" class="rd z2">⚠️ cross-region writes pay RTT</text>
+<text x="20" y="418" class="rd z2">⚠️ pricier than single-node databases</text>
+<text x="20" y="448" class="b dk z5">🎯 best fit</text>
+<g fill="#f2f0f7" stroke="#76689a" stroke-opacity=".5"><rect x="20" y="458" width="106" height="24" rx="12"/><rect x="136" y="458" width="160" height="24" rx="12"/><rect x="306" y="458" width="114" height="24" rx="12"/></g>
+<g class="c s2 z2"><text x="73" y="475">global OLTP</text><text x="216" y="475">strict consistency</text><text x="363" y="475">Google Cloud</text></g>
+<text x="245" y="516" class="c s2 z1">🌐 TrueTime-ordered global SQL</text>
+</g>
+
+<g transform="translate(555,1740)">
+<rect width="490" height="540" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="490" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🪳 CockroachDB</text><text x="474" y="24" class="e g z2">Raft ranges · Postgres wire</text>
+<text x="20" y="66" class="b dk z5">🏗️ every node is a SQL gateway</text>
+<rect x="20" y="76" width="450" height="30" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="245" y="96" class="c b s2 z2">🐘 PostgreSQL wire protocol</text>
+<path d="M90 108V120M245 108V120M400 108V120" class="A s21"/>
+<g fill="#fff" stroke="#76689a" stroke-opacity=".5"><rect x="20" y="122" width="140" height="62" rx="5"/><rect x="175" y="122" width="140" height="62" rx="5"/><rect x="330" y="122" width="140" height="62" rx="5"/></g>
+<g class="c b s2 z0"><text x="90" y="139">🖥️ node 1 · zone A</text><text x="245" y="139">🖥️ node 2 · zone B</text><text x="400" y="139">🖥️ node 3 · zone C</text></g>
+<g fill="#f2f0f7" stroke="#76689a" stroke-opacity=".5"><rect x="70" y="150" width="38" height="22" rx="3"/><rect x="112" y="150" width="38" height="22" rx="3"/><rect x="183" y="150" width="38" height="22" rx="3"/><rect x="267" y="150" width="38" height="22" rx="3"/><rect x="338" y="150" width="38" height="22" rx="3"/><rect x="380" y="150" width="38" height="22" rx="3"/></g>
+<g fill="#76689a" fill-opacity=".7"><rect x="28" y="150" width="38" height="22" rx="3"/><rect x="225" y="150" width="38" height="22" rx="3"/><rect x="422" y="150" width="38" height="22" rx="3"/></g>
+<g class="c z0"><text x="47" y="165" class="wt">r1</text><text x="89" y="165" class="s2">r2</text><text x="131" y="165" class="s2">r3</text><text x="202" y="165" class="s2">r1</text><text x="244" y="165" class="wt">r2</text><text x="286" y="165" class="s2">r3</text><text x="357" y="165" class="s2">r1</text><text x="399" y="165" class="s2">r2</text><text x="441" y="165" class="wt">r3</text></g>
+<text x="20" y="202" class="g z0">range ≈ 64 MB (configurable) · Raft × 3 · ■ = leaseholder</text>
+<text x="20" y="232" class="b dk z5">🌍 geo-partitioning</text>
+<text x="20" y="252" class="g z2">region='eu' rows → eu nodes, near users</text>
+<text x="20" y="282" class="b dk z5">🔥 primary key choice</text>
+<g class="g z2"><text x="20" y="304">serial id</text><text x="20" y="330">UUID / hash</text></g>
+<g fill="#f1f5f9" stroke="#cbd5e1"><rect x="130" y="291" width="76" height="18" rx="3"/><rect x="210" y="291" width="76" height="18" rx="3"/><rect x="290" y="291" width="76" height="18" rx="3"/></g>
+<rect x="370" y="291" width="76" height="18" rx="3" fill="#b65a5a" fill-opacity=".65" stroke="#b65a5a"/>
+<g fill="#4f8a62" fill-opacity=".45" stroke="#4f8a62"><rect x="130" y="317" width="76" height="18" rx="3"/><rect x="210" y="317" width="76" height="18" rx="3"/><rect x="290" y="317" width="76" height="18" rx="3"/><rect x="370" y="317" width="76" height="18" rx="3"/></g>
+<text x="408" y="304" class="c wt z0">🔥 hot</text>
+<g class="c wt z0"><text x="168" y="330">even</text><text x="248" y="330">even</text><text x="328" y="330">even</text><text x="408" y="330">even</text></g>
+<text x="20" y="360" class="g z2">🛡️ Raft per range + MVCC, serializable default</text>
+<text x="20" y="384" class="gr z2">✅ Postgres SQL · auto recovery multi-region</text>
+<text x="20" y="404" class="rd z2">⚠️ cross-region writes add latency</text>
+<text x="20" y="424" class="rd z2">⚠️ sequential IDs → hot ranges</text>
+<text x="20" y="448" class="b dk z5">🎯 best fit</text>
+<g fill="#f2f0f7" stroke="#76689a" stroke-opacity=".5"><rect x="20" y="458" width="114" height="24" rx="12"/><rect x="144" y="458" width="106" height="24" rx="12"/><rect x="260" y="458" width="168" height="24" rx="12"/></g>
+<g class="c s2 z2"><text x="77" y="475">multi-region</text><text x="197" y="475">multi-cloud</text><text x="344" y="475">Postgres-style OLTP</text></g>
+<text x="245" y="516" class="c s2 z1">🪳 Postgres-flavoured, region-proof</text>
+</g>
+
+<g transform="translate(1060,1740)">
+<rect width="490" height="540" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="490" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🐬 TiDB</text><text x="474" y="24" class="e g z2">SQL · TiKV · TiFlash · PD</text>
+<text x="20" y="66" class="b dk z5">🏗️ compute split from storage</text>
+<rect x="20" y="76" width="340" height="28" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/><text x="190" y="95" class="c b s2 z2">🐬 MySQL protocol clients</text>
+<rect x="20" y="114" width="340" height="40" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="190" y="132" class="c b s1 z2">🧠 TiDB SQL nodes (stateless)</text><text x="190" y="147" class="c g z0">scale out freely</text>
+<rect x="20" y="178" width="200" height="40" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="120" y="196" class="c b s2 z2">🗂️ TiKV · rows</text><text x="120" y="211" class="c g z0">Raft-replicated KV shards</text>
+<rect x="230" y="178" width="130" height="40" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".6"/>
+<text x="295" y="196" class="c b gr z2">📊 TiFlash</text><text x="295" y="211" class="c g z0">columnar replica</text>
+<path d="M120 156V174M295 156V174" class="A s11"/>
+<rect x="370" y="76" width="100" height="142" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".6"/>
+<text x="420" y="130" class="c b s3 z2">🧭 PD</text>
+<g class="c g z0"><text x="420" y="150">placement</text><text x="420" y="166">+ timestamps</text><text x="420" y="182">(TSO)</text></g>
+<text x="20" y="248" class="b dk z5">🔀 HTAP routing</text>
+<text x="20" y="272" class="g z2">🛒 order lookup</text><path d="M176 268H214" class="A g1"/><text x="224" y="272" class="b s2 z2">TiKV (row)</text>
+<text x="20" y="296" class="g z2">📈 revenue by month</text><path d="M176 292H214" class="A g1"/><text x="224" y="296" class="b gr z2">TiFlash (column)</text>
+<text x="20" y="326" class="g z2">🛡️ MVCC + distributed ACID, ts from PD</text>
+<text x="20" y="348" class="g z2">🔁 one cluster: OLTP + near-live analytics</text>
+<text x="20" y="378" class="gr z2">✅ scales past one MySQL primary</text>
+<text x="20" y="398" class="gr z2">✅ keeps familiar MySQL tooling</text>
+<text x="20" y="418" class="rd z2">⚠️ more parts to run: SQL·TiKV·TiFlash·PD</text>
+<text x="20" y="448" class="b dk z5">🎯 best fit</text>
+<g fill="#f2f0f7" stroke="#76689a" stroke-opacity=".5"><rect x="20" y="458" width="145" height="24" rx="12"/><rect x="175" y="458" width="160" height="24" rx="12"/><rect x="345" y="458" width="60" height="24" rx="12"/></g>
+<g class="c s2 z2"><text x="92.5" y="475">MySQL-compatible</text><text x="255" y="475">beyond one primary</text><text x="375" y="475">HTAP</text></g>
+<text x="245" y="516" class="c s2 z1">🐬 MySQL-compatible HTAP</text>
+</g>
+</svg>

@@ -1,0 +1,336 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2310" width="1600" height="2310" font-family="'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#334155">
+<style>text{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.c{text-anchor:middle}.e{text-anchor:end}.b{font-weight:600}.m{font-family:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.dk{fill:#334155}.g{fill:#64748b}.w{fill:#fff;font-weight:700;font-size:15px;letter-spacing:.3px}.wt{fill:#fff}.gr{fill:#4f8a62}.rd{fill:#b65a5a}.z1{font-size:13px}.z2{font-size:12px}.z5{font-size:12px}.z6{font-size:14.5px}.A{fill:none;stroke-width:1.4;stroke-opacity:.85}.g1{stroke:#94a3b8;marker-end:url(#a-g)}.gr1{stroke:#4f8a62;marker-end:url(#a-gr)}.rd1{stroke:#b65a5a;marker-end:url(#a-rd)}.s1{fill:#52708f}.s11{stroke:#52708f;marker-end:url(#a-s1)}.s2{fill:#76689a}.s21{stroke:#76689a;marker-end:url(#a-s2)}.s3{fill:#a0804e}.s31{stroke:#a0804e;marker-end:url(#a-s3)}.s4{fill:#5b8a7a}.s41{stroke:#5b8a7a;marker-end:url(#a-s4)}</style>
+<defs>
+<marker id="a-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-gr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4f8a62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-rd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#b65a5a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#52708f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#76689a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a0804e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="a-s4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5b8a7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<pattern id="pcol" width="8" height="10" patternUnits="userSpaceOnUse"><rect width="8" height="10" fill="#f2f0f7"/><path d="M2 0V10" stroke="#76689a" stroke-opacity=".45" stroke-width="2"/></pattern>
+<pattern id="prow" width="10" height="8" patternUnits="userSpaceOnUse"><rect width="10" height="8" fill="#f8f3ea"/><path d="M0 4H10" stroke="#a0804e" stroke-opacity=".45" stroke-width="2"/></pattern>
+<pattern id="psl" width="4" height="10" patternUnits="userSpaceOnUse"><rect width="4" height="10" fill="#f8fafc"/><path d="M1 0V10" stroke="#94a3b8" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="2310" fill="#f6f7f9"/>
+<rect x="30" y="30" width="6" height="36" rx="3" fill="#52708f" fill-opacity=".55"/>
+<text x="48" y="60" class="dk b" font-size="30">⏱️ Time-series <tspan class="s1">databases</tspan></text>
+<text x="30" y="94" class="g" font-size="15">Append-heavy, time-stamped records (metrics, IoT, telemetry): recent windows are queried constantly; old history expires or rolls up into summaries.</text>
+
+<!-- ============ DATA MODEL ============ -->
+<rect x="30" y="130" width="1540" height="480" rx="14" fill="#fff" stroke="#52708f" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="116" width="230" height="30" rx="6" fill="#52708f"/><text x="165" y="137" class="c w">🧭 DATA MODEL</text>
+
+<g transform="translate(50,160)">
+<rect width="735" height="430" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="380" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🏷️ Series identity</text><text x="719" y="24" class="e g z2">metric name + tag set = one stream</text>
+<text x="20" y="66" class="b dk z5">🧬 anatomy of a series key</text>
+<rect x="20" y="76" width="470" height="36" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="32" y="99" class="m z1"><tspan class="s1 b">cpu_usage</tspan><tspan class="s3">{host="web-1", region="us-east"}</tspan></text>
+<path d="M32 118V124H102V118M106 118V124H362V118" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="67" y="140" class="c s1 z2">metric name</text><text x="234" y="140" class="c s3 z2">tag set · indexed</text>
+<path d="M494 94H526" class="A s11"/>
+<rect x="530" y="76" width="185" height="36" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="622" y="99" class="c b s1 z5">🆔 series #1</text>
+<text x="20" y="172" class="b dk z5">📈 same name, different tags → different series</text>
+<g fill="#fff" stroke="#cbd5e1"><rect x="20" y="182" width="210" height="24" rx="5"/><rect x="20" y="214" width="210" height="24" rx="5"/><rect x="20" y="246" width="210" height="24" rx="5"/></g>
+<g class="m z2 s3"><text x="30" y="198">host=web-1 · us-east</text><text x="30" y="230">host=web-2 · us-east</text><text x="30" y="262">host=web-1 · eu-west</text></g>
+<g fill="none" stroke-width="1.6" stroke-linejoin="round">
+<polyline points="240,198 263,192 286,196 309,188 332,194 355,186 378,191 401,184 424,189 447,187 470,182" stroke="#52708f"/>
+<polyline points="240,228 263,229 286,226 309,227 332,224 355,226 378,223 401,225 424,222 447,224 470,221" stroke="#5b8a7a"/>
+<polyline points="240,262 263,256 286,264 309,250 332,262 355,258 378,252 401,264 424,254 447,260 470,248" stroke="#76689a"/>
+</g>
+<g class="b z5"><text x="482" y="198" class="s1">#1</text><text x="482" y="230" class="s4">#2</text><text x="482" y="262" class="s2">#3</text></g>
+<text x="530" y="172" class="b dk z5">🧾 samples in #1</text>
+<rect x="530" y="182" width="185" height="110" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m z2"><text x="544" y="200" class="b g">time</text><text x="700" y="200" class="e b g">value</text></g>
+<path d="M538 207H707" stroke="#e2e8f0" stroke-width="1.2"/>
+<g class="m z2 dk"><text x="544" y="225">12:00:00</text><text x="544" y="245">12:00:10</text><text x="544" y="265">12:00:20</text><text x="544" y="285">12:00:30</text></g>
+<g class="m z2 s1 e"><text x="700" y="225">0.61</text><text x="700" y="245">0.64</text><text x="700" y="265">0.63</text><text x="700" y="285">0.70</text></g>
+<text x="20" y="318" class="b dk z5">🧩 one sample = series + timestamp + values</text>
+<rect x="20" y="328" width="150" height="30" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="198" y="328" width="220" height="30" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="446" y="328" width="269" height="30" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c b z2"><text x="95" y="347" class="s1">🆔 series #1</text><text x="184" y="348" class="g z5">+</text><text x="308" y="347" class="m s2">⏱️ 2024-06-10 12:00:10</text><text x="432" y="348" class="g z5">+</text><text x="580" y="347" class="m gr">📏 usage=0.64 · temp=71.2</text></g>
+<text x="20" y="386" class="gr z2">✅ tags: bounded, low-churn (host, region, service)</text>
+<text x="715" y="386" class="e g z2">📏 fields: measured values</text>
+<text x="367" y="412" class="c s1 z1">🏷️ identity lives in the tags; data lives in timestamped samples</text>
+</g>
+
+<g transform="translate(815,160)">
+<rect width="735" height="430" rx="10" fill="#fff" stroke="#52708f" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="380" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s1 z6">🧱 Time-chunked layout</text><text x="719" y="24" class="e g z2">partition by time window</text>
+<text x="20" y="66" class="b dk z5">🗓️ one chunk per window (e.g. 1 day)</text>
+<rect x="20" y="78" width="105" height="74" rx="6" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M26 146L119 84" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".5"/>
+<g fill="url(#pcol)" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"><rect x="135" y="78" width="105" height="74" rx="6"/><rect x="250" y="78" width="105" height="74" rx="6"/><rect x="365" y="78" width="105" height="74" rx="6"/></g>
+<rect x="480" y="78" width="105" height="74" rx="6" fill="url(#prow)" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="595" y="78" width="105" height="74" rx="6" fill="url(#prow)" stroke="#a0804e" stroke-width="2.2"/>
+<g fill="#fff" fill-opacity=".92"><rect x="40" y="88" width="65" height="44" rx="4"/><rect x="155" y="88" width="65" height="44" rx="4"/><rect x="270" y="88" width="65" height="44" rx="4"/><rect x="385" y="88" width="65" height="44" rx="4"/><rect x="500" y="88" width="65" height="44" rx="4"/><rect x="610" y="88" width="75" height="44" rx="4"/></g>
+<g class="c b z5"><text x="72" y="104" class="rd">Mon</text><text x="187" y="104" class="s2">Tue</text><text x="302" y="104" class="s2">Wed</text><text x="417" y="104" class="s2">Thu</text><text x="532" y="104" class="s3">Fri</text><text x="647" y="104" class="s3">Sat</text></g>
+<g class="c z5"><text x="72" y="124">🗑️</text><text x="187" y="124">🧊</text><text x="302" y="124">🧊</text><text x="417" y="124">🧊</text><text x="532" y="124">🌤️</text><text x="647" y="124">🔥</text></g>
+<g class="c z2"><text x="72" y="170" class="rd">expired</text><text x="302" y="170" class="s2">compressed · columnar</text><text x="532" y="170" class="s3">in cache</text><text x="647" y="170" class="b s3">writes here</text></g>
+<path d="M20 184H700" class="A g1"/>
+<text x="20" y="200" class="g z2">older</text><text x="700" y="200" class="e g z2">newer · time →</text>
+<text x="20" y="234" class="b dk z5">✅ why chunking helps</text>
+<g class="g z5"><text x="20" y="258">🔥 recent chunks stay warm in cache</text><text x="20" y="280">🔎 last-hour queries touch one chunk</text><text x="20" y="302">🗑️ drop old chunk: no fragmentation</text><text x="20" y="324">🧊 old chunks compress or tier down</text></g>
+<text x="430" y="234" class="b dk z5">✂️ chunk pruning</text>
+<rect x="430" y="244" width="285" height="28" rx="5" fill="#fff" stroke="#cbd5e1"/>
+<text x="572" y="263" class="c m s1 z2">WHERE time &gt; now() - interval '1h'</text>
+<path d="M679 274V288" class="A gr1"/>
+<g fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.1"><rect x="430" y="292" width="38" height="28" rx="4"/><rect x="476" y="292" width="38" height="28" rx="4"/><rect x="522" y="292" width="38" height="28" rx="4"/><rect x="568" y="292" width="38" height="28" rx="4"/><rect x="614" y="292" width="38" height="28" rx="4"/></g>
+<rect x="660" y="292" width="38" height="28" rx="4" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.5"/>
+<g class="c z2"><text x="449" y="310" class="g">skip</text><text x="495" y="310" class="g">skip</text><text x="541" y="310" class="g">skip</text><text x="587" y="310" class="g">skip</text><text x="633" y="310" class="g">skip</text><text x="679" y="310" class="b gr">scan</text></g>
+<text x="430" y="344" class="gr z5">🔎 1 of 6 chunks read</text>
+<text x="367" y="412" class="c s1 z1">🧱 time is the partition key, so age-based work is cheap</text>
+</g>
+
+<!-- ============ WRITE PATH ============ -->
+<rect x="30" y="670" width="1540" height="520" rx="14" fill="#fff" stroke="#a0804e" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="656" width="560" height="30" rx="6" fill="#a0804e"/><text x="330" y="677" class="c w">📥 WRITE PATH · COMPRESSION · RETENTION · DOWNSAMPLING</text>
+
+<g transform="translate(50,700)">
+<rect width="367" height="460" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="347" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">📥 Ingestion</text><text x="351" y="24" class="e g z2">append · buffer · flush</text>
+<text x="20" y="66" class="b dk z5">🌊 bursty points arrive</text>
+<g fill="#a0804e" fill-opacity=".7"><circle cx="190" cy="62" r="3"/><circle cx="204" cy="60" r="3"/><circle cx="212" cy="66" r="3"/><circle cx="226" cy="58" r="3"/><circle cx="234" cy="64" r="3"/><circle cx="246" cy="60" r="3"/><circle cx="290" cy="63" r="3"/><circle cx="330" cy="60" r="3"/></g>
+<path d="M99 76V108" class="A s31"/><path d="M268 76V108" class="A s31"/><path d="M99 76H268" stroke="#a0804e" stroke-opacity=".5" stroke-width="1.2"/>
+<rect x="20" y="112" width="158" height="42" rx="6" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="189" y="112" width="158" height="42" rx="6" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c"><text x="99" y="130" class="b s3 z5">📜 WAL</text><text x="99" y="146" class="g z2">sequential append</text><text x="268" y="130" class="b s1 z5">🧠 memory buffer</text><text x="268" y="146" class="g z2">sorted by series+time</text></g>
+<path d="M268 156L210 178" class="A s11"/><path d="M99 156L156 178" stroke="#a0804e" stroke-opacity=".5" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="20" y="182" width="327" height="34" rx="6" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<text x="183" y="204" class="c b gr z2">📦 batch flush → immutable sorted file</text>
+<path d="M183 218V234" class="A g1"/>
+<rect x="20" y="238" width="327" height="30" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="183" y="258" class="c g z2">🔄 background compaction merges files</text>
+<text x="20" y="300" class="b dk z5">⚖️ disk write pattern</text>
+<text x="20" y="322" class="gr z2">✅ append: one contiguous stream</text>
+<g fill="#4f8a62" fill-opacity=".6"><rect x="20" y="330" width="32" height="16" rx="2"/><rect x="54" y="330" width="32" height="16" rx="2"/><rect x="88" y="330" width="32" height="16" rx="2"/><rect x="122" y="330" width="32" height="16" rx="2"/><rect x="156" y="330" width="32" height="16" rx="2"/><rect x="190" y="330" width="32" height="16" rx="2"/><rect x="224" y="330" width="32" height="16" rx="2"/><rect x="258" y="330" width="32" height="16" rx="2"/></g>
+<path d="M296 338H330" class="A gr1"/>
+<text x="20" y="374" class="rd z2">❌ B-tree update: random page splits</text>
+<path d="M36 392L230 388L96 404L300 398L168 408" fill="none" stroke="#b65a5a" stroke-opacity=".6" stroke-width="1.2" stroke-dasharray="4 3"/>
+<g fill="#f8eeee" stroke="#b65a5a" stroke-width="1.2"><rect x="22" y="385" width="28" height="14" rx="2"/><rect x="216" y="381" width="28" height="14" rx="2"/><rect x="82" y="397" width="28" height="14" rx="2"/><rect x="286" y="391" width="28" height="14" rx="2"/><rect x="154" y="401" width="28" height="14" rx="2"/></g>
+<text x="183" y="442" class="c s3 z1">📥 bursts become sequential I/O</text>
+</g>
+
+<g transform="translate(427,700)">
+<rect width="367" height="460" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="347" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🗜️ Compression</text><text x="351" y="24" class="e g z2">store the differences</text>
+<text x="20" y="66" class="b dk z5">⏱️ timestamps: delta-of-delta</text>
+<rect x="20" y="74" width="327" height="66" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m z2" xml:space="preserve"><text x="30" y="94" class="b g">raw</text><text x="70" y="94" class="dk">1000  1010  1020  1030  1041</text><text x="30" y="114" class="b s3">Δ</text><text x="70" y="114" class="s3">      10    10    10    11</text><text x="30" y="134" class="b gr">ΔΔ</text><text x="70" y="134" class="gr">            0     0     1</text></g>
+<text x="340" y="134" class="e b gr z2">≈1-2 bits</text>
+<text x="20" y="166" class="b dk z5">🔢 floats: XOR with previous value</text>
+<rect x="20" y="174" width="327" height="52" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m z2"><text x="30" y="195" class="dk">21.50 ⊕ 21.50 = 000…000</text><text x="30" y="215" class="dk">21.50 ⊕ 21.60 = 00…1101…00</text></g>
+<text x="340" y="195" class="e b gr z2">1 bit</text><text x="340" y="215" class="e b s3 z2">few bits</text>
+<text x="20" y="254" class="b dk z5">📚 strings: dictionary + run-length</text>
+<rect x="20" y="262" width="327" height="52" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m z2"><text x="30" y="283" class="dk">web-1 web-1 web-1 web-2 web-2</text><text x="30" y="303" class="gr">dict{0:web-1,1:web-2} → (0×3)(1×2)</text></g>
+<text x="20" y="342" class="b dk z5">📊 bytes per point</text>
+<text x="20" y="363" class="g z2">raw</text>
+<rect x="80" y="352" width="260" height="15" rx="2" fill="#b65a5a" fill-opacity=".6"/>
+<text x="334" y="364" class="e wt b z2">16 B (8 ts + 8 value)</text>
+<text x="20" y="386" class="g z2">packed</text>
+<rect x="80" y="375" width="23" height="15" rx="2" fill="#4f8a62" fill-opacity=".75"/>
+<text x="112" y="387" class="gr b z2">≈1.4 B (Gorilla-style)</text>
+<text x="20" y="416" class="rd z2">⚠️ jitter &amp; noisy floats compress less</text>
+<text x="183" y="442" class="c s3 z1">🗜️ regular data shrinks dramatically</text>
+</g>
+
+<g transform="translate(804,700)">
+<rect width="367" height="460" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="347" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">🗑️ Retention</text><text x="351" y="24" class="e g z2">drop chunks, not rows</text>
+<text x="20" y="66" class="b gr z5">✅ drop a whole chunk</text>
+<rect x="20" y="78" width="58" height="40" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-dasharray="5 4"/>
+<g fill="url(#pcol)" stroke="#76689a" stroke-width="1.2" stroke-opacity=".5"><rect x="86" y="78" width="58" height="40" rx="5"/><rect x="152" y="78" width="58" height="40" rx="5"/><rect x="218" y="78" width="58" height="40" rx="5"/></g>
+<rect x="284" y="78" width="58" height="40" rx="5" fill="url(#prow)" stroke="#a0804e" stroke-width="1.6"/>
+<g class="c z5"><text x="49" y="103">✂️</text><text x="313" y="103">🔥</text></g>
+<text x="20" y="140" class="m s3 z2">DROP chunk → unlink one file</text>
+<text x="20" y="160" class="gr z2">⚡ metadata op · no dead rows</text>
+<text x="20" y="194" class="b rd z5">❌ row-by-row DELETE</text>
+<rect x="20" y="202" width="327" height="46" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m z2 dk"><text x="30" y="221">DELETE FROM metrics</text><text x="30" y="239">WHERE time &lt; now() - '30 days';</text></g>
+<g fill="#e2e8f0" stroke="#cbd5e1" stroke-width=".8">
+<rect x="20" y="258" width="15" height="13" rx="2"/><rect x="38" y="258" width="15" height="13" rx="2"/><rect x="74" y="258" width="15" height="13" rx="2"/><rect x="110" y="258" width="15" height="13" rx="2"/><rect x="128" y="258" width="15" height="13" rx="2"/><rect x="164" y="258" width="15" height="13" rx="2"/><rect x="200" y="258" width="15" height="13" rx="2"/><rect x="236" y="258" width="15" height="13" rx="2"/><rect x="254" y="258" width="15" height="13" rx="2"/><rect x="290" y="258" width="15" height="13" rx="2"/><rect x="326" y="258" width="15" height="13" rx="2"/>
+<rect x="20" y="274" width="15" height="13" rx="2"/><rect x="56" y="274" width="15" height="13" rx="2"/><rect x="92" y="274" width="15" height="13" rx="2"/><rect x="146" y="274" width="15" height="13" rx="2"/><rect x="182" y="274" width="15" height="13" rx="2"/><rect x="218" y="274" width="15" height="13" rx="2"/><rect x="272" y="274" width="15" height="13" rx="2"/><rect x="308" y="274" width="15" height="13" rx="2"/>
+<rect x="38" y="290" width="15" height="13" rx="2"/><rect x="74" y="290" width="15" height="13" rx="2"/><rect x="128" y="290" width="15" height="13" rx="2"/><rect x="164" y="290" width="15" height="13" rx="2"/><rect x="236" y="290" width="15" height="13" rx="2"/><rect x="254" y="290" width="15" height="13" rx="2"/><rect x="326" y="290" width="15" height="13" rx="2"/>
+</g>
+<g fill="#f3d6d6" stroke="#b65a5a" stroke-width=".9">
+<rect x="56" y="258" width="15" height="13" rx="2"/><rect x="92" y="258" width="15" height="13" rx="2"/><rect x="146" y="258" width="15" height="13" rx="2"/><rect x="182" y="258" width="15" height="13" rx="2"/><rect x="218" y="258" width="15" height="13" rx="2"/><rect x="272" y="258" width="15" height="13" rx="2"/><rect x="308" y="258" width="15" height="13" rx="2"/>
+<rect x="38" y="274" width="15" height="13" rx="2"/><rect x="74" y="274" width="15" height="13" rx="2"/><rect x="110" y="274" width="15" height="13" rx="2"/><rect x="128" y="274" width="15" height="13" rx="2"/><rect x="164" y="274" width="15" height="13" rx="2"/><rect x="200" y="274" width="15" height="13" rx="2"/><rect x="236" y="274" width="15" height="13" rx="2"/><rect x="254" y="274" width="15" height="13" rx="2"/><rect x="290" y="274" width="15" height="13" rx="2"/><rect x="326" y="274" width="15" height="13" rx="2"/>
+<rect x="20" y="290" width="15" height="13" rx="2"/><rect x="56" y="290" width="15" height="13" rx="2"/><rect x="92" y="290" width="15" height="13" rx="2"/><rect x="110" y="290" width="15" height="13" rx="2"/><rect x="146" y="290" width="15" height="13" rx="2"/><rect x="182" y="290" width="15" height="13" rx="2"/><rect x="200" y="290" width="15" height="13" rx="2"/><rect x="218" y="290" width="15" height="13" rx="2"/><rect x="272" y="290" width="15" height="13" rx="2"/><rect x="290" y="290" width="15" height="13" rx="2"/><rect x="308" y="290" width="15" height="13" rx="2"/>
+</g>
+<g class="rd z2"><text x="20" y="324">🪦 dead tuples / tombstones</text><text x="20" y="342">🐢 vacuum &amp; compaction debt</text><text x="20" y="360">📈 index bloat + WAL churn</text></g>
+<text x="20" y="386" class="b dk z5">🕐 tiered policy</text>
+<rect x="20" y="394" width="90" height="26" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="138" y="394" width="90" height="26" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="256" y="394" width="91" height="26" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<path d="M112 407H134M230 407H252" class="A g1"/>
+<g class="c b z2"><text x="65" y="411" class="s3">raw · 15d</text><text x="183" y="411" class="s1">5m · 1y</text><text x="301" y="411" class="gr">1h · 5y</text></g>
+<text x="183" y="442" class="c s3 z1">🗑️ expire by file, not by row</text>
+</g>
+
+<g transform="translate(1181,700)">
+<rect width="367" height="460" rx="10" fill="#fff" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="347" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s3 z6">📉 Downsampling</text><text x="351" y="24" class="e g z2">continuous aggregates</text>
+<text x="20" y="66" class="b dk z5">🪜 raw → 5 min → 1 h</text>
+<text x="20" y="88" class="g z2">raw · every 10s</text>
+<polyline points="20,112 31,106 42,116 53,104 64,110 75,100 85,114 96,108 107,118 118,102 129,110 140,98 151,112 162,106 173,120 184,104 194,110 205,100 216,108 227,114 238,102 249,116 260,106 271,110 282,98 293,112 303,104 314,118 325,108 336,100 347,110" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="#94a3b8"><circle cx="20" cy="112" r="1.8"/><circle cx="53" cy="104" r="1.8"/><circle cx="85" cy="114" r="1.8"/><circle cx="118" cy="102" r="1.8"/><circle cx="151" cy="112" r="1.8"/><circle cx="184" cy="104" r="1.8"/><circle cx="216" cy="108" r="1.8"/><circle cx="249" cy="116" r="1.8"/><circle cx="282" cy="98" r="1.8"/><circle cx="314" cy="118" r="1.8"/><circle cx="347" cy="110" r="1.8"/></g>
+<text x="20" y="150" class="g z2">5 min buckets · min / max / avg / <tspan class="rd">p95</tspan></text>
+<g stroke="#a0804e" stroke-width="1.4"><path d="M40 166V198M80 162V196M120 168V200M160 160V194M200 164V198M240 166V196M280 162V200M320 164V194"/></g>
+<g fill="#f8f3ea" stroke="#a0804e" stroke-width="1.2"><rect x="34" y="178" width="12" height="12" rx="2"/><rect x="74" y="174" width="12" height="12" rx="2"/><rect x="114" y="180" width="12" height="12" rx="2"/><rect x="154" y="170" width="12" height="12" rx="2"/><rect x="194" y="176" width="12" height="12" rx="2"/><rect x="234" y="176" width="12" height="12" rx="2"/><rect x="274" y="174" width="12" height="12" rx="2"/><rect x="314" y="172" width="12" height="12" rx="2"/></g>
+<g stroke="#a0804e" stroke-width="2"><path d="M34 184H46M74 180H86M114 186H126M154 176H166M194 182H206M234 182H246M274 180H286M314 178H326"/></g>
+<g stroke="#b65a5a" stroke-width="2"><path d="M35 171H45M75 167H85M115 173H125M155 165H165M195 169H205M235 171H245M275 167H285M315 169H325"/></g>
+<text x="20" y="226" class="g z2">1 h buckets</text>
+<g stroke="#4f8a62" stroke-width="1.6"><path d="M100 236V278M260 234V276"/></g>
+<g fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3"><rect x="76" y="250" width="48" height="16" rx="3"/><rect x="236" y="248" width="48" height="16" rx="3"/></g>
+<g stroke="#4f8a62" stroke-width="2.2"><path d="M76 258H124M236 256H284"/></g>
+<g stroke="#b65a5a" stroke-width="2"><path d="M88 242H112M248 240H272"/></g>
+<text x="20" y="302" class="g z2">⚙️ background job / continuous aggregate</text>
+<text x="20" y="328" class="b dk z5">📊 90-day chart · points per series</text>
+<g class="g z2"><text x="20" y="349">raw</text><text x="20" y="371">5m</text><text x="20" y="393">1h</text></g>
+<rect x="60" y="338" width="280" height="15" rx="2" fill="#b65a5a" fill-opacity=".6"/>
+<text x="334" y="350" class="e wt b z2">777,600</text>
+<rect x="60" y="360" width="10" height="15" rx="2" fill="#a0804e" fill-opacity=".75"/>
+<text x="80" y="372" class="s3 b z2">25,920 · 30× fewer</text>
+<rect x="60" y="382" width="3" height="15" rx="1" fill="#4f8a62"/>
+<text x="72" y="394" class="gr b z2">2,160 · 360× fewer</text>
+<text x="20" y="420" class="g z2">🎯 keep raw short, rollups long</text>
+<text x="183" y="442" class="c s3 z1">📉 dashboards read summaries</text>
+</g>
+
+<!-- ============ HIGH CARDINALITY ============ -->
+<rect x="30" y="1250" width="1540" height="430" rx="14" fill="#fff" stroke="#b65a5a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1236" width="320" height="30" rx="6" fill="#b65a5a"/><text x="210" y="1257" class="c w">💥 HIGH-CARDINALITY TAGS</text>
+
+<g transform="translate(50,1280)">
+<rect width="735" height="380" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="330" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">💥 Index &amp; memory blow-up</text><text x="719" y="24" class="e g z2">series = product of tag values</text>
+<text x="20" y="66" class="b dk z5">🧮 bounded tags multiply to a manageable number</text>
+<g fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"><rect x="20" y="76" width="130" height="30" rx="5"/><rect x="180" y="76" width="110" height="30" rx="5"/><rect x="320" y="76" width="110" height="30" rx="5"/></g>
+<rect x="460" y="76" width="170" height="30" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".6"/>
+<g class="c b z2"><text x="85" y="95" class="m s1">host · 200</text><text x="165" y="96" class="g z5">×</text><text x="235" y="95" class="m s1">region · 5</text><text x="305" y="96" class="g z5">×</text><text x="375" y="95" class="m s1">status · 6</text><text x="445" y="96" class="g z5">=</text><text x="545" y="95" class="gr">✅ 6,000 series</text></g>
+<text x="20" y="136" class="b rd z5">➕ add one unbounded tag</text>
+<rect x="20" y="146" width="130" height="30" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".6"/>
+<rect x="180" y="146" width="250" height="30" rx="5" fill="#f8eeee" stroke="#b65a5a" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="460" y="146" width="170" height="30" rx="5" fill="#b65a5a" fill-opacity=".85"/>
+<g class="c b z2"><text x="85" y="165" class="gr">6,000 series</text><text x="165" y="166" class="g z5">×</text><text x="305" y="165" class="m rd">request_id · ∞ unbounded</text><text x="445" y="166" class="g z5">=</text><text x="545" y="165" class="wt">💥 millions+ series</text></g>
+<text x="20" y="208" class="b dk z5">🗂️ inverted index: tag value → series ids</text>
+<rect x="20" y="216" width="400" height="112" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m z2" xml:space="preserve"><text x="32" y="236" class="s1">host=web-1        → [1, 7, 19, …]</text><text x="32" y="256" class="s1">region=us-east    → [1, 2, 3, …]</text><text x="32" y="276" class="rd">request_id=a91f   → [88231]</text><text x="32" y="296" class="rd">request_id=a920   → [88232]</text><text x="32" y="316" class="rd b">… +10M one-off postings</text></g>
+<text x="440" y="234" class="b dk z5">🧠 RAM · index + active series</text>
+<rect x="440" y="244" width="275" height="18" rx="4" fill="#fff" stroke="#b65a5a" stroke-width="1.2"/>
+<rect x="442" y="246" width="258" height="14" rx="3" fill="#b65a5a" fill-opacity=".65"/>
+<text x="706" y="258" class="e rd b z2">!</text>
+<g class="rd z2"><text x="440" y="286">📈 every active series pins memory</text><text x="440" y="306">🐢 compaction can't keep up</text><text x="440" y="326">💀 OOM · dropped samples</text></g>
+<text x="367" y="362" class="c rd z1">💥 one unbounded tag multiplies every other dimension</text>
+</g>
+
+<g transform="translate(815,1280)">
+<rect width="735" height="380" rx="10" fill="#fff" stroke="#b65a5a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="715" height="330" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b rd z6">🐢 Query &amp; compaction drag</text><text x="719" y="24" class="e g z2">keep IDs out of tags</text>
+<text x="20" y="66" class="b dk z5">🧩 fragmented series scatter every read</text>
+<rect x="20" y="84" width="220" height="36" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="130" y="107" class="c m s1 z2">sum by (service) (…)</text>
+<g fill="url(#psl)" stroke="#b65a5a" stroke-width="1.2" stroke-opacity=".6"><rect x="300" y="76" width="92" height="52" rx="5"/><rect x="404" y="76" width="92" height="52" rx="5"/><rect x="508" y="76" width="92" height="52" rx="5"/><rect x="612" y="76" width="92" height="52" rx="5"/></g>
+<path d="M242 102H296" class="A rd1"/>
+<path d="M242 110Q300 162 450 132" class="A rd1"/><path d="M242 114Q330 176 554 132" class="A rd1"/><path d="M242 118Q360 190 658 132" class="A rd1"/>
+<text x="20" y="200" class="rd z2">🐢 label scans touch every block · 📦 tiny chunks compress poorly · 🔄 compaction churn</text>
+<text x="20" y="228" class="b gr z5">✅ where each value should live</text>
+<rect x="20" y="238" width="225" height="28" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="255" y="238" width="225" height="28" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="490" y="238" width="225" height="28" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c b z2"><text x="132" y="256" class="gr">🏷️ tag · indexed</text><text x="367" y="256" class="s1">📏 field · stored</text><text x="602" y="256" class="s2">🔍 logs / traces</text></g>
+<g fill="#fff" stroke="#e2e8f0"><rect x="20" y="270" width="225" height="70" rx="5"/><rect x="255" y="270" width="225" height="70" rx="5"/><rect x="490" y="270" width="225" height="70" rx="5"/></g>
+<g class="c m z2 dk"><text x="132" y="290">host · region</text><text x="132" y="308">service · status_code</text><text x="367" y="290">latency_ms · bytes</text><text x="367" y="308">cpu_usage · temp</text><text x="602" y="290">request_id · trace_id</text><text x="602" y="308">raw user_id · url</text></g>
+<g class="c g z2"><text x="132" y="330">bounded · grouped by</text><text x="367" y="330">the measured numbers</text><text x="602" y="330">unique per event</text></g>
+<text x="367" y="362" class="c gr z1">✅ tag it only if it's bounded and you group or filter by it</text>
+</g>
+
+<!-- ============ SYSTEMS ============ -->
+<rect x="30" y="1740" width="1540" height="540" rx="14" fill="#fff" stroke="#76689a" stroke-width="1.5" stroke-opacity=".5"/>
+<rect x="50" y="1726" width="520" height="30" rx="6" fill="#76689a"/><text x="310" y="1747" class="c w">⚙️ SYSTEMS: INFLUXDB · TIMESCALEDB · PROMETHEUS</text>
+
+<g transform="translate(50,1770)">
+<rect width="490" height="490" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="440" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🟣 InfluxDB 3</text><text x="474" y="24" class="e g z2">Arrow · DataFusion · Parquet</text>
+<text x="20" y="66" class="b dk z5">✍️ line protocol</text>
+<rect x="20" y="74" width="450" height="30" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="32" y="94" class="m z2"><tspan class="s2 b">cpu</tspan><tspan class="s1">,host=web-1,region=us</tspan><tspan class="gr"> usage=0.64</tspan><tspan class="g"> 1718000000000000000</tspan></text>
+<text x="20" y="124" class="z2"><tspan class="s2 b">measurement</tspan><tspan class="g"> · </tspan><tspan class="s1">tags</tspan><tspan class="g"> · </tspan><tspan class="gr">fields</tspan><tspan class="g"> · time (ns)</tspan></text>
+<text x="20" y="156" class="b dk z5">🔁 write path</text>
+<g fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"><rect x="20" y="166" width="100" height="30" rx="5"/><rect x="134" y="166" width="100" height="30" rx="5"/><rect x="248" y="166" width="100" height="30" rx="5"/></g>
+<rect x="362" y="166" width="108" height="30" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<path d="M122 181H130M236 181H244M350 181H358" class="A s21"/>
+<g class="c b z2"><text x="70" y="185" class="s2">✅ validate</text><text x="184" y="185" class="s2">🧠 buffer</text><text x="298" y="185" class="s2">📜 WAL</text><text x="416" y="185" class="gr">📦 Parquet</text></g>
+<path d="M416 198V220" class="A gr1"/>
+<rect x="20" y="224" width="450" height="34" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="245" y="246" class="c b dk z2">🪣 object storage · sorted columnar Parquet files</text>
+<path d="M127 284V262M362 284V262" class="A g1"/>
+<rect x="20" y="286" width="215" height="32" rx="5" fill="#fff" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="255" y="286" width="215" height="32" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<g class="c b z2"><text x="127" y="306" class="g">🔄 compactor merges files</text><text x="362" y="306" class="s1">🔎 DataFusion querier</text></g>
+<text x="20" y="344" class="g z2">🧮 compute ⟂ storage: scale ingest &amp; query separately</text>
+<text x="20" y="378" class="b dk z5">🎯 fit</text>
+<g class="gr z2"><text x="20" y="400">✅ IoT · telemetry · high-ingest pipelines</text><text x="20" y="420">✅ high-cardinality tags, no giant inverted index</text></g>
+<text x="20" y="446" class="rd z2">⚠️ schema discipline + compaction budget shape cost</text>
+<text x="245" y="474" class="c s2 z1">🟣 columnar Parquet on object storage</text>
+</g>
+
+<g transform="translate(555,1770)">
+<rect width="490" height="490" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="440" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🐯 TimescaleDB</text><text x="474" y="24" class="e g z2">PostgreSQL extension</text>
+<text x="20" y="66" class="b dk z5">🧱 hypertable → time chunks</text>
+<rect x="20" y="74" width="450" height="86" rx="6" fill="#fff" stroke="#76689a" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="30" y="91" class="g z2">metrics (hypertable) · partitioned by time</text>
+<g fill="url(#pcol)" stroke="#76689a" stroke-width="1.2" stroke-opacity=".6"><rect x="30" y="100" width="80" height="50" rx="4"/><rect x="118" y="100" width="80" height="50" rx="4"/><rect x="206" y="100" width="80" height="50" rx="4"/></g>
+<g fill="url(#prow)" stroke="#a0804e" stroke-width="1.2" stroke-opacity=".7"><rect x="294" y="100" width="80" height="50" rx="4"/><rect x="382" y="100" width="80" height="50" rx="4"/></g>
+<g fill="#fff" fill-opacity=".92"><rect x="52" y="115" width="36" height="20" rx="3"/><rect x="140" y="115" width="36" height="20" rx="3"/><rect x="228" y="115" width="36" height="20" rx="3"/><rect x="316" y="115" width="36" height="20" rx="3"/><rect x="404" y="115" width="36" height="20" rx="3"/></g>
+<g class="c z2"><text x="70" y="130">🧊</text><text x="158" y="130">🧊</text><text x="246" y="130">🧊</text><text x="334" y="130">🔥</text><text x="422" y="130">🔥</text></g>
+<text x="30" y="178" class="s2 z2">🧊 columnstore · older · compressed</text><text x="462" y="178" class="e s3 z2">🔥 rowstore · recent</text>
+<text x="20" y="206" class="b dk z5">🗣️ full SQL + relational joins</text>
+<rect x="20" y="214" width="450" height="80" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<g class="m z2 dk" xml:space="preserve"><text x="32" y="233"><tspan class="s2 b">SELECT</tspan> time_bucket('5 min', time) AS b,</text><text x="32" y="251">       d.site, avg(m.temp)</text><text x="32" y="269"><tspan class="s2 b">FROM</tspan> metrics m <tspan class="s2 b">JOIN</tspan> devices d USING (device_id)</text><text x="32" y="287"><tspan class="s2 b">GROUP BY</tspan> b, d.site;</text></g>
+<text x="20" y="320" class="b dk z5">🔁 continuous aggregate</text>
+<rect x="20" y="328" width="110" height="30" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="150" y="328" width="200" height="30" rx="5" fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="370" y="328" width="100" height="30" rx="5" fill="#eef5f0" stroke="#4f8a62" stroke-width="1.3" stroke-opacity=".5"/>
+<path d="M132 343H146M352 343H366" class="A s21"/>
+<g class="c b z2"><text x="75" y="347" class="s3">⏱️ raw rows</text><text x="250" y="347" class="s2">🔁 cagg 5m · incremental</text><text x="420" y="347" class="gr">📊 charts</text></g>
+<text x="20" y="380" class="m s1 z2">⏰ refresh policy · add_retention_policy(…)</text>
+<g class="z2"><text x="20" y="408" class="gr">✅ Postgres ecosystem · transactions · joins</text><text x="20" y="428" class="gr">✅ tiered storage for old chunks</text><text x="20" y="448" class="rd">⚠️ chunk sizing · pooling · index upkeep at scale</text></g>
+<text x="245" y="474" class="c s2 z1">🐯 time-series inside Postgres</text>
+</g>
+
+<g transform="translate(1060,1770)">
+<rect width="490" height="490" rx="10" fill="#fff" stroke="#76689a" stroke-width="1.3" stroke-opacity=".45"/><rect x="10" y="42" width="470" height="440" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="16" y="24" class="b s2 z6">🔥 Prometheus TSDB</text><text x="474" y="24" class="e g z2">pull · PromQL · local disk</text>
+<text x="20" y="66" class="b dk z5">📡 pull: scrape /metrics every 15s</text>
+<g fill="#fff" stroke="#cbd5e1"><rect x="20" y="78" width="130" height="24" rx="5"/><rect x="20" y="108" width="130" height="24" rx="5"/><rect x="20" y="138" width="130" height="24" rx="5"/></g>
+<g class="m z2 dk"><text x="30" y="94">🖥️ api:8080</text><text x="30" y="124">🖥️ node:9100</text><text x="30" y="154">🗄️ db:9187</text></g>
+<path d="M248 90H154M248 120H154M248 150H154" class="A s31"/>
+<text x="200" y="86" class="c s3 z2">scrape</text>
+<rect x="250" y="76" width="220" height="88" rx="6" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".6"/>
+<g class="c"><text x="360" y="100" class="b s3 z5">🔥 Prometheus</text><text x="360" y="124" class="g z2">🔔 rules &amp; alerts</text><text x="360" y="146" class="g z2">🔎 PromQL API</text></g>
+<text x="20" y="194" class="b dk z5">💾 local TSDB</text>
+<rect x="20" y="204" width="76" height="32" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="104" y="204" width="150" height="32" rx="5" fill="#eef2f7" stroke="#52708f" stroke-width="1.3" stroke-opacity=".5"/>
+<g fill="#f2f0f7" stroke="#76689a" stroke-width="1.3" stroke-opacity=".5"><rect x="274" y="204" width="90" height="32" rx="5"/><rect x="384" y="204" width="86" height="32" rx="5"/></g>
+<path d="M256 220H270M366 220H380" class="A s21"/>
+<g class="c b z2"><text x="58" y="224" class="s3">📜 WAL</text><text x="179" y="224" class="s1">🧠 head · ~2h · RAM</text><text x="319" y="224" class="s2">🧱 2h block</text><text x="427" y="224" class="s2">🧱 merged</text></g>
+<text x="20" y="258" class="g z2">immutable blocks on disk · default retention 15d</text>
+<text x="20" y="288" class="b dk z5">🔎 PromQL</text>
+<rect x="20" y="296" width="450" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="32" y="314" class="m z2 dk"><tspan class="s2 b">sum by</tspan> (job) (<tspan class="s2 b">rate</tspan>(http_requests_total[5m]))</text>
+<text x="20" y="352" class="b dk z5">🌐 long-term: remote_write</text>
+<rect x="20" y="360" width="130" height="28" rx="5" fill="#f8f3ea" stroke="#a0804e" stroke-width="1.3" stroke-opacity=".5"/>
+<rect x="190" y="360" width="280" height="28" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M152 374H186" class="A g1"/>
+<g class="c b z2"><text x="85" y="378" class="s3">🔥 Prometheus</text><text x="330" y="378" class="dk">🗄️ Thanos / Mimir · years · global</text></g>
+<g class="z2"><text x="20" y="420" class="gr">✅ simple ops · predictable scrape latency</text><text x="20" y="444" class="rd">⚠️ head RAM ∝ active series → watch labels</text></g>
+<text x="245" y="474" class="c s2 z1">🔥 single-node monitoring, remote-write for history</text>
+</g>
+</svg>
